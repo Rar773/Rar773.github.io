@@ -23,8 +23,8 @@
   <meta name="twitter:image" content="https://instantnews24.net/og-image.png">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="/assets/site.css?v=202612060739">
-  <script src="/assets/app.js?v=202612060739"></script>
+  <link rel="stylesheet" href="/assets/site.css?v=202612060743">
+  <script src="/assets/app.js?v=202612060743"></script>
   <!-- HEAD:END -->
   <link rel="preload" href="/assets/fonts/bebas-neue-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/fonts.css">
@@ -911,7 +911,7 @@
 
   <script>
     function feedRow(n) {
-      return '<a class="feed-row" href="/news.html">' +
+      return '<a class="feed-row" href="/news.html?id=' + n.id + '">' +
         (n.high_alert ? '<div class="feed-alert">🚨 High alert</div>' : '') +
         '<div class="feed-head">' + esc(n.headline) + '</div>' +
         '<div class="feed-meta"><span>' + timeAgo(n.created_at) + '</span>' +

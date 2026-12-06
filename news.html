@@ -23,8 +23,8 @@
   <meta name="twitter:image" content="https://instantnews24.net/og-image.png">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="/assets/site.css?v=202612060739">
-  <script src="/assets/app.js?v=202612060739"></script>
+  <link rel="stylesheet" href="/assets/site.css?v=202612060743">
+  <script src="/assets/app.js?v=202612060743"></script>
   <!-- HEAD:END -->
   <link rel="preload" href="/assets/fonts/bebas-neue-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/fonts.css">
@@ -153,6 +153,14 @@
     .search { flex: 1; background: var(--bg2); border: 1px solid var(--border); color: var(--white); border-radius: 8px; padding: 12px 14px; font: 14px 'DM Sans', sans-serif; }
     .search::placeholder { color: var(--gray2); }
     .news-item { cursor: default; }
+    .share { display: inline-flex; gap: 6px; margin-left: auto; }
+    .share a, .share button { width: 28px; height: 28px; display: inline-flex; align-items: center; justify-content: center; border-radius: 50%; border: 1px solid var(--border); background: none; color: var(--gray); cursor: pointer; text-decoration: none; padding: 0; transition: color .2s, border-color .2s; }
+    .share a:hover, .share button:hover, .share a:focus-visible, .share button:focus-visible { color: var(--white); border-color: var(--gray2); }
+    .share svg { width: 13px; height: 13px; fill: currentColor; }
+    .share .ok { color: #4ade80; border-color: rgba(74,222,128,.4); }
+    .shared-box { border: 1px solid rgba(255,45,45,.35); background: rgba(255,45,45,.04); border-radius: 12px; padding: 4px 22px; margin-bottom: 28px; }
+    .shared-box .news-item { border-bottom: none; }
+    @media (max-width: 600px) { .share { margin-left: 0; width: 100%; } .share a, .share button { width: 34px; height: 34px; } }
     .news-item-excerpt { white-space: pre-line; }
     .more-wrap { text-align: center; padding: 32px 0 0; }
     .digest-archive .digest-card { margin-bottom: 24px; }
@@ -226,6 +234,8 @@
 
   <div class="main-layout">
     <div class="content-area">
+
+      <div id="shared" class="shared-box" style="display:none"></div>
 
       <div id="digest-section">
         <div class="featured-label">📰 Daily Brief</div>
@@ -342,7 +352,7 @@
 
     function itemHTML(n) {
       const alert = n.high_alert;
-      return '<article class="news-item' + '"' + (alert ? ' style="border-left:3px solid var(--red);padding-left:16px;"' : '') + '><div>' +
+      return '<article class="news-item" data-id="' + n.id + '"' + (alert ? ' style="border-left:3px solid var(--red);padding-left:16px;"' : '') + '><div>' +
         '<div class="news-item-category">' + esc(catLabel(n.category)) + '</div>' +
         '<h3 class="news-item-title" style="font-weight:700">' + esc(n.headline) + '</h3>' +
         (n.content ? '<div class="news-item-excerpt">' + esc(n.content) + '</div>' : '') +
@@ -350,13 +360,56 @@
         (n.ticker ? '<span class="news-item-tag">$' + esc(n.ticker) + '</span>' : '') +
         (alert ? '<span class="news-item-tag" style="color:var(--red);background:rgba(255,45,45,0.12);">🚨 HIGH ALERT</span>' : '') +
         (n.source ? '<span class="source-tag">' + esc(n.source) + '</span>' : '') +
+        shareHTML(n) +
         '</div></div></article>';
+    }
+
+    // share: X, Telegram, link (native share sheet on phones, copy on desktop)
+    const ICON = {
+      x: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23 22h-6.3l-4.9-6.4L6.2 22H3l7.3-8.3L1 2h6.4l4.4 5.8L18.9 2zm-1.1 18h1.7L6.3 3.9H4.5L17.8 20z"/></svg>',
+      tg: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.5 13.2l-4.7-1.5c-1-.3-1-1 .2-1.5L20.5 3c.9-.3 1.6.2 1.4 1.3z"/></svg>',
+      link: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.6 13.4a1 1 0 0 1 0-1.4l3.5-3.5a1 1 0 1 1 1.4 1.4L12 13.4a1 1 0 0 1-1.4 0zM8.5 20a5.5 5.5 0 0 1-3.9-9.4l2.1-2.1a1 1 0 1 1 1.4 1.4L6 12a3.5 3.5 0 0 0 5 5l2.1-2.1a1 1 0 0 1 1.4 1.4L12.4 18.4A5.5 5.5 0 0 1 8.5 20zm9-6.2a1 1 0 0 1-.7-1.7L19 10a3.5 3.5 0 0 0-5-5l-2.1 2.1a1 1 0 1 1-1.4-1.4l2.1-2.1a5.5 5.5 0 0 1 7.8 7.8l-2.2 2.1a1 1 0 0 1-.7.3z"/></svg>',
+      ok: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg>'
+    };
+    const permalink = n => location.origin + '/news.html?id=' + n.id;
+    function shareHTML(n) {
+      const url = permalink(n), text = (n.high_alert ? '🚨 ' : '') + n.headline;
+      return '<span class="share">' +
+        '<a href="https://x.com/intent/tweet?text=' + encodeURIComponent(text.slice(0, 200)) + '&url=' + encodeURIComponent(url) + '&via=InstantNews73" target="_blank" rel="noopener" aria-label="Share on X" title="Share on X">' + ICON.x + '</a>' +
+        '<a href="https://t.me/share/url?url=' + encodeURIComponent(url) + '&text=' + encodeURIComponent(text.slice(0, 300)) + '" target="_blank" rel="noopener" aria-label="Share on Telegram" title="Share on Telegram">' + ICON.tg + '</a>' +
+        '<button type="button" data-share="' + n.id + '" data-text="' + esc(text.slice(0, 200)) + '" aria-label="Copy link" title="Copy link">' + ICON.link + '</button></span>';
+    }
+    document.addEventListener('click', async e => {
+      const b = e.target.closest('[data-share]');
+      if (!b) return;
+      const url = location.origin + '/news.html?id=' + b.dataset.share;
+      if (navigator.share && matchMedia('(pointer: coarse)').matches) { try { await navigator.share({ title: b.dataset.text, url }); } catch {} return; }
+      try { await navigator.clipboard.writeText(url); } catch { const t = document.createElement('textarea'); t.value = url; document.body.appendChild(t); t.select(); try { document.execCommand('copy'); } catch {} t.remove(); }
+      b.innerHTML = ICON.ok; b.classList.add('ok'); b.setAttribute('aria-label', 'Link copied');
+      setTimeout(() => { b.innerHTML = ICON.link; b.classList.remove('ok'); b.setAttribute('aria-label', 'Copy link'); }, 1600);
+    });
+
+    // a shared link (news.html?id=123): show that headline on top
+    const sharedId = parseInt(params.get('id') || '') || 0;
+    let shownId = sharedId;
+    async function loadShared() {
+      if (!sharedId) return;
+      try {
+        const [n] = await api('/api/news?id=' + sharedId);
+        if (!n) return;
+        const box = document.getElementById('shared');
+        box.innerHTML = '<div class="featured-label" style="margin:18px 0 0">Shared headline</div>' + itemHTML(n);
+        const dup = document.querySelector('#news-list [data-id="' + n.id + '"]'); if (dup) dup.remove();
+        shownId = n.id;
+        box.style.display = 'block';
+        document.title = n.headline.slice(0, 70) + ' — InstantNews';
+      } catch {}
     }
 
     async function loadNews() {
       const list = document.getElementById('news-list');
       try {
-        const news = await api(newsQuery({}));
+        const news = (await api(newsQuery({}))).filter(n => n.id !== shownId);
         list.innerHTML = news.length ? news.map(itemHTML).join('') : '<div class="empty">' + (query ? 'No headlines match “' + esc(query) + '”.' : 'No headlines in this category yet.') + '</div>';
         newest = news.length ? news[0].id : newest;
         oldest = news.length ? news[news.length - 1].id : null;
@@ -489,7 +542,7 @@
 
     document.addEventListener('DOMContentLoaded', () => {
       if (filter === 'digest') loadArchive();
-      else { loadNews(); setInterval(() => { if (!query) poll(); }, 20000); }
+      else { loadShared(); loadNews(); setInterval(() => { if (!query) poll(); }, 20000); }
       if (filter === 'all') loadDigest();
       loadSide(); loadCal(); loadCFTC();
       setInterval(loadSide, 60000); setInterval(loadDigest, 300000);
