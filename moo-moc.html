@@ -138,6 +138,11 @@
     .cot-track { width: 90px; height: 6px; background: var(--bg3); border-radius: 3px; position: relative; }
     .cot-dot { position: absolute; top: -3px; width: 12px; height: 12px; border-radius: 50%; margin-left: -6px; }
     .cot-note { font-size: 12px; color: var(--gray); line-height: 1.6; margin-bottom: 22px; }
+    .cot-legend { display: grid; gap: 10px; font-size: 13px; color: var(--gray); line-height: 1.65; background: var(--bg3); border-radius: 12px; padding: 16px 18px; margin: 0 0 26px; }
+    .cot-legend b { color: var(--white); font-weight: 500; }
+    .cot-legend .up { color: #4ade80; } .cot-legend .down { color: var(--red2); }
+    .cot-scale { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 8px 0; font-family: 'DM Mono', monospace; font-size: 11px; color: var(--gray); }
+    .cot-scale i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
     .cot-src { font-family: 'DM Mono', monospace; font-size: 10px; color: var(--gray2); margin-top: 18px; }
     .cot-src a { color: inherit; }
     @media (max-width: 700px) { .cot .hide-m { display: none; } .cot-track { width: 54px; } .cot td, .cot th { padding-left: 6px; padding-right: 6px; } }
@@ -210,6 +215,7 @@
     <a href="/">Home</a>
     <a href="/news.html">News</a>
     <a href="/moo-moc.html">Markets</a>
+    <a href="/crypto-options.html">Options</a>
     <a href="/calendar.html">Calendar</a>
     <a href="/index.html#faq">About</a>
     <a href="https://x.com/InstantNews73" target="_blank" rel="noopener" class="mobile-cta">Follow on X</a>
@@ -224,6 +230,7 @@
       <li><a href="/">Home</a></li>
       <li><a href="/news.html">News</a></li>
       <li><a href="/moo-moc.html" class="active" aria-current="page">Markets</a></li>
+      <li><a href="/crypto-options.html">Options</a></li>
       <li><a href="/calendar.html">Calendar</a></li>
       <li><a href="/index.html#faq">About</a></li>
         <li><a href="https://x.com/InstantNews73" target="_blank" rel="noopener" class="nav-cta">Follow on X</a></li>
@@ -345,6 +352,7 @@
         <li><a href="/moo-moc.html">MOO / MOC imbalances</a></li>
         <li><a href="/moo-moc.html?view=cftc">CFTC positioning</a></li>
         <li><a href="/calendar.html">Live releases &amp; calendar</a></li>
+        <li><a href="/crypto-options.html">Crypto options</a></li>
       </ul>
     </div>
     <div>
@@ -546,8 +554,16 @@
           '<td class="hide-m">' + (x.netPctOI > 0 ? '+' : '') + x.netPctOI + '%</td>' +
           '<td>' + (idx == null ? '—' : '<span class="cot-idx"><span class="cot-track"><span class="cot-dot" style="left:' + idx + '%;background:' + col + '"></span></span>' + idx + '</span>') + '</td></tr>';
       }).join('');
-      return '<p class="cot-note">Net position of speculators (large funds) in futures. <b>52w</b> shows where it sits in the last year: 0 = most bearish, 100 = most bullish. Extremes often come before reversals.</p>' +
-        '<div style="overflow-x:auto"><table class="cot"><thead><tr><th>Market</th><th>Net position</th><th>Week chg</th><th class="hide-m">% of OI</th><th>52w</th></tr></thead><tbody>' + rows + '</tbody></table></div>';
+      return '<p class="cot-note">Net position of speculators (large funds such as hedge funds) in futures, as of Tuesday.</p>' +
+        '<div style="overflow-x:auto"><table class="cot"><thead><tr><th>Market</th><th>Net position</th><th>Week chg</th><th class="hide-m">% of OI</th><th>52w score</th></tr></thead><tbody>' + rows + '</tbody></table></div>' +
+        '<div class="cot-legend">' +
+          '<div><b>Net position</b> — contracts the funds hold long minus short. Long = they bet on a rise, short = on a fall.</div>' +
+          '<div><b>Week chg</b> — change in the net position since last week. <span class="up">Green</span> = funds bought (more bullish), <span class="down">red</span> = funds sold (more bearish).</div>' +
+          '<div><b>% of OI</b> — the net position as a share of all open contracts in that market. The higher it is, the more one-sided the bet.</div>' +
+          '<div><b>52w score</b> — where this week\'s position sits compared with the last 52 weeks: <b>0</b> = the most bearish (fewest longs) of the year, <b>100</b> = the most bullish of the year, 50 = middle of the range.' +
+            '<div class="cot-scale"><span><i style="background:var(--red2)"></i>0–20 extreme bearish</span><span><i style="background:#ffb800"></i>21–79 normal range</span><span><i style="background:#4ade80"></i>80–100 extreme bullish</span></div>' +
+            'Extremes matter most: when almost everyone is already positioned one way, few buyers or sellers are left, and the market often turns. For VIX it is the other way round for stocks: a high score means funds are buying protection.</div>' +
+        '</div>';
     }
 
     async function loadCFTC() {

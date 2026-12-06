@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bitcoin & Ether Options: Max Pain, Put/Call & Expiry — InstantNews</title>
+  <meta name="description" content="Live Bitcoin and Ether options positioning: max pain, put/call ratio, call and put walls, implied volatility, expected move and upcoming expiries, updated every few minutes.">
+  <!-- HEAD:START -->
+  <link rel="canonical" href="https://instantnews24.net/crypto-options.html">
+  <meta name="theme-color" content="#0a0a0b">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="InstantNews">
+  <meta property="og:url" content="https://instantnews24.net/crypto-options.html">
+  <meta property="og:title" content="Bitcoin & Ether Options: Max Pain, Put/Call & Expiry — InstantNews">
+  <meta property="og:description" content="Live Bitcoin and Ether options positioning: max pain, put/call ratio, call and put walls, implied volatility, expected move and upcoming expiries, updated every few minutes.">
+  <meta property="og:image" content="https://n.instantnews24.net/og/options.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@InstantNews73">
+  <meta name="twitter:title" content="Bitcoin & Ether Options: Max Pain, Put/Call & Expiry — InstantNews">
+  <meta name="twitter:description" content="Live Bitcoin and Ether options positioning: max pain, put/call ratio, call and put walls, implied volatility, expected move and upcoming expiries, updated every few minutes.">
+  <meta name="twitter:image" content="https://n.instantnews24.net/og/options.png">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/site.css?v=202612060745">
+  <script src="/assets/app.js?v=202612060745"></script>
+  <!-- HEAD:END -->
+  <link rel="preload" href="/assets/fonts/bebas-neue-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/fonts.css">
+  <link rel="stylesheet" href="/assets/base.css">
+  <style>
+    .main { max-width: 1100px; margin: 0 auto; padding: 30px 24px 80px; }
+    .controls { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+    .chip { font-family: 'DM Mono', monospace; font-size: 13px; padding: 8px 18px; border-radius: 100px; border: 1px solid var(--border); background: none; color: var(--gray); cursor: pointer; }
+    .chip[aria-pressed="true"] { color: var(--white); border-color: var(--red); background: rgba(255,45,45,.1); }
+    .upd { margin-left: auto; font-family: 'DM Mono', monospace; font-size: 11px; color: var(--gray2); }
+    .sec-label { font-family: 'DM Mono', monospace; font-size: 12px; color: var(--red); letter-spacing: .12em; text-transform: uppercase; margin: 34px 0 14px; display: flex; align-items: center; gap: 10px; }
+    .sec-label::after { content: ''; flex: 1; height: 1px; background: var(--border); }
+    .grid4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 22px; }
+    .stat { background: var(--bg2); border: 1px solid var(--border); border-radius: 14px; padding: 18px 20px; }
+    .stat .k { font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: .12em; text-transform: uppercase; color: var(--gray2); }
+    .stat .v { font-family: 'Bebas Neue', sans-serif; font-size: 38px; line-height: 1.1; margin-top: 6px; }
+    .stat .s { font-size: 12px; color: var(--gray); margin-top: 4px; line-height: 1.5; }
+    .up { color: #4ade80; } .down { color: var(--red2); } .amber { color: #ffb800; }
+    .exp-card { background: linear-gradient(135deg, rgba(255,45,45,.08), rgba(255,45,45,.02)), var(--bg2); border: 1px solid rgba(255,45,45,.35); border-radius: 16px; padding: 22px 24px; display: grid; grid-template-columns: 1.2fr 1fr 1fr 1fr; gap: 18px; align-items: center; }
+    .exp-when { font-family: 'Bebas Neue', sans-serif; font-size: 34px; line-height: 1; }
+    .exp-sub { font-family: 'DM Mono', monospace; font-size: 12px; color: var(--gray); margin-top: 6px; }
+    .tag { display: inline-block; font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: .1em; text-transform: uppercase; padding: 3px 9px; border-radius: 100px; background: rgba(255,45,45,.15); color: var(--red2); margin-top: 10px; }
+    .levels { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .chart-wrap { background: var(--bg2); border: 1px solid var(--border); border-radius: 14px; padding: 18px 16px 10px; }
+    .chart-wrap svg { width: 100%; height: auto; display: block; }
+    .legend { display: flex; gap: 18px; flex-wrap: wrap; font-family: 'DM Mono', monospace; font-size: 11px; color: var(--gray); margin: 0 4px 10px; }
+    .legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
+    table.ex { width: 100%; border-collapse: collapse; font-size: 13px; }
+    table.ex th { font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: .1em; text-transform: uppercase; color: var(--gray2); font-weight: 400; text-align: right; padding: 0 10px 10px; }
+    table.ex td { padding: 11px 10px; border-top: 1px solid var(--border); text-align: right; font-family: 'DM Mono', monospace; white-space: nowrap; }
+    table.ex th:first-child, table.ex td:first-child { text-align: left; padding-left: 0; }
+    table.ex td:first-child { font-family: 'DM Sans', sans-serif; font-weight: 500; }
+    .note { background: var(--bg2); border: 1px solid var(--border); border-radius: 14px; padding: 20px 22px; font-size: 14px; line-height: 1.75; color: #bbb; white-space: pre-line; }
+    .faq details { border-bottom: 1px solid var(--border); padding: 14px 0; }
+    .faq summary { cursor: pointer; font-weight: 500; font-size: 15px; list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+    .faq summary::after { content: '+'; color: var(--red); font-size: 18px; }
+    .faq details[open] summary::after { content: '−'; }
+    .faq p { font-size: 14px; color: var(--gray); line-height: 1.7; margin-top: 10px; }
+    .src { font-family: 'DM Mono', monospace; font-size: 11px; color: var(--gray2); margin-top: 26px; line-height: 1.7; }
+    .src a { color: inherit; }
+    .empty { color: var(--gray); padding: 40px 0; text-align: center; }
+    @media (max-width: 900px) { .grid4 { grid-template-columns: 1fr 1fr; } .exp-card { grid-template-columns: 1fr 1fr; } .levels { grid-template-columns: 1fr; } }
+    @media (max-width: 600px) { .main { padding: 22px 16px 60px; } .stat .v { font-size: 30px; } .exp-when { font-size: 28px; } table.ex .hide-m { display: none; } table.ex td, table.ex th { padding-left: 6px; padding-right: 6px; } .upd { width: 100%; margin-left: 0; } }
+  </style>
+</head>
+<body>
+  <!-- NAV:START -->
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Menu">
+    <button class="mobile-menu-close" data-menu-close aria-label="Close menu">✕</button>
+    <a href="/">Home</a>
+    <a href="/news.html">News</a>
+    <a href="/moo-moc.html">Markets</a>
+    <a href="/crypto-options.html">Options</a>
+    <a href="/calendar.html">Calendar</a>
+    <a href="/index.html#faq">About</a>
+    <a href="https://x.com/InstantNews73" target="_blank" rel="noopener" class="mobile-cta">Follow on X</a>
+  </div>
+  <nav aria-label="Main">
+    <a href="/" class="logo" aria-label="InstantNews home">
+      <div class="logo-icon" aria-hidden="true">⚡</div>
+      <div class="logo-text">Instant<span>News</span></div>
+    </a>
+    <div class="nav-right">
+      <ul class="nav-links">
+      <li><a href="/">Home</a></li>
+      <li><a href="/news.html">News</a></li>
+      <li><a href="/moo-moc.html">Markets</a></li>
+      <li><a href="/crypto-options.html" class="active" aria-current="page">Options</a></li>
+      <li><a href="/calendar.html">Calendar</a></li>
+      <li><a href="/index.html#faq">About</a></li>
+        <li><a href="https://x.com/InstantNews73" target="_blank" rel="noopener" class="nav-cta">Follow on X</a></li>
+      </ul>
+      <span class="live-status" id="live-status" title="Live feed status"><span class="live-dot" aria-hidden="true"></span><span class="live-text">Live</span></span>
+      <button class="hamburger" data-menu-open aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+  <!-- NAV:END -->
+
+  <main id="main">
+    <div class="page-header">
+      <h1 class="page-title">Crypto <span>Options</span></h1>
+      <div class="page-subtitle">Where Bitcoin and Ether options traders are positioned: max pain, put/call, key strike levels and the move the market is pricing in.</div>
+    </div>
+    <div class="main">
+      <div class="controls" role="group" aria-label="Choose coin">
+        <button class="chip" id="c-btc" aria-pressed="true">₿ Bitcoin</button>
+        <button class="chip" id="c-eth" aria-pressed="false">Ξ Ether</button>
+        <span class="upd" id="upd"></span>
+      </div>
+      <div id="app"><div class="empty">Loading options data…</div></div>
+
+      <div class="sec-label">What the numbers mean</div>
+      <div class="faq">
+        <details><summary>What is max pain?</summary><p>Max pain is the price at which the largest amount of options would expire worthless, so option buyers as a group lose the most. Into a big expiry the price often drifts toward it, because the large sellers of options hedge in a way that pulls it there. It works best in calm markets and in the last day or two before expiry.</p></details>
+        <details><summary>What does the put/call ratio tell me?</summary><p>It compares open puts (bets on a fall or protection) with open calls (bets on a rise). Below 0.7 means traders lean bullish; around 1 is balanced; well above 1 means a lot of hedging or bearish bets. Extreme readings often come before a move the other way.</p></details>
+        <details><summary>What are the call wall and put wall?</summary><p>They are the strike prices with the most open contracts: calls above the current price and puts below it. Large walls often act as resistance (call wall) and support (put wall), because hedging flows grow as the price gets close to them.</p></details>
+        <details><summary>What is implied volatility and the expected move?</summary><p>Implied volatility (the DVOL index on Deribit) is how much movement options prices are paying for, as a yearly percentage. We turn it into an expected move for one day and one week: roughly two out of three times the price stays inside that range.</p></details>
+        <details><summary>When do crypto options expire?</summary><p>Deribit options expire at 08:00 UTC. There are daily and weekly (Friday) expiries; the last Friday of the month is the monthly expiry, and March, June, September and December hold the big quarterly ones. Every Thursday evening we post a preview of Friday's expiry on Telegram and X.</p></details>
+        <details><summary>Where does the data come from?</summary><p>From Deribit, the largest exchange for crypto options, refreshed every few minutes. It shows Deribit positioning only, not options on other venues or on Bitcoin ETFs. News and data only, not financial advice.</p></details>
+      </div>
+      <div class="src">Data: <a href="https://www.deribit.com/" target="_blank" rel="noopener">Deribit</a> · options expire 08:00 UTC · news and data only, not financial advice.</div>
+    </div>
+  </main>
+
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+    {"@type":"Question","name":"What is max pain?","acceptedAnswer":{"@type":"Answer","text":"Max pain is the price at which the largest amount of options would expire worthless, so option buyers as a group lose the most. Into a big expiry the price often drifts toward it."}},
+    {"@type":"Question","name":"What does the put/call ratio tell me?","acceptedAnswer":{"@type":"Answer","text":"It compares open puts with open calls. Below 0.7 means traders lean bullish, around 1 is balanced, well above 1 means heavy hedging or bearish bets."}},
+    {"@type":"Question","name":"What are the call wall and put wall?","acceptedAnswer":{"@type":"Answer","text":"The strike prices with the most open contracts: calls above the current price and puts below it. They often act as resistance and support."}},
+    {"@type":"Question","name":"When do crypto options expire?","acceptedAnswer":{"@type":"Answer","text":"Deribit options expire at 08:00 UTC, with weekly expiries on Fridays, a monthly expiry on the last Friday of the month and quarterly expiries in March, June, September and December."}}
+  ]}
+  </script>
+
+  <!-- FOOTER:START -->
+  <footer class="site-footer">
+    <div>
+      <a href="/" class="logo" aria-label="InstantNews home">
+        <div class="logo-icon" style="width:28px;height:28px;font-size:14px" aria-hidden="true">⚡</div>
+        <div class="logo-text" style="font-size:20px">Instant<span>News</span></div>
+      </a>
+      <p class="footer-about">Breaking financial and geopolitical news, 24/7. We publish market-moving headlines within seconds and add AI context to the numbers that matter.</p>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="/news.html">Latest news</a></li>
+        <li><a href="/moo-moc.html">MOO / MOC imbalances</a></li>
+        <li><a href="/moo-moc.html?view=cftc">CFTC positioning</a></li>
+        <li><a href="/calendar.html">Live releases &amp; calendar</a></li>
+        <li><a href="/crypto-options.html">Crypto options</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Follow</h4>
+      <ul>
+        <li><a href="https://t.me/FastestNewsFeed" target="_blank" rel="noopener">Telegram @FastestNewsFeed</a></li>
+        <li><a href="https://x.com/InstantNews73" target="_blank" rel="noopener">X @InstantNews73</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Legal</h4>
+      <ul>
+        <li><a href="/privacy.html">Privacy policy</a></li>
+        <li><a href="/terms.html">Terms of use</a></li>
+      </ul>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> InstantNews. News and information only — not financial advice.</span>
+      <span>No cookies. No tracking.</span>
+    </div>
+  </footer>
+  <!-- FOOTER:END -->
+
+  <script>
+    let data = null, coin = (new URLSearchParams(location.search).get('coin') || 'btc').toLowerCase() === 'eth' ? 'eth' : 'btc';
+    const money = v => v >= 1e9 ? '$' + (v / 1e9).toFixed(2) + 'B' : v >= 1e6 ? '$' + Math.round(v / 1e6) + 'M' : '$' + Math.round(v).toLocaleString('en-US');
+    const px = v => v == null ? '—' : '$' + Math.round(v).toLocaleString('en-US');
+    const pctTxt = (a, b) => { const p = (a - b) / b * 100; return (p >= 0 ? '+' : '−') + Math.abs(p).toFixed(1) + '%'; };
+    const MO = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'], WD = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+    const dayTxt = iso => { const d = new Date(iso); return WD[d.getUTCDay()] + ', ' + MO[d.getUTCMonth()] + ' ' + d.getUTCDate(); };
+    const kind = e => e.quarterly ? 'Quarterly' : e.monthly ? 'Monthly' : e.friday ? 'Weekly' : 'Daily';
+    const pcRead = r => r < 0.7 ? ['Leaning bullish', 'up'] : r > 1.1 ? ['Heavy hedging / bearish', 'down'] : ['Balanced', 'amber'];
+    function countdown(ms) { const s = Math.max(0, Math.floor((ms - Date.now()) / 1000)); const d = Math.floor(s / 86400), h = Math.floor(s % 86400 / 3600), m = Math.floor(s % 3600 / 60); return (d ? d + 'd ' : '') + h + 'h ' + m + 'm'; }
+
+    function chart(c) {
+      const st = c.strikes || [];
+      if (!st.length) return '<div class="empty">No strike data.</div>';
+      const narrow = matchMedia('(max-width: 600px)').matches;
+      const rows = st.filter(x => !narrow || Math.abs(x.k / c.spot - 1) <= 0.15);
+      const exp = c.expiries.find(e => e.code === c.focus);
+      const W = narrow ? 520 : 1000, H = narrow ? 360 : 340, top = 30, mid = narrow ? 175 : 170, padL = 10, padR = 10, n = rows.length, fs = narrow ? 17 : 15;
+      const max = Math.max(...rows.map(x => Math.max(x.c, x.p)), 1);
+      const bw = (W - padL - padR) / n, sc = v => v / max * (mid - top - 6);
+      const kMin = rows[0].k, kMax = rows[n - 1].k;
+      const xOf = k => padL + (k - kMin) / Math.max(kMax - kMin, 1) * (W - padL - padR - bw) + bw / 2;
+      let g = '';
+      rows.forEach((x, i) => {
+        const cx = padL + i * bw + bw * 0.12, w = bw * 0.76;
+        if (x.c) g += '<rect x="' + cx.toFixed(1) + '" y="' + (mid - sc(x.c)).toFixed(1) + '" width="' + w.toFixed(1) + '" height="' + sc(x.c).toFixed(1) + '" fill="#4ade80" opacity=".85"><title>' + px(x.k) + ' calls: ' + x.c.toLocaleString('en-US') + '</title></rect>';
+        if (x.p) g += '<rect x="' + cx.toFixed(1) + '" y="' + mid + '" width="' + w.toFixed(1) + '" height="' + sc(x.p).toFixed(1) + '" fill="#ff4d4d" opacity=".85"><title>' + px(x.k) + ' puts: ' + x.p.toLocaleString('en-US') + '</title></rect>';
+      });
+      const line = (k, col, lbl, y) => { if (k < kMin || k > kMax) return ''; const xx = padL + (k - kMin) / Math.max(kMax - kMin, 1) * (W - padL - padR - bw) + bw / 2; return '<line x1="' + xx + '" x2="' + xx + '" y1="' + top + '" y2="' + (H - 30) + '" stroke="' + col + '" stroke-width="2" stroke-dasharray="5 4"/><text x="' + Math.min(Math.max(xx, 60), W - 60) + '" y="' + y + '" fill="' + col + '" font-size="' + fs + '" font-family="DM Mono, monospace" text-anchor="middle">' + lbl + '</text>'; };
+      const step = Math.ceil(n / (narrow ? 5 : 9));
+      let ticks = '';
+      rows.forEach((x, i) => { if (i % step === 0) ticks += '<text x="' + (padL + i * bw + bw / 2).toFixed(1) + '" y="' + (H - 8) + '" fill="#777" font-size="' + (narrow ? 16 : 14) + '" font-family="DM Mono, monospace" text-anchor="middle">' + (x.k >= 1000 ? Math.round(x.k / 1000) + 'K' : x.k) + '</text>'; });
+      return '<div class="legend"><span><i style="background:#4ade80"></i>Calls</span><span><i style="background:#ff4d4d"></i>Puts</span><span style="color:#f0f0f0">┆ Spot</span><span class="amber">┆ Max pain</span><span>Expiry: ' + (exp ? dayTxt(exp.date) + ' (' + kind(exp) + ')' : '') + '</span></div>' +
+        '<svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Open interest by strike for the ' + (exp ? dayTxt(exp.date) : '') + ' expiry">' +
+        '<line x1="0" x2="' + W + '" y1="' + mid + '" y2="' + mid + '" stroke="#333"/>' + g +
+        line(c.spot, '#f0f0f0', 'Spot ' + px(c.spot), 20) + (exp ? line(exp.maxPain, '#ffb800', 'Max pain ' + px(exp.maxPain), H - 36) : '') + ticks + '</svg>';
+    }
+
+    function render() {
+      const el = document.getElementById('app');
+      const c = data && data[coin];
+      if (!c) { el.innerHTML = '<div class="empty">Options data is not available right now. Please try again in a few minutes.</div>'; return; }
+      const next = c.expiries.find(e => e.friday) || c.expiries[0];
+      const pc = pcRead(c.putCall), npc = next ? pcRead(next.putCall) : null;
+      const ivTxt = c.iv != null ? c.iv.toFixed(1) + '%' : '—';
+      const ivChg = c.ivChange != null ? ' <span class="' + (c.ivChange >= 0 ? 'down' : 'up') + '" style="font-size:16px">' + (c.ivChange >= 0 ? '▲' : '▼') + Math.abs(c.ivChange).toFixed(1) + '</span>' : '';
+      const ex = c.expiries.filter(e => e.notional >= c.notional * 0.005).slice(0, 10).map(e =>
+        '<tr><td>' + dayTxt(e.date) + '</td><td class="hide-m">' + kind(e) + '</td><td>' + money(e.notional) + '</td><td class="' + pcRead(e.putCall)[1] + '">' + e.putCall.toFixed(2) + '</td><td>' + px(e.maxPain) + '</td><td class="hide-m">' + pctTxt(e.maxPain, c.spot) + '</td></tr>').join('');
+      el.innerHTML =
+        '<div class="grid4">' +
+          '<div class="stat"><div class="k">' + c.cur + ' price</div><div class="v">' + px(c.spot) + '</div><div class="s">Deribit index</div></div>' +
+          '<div class="stat"><div class="k">Put / Call ratio</div><div class="v ' + pc[1] + '">' + c.putCall.toFixed(2) + '</div><div class="s">' + pc[0] + ' · all expiries</div></div>' +
+          '<div class="stat"><div class="k">Implied volatility</div><div class="v">' + ivTxt + ivChg + '</div><div class="s">' + (c.moveDay ? 'Expected move ±' + px(c.moveDay) + ' a day, ±' + px(c.moveWeek) + ' a week' : '') + '</div></div>' +
+          '<div class="stat"><div class="k">Open interest</div><div class="v">' + money(c.notional) + '</div><div class="s">' + Math.round(c.totalCallOI).toLocaleString('en-US') + ' calls · ' + Math.round(c.totalPutOI).toLocaleString('en-US') + ' puts (' + c.cur + ')</div></div>' +
+        '</div>' +
+        (next ? '<div class="sec-label">Next Friday expiry</div><div class="exp-card">' +
+          '<div><div class="exp-when">' + dayTxt(next.date) + '</div><div class="exp-sub">08:00 UTC · in <span id="cd" data-ms="' + next.ms + '">' + countdown(next.ms) + '</span></div>' + (next.monthly || next.quarterly ? '<span class="tag">' + kind(next) + ' expiry</span>' : '') + '</div>' +
+          '<div class="stat" style="background:none;border:0;padding:0"><div class="k">Expiring</div><div class="v">' + money(next.notional) + '</div></div>' +
+          '<div class="stat" style="background:none;border:0;padding:0"><div class="k">Max pain</div><div class="v amber">' + px(next.maxPain) + '</div><div class="s">' + pctTxt(next.maxPain, c.spot) + ' from price</div></div>' +
+          '<div class="stat" style="background:none;border:0;padding:0"><div class="k">Put / Call</div><div class="v ' + npc[1] + '">' + next.putCall.toFixed(2) + '</div><div class="s">' + npc[0] + '</div></div>' +
+        '</div>' : '') +
+        '<div class="sec-label">Key levels</div><div class="levels">' +
+          '<div class="stat"><div class="k">Call wall · resistance</div><div class="v up">' + px(c.callWall) + '</div><div class="s">' + (c.callWall ? pctTxt(c.callWall, c.spot) + ' · most calls above the price' : '') + '</div></div>' +
+          '<div class="stat"><div class="k">Put wall · support</div><div class="v down">' + px(c.putWall) + '</div><div class="s">' + (c.putWall ? pctTxt(c.putWall, c.spot) + ' · most puts below the price' : '') + '</div></div>' +
+          '<div class="stat"><div class="k">Expected range this week</div><div class="v" style="font-size:30px">' + (c.moveWeek ? px(c.spot - c.moveWeek) + ' – ' + px(c.spot + c.moveWeek) : '—') + '</div><div class="s">From implied volatility</div></div>' +
+        '</div>' +
+        '<div class="sec-label">Open interest by strike</div><div class="chart-wrap">' + chart(c) + '</div>' +
+        '<div class="sec-label">Upcoming expiries</div><div style="overflow-x:auto"><table class="ex"><thead><tr><th>Date (08:00 UTC)</th><th class="hide-m">Type</th><th>Expiring</th><th>Put/Call</th><th>Max pain</th><th class="hide-m">vs price</th></tr></thead><tbody>' + ex + '</tbody></table></div>' +
+        (data.note ? '<div class="sec-label">Latest expiry preview</div><div class="note">' + esc(data.note) + '</div>' : '');
+      document.getElementById('upd').textContent = 'Updated ' + timeAgo(data.updated);
+    }
+    function setCoin(c) {
+      coin = c;
+      document.getElementById('c-btc').setAttribute('aria-pressed', c === 'btc');
+      document.getElementById('c-eth').setAttribute('aria-pressed', c === 'eth');
+      const u = new URL(location); c === 'eth' ? u.searchParams.set('coin', 'eth') : u.searchParams.delete('coin'); history.replaceState(null, '', u);
+      render();
+    }
+    async function load() { try { data = await api('/api/options'); } catch {} render(); }
+    document.getElementById('c-btc').onclick = () => setCoin('btc');
+    document.getElementById('c-eth').onclick = () => setCoin('eth');
+    document.addEventListener('DOMContentLoaded', () => {
+      setCoin(coin); load();
+      setInterval(load, 5 * 60000);
+      setInterval(() => { const cd = document.getElementById('cd'); if (cd) cd.textContent = countdown(+cd.dataset.ms); }, 30000);
+      let w = innerWidth; addEventListener('resize', () => { if ((innerWidth <= 600) !== (w <= 600)) { w = innerWidth; render(); } });
+    });
+  </script>
+</body>
+</html>
