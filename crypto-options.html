@@ -50,6 +50,7 @@
     .levels { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
     .chart-wrap { background: var(--bg2); border: 1px solid var(--border); border-radius: 14px; padding: 18px 16px 10px; }
     .chart-wrap svg { width: 100%; height: auto; display: block; }
+    .chart-note { font-size: 12px; color: var(--gray); line-height: 1.6; margin: 8px 4px 6px; }
     .legend { display: flex; gap: 18px; flex-wrap: wrap; font-family: 'DM Mono', monospace; font-size: 11px; color: var(--gray); margin: 0 4px 10px; }
     .legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
     table.ex { width: 100%; border-collapse: collapse; font-size: 13px; }
@@ -239,11 +240,12 @@
       const line = (k, col, lbl, y) => { if (k < kMin || k > kMax) return ''; const xx = xAt(k), anc = xx > W * 0.7 ? 'end' : xx < W * 0.3 ? 'start' : 'middle', tx = anc === 'end' ? xx + 4 : anc === 'start' ? xx - 4 : xx; return '<line x1="' + xx + '" x2="' + xx + '" y1="' + (y + 6) + '" y2="' + (H - 30) + '" stroke="' + col + '" stroke-width="2" stroke-dasharray="5 4"/><text x="' + tx + '" y="' + y + '" fill="' + col + '" font-size="' + fs + '" font-family="DM Mono, monospace" text-anchor="' + anc + '">' + lbl + '</text>'; };
       const step = Math.ceil(n / (narrow ? 5 : 9));
       let ticks = '';
-      rows.forEach((x, i) => { if (i % step === 0) ticks += '<text x="' + (padL + i * bw + bw / 2).toFixed(1) + '" y="' + (H - 8) + '" fill="#777" font-size="' + (narrow ? 16 : 14) + '" font-family="DM Mono, monospace" text-anchor="middle">' + (x.k >= 1000 ? Math.round(x.k / 1000) + 'K' : x.k) + '</text>'; });
+      rows.forEach((x, i) => { if (i % step === 0) ticks += '<text x="' + (padL + i * bw + bw / 2).toFixed(1) + '" y="' + (H - 8) + '" fill="#777" font-size="' + (narrow ? 16 : 14) + '" font-family="DM Mono, monospace" text-anchor="middle">' + (x.k >= 10000 ? Math.round(x.k / 1000) + 'K' : '$' + x.k.toLocaleString('en-US')) + '</text>'; });
       return '<div class="legend"><span><i style="background:#4ade80"></i>Calls</span><span><i style="background:#ff4d4d"></i>Puts</span><span style="color:#f0f0f0">┆ Spot</span><span class="amber">┆ Max pain' + (exp && (exp.maxPain < kMin || exp.maxPain > kMax) ? ' ' + px(exp.maxPain) + (exp.maxPain > kMax ? ' (above chart →)' : ' (← below chart)') : '') + '</span><span>Expiry: ' + (exp ? dayTxt(exp.date) + ' (' + kind(exp) + ')' : '') + '</span></div>' +
         '<svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Open interest by strike for the ' + (exp ? dayTxt(exp.date) : '') + ' expiry">' +
         '<line x1="0" x2="' + W + '" y1="' + mid + '" y2="' + mid + '" stroke="#333"/>' + g +
-        line(c.spot, '#f0f0f0', 'Spot ' + px(c.spot), 20) + (exp ? line(exp.maxPain, '#ffb800', 'Max pain ' + px(exp.maxPain), 42) : '') + ticks + '</svg>';
+        line(c.spot, '#f0f0f0', 'Spot ' + px(c.spot), 20) + (exp ? line(exp.maxPain, '#ffb800', 'Max pain ' + px(exp.maxPain), 42) : '') + ticks + '</svg>' +
+        '<div class="chart-note">Each bar is the number of open contracts (in ' + c.cur + ') at that strike price for this expiry: <b style="color:#4ade80">green</b> = calls above the line, <b style="color:#ff5c5c">red</b> = puts below it. Tall bars mark the prices where most traders are positioned — big call bars often act as resistance, big put bars as support.</div>';
     }
 
     // AI read: "Bias: x — reason", a paragraph, then Base case / Upside / Downside / Watch lines
