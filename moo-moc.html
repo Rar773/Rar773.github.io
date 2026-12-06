@@ -387,6 +387,22 @@
       return {cls:'neutral', label:'Neutral'};
     }
 
+    // plain-rules explanation, used only when the AI commentary is missing
+    function quickRead(item) {
+      const isMOO = item.type?.toUpperCase() === 'MOO', when = isMOO ? 'the open' : 'the close';
+      const f = [['S&P 500', item.sp500], ['Nasdaq 100', item.nasdaq], ['Dow 30', item.dow30], ['Mag 7', item.mag7]].map(([k, v]) => [k, parseInt(v) || 0]);
+      const buy = f.filter(x => x[1] > 0).map(x => x[0]), sell = f.filter(x => x[1] < 0).map(x => x[0]);
+      const big = Math.max(...f.map(x => Math.abs(x[1])));
+      let t = !sell.length && buy.length ? 'Buy orders outweigh sell orders in every index: broad buying pressure into ' + when + '. '
+        : !buy.length && sell.length ? 'Sell orders outweigh buy orders in every index: broad selling pressure into ' + when + '. '
+        : buy.length && sell.length ? 'Mixed flows: buying in ' + buy.join(', ') + ', selling in ' + sell.join(', ') + '. No clear one-way pressure into ' + when + '. '
+        : 'No meaningful imbalance in either direction. ';
+      t += big >= 1000 ? 'Imbalances above $1B are large enough to push prices in the ' + (isMOO ? 'opening' : 'closing') + ' auction.'
+        : big < 100 ? 'The amounts are small, so on their own they are unlikely to move ' + when + '.'
+        : 'The amounts are moderate; they can tilt ' + when + ' but rarely decide the direction alone.';
+      return t;
+    }
+
     function renderCard(item) {
       const isMOO = item.type?.toUpperCase() === 'MOO';
       const fields = [['S&P 500', item.sp500], ['Nasdaq', item.nasdaq], ['Dow 30', item.dow30], ['Mag 7', item.mag7]];
@@ -402,11 +418,11 @@
           '<div class="bar-value ' + cls + '">' + fmtMln(val) + '</div></div>';
       }).join('');
 
-      const analysis = item.claude_analysis
-        ? '<div class="claude-analysis"><div class="claude-header"><div class="claude-icon">✦</div>' +
-          '<div class="claude-label">Claude Analysis <span>· AI-generated</span></div></div>' +
-          '<div class="claude-text">' + esc(item.claude_analysis) + '</div></div>'
-        : '';
+      // the stored text starts with the same numbers as the bars; show only the commentary below them
+      const story = String(item.claude_analysis || '').split(/\n\s*\n/).slice(1).join(' ').trim();
+      const analysis = '<div class="claude-analysis"><div class="claude-header"><div class="claude-icon">✦</div>' +
+          '<div class="claude-label">What it means <span>· ' + (story ? 'AI analysis' : 'quick read') + '</span></div></div>' +
+          '<div class="claude-text">' + esc(story || quickRead(item)) + '</div></div>';
 
       return '<div class="imbalance-card">' +
         '<div class="imbalance-card-header"><div class="imbalance-type">' +
