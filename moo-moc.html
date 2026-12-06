@@ -128,6 +128,19 @@
     .cftc-card { background: var(--bg2); border: 1px solid var(--border); border-radius: 16px; padding: 32px; margin-bottom: 24px; }
     .cftc-week { font-family: 'Bebas Neue', sans-serif; font-size: 22px; letter-spacing: 0.04em; margin-bottom: 20px; }
     .cftc-analysis { font-size: 14px; line-height: 1.8; color: #bbb; white-space: pre-line; }
+    .cot { width: 100%; border-collapse: collapse; margin: 4px 0 26px; font-size: 13px; }
+    .cot th { font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: .1em; text-transform: uppercase; color: var(--gray2); text-align: right; padding: 0 10px 10px; font-weight: 400; }
+    .cot th:first-child, .cot td:first-child { text-align: left; padding-left: 0; }
+    .cot td { padding: 10px; border-top: 1px solid var(--border); text-align: right; font-family: 'DM Mono', monospace; white-space: nowrap; }
+    .cot td:first-child { font-family: 'DM Sans', sans-serif; font-weight: 500; white-space: normal; }
+    .cot .up { color: #4ade80; } .cot .down { color: var(--red2); }
+    .cot-idx { display: inline-flex; align-items: center; gap: 8px; justify-content: flex-end; }
+    .cot-track { width: 90px; height: 6px; background: var(--bg3); border-radius: 3px; position: relative; }
+    .cot-dot { position: absolute; top: -3px; width: 12px; height: 12px; border-radius: 50%; margin-left: -6px; }
+    .cot-note { font-size: 12px; color: var(--gray); line-height: 1.6; margin-bottom: 22px; }
+    .cot-src { font-family: 'DM Mono', monospace; font-size: 10px; color: var(--gray2); margin-top: 18px; }
+    .cot-src a { color: inherit; }
+    @media (max-width: 700px) { .cot .hide-m { display: none; } .cot-track { width: 54px; } .cot td, .cot th { padding-left: 6px; padding-right: 6px; } }
 
     .explainer { background: var(--bg2); border: 1px solid var(--border); border-radius: 16px; padding: 32px; margin-top: 48px; display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
     .explainer h3 { font-family: 'Bebas Neue', sans-serif; font-size: 22px; letter-spacing: 0.04em; margin-bottom: 12px; }
@@ -519,6 +532,24 @@
       }
     }
 
+    // official CFTC numbers: net position of speculators (large funds), weekly change, and where it sits within the last 52 weeks
+    function cotTable(data) {
+      const m = data && data.markets;
+      if (!m || !m.length) return '';
+      const num = v => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toLocaleString('en-US');
+      const rows = m.map(x => {
+        const idx = x.index52w;
+        const col = idx == null ? 'var(--gray)' : idx >= 80 ? '#4ade80' : idx <= 20 ? 'var(--red2)' : '#ffb800';
+        return '<tr><td>' + esc(x.name) + '</td>' +
+          '<td class="' + (x.net >= 0 ? 'up' : 'down') + '">' + (x.net >= 0 ? 'Long ' : 'Short ') + Math.abs(x.net).toLocaleString('en-US') + '</td>' +
+          '<td class="' + (x.netChange >= 0 ? 'up' : 'down') + '">' + num(x.netChange) + '</td>' +
+          '<td class="hide-m">' + (x.netPctOI > 0 ? '+' : '') + x.netPctOI + '%</td>' +
+          '<td>' + (idx == null ? '—' : '<span class="cot-idx"><span class="cot-track"><span class="cot-dot" style="left:' + idx + '%;background:' + col + '"></span></span>' + idx + '</span>') + '</td></tr>';
+      }).join('');
+      return '<p class="cot-note">Net position of speculators (large funds) in futures. <b>52w</b> shows where it sits in the last year: 0 = most bearish, 100 = most bullish. Extremes often come before reversals.</p>' +
+        '<div style="overflow-x:auto"><table class="cot"><thead><tr><th>Market</th><th>Net position</th><th>Week chg</th><th class="hide-m">% of OI</th><th>52w</th></tr></thead><tbody>' + rows + '</tbody></table></div>';
+    }
+
     async function loadCFTC() {
       try {
         const res = await fetch(BASE + '/api/cftc?limit=4');
@@ -534,8 +565,10 @@
           const d = new Date(item.created_at);
           const we = item.week_ending ? new Date(item.week_ending) : d;
           const weekLabel = 'Week of ' + mo[we.getUTCMonth()] + ' ' + we.getUTCDate() + ', ' + we.getUTCFullYear();
-          return '<div class="cftc-card"><div class="cftc-week">📊 ' + weekLabel + '</div>' +
-            '<div class="cftc-analysis">' + esc(item.claude_analysis || 'No analysis available.') + '</div></div>';
+          const data = typeof item.data === 'string' ? (() => { try { return JSON.parse(item.data); } catch { return {}; } })() : (item.data || {});
+          return '<div class="cftc-card"><div class="cftc-week">📊 ' + weekLabel + '</div>' + cotTable(data) +
+            (item.claude_analysis ? '<div class="cftc-analysis">' + esc(item.claude_analysis) + '</div>' : (data.markets ? '' : '<div class="cftc-analysis">No analysis available.</div>')) +
+            (data.source === 'CFTC' ? '<div class="cot-src">Data: <a href="https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm" target="_blank" rel="noopener">CFTC Commitments of Traders</a> · positions as of Tuesday, published Friday</div>' : '') + '</div>';
         }).join('');
       } catch(e) {
         document.getElementById('cftc-wrap').innerHTML = '<div class="empty-state"><div class="empty-icon">⚠️</div><p>Could not load CFTC data.</p></div>';
