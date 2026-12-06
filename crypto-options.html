@@ -66,6 +66,13 @@
     .src { font-family: 'DM Mono', monospace; font-size: 11px; color: var(--gray2); margin-top: 26px; line-height: 1.7; }
     .src a { color: inherit; }
     .empty { color: var(--gray); padding: 40px 0; text-align: center; }
+    .cta-box { margin-top: 34px; display: flex; align-items: center; justify-content: space-between; gap: 18px; flex-wrap: wrap; background: linear-gradient(135deg, rgba(255,45,45,.1), rgba(255,45,45,.02)), var(--bg2); border: 1px solid rgba(255,45,45,.3); border-radius: 14px; padding: 20px 22px; }
+    .cta-box b { display: block; font-family: 'Bebas Neue', sans-serif; font-size: 24px; letter-spacing: .03em; font-weight: 400; line-height: 1.15; margin-bottom: 6px; }
+    .cta-box span { font-size: 13px; color: var(--gray); }
+    .cta-btns { display: flex; gap: 10px; flex-wrap: wrap; }
+    .btn-red, .btn-ghost-l { display: inline-block; padding: 11px 20px; border-radius: 8px; font-size: 14px; font-weight: 500; text-decoration: none; }
+    .btn-red { background: var(--red); color: #fff; } .btn-red:hover { background: var(--red2); }
+    .btn-ghost-l { border: 1px solid var(--border); color: var(--white); background: var(--bg3); } .btn-ghost-l:hover { border-color: var(--gray2); }
     @media (max-width: 900px) { .grid4 { grid-template-columns: 1fr 1fr; } .exp-card { grid-template-columns: 1fr 1fr; } .levels { grid-template-columns: 1fr; } }
     @media (max-width: 600px) { .main { padding: 22px 16px 60px; } .stat .v { font-size: 30px; } .exp-when { font-size: 28px; } table.ex .hide-m { display: none; } table.ex td, table.ex th { padding-left: 6px; padding-right: 6px; } .upd { width: 100%; margin-left: 0; } }
   </style>
@@ -116,6 +123,11 @@
         <span class="upd" id="upd"></span>
       </div>
       <div id="app"><div class="empty">Loading options data…</div></div>
+
+      <div class="cta-box">
+        <div><b>Friday expiry preview every Thursday</b><span>Max pain, put/call and key levels for BTC and ETH — the evening before the 08:00 UTC expiry.</span></div>
+        <div class="cta-btns"><a class="btn-red" href="https://t.me/FastestNewsFeed" target="_blank" rel="noopener">Join Telegram</a><a class="btn-ghost-l" href="https://x.com/InstantNews73" target="_blank" rel="noopener">Follow on X</a></div>
+      </div>
 
       <div class="sec-label">What the numbers mean</div>
       <div class="faq">
