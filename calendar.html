@@ -3,23 +3,23 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>US Economic Calendar This Week — InstantNews</title>
-  <meta name="description" content="This week's high- and medium-impact US economic releases in New York time, with forecasts, previous values and a live countdown to the next release.">
+  <title>Live US Economic Releases & Calendar — InstantNews</title>
+  <meta name="description" content="Live US economic data releases: CPI, jobs report, Fed decisions and more. Actual numbers appear the moment they are out, next to forecast and previous, with a countdown to the next release.">
   <!-- HEAD:START -->
   <link rel="canonical" href="https://instantnews24.net/calendar.html">
   <meta name="theme-color" content="#0a0a0b">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="InstantNews">
   <meta property="og:url" content="https://instantnews24.net/calendar.html">
-  <meta property="og:title" content="US Economic Calendar This Week — InstantNews">
-  <meta property="og:description" content="This week's high- and medium-impact US economic releases in New York time, with forecasts, previous values and a live countdown to the next release.">
+  <meta property="og:title" content="Live US Economic Releases & Calendar — InstantNews">
+  <meta property="og:description" content="Live US economic data releases: CPI, jobs report, Fed decisions and more. Actual numbers appear the moment they are out, next to forecast and previous, with a countdown to the next release.">
   <meta property="og:image" content="https://instantnews24.net/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@InstantNews73">
-  <meta name="twitter:title" content="US Economic Calendar This Week — InstantNews">
-  <meta name="twitter:description" content="This week's high- and medium-impact US economic releases in New York time, with forecasts, previous values and a live countdown to the next release.">
+  <meta name="twitter:title" content="Live US Economic Releases & Calendar — InstantNews">
+  <meta name="twitter:description" content="Live US economic data releases: CPI, jobs report, Fed decisions and more. Actual numbers appear the moment they are out, next to forecast and previous, with a countdown to the next release.">
   <meta name="twitter:image" content="https://instantnews24.net/og-image.png">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -30,30 +30,61 @@
   <link rel="stylesheet" href="/assets/fonts.css">
   <link rel="stylesheet" href="/assets/base.css">
   <style>
-    .main { max-width: 1000px; margin: 0 auto; padding: 40px 24px 80px; }
-    .next { background: linear-gradient(135deg, rgba(255,45,45,0.1), rgba(255,45,45,0.03)); border: 1px solid rgba(255,45,45,0.25); border-radius: 14px; padding: 24px 28px; display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; margin-bottom: 32px; }
-    .next-label { font-family: 'DM Mono', monospace; font-size: 11px; color: var(--red2); letter-spacing: .12em; text-transform: uppercase; }
-    .next-title { font-family: 'Bebas Neue', sans-serif; font-size: 30px; letter-spacing: .03em; line-height: 1.1; margin-top: 4px; }
-    .next-meta { font-size: 13px; color: var(--gray); margin-top: 4px; }
-    .countdown { font-family: 'DM Mono', monospace; font-size: 34px; color: var(--white); letter-spacing: .02em; }
-    .controls { display: flex; gap: 8px; margin-bottom: 20px; flex-wrap: wrap; }
+    .main { max-width: 1000px; margin: 0 auto; padding: 36px 24px 80px; }
+    .sec-label { font-family: 'DM Mono', monospace; font-size: 12px; color: var(--red); letter-spacing: .12em; text-transform: uppercase; margin: 36px 0 14px; display: flex; align-items: center; gap: 10px; }
+    .sec-label::after { content: ''; flex: 1; height: 1px; background: var(--border); }
+    .rel { background: var(--bg2); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; margin-bottom: 14px; }
+    .rel.next { border-color: rgba(255,45,45,.35); background: linear-gradient(135deg, rgba(255,45,45,.08), rgba(255,45,45,.02)), var(--bg2); }
+    .rel-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; padding: 18px 22px; flex-wrap: wrap; }
+    .rel-name { font-family: 'Bebas Neue', sans-serif; font-size: 26px; letter-spacing: .03em; line-height: 1.1; display: flex; align-items: center; gap: 10px; }
+    .rel.next .rel-name { font-size: 32px; }
+    .rel-when { font-size: 13px; color: var(--gray); margin-top: 4px; }
+    .rel-when b { color: #ccc; font-weight: 500; }
+    .rel-right { text-align: right; }
+    .countdown { font-family: 'DM Mono', monospace; font-size: 34px; color: var(--white); letter-spacing: .02em; line-height: 1.1; font-variant-numeric: tabular-nums; }
+    .countdown small { font-size: 18px; color: var(--gray); }
+    .badge { display: inline-flex; align-items: center; gap: 6px; font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: .1em; text-transform: uppercase; padding: 4px 10px; border-radius: 100px; border: 1px solid var(--border); color: var(--gray); }
+    .badge.scan { color: var(--amber); border-color: rgba(255,184,0,.35); }
+    .badge.scan::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: var(--amber); animation: blink 1s infinite; }
+    .badge.out { color: var(--green2); border-color: rgba(34,197,94,.35); }
+    .badge.soon { color: var(--red2); border-color: rgba(255,45,45,.35); }
+    @keyframes blink { 50% { opacity: .25; } }
+    table.m { width: 100%; border-collapse: collapse; font-size: 14px; }
+    table.m th { font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: .12em; text-transform: uppercase; color: var(--gray2); font-weight: 500; text-align: right; padding: 10px 22px; border-top: 1px solid var(--border); background: rgba(255,255,255,.015); }
+    table.m th:first-child, table.m td:first-child { text-align: left; }
+    table.m td { padding: 12px 22px; border-top: 1px solid var(--border); text-align: right; font-family: 'DM Mono', monospace; font-size: 14px; color: #bbb; white-space: nowrap; font-variant-numeric: tabular-nums; }
+    table.m td:first-child { font-family: 'DM Sans', sans-serif; color: var(--white); white-space: normal; }
+    table.m td:first-child .impact { margin-right: 9px; vertical-align: 1px; }
+    td.act { color: var(--white); font-weight: 500; }
+    td.act .up { color: var(--green2); } td.act .down { color: var(--red2); }
+    td.act.fresh { animation: newFlash 2.5s ease; }
+    .pending { display: inline-block; width: 64px; height: 12px; border-radius: 6px; background: linear-gradient(90deg, rgba(255,255,255,.05), rgba(255,255,255,.12), rgba(255,255,255,.05)); background-size: 200% 100%; animation: shimmer 1.6s infinite linear; vertical-align: middle; }
+    @keyframes shimmer { to { background-position: -200% 0; } }
+    td small { color: var(--gray2); font-size: 11px; margin-left: 4px; }
+    .controls { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 4px; }
     .chip { background: var(--bg2); border: 1px solid var(--border); color: var(--gray); padding: 8px 14px; border-radius: 100px; font: 500 13px 'DM Sans', sans-serif; cursor: pointer; }
     .chip[aria-pressed="true"] { color: var(--white); border-color: rgba(255,45,45,.5); background: rgba(255,45,45,.08); }
-    .day { margin-bottom: 28px; }
-    .day-title { font-family: 'DM Mono', monospace; font-size: 12px; color: var(--red); letter-spacing: .12em; text-transform: uppercase; padding-bottom: 10px; border-bottom: 1px solid var(--border); }
-    .day.today .day-title::after { content: ' · today'; color: var(--gray); }
-    .row { display: grid; grid-template-columns: 90px 16px 1fr 110px 110px; gap: 14px; align-items: center; padding: 14px 0; border-bottom: 1px solid var(--border); font-size: 14px; }
-    .row.past { opacity: .45; }
-    .row-time { font-family: 'DM Mono', monospace; font-size: 13px; color: var(--gray); }
-    .row-title { font-weight: 500; }
-    .row-num { font-family: 'DM Mono', monospace; font-size: 13px; text-align: right; color: #bbb; }
-    .row-num small { display: block; font-size: 10px; color: var(--gray2); letter-spacing: .08em; text-transform: uppercase; }
-    .note { font-size: 13px; color: var(--gray); line-height: 1.7; margin-top: 32px; }
+    .day-title { font-family: 'DM Mono', monospace; font-size: 12px; color: var(--gray); letter-spacing: .1em; text-transform: uppercase; margin: 22px 0 10px; }
+    .more { display: block; width: 100%; margin-top: 6px; }
+    .faq { margin-top: 48px; }
+    .faq h2 { font-family: 'Bebas Neue', sans-serif; font-size: 30px; letter-spacing: .03em; margin-bottom: 8px; }
+    .faq details { border-bottom: 1px solid var(--border); padding: 16px 0; }
+    .faq summary { cursor: pointer; font-weight: 500; font-size: 15px; list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+    .faq summary::after { content: '+'; color: var(--red); font-family: 'DM Mono', monospace; }
+    .faq details[open] summary::after { content: '−'; }
+    .faq p { color: #aaa; font-size: 14px; line-height: 1.8; margin-top: 10px; }
+    .note { font-size: 13px; color: var(--gray); line-height: 1.7; margin-top: 28px; }
+    .note a { color: var(--red2); }
     @media (max-width: 640px) {
-      .row { grid-template-columns: 70px 12px 1fr; }
-      .row-num { grid-column: 3; text-align: left; display: inline; }
-      .row-num small { display: inline; margin-right: 4px; }
-      .countdown { font-size: 26px; }
+      .rel-head { padding: 16px; }
+      .rel-right { text-align: left; width: 100%; }
+      .countdown { font-size: 28px; }
+      table.m th, table.m td { padding: 9px 8px; font-size: 12.5px; }
+      table.m th { font-size: 9px; letter-spacing: .08em; }
+      table.m th:first-child, table.m td:first-child { padding-left: 14px; }
+      table.m th:last-child, table.m td:last-child { padding-right: 14px; }
+      td small { display: block; margin: 0; }
+      .rel.next .rel-name { font-size: 28px; }
     }
   </style>
 </head>
@@ -91,24 +122,31 @@
 
   <main id="main">
     <div class="page-header">
-      <h1 class="page-title">Economic <span>Calendar</span></h1>
-      <div class="page-subtitle">US releases this week · all times New York (ET) · your local time on hover</div>
+      <h1 class="page-title">Live <span>Releases</span></h1>
+      <div class="page-subtitle">US economic data — actual numbers fill in the moment they are out. No refresh needed. Times in your time zone.</div>
     </div>
     <div class="main">
-      <div class="next" id="next" style="display:none">
-        <div>
-          <div class="next-label">Next high-impact release</div>
-          <div class="next-title" id="next-title"></div>
-          <div class="next-meta" id="next-meta"></div>
-        </div>
-        <div class="countdown" id="countdown" aria-live="off"></div>
-      </div>
       <div class="controls" role="group" aria-label="Filter by impact">
         <button class="chip" id="f-high" aria-pressed="true">🔴 High impact</button>
         <button class="chip" id="f-all" aria-pressed="false">🔴🟡 High + medium</button>
       </div>
-      <div id="cal"><div class="empty">Loading…</div></div>
-      <p class="note">We post a ⏰ heads-up on <a href="https://t.me/FastestNewsFeed" target="_blank" rel="noopener" style="color:var(--red2)">Telegram</a> 5 minutes before every high-impact release and the actual numbers the moment they come out. Calendar data: ForexFactory.</p>
+      <div class="sec-label" id="lbl-next">Next release</div>
+      <div id="next"><div class="empty">Loading…</div></div>
+      <div class="sec-label" id="lbl-up">Upcoming</div>
+      <div id="up"></div>
+      <div class="sec-label" id="lbl-past">Released this week</div>
+      <div id="past"></div>
+      <p class="note">We post a ⏰ heads-up on <a href="https://t.me/FastestNewsFeed" target="_blank" rel="noopener">Telegram</a> 5 minutes before every high-impact release and the actual numbers the moment they come out. Release schedule, forecasts and previous values: ForexFactory.</p>
+
+      <section class="faq" aria-labelledby="faq-h">
+        <h2 id="faq-h">Questions &amp; answers</h2>
+        <details><summary>Where do the actual numbers come from?</summary><p>The schedule, forecasts and previous values come from the ForexFactory economic calendar. The actual figures come from our own live news feed — the same numbers we post on Telegram and X the moment a release is out.</p></details>
+        <details><summary>Do I need to refresh the page?</summary><p>No. Around a release the page checks for new numbers every few seconds and fills them in on its own. The countdown runs to the exact second.</p></details>
+        <details><summary>Why does a release stay on “Scanning”?</summary><p>Scheduled times are when a release is expected. Official numbers usually arrive within seconds, sometimes a minute or two later. While “Scanning” is shown, the page is waiting for the first figures.</p></details>
+        <details><summary>What do Actual, Forecast and Previous mean?</summary><p>Actual is the newly published figure. Forecast is the consensus estimate before the release. Previous is the figure from the prior period (a small <b>r</b> means it was revised). Markets usually react to the gap between actual and forecast.</p></details>
+        <details><summary>What do the ▲ and ▼ arrows mean?</summary><p>They only show whether the actual figure came in above (▲) or below (▼) the forecast — not whether that is good or bad. Higher inflation still gets ▲. No arrow means it matched the forecast.</p></details>
+        <details><summary>What do m/m, y/y and Core mean?</summary><p>m/m compares with the previous month, q/q with the previous quarter and y/y with the same period a year ago. Core inflation leaves out food and energy, whose prices swing a lot from month to month.</p></details>
+      </section>
     </div>
   </main>
 
@@ -127,7 +165,7 @@
         <li><a href="/news.html">Latest news</a></li>
         <li><a href="/moo-moc.html">MOO / MOC imbalances</a></li>
         <li><a href="/moo-moc.html?view=cftc">CFTC positioning</a></li>
-        <li><a href="/calendar.html">Economic calendar</a></li>
+        <li><a href="/calendar.html">Live releases &amp; calendar</a></li>
       </ul>
     </div>
     <div>
@@ -152,43 +190,76 @@
   <!-- FOOTER:END -->
 
   <script>
-    let events = [], mode = 'High', nextEv = null;
+    let groups = [], mode = 'High', timer = null, lastActual = {};
+    const fmtLocal = iso => new Date(iso).toLocaleString([], { weekday: 'short', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
+    const num = v => { const m = String(v || '').replace(/,/g, '').match(/^\s*([+-]?\d*\.?\d+)\s*([KMBT%]?)/i); if (!m) return null; const mul = { K: 1e3, M: 1e6, B: 1e9, T: 1e12 }[m[2].toUpperCase()] || 1; return parseFloat(m[1]) * mul; };
+    function arrow(a, f) { const x = num(a), y = num(f); if (x === null || y === null || x === y) return ''; return x > y ? ' <span class="up" title="Above forecast">▲</span>' : ' <span class="down" title="Below forecast">▼</span>'; }
+    // friendly names for the big ones, like traders call them
+    const NAMES = [[/non-?farm|payroll/i, 'Jobs Report'], [/federal funds|fomc statement/i, 'Fed Decision'], [/core pce|pce price/i, 'PCE Inflation'], [/\bcpi\b/i, 'CPI Inflation'], [/\bppi\b/i, 'PPI'],
+      [/unemployment claims|jobless claims/i, 'Jobless Claims'], [/retail sales/i, 'Retail Sales'], [/\bgdp\b/i, 'GDP'], [/ism manufacturing/i, 'ISM Manufacturing'], [/ism services/i, 'ISM Services'], [/uom|michigan/i, 'Consumer Sentiment (UoM)'], [/jolts/i, 'JOLTS Job Openings']];
+    function label(g) { const it = g.items.find(i => i.impact === 'High') || g.items[0]; if (!it) return 'Release'; const hit = NAMES.find(([re]) => g.items.some(i => re.test(i.name))); return hit ? hit[1] : it.name; }
+    function visible(g) { return mode === 'all' || g.impact === 'High'; }
+    function rows(g, showActual) {
+      const items = g.items.filter(i => mode === 'all' || i.impact === 'High' || g.items.every(x => x.impact !== 'High'));
+      const extra = (g.extra || []).filter(x => x.actual);
+      const out = Date.parse(g.at) <= Date.now();
+      return '<table class="m"><thead><tr><th scope="col">Measure</th>' + (showActual ? '<th scope="col">Actual</th>' : '') + '<th scope="col">Forecast</th><th scope="col">Previous</th></tr></thead><tbody>' +
+        items.map(i => {
+          const k = g.at + i.name, fresh = i.actual && lastActual[k] === null;
+          lastActual[k] = i.actual || null;
+          const act = i.actual ? esc(i.actual) + arrow(i.actual, i.forecast) : (out ? '<span class="pending" aria-label="Not out yet"></span>' : '<span class="pending" aria-label="Not out yet" style="opacity:.4;animation:none"></span>');
+          return '<tr><td><span class="impact ' + i.impact + '" title="' + i.impact + ' impact"></span>' + esc(i.name) + '</td>' + (showActual ? '<td class="act' + (fresh ? ' fresh' : '') + '">' + act + '</td>' : '') +
+            '<td>' + esc(i.forecast || '—') + '</td><td>' + esc(i.previous || '—') + (i.revised ? '<small title="Revised">r ' + esc(i.revised) + '</small>' : '') + '</td></tr>';
+        }).join('') +
+        extra.map(x => '<tr><td><span class="impact Medium"></span>' + esc(x.name.replace(/^US\s+/, '')) + '</td>' + (showActual ? '<td class="act">' + esc(x.actual) + arrow(x.actual, x.forecast) + '</td>' : '') + '<td>' + esc(x.forecast || '—') + '</td><td>' + esc(x.previous || '—') + '</td></tr>').join('') +
+        '</tbody></table>';
+    }
+    function card(g, kind) {
+      const t = Date.parse(g.at), done = g.items.some(i => i.actual) || (g.extra || []).length;
+      let right = '';
+      if (kind === 'next') right = '<div class="rel-right"><div class="countdown" id="cd" aria-live="off"></div></div>';
+      else if (kind === 'past') right = '<div class="rel-right">' + (done ? '<span class="badge out">Released</span>' : '<span class="badge">No data</span>') + '</div>';
+      else if (t - Date.now() < 3600e3) right = '<div class="rel-right"><span class="badge soon">Within the hour</span></div>';
+      const et = timeET(g.at);
+      return '<article class="rel' + (kind === 'next' ? ' next' : '') + '"><div class="rel-head"><div><div class="rel-name">' + esc(label(g)) + (kind === 'next' ? ' <span class="badge" id="st"></span>' : '') + '</div>' +
+        '<div class="rel-when"><b>' + esc(fmtLocal(g.at)) + '</b> your time · ' + esc(dayET(g.at)) + ', ' + esc(et) + '</div></div>' + right + '</div>' + rows(g, kind !== 'up') + '</article>';
+    }
     function render() {
-      const el = document.getElementById('cal');
-      const list = events.filter(e => mode === 'all' || e.impact === 'High');
-      if (!list.length) { el.innerHTML = '<div class="empty">No US releases found for this week.</div>'; return; }
-      const days = {};
-      list.forEach(e => (days[dayET(e.date)] ||= []).push(e));
-      const today = dayET(new Date().toISOString());
-      el.innerHTML = Object.entries(days).map(([d, evs]) =>
-        '<section class="day' + (d === today ? ' today' : '') + '"><h2 class="day-title" style="font-weight:400">' + esc(d) + '</h2>' +
-        evs.map(e => {
-          const t = Date.parse(e.date), local = new Date(t).toLocaleString([], { weekday: 'short', hour: '2-digit', minute: '2-digit' });
-          return '<div class="row' + (t < Date.now() ? ' past' : '') + '"><span class="row-time" title="Your time: ' + esc(local) + '">' + timeET(e.date).replace(' ET', '') + '</span>' +
-            '<span class="impact ' + e.impact + '" title="' + e.impact + ' impact"></span><span class="row-title">' + esc(e.title) + '</span>' +
-            '<span class="row-num"><small>Forecast</small>' + esc(e.forecast || '—') + '</span><span class="row-num"><small>Previous</small>' + esc(e.previous || '—') + '</span></div>';
-        }).join('') + '</section>').join('');
+      const now = Date.now(), list = groups.filter(visible);
+      // "next": the first release not yet out, or one that is out but still waiting for numbers (up to 20 min)
+      const live = list.find(g => Date.parse(g.at) <= now && now - Date.parse(g.at) < 20 * 60e3 && !g.items.every(i => i.actual));
+      const next = live || list.find(g => Date.parse(g.at) > now);
+      const up = list.filter(g => Date.parse(g.at) > now && g !== next);
+      const past = list.filter(g => Date.parse(g.at) <= now && g !== next).reverse();
+      document.getElementById('next').innerHTML = next ? card(next, 'next') : '<div class="empty">No more US releases scheduled this week.</div>';
+      let html = '', day = '';
+      up.slice(0, 40).forEach(g => { const d = dayET(g.at); if (d !== day) { html += '<div class="day-title">' + esc(d) + '</div>'; day = d; } html += card(g, 'up'); });
+      document.getElementById('up').innerHTML = html || '<div class="empty">Nothing else scheduled yet.</div>';
+      document.getElementById('lbl-past').style.display = past.length ? '' : 'none';
+      document.getElementById('past').innerHTML = past.slice(0, 12).map(g => card(g, 'past')).join('');
+      window.__next = next; tick();
     }
     function tick() {
-      const box = document.getElementById('next');
-      if (!nextEv || Date.parse(nextEv.date) < Date.now()) {
-        nextEv = events.find(e => e.impact === 'High' && Date.parse(e.date) > Date.now()) || null;
-        if (!nextEv) { box.style.display = 'none'; return; }
-        document.getElementById('next-title').textContent = nextEv.title;
-        document.getElementById('next-meta').textContent = dayET(nextEv.date) + ' · ' + timeET(nextEv.date) + (nextEv.forecast ? ' · Forecast ' + nextEv.forecast : '');
-        box.style.display = 'flex';
-        render();
+      const g = window.__next, cd = document.getElementById('cd'), st = document.getElementById('st');
+      if (!g || !cd) return;
+      const ms = Date.parse(g.at) - Date.now();
+      if (ms > 0) {
+        let s = Math.floor(ms / 1000); const d = Math.floor(s / 86400); s %= 86400;
+        const h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), sec = s % 60, t = Math.floor(ms % 1000 / 100);
+        cd.innerHTML = (d ? d + 'd ' : '') + String(h).padStart(2, '0') + ':' + String(m).padStart(2, '0') + ':' + String(sec).padStart(2, '0') + (d ? '' : '<small>.' + t + '</small>');
+        st.className = 'badge' + (ms < 3600e3 ? ' soon' : ''); st.textContent = ms < 3600e3 ? 'Soon' : 'Scheduled';
+      } else {
+        const all = g.items.every(i => i.actual);
+        cd.innerHTML = all ? '' : '';
+        st.className = 'badge ' + (all ? 'out' : 'scan'); st.textContent = all ? 'Released' : 'Scanning';
       }
-      let s = Math.max(0, Math.floor((Date.parse(nextEv.date) - Date.now()) / 1000));
-      const d = Math.floor(s / 86400); s %= 86400;
-      const h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), sec = s % 60;
-      document.getElementById('countdown').textContent = (d ? d + 'd ' : '') + String(h).padStart(2, '0') + ':' + String(m).padStart(2, '0') + ':' + String(sec).padStart(2, '0');
     }
     async function load() {
-      try {
-        events = (await api('/api/calendar')).sort((a, b) => Date.parse(a.date) - Date.parse(b.date));
-        nextEv = null; render(); tick();
-      } catch { document.getElementById('cal').innerHTML = '<div class="empty">⚠️ Calendar temporarily unavailable.</div>'; }
+      try { groups = await api('/api/releases'); render(); }
+      catch { if (!groups.length) document.getElementById('next').innerHTML = '<div class="empty">⚠️ Releases are temporarily unavailable.</div>'; }
+      // check often around a release (2 min before to 20 min after), otherwise once a minute
+      const near = groups.some(g => { const d = Date.now() - Date.parse(g.at); return d > -120e3 && d < 20 * 60e3; });
+      clearTimeout(timer); timer = setTimeout(load, near ? 4000 : 60000);
     }
     function setMode(m) {
       mode = m;
@@ -198,7 +269,15 @@
     }
     document.getElementById('f-high').onclick = () => setMode('High');
     document.getElementById('f-all').onclick = () => setMode('all');
-    load(); setInterval(tick, 1000); setInterval(load, 15 * 60000);
+    load(); setInterval(tick, 100);
+    document.addEventListener('visibilitychange', () => { if (!document.hidden) load(); });
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+    {"@type":"Question","name":"Where do the actual numbers come from?","acceptedAnswer":{"@type":"Answer","text":"The schedule, forecasts and previous values come from the ForexFactory economic calendar. The actual figures come from our own live news feed — the same numbers we post on Telegram and X the moment a release is out."}},
+    {"@type":"Question","name":"What do the ▲ and ▼ arrows mean?","acceptedAnswer":{"@type":"Answer","text":"They only show whether the actual figure came in above (▲) or below (▼) the forecast — not whether that is good or bad."}},
+    {"@type":"Question","name":"What do Actual, Forecast and Previous mean?","acceptedAnswer":{"@type":"Answer","text":"Actual is the newly published figure. Forecast is the consensus estimate before the release. Previous is the figure from the prior period."}}
+  ]}
   </script>
 </body>
 </html>

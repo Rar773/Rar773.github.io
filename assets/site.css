@@ -17,7 +17,7 @@ button.hamburger { background: none; border: none; }
 @media (max-width: 380px) { .live-status .live-text { display: none; } }
 
 /* footer */
-.site-footer { border-top: 1px solid var(--border); padding: 48px 60px 32px; display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 32px; }
+.site-footer { border-top: 1px solid var(--border); padding: 48px 60px 32px; display: grid; text-align: left; align-items: start; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 32px; }
 .site-footer h4 { font-family: 'DM Mono', monospace; font-size: 10px; color: var(--red); letter-spacing: 0.15em; text-transform: uppercase; margin-bottom: 14px; font-weight: 500; }
 .site-footer ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
 .site-footer a { color: var(--gray); text-decoration: none; font-size: 14px; transition: color .2s; }

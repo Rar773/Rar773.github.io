@@ -710,6 +710,12 @@
     @media (max-width: 900px) { .stats { grid-template-columns: 1fr 1fr; } .dash { grid-template-columns: 1fr; } }
     @media (max-width: 480px) { .stats { grid-template-columns: 1fr 1fr; } .stat-number { font-size: 40px; } }
   </style>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@graph":[
+    {"@type":"NewsMediaOrganization","@id":"https://instantnews24.net/#org","name":"InstantNews","url":"https://instantnews24.net/","logo":"https://instantnews24.net/apple-touch-icon.png","sameAs":["https://t.me/FastestNewsFeed","https://x.com/InstantNews73"]},
+    {"@type":"WebSite","@id":"https://instantnews24.net/#site","name":"InstantNews","url":"https://instantnews24.net/","publisher":{"@id":"https://instantnews24.net/#org"},"inLanguage":"en"}
+  ]}
+  </script>
 </head>
 <body>
 
@@ -786,7 +792,7 @@
     <h2 class="section-title" id="dash-title">Today at a Glance</h2>
     <div class="dash">
       <div class="card">
-        <div class="card-head"><div class="card-title">📅 Next US Data</div><a class="card-link" href="/calendar.html">Full calendar →</a></div>
+        <div class="card-head"><div class="card-title">📅 Next US Data</div><a class="card-link" href="/calendar.html">Live releases →</a></div>
         <div id="dash-cal"><div class="empty">Loading…</div></div>
       </div>
       <div class="card">
@@ -834,7 +840,7 @@
     <h2 class="section-title">Questions &amp;<br>Answers</h2>
     <div class="faq-list">
       <div class="faq-item"><h3 class="faq-q" style="font-weight:500">Who are we?</h3><div class="faq-a">InstantNews is an automated breaking-news service for traders, running 24/7. We publish market-moving financial and geopolitical headlines the moment they break.</div></div>
-      <div class="faq-item"><h3 class="faq-q" style="font-weight:500">Where does the news come from?</h3><div class="faq-a">From established financial news wires, the Federal Reserve's own website and selected news channels. When we pass on a story from another channel, we name the source.</div></div>
+      <div class="faq-item"><h3 class="faq-q" style="font-weight:500">Where does the news come from?</h3><div class="faq-a">From established financial news wires, the Federal Reserve's own website and selected fast news channels. Every story is checked for duplicates, and stories from other channels are rewritten in our own words with the facts and numbers kept exactly.</div></div>
       <div class="faq-item"><h3 class="faq-q" style="font-weight:500">Telegram or X — what's the difference?</h3><div class="faq-a">Telegram (@FastestNewsFeed) gets every headline. X (@InstantNews73) gets the most important ones: high alerts, economic data, earnings, imbalances and our daily brief.</div></div>
       <div class="faq-item"><h3 class="faq-q" style="font-weight:500">What is HIGH ALERT?</h3><div class="faq-a">Our maximum-urgency label for events with immediate market impact — rate decisions, military strikes, circuit breakers, defaults and similar shocks.</div></div>
       <div class="faq-item"><h3 class="faq-q" style="font-weight:500">How is AI used?</h3><div class="faq-a">Headlines are published as they are. AI (Claude by Anthropic) formats economic data and writes the short analysis for MOO/MOC, CFTC, the daily brief and the Sunday outlook. Numbers are always taken from the source data.</div></div>
@@ -867,7 +873,7 @@
         <li><a href="/news.html">Latest news</a></li>
         <li><a href="/moo-moc.html">MOO / MOC imbalances</a></li>
         <li><a href="/moo-moc.html?view=cftc">CFTC positioning</a></li>
-        <li><a href="/calendar.html">Economic calendar</a></li>
+        <li><a href="/calendar.html">Live releases &amp; calendar</a></li>
       </ul>
     </div>
     <div>

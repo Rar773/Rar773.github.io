@@ -331,7 +331,7 @@
         <li><a href="/news.html">Latest news</a></li>
         <li><a href="/moo-moc.html">MOO / MOC imbalances</a></li>
         <li><a href="/moo-moc.html?view=cftc">CFTC positioning</a></li>
-        <li><a href="/calendar.html">Economic calendar</a></li>
+        <li><a href="/calendar.html">Live releases &amp; calendar</a></li>
       </ul>
     </div>
     <div>
@@ -454,6 +454,19 @@
         document.getElementById('today-label').textContent = '// Today\'s Imbalances · ' + mo[now.getMonth()] + ' ' + now.getDate() + ', ' + now.getFullYear();
         document.getElementById('today-count').textContent = items.length ? items.length + ' reading' + (items.length > 1 ? 's' : '') + ' today' : '';
         if (!items.length) {
+          // weekend / before the open: show the last session instead of an empty page
+          let last = [];
+          try { const r2 = await (await fetch(BASE + '/api/imbalances?limit=2')).json(); last = r2.data || []; } catch {}
+          if (last.length) {
+            const day = new Date(last[0].created_at).toDateString();
+            const same = last.filter(i => new Date(i.created_at).toDateString() === day);
+            const d = new Date(last[0].created_at);
+            document.getElementById('today-label').textContent = '// Last session · ' + mo[d.getMonth()] + ' ' + d.getDate() + ', ' + d.getFullYear();
+            document.getElementById('today-count').textContent = 'New data before the next open';
+            document.getElementById('today-grid').innerHTML = same.map(renderCard).join('');
+            document.getElementById('last-updated-val').textContent = fmt(last[0].created_at);
+            return;
+          }
           document.getElementById('today-grid').innerHTML = '<div class="empty-state" style="grid-column:1/-1"><div class="empty-icon">📭</div><p>No imbalance data for today yet.<br>MOO data arrives before market open, MOC before close.</p></div>';
           return;
         }
