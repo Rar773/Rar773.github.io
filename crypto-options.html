@@ -194,27 +194,34 @@
       const st = c.strikes || [];
       if (!st.length) return '<div class="empty">No strike data.</div>';
       const narrow = matchMedia('(max-width: 600px)').matches;
-      const rows = st.filter(x => !narrow || Math.abs(x.k / c.spot - 1) <= 0.15);
       const exp = c.expiries.find(e => e.code === c.focus);
-      const W = narrow ? 520 : 1000, H = narrow ? 360 : 340, top = 30, mid = narrow ? 175 : 170, padL = 10, padR = 10, n = rows.length, fs = narrow ? 17 : 15;
+      // range: always show the walls and max pain, at least ±20% around the price; on phones drop strikes with almost no contracts
+      const lo = Math.min(c.spot * 0.8, (c.putWall || c.spot) * 0.98, exp ? exp.maxPain * 0.98 : c.spot);
+      const hi = Math.max(c.spot * 1.2, (c.callWall || c.spot) * 1.02, exp ? exp.maxPain * 1.02 : c.spot);
+      const inRange = st.filter(x => x.k >= lo && x.k <= hi);
+      const big = Math.max(...inRange.map(x => x.c + x.p), 1);
+      const rows = inRange.filter(x => x.c + x.p >= big * (narrow ? 0.04 : 0.01));
+      if (!rows.length) return '<div class="empty">No strike data.</div>';
+      const W = narrow ? 520 : 1000, H = narrow ? 380 : 360, top = 52, mid = narrow ? 200 : 195, padL = 10, padR = 10, n = rows.length, fs = narrow ? 17 : 15;
       const max = Math.max(...rows.map(x => Math.max(x.c, x.p)), 1);
       const bw = (W - padL - padR) / n, sc = v => v / max * (mid - top - 6);
       const kMin = rows[0].k, kMax = rows[n - 1].k;
-      const xOf = k => padL + (k - kMin) / Math.max(kMax - kMin, 1) * (W - padL - padR - bw) + bw / 2;
       let g = '';
       rows.forEach((x, i) => {
         const cx = padL + i * bw + bw * 0.12, w = bw * 0.76;
         if (x.c) g += '<rect x="' + cx.toFixed(1) + '" y="' + (mid - sc(x.c)).toFixed(1) + '" width="' + w.toFixed(1) + '" height="' + sc(x.c).toFixed(1) + '" fill="#4ade80" opacity=".85"><title>' + px(x.k) + ' calls: ' + x.c.toLocaleString('en-US') + '</title></rect>';
         if (x.p) g += '<rect x="' + cx.toFixed(1) + '" y="' + mid + '" width="' + w.toFixed(1) + '" height="' + sc(x.p).toFixed(1) + '" fill="#ff4d4d" opacity=".85"><title>' + px(x.k) + ' puts: ' + x.p.toLocaleString('en-US') + '</title></rect>';
       });
-      const line = (k, col, lbl, y) => { if (k < kMin || k > kMax) return ''; const xx = padL + (k - kMin) / Math.max(kMax - kMin, 1) * (W - padL - padR - bw) + bw / 2; return '<line x1="' + xx + '" x2="' + xx + '" y1="' + top + '" y2="' + (H - 30) + '" stroke="' + col + '" stroke-width="2" stroke-dasharray="5 4"/><text x="' + Math.min(Math.max(xx, 60), W - 60) + '" y="' + y + '" fill="' + col + '" font-size="' + fs + '" font-family="DM Mono, monospace" text-anchor="middle">' + lbl + '</text>'; };
+      // position on the bar axis (strikes are not evenly spaced, so interpolate between neighbouring bars)
+      const xAt = k => { for (let i = 0; i < n - 1; i++) if (k >= rows[i].k && k <= rows[i + 1].k) return padL + (i + (k - rows[i].k) / (rows[i + 1].k - rows[i].k)) * bw + bw / 2; return padL + (k < kMin ? 0 : n - 1) * bw + bw / 2; };
+      const line = (k, col, lbl, y) => { if (k < kMin || k > kMax) return ''; const xx = xAt(k), anc = xx > W * 0.7 ? 'end' : xx < W * 0.3 ? 'start' : 'middle', tx = anc === 'end' ? xx + 4 : anc === 'start' ? xx - 4 : xx; return '<line x1="' + xx + '" x2="' + xx + '" y1="' + (y + 6) + '" y2="' + (H - 30) + '" stroke="' + col + '" stroke-width="2" stroke-dasharray="5 4"/><text x="' + tx + '" y="' + y + '" fill="' + col + '" font-size="' + fs + '" font-family="DM Mono, monospace" text-anchor="' + anc + '">' + lbl + '</text>'; };
       const step = Math.ceil(n / (narrow ? 5 : 9));
       let ticks = '';
       rows.forEach((x, i) => { if (i % step === 0) ticks += '<text x="' + (padL + i * bw + bw / 2).toFixed(1) + '" y="' + (H - 8) + '" fill="#777" font-size="' + (narrow ? 16 : 14) + '" font-family="DM Mono, monospace" text-anchor="middle">' + (x.k >= 1000 ? Math.round(x.k / 1000) + 'K' : x.k) + '</text>'; });
-      return '<div class="legend"><span><i style="background:#4ade80"></i>Calls</span><span><i style="background:#ff4d4d"></i>Puts</span><span style="color:#f0f0f0">┆ Spot</span><span class="amber">┆ Max pain</span><span>Expiry: ' + (exp ? dayTxt(exp.date) + ' (' + kind(exp) + ')' : '') + '</span></div>' +
+      return '<div class="legend"><span><i style="background:#4ade80"></i>Calls</span><span><i style="background:#ff4d4d"></i>Puts</span><span style="color:#f0f0f0">┆ Spot</span><span class="amber">┆ Max pain' + (exp && (exp.maxPain < kMin || exp.maxPain > kMax) ? ' ' + px(exp.maxPain) + (exp.maxPain > kMax ? ' (above chart →)' : ' (← below chart)') : '') + '</span><span>Expiry: ' + (exp ? dayTxt(exp.date) + ' (' + kind(exp) + ')' : '') + '</span></div>' +
         '<svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Open interest by strike for the ' + (exp ? dayTxt(exp.date) : '') + ' expiry">' +
         '<line x1="0" x2="' + W + '" y1="' + mid + '" y2="' + mid + '" stroke="#333"/>' + g +
-        line(c.spot, '#f0f0f0', 'Spot ' + px(c.spot), 20) + (exp ? line(exp.maxPain, '#ffb800', 'Max pain ' + px(exp.maxPain), H - 36) : '') + ticks + '</svg>';
+        line(c.spot, '#f0f0f0', 'Spot ' + px(c.spot), 20) + (exp ? line(exp.maxPain, '#ffb800', 'Max pain ' + px(exp.maxPain), 42) : '') + ticks + '</svg>';
     }
 
     function render() {
