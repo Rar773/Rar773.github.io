@@ -23,8 +23,8 @@
   <meta name="twitter:image" content="https://instantnews24.net/og-image.png">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="/assets/site.css?v=202612060743">
-  <script src="/assets/app.js?v=202612060743"></script>
+  <link rel="stylesheet" href="/assets/site.css?v=202612060745">
+  <script src="/assets/app.js?v=202612060745"></script>
   <!-- HEAD:END -->
   <link rel="preload" href="/assets/fonts/bebas-neue-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/fonts.css">
@@ -980,7 +980,9 @@
         (v != null ? '<line x1="' + cx + '" y1="' + cy + '" x2="' + nx.toFixed(1) + '" y2="' + ny.toFixed(1) + '" stroke="#f0f0f0" stroke-width="3" stroke-linecap="round"/><circle cx="' + cx + '" cy="' + cy + '" r="6" fill="#f0f0f0"/>' : '') + '</svg>';
       const coins = (m.coins || []).filter(c => c.sym === 'BTC' || c.sym === 'ETH').map(c => '<div class="px-row"><b>' + esc(c.sym) + '</b><span>' + usd(c.price) + ' ' + pct(c.change24h) + '</span></div>').join('');
       const cap = m.global && m.global.marketCap ? '<div class="px-row"><b>Market cap</b><span>' + usd(m.global.marketCap) + ' ' + pct(m.global.change24h) + '</span></div>' : '';
-      el.innerHTML = svg + (f ? '<div class="fg-val"><div class="fg-num">' + v + '</div><span class="fg-lab ' + fgClass(v) + '">' + esc(f.label) + '</span>' + (f.yesterday != null ? '<div class="fg-y">Yesterday: ' + f.yesterday + '</div>' : '') + '</div>' : '') + coins + cap;
+      const src = '<div style="margin-top:auto;padding-top:12px;font-family:\'DM Mono\',monospace;font-size:10px;color:var(--gray2)">Data: <a href="https://www.coingecko.com/" target="_blank" rel="noopener" style="color:inherit">CoinGecko</a> · <a href="https://alternative.me/crypto/fear-and-greed-index/" target="_blank" rel="noopener" style="color:inherit">Alternative.me</a></div>';
+      el.style.display = 'flex'; el.style.flexDirection = 'column'; el.style.flex = '1';
+      el.innerHTML = svg + (f ? '<div class="fg-val"><div class="fg-num">' + v + '</div><span class="fg-lab ' + fgClass(v) + '">' + esc(f.label) + '</span>' + (f.yesterday != null ? '<div class="fg-y">Yesterday: ' + f.yesterday + '</div>' : '') + '</div>' : '') + coins + cap + src;
     }
     document.addEventListener('markets', e => renderPulse(e.detail));
     if (window.__mkt) renderPulse(window.__mkt);

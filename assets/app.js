@@ -90,7 +90,7 @@ async function loadMarkets() {
     const parts = (m.coins || []).map((c, i) => '<span class="mi' + (i >= 4 ? ' minor' : '') + '"><b>' + esc(c.sym) + '</b><span>' + usd(c.price) + '</span>' + pct(c.change24h) + '</span>');
     if (m.global && m.global.marketCap) parts.push('<span class="sep"></span><span class="mi"><b>Mkt cap</b><span>' + usd(m.global.marketCap) + '</span>' + pct(m.global.change24h) + '</span>', '<span class="mi"><b>BTC dom</b><span>' + m.global.btcDominance.toFixed(1) + '%</span></span>');
     if (m.fearGreed) parts.push('<span class="sep"></span><span class="mi"><b>Fear &amp; Greed</b><span class="fg ' + fgClass(m.fearGreed.value) + '">' + m.fearGreed.value + ' · ' + esc(m.fearGreed.label) + '</span></span>');
-    parts.push('<a class="src" href="https://www.coingecko.com/" target="_blank" rel="noopener">Data: CoinGecko</a>');
+    parts.push('<span class="src">Data: <a href="https://www.coingecko.com/" target="_blank" rel="noopener">CoinGecko</a> · <a href="https://alternative.me/crypto/fear-and-greed-index/" target="_blank" rel="noopener">Alternative.me</a></span>');
     bar.innerHTML = parts.join('');
   } catch { if (bar && !bar.innerHTML) bar.remove(); }
 }
