@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>MOO / MOC Imbalances & CFTC Positioning — InstantNews</title>
-  <meta name="description" content="Market-on-open and market-on-close order imbalances for S&amp;P 500, Nasdaq 100, Dow 30 and Mag 7 with AI analysis, weekly CFTC positioning and the Nasdaq week-ahead outlook.">
+  <meta name="description" content="MOO and MOC order imbalances for S&amp;P 500, Nasdaq 100, Dow 30 and Mag 7 with what they mean, plus CFTC positioning and the Nasdaq week ahead.">
   <!-- HEAD:START -->
   <link rel="canonical" href="https://instantnews24.net/moo-moc.html">
   <meta name="theme-color" content="#0a0a0b">
@@ -12,14 +12,14 @@
   <meta property="og:site_name" content="InstantNews">
   <meta property="og:url" content="https://instantnews24.net/moo-moc.html">
   <meta property="og:title" content="MOO / MOC Imbalances & CFTC Positioning — InstantNews">
-  <meta property="og:description" content="Market-on-open and market-on-close order imbalances for S&amp;P 500, Nasdaq 100, Dow 30 and Mag 7 with AI analysis, weekly CFTC positioning and the Nasdaq week-ahead outlook.">
+  <meta property="og:description" content="MOO and MOC order imbalances for S&amp;P 500, Nasdaq 100, Dow 30 and Mag 7 with what they mean, plus CFTC positioning and the Nasdaq week ahead.">
   <meta property="og:image" content="https://instantnews24.net/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@InstantNews73">
   <meta name="twitter:title" content="MOO / MOC Imbalances & CFTC Positioning — InstantNews">
-  <meta name="twitter:description" content="Market-on-open and market-on-close order imbalances for S&amp;P 500, Nasdaq 100, Dow 30 and Mag 7 with AI analysis, weekly CFTC positioning and the Nasdaq week-ahead outlook.">
+  <meta name="twitter:description" content="MOO and MOC order imbalances for S&amp;P 500, Nasdaq 100, Dow 30 and Mag 7 with what they mean, plus CFTC positioning and the Nasdaq week ahead.">
   <meta name="twitter:image" content="https://instantnews24.net/og-image.png">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -458,6 +458,8 @@
     }
 
     function renderTable(items) {
+      // the same imbalance stored twice (27 Nov) is shown once
+      items = items.filter((x, i, a) => !a.slice(0, i).some(y => y.type === x.type && y.sp500 === x.sp500 && y.nasdaq === x.nasdaq && Math.abs(Date.parse(y.created_at) - Date.parse(x.created_at)) < 6 * 3600000));
       if (!items.length) return '<div class="empty-state"><div class="empty-icon">📭</div><p>No data available yet.</p></div>';
       const rows = items.map(item => {
         const sp = parseInt(item.sp500)||0, nq = parseInt(item.nasdaq)||0;

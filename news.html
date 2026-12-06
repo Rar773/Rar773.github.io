@@ -244,7 +244,7 @@
         <div class="digest-card">
           <div class="digest-card-header">
             <div class="digest-icon" aria-hidden="true">📰</div>
-            <h2 class="digest-label" style="font-weight:400">WHAT HAPPENED TODAY?</h2>
+            <h2 class="digest-label" id="digest-label" style="font-weight:400">WHAT HAPPENED TODAY?</h2>
             <div class="digest-date" id="digest-date"></div>
           </div>
           <div class="digest-items" id="digest-items"><div style="color:var(--gray);font-size:13px;">Loading…</div></div>
@@ -503,6 +503,9 @@
           return;
         }
         document.getElementById('digest-date').textContent = dDate(d);
+        // the brief is written at 22:00; the next morning it is yesterday's, so say so
+        const sameDay = new Date(d.created_at).toDateString() === new Date().toDateString();
+        document.getElementById('digest-label').textContent = sameDay ? 'WHAT HAPPENED TODAY?' : 'WHAT HAPPENED ' + new Date(d.created_at).toLocaleDateString('en-US', { weekday: 'long' }).toUpperCase() + '?';
         box.innerHTML = digestHTML(d, 3) + '<a href="/news.html?cat=digest" style="display:inline-block;margin-top:14px;font-size:13px;color:var(--red2);text-decoration:none">Read the full brief →</a>';
       } catch { document.getElementById('digest-section').style.display = 'none'; }
     }
