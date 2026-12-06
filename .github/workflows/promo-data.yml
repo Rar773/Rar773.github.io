@@ -1,0 +1,46 @@
+# Snapshot of the live site data for the promo videos (run on demand). Saved to the branch promo-data, not to the site.
+name: promo-data
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: promo-data
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Fetch the site API
+        run: |
+          mkdir out
+          python3 - <<'PY'
+          import json, urllib.request, time, datetime
+          API = 'https://bot-production-77f512be.up.railway.app'
+          paths = ['/api/stats', '/api/news?limit=30', '/api/news?limit=20&alert=1', '/api/digest?limit=14', '/api/calendar',
+                   '/api/imbalances?limit=10', '/api/cftc?limit=1', '/api/weekly?limit=1', '/api/releases', '/api/markets', '/api/options']
+          out = {'fetched_at': datetime.datetime.now(datetime.timezone.utc).isoformat(), 'data': {}, 'errors': {}}
+          for p in paths:
+              for attempt in range(3):
+                  try:
+                      req = urllib.request.Request(API + p, headers={'User-Agent': 'promo-data/1', 'Origin': 'https://instantnews24.net'})
+                      j = json.load(urllib.request.urlopen(req, timeout=40))
+                      out['data'][p] = j.get('data', j)
+                      break
+                  except Exception as e:
+                      out['errors'][p] = str(e)
+                      time.sleep(5)
+              else:
+                  continue
+              out['errors'].pop(p, None)
+          json.dump(out, open('out/data.json', 'w'))
+          print('ok', len(out['data']), 'errors', out['errors'])
+          PY
+      - name: Save to branch promo-data
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cd out
+          git init -q -b promo-data
+          git add data.json
+          git -c user.name=promo-bot -c user.email=promo-bot@users.noreply.github.com commit -qm "snapshot $(date -u +%FT%TZ)"
+          git push -qf "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" promo-data
