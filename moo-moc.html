@@ -419,7 +419,8 @@
       }).join('');
 
       // the stored text starts with the same numbers as the bars; show only the commentary below them
-      const story = String(item.claude_analysis || '').split(/\n\s*\n/).slice(1).join(' ').trim();
+      let story = String(item.claude_analysis || '').split(/\n\s*\n/).slice(1).join(' ').trim();
+      if (story && !/[.!?…]$/.test(story)) { const e = Math.max(story.lastIndexOf('. '), story.lastIndexOf('! '), story.lastIndexOf('? ')); if (e > 80) story = story.slice(0, e + 1); } // older entries were cut mid-word
       const analysis = '<div class="claude-analysis"><div class="claude-header"><div class="claude-icon">✦</div>' +
           '<div class="claude-label">What it means <span>· ' + (story ? 'AI analysis' : 'quick read') + '</span></div></div>' +
           '<div class="claude-text">' + esc(story || quickRead(item)) + '</div></div>';
