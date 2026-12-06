@@ -50,6 +50,21 @@
     .levels { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
     .chart-wrap { background: var(--bg2); border: 1px solid var(--border); border-radius: 14px; padding: 18px 16px 10px; }
     .chart-wrap svg { width: 100%; height: auto; display: block; }
+    .prob-tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
+    .prob { width: 100%; border-collapse: collapse; font-size: 14px; }
+    .prob td { padding: 10px 8px; border-top: 1px solid var(--border); vertical-align: middle; }
+    .prob td:first-child { padding-left: 0; font-family: 'DM Mono', monospace; white-space: nowrap; }
+    .prob .tag2 { display: block; font-family: 'DM Sans', sans-serif; font-size: 11px; color: var(--gray); margin-top: 2px; }
+    .prob .dir { font-size: 12px; color: var(--gray); white-space: nowrap; }
+    .prob .barw { width: 100%; min-width: 80px; }
+    .pbar { height: 8px; background: var(--bg3); border-radius: 4px; overflow: hidden; }
+    .pbar i { display: block; height: 100%; border-radius: 4px; }
+    .prob .pct { font-family: 'Bebas Neue', sans-serif; font-size: 24px; text-align: right; width: 70px; }
+    .prob .touch { font-family: 'DM Mono', monospace; font-size: 12px; color: var(--gray); text-align: right; white-space: nowrap; }
+    .prob tr.now td { background: rgba(255,255,255,.03); font-weight: 500; }
+    .prob th { font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: .1em; text-transform: uppercase; color: var(--gray2); font-weight: 400; text-align: left; padding: 0 8px 8px; }
+    .prob th:first-child { padding-left: 0; } .prob th.r { text-align: right; }
+    @media (max-width: 600px) { .prob .dir { display: none; } .prob .pct { font-size: 20px; width: 56px; } .prob td { padding: 9px 5px; } }
     .chart-note { font-size: 12px; color: var(--gray); line-height: 1.6; margin: 8px 4px 6px; }
     .legend { display: flex; gap: 18px; flex-wrap: wrap; font-family: 'DM Mono', monospace; font-size: 11px; color: var(--gray); margin: 0 4px 10px; }
     .legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
@@ -146,6 +161,7 @@
         <details><summary>What does the put/call ratio tell me?</summary><p>It compares open puts (bets on a fall or protection) with open calls (bets on a rise). Below 0.7 means traders lean bullish; around 1 is balanced; well above 1 means a lot of hedging or bearish bets. Extreme readings often come before a move the other way.</p></details>
         <details><summary>What are the call wall and put wall?</summary><p>They are the strike prices with the most open contracts: calls above the current price and puts below it. Large walls often act as resistance (call wall) and support (put wall), because hedging flows grow as the price gets close to them.</p></details>
         <details><summary>What is implied volatility and the expected move?</summary><p>Implied volatility (the DVOL index on Deribit) is how much movement options prices are paying for, as a yearly percentage. We turn it into an expected move for one day and one week: roughly two out of three times the price stays inside that range.</p></details>
+        <details><summary>How are the chances for each price calculated?</summary><p>Every option has a price, and from it we read how much movement the market expects (implied volatility) at each strike. From that we calculate the chance that the price ends above or below a level at expiry, and the chance it touches that level along the way. These are the odds the options market is paying for right now, not a prediction, and they change as prices move.</p></details>
         <details><summary>When do crypto options expire?</summary><p>Deribit options expire at 08:00 UTC. There are daily and weekly (Friday) expiries; the last Friday of the month is the monthly expiry, and March, June, September and December hold the big quarterly ones. Every Thursday evening we post a preview of Friday's expiry on Telegram and X.</p></details>
         <details><summary>Where does the data come from?</summary><p>From Deribit, the largest exchange for crypto options, refreshed every few minutes. It shows Deribit positioning only, not options on other venues or on Bitcoin ETFs. News and data only, not financial advice.</p></details>
       </div>
@@ -265,6 +281,33 @@
         '<div class="disc">The view (bias) comes from fixed rules on the options data; the text explains it. Not financial advice.</div></div>';
     }
 
+    // market-implied chances per price level, for the chosen expiry
+    let probIdx = 0;
+    function probHTML(c) {
+      const ps = c.probs || [];
+      if (!ps.length) return '';
+      if (probIdx >= ps.length) probIdx = 0;
+      const p = ps[probIdx];
+      const tabs = ps.map((x, i) => '<button class="chip" data-prob="' + i + '" aria-pressed="' + (i === probIdx) + '">' + dayTxt(x.date) + ' · ' + (x.days < 1 ? Math.round(x.days * 24) + ' h' : Math.round(x.days) + ' days') + '</button>').join('');
+      const above = p.levels.filter(l => l.k > c.spot), below = p.levels.filter(l => l.k <= c.spot);
+      const row = l => {
+        const up = l.k > c.spot, v = up ? l.above : l.below, col = up ? '#4ade80' : '#ff5c5c';
+        return '<tr><td>' + px(l.k) + (l.tag ? '<span class="tag2">' + esc(l.tag) + '</span>' : '') + '</td>' +
+          '<td class="dir">' + (up ? '▲ ends above' : '▼ ends below') + '</td>' +
+          '<td class="barw"><div class="pbar"><i style="width:' + Math.max(v, 1) + '%;background:' + col + '"></i></div></td>' +
+          '<td class="pct" style="color:' + col + '">' + (v < 1 ? '<1' : Math.round(v)) + '%</td>' +
+          '<td class="touch">' + (l.touch < 1 ? '<1' : Math.round(l.touch)) + '%</td></tr>';
+      };
+      return '<div class="sec-label">Chance of reaching each price</div>' +
+        '<div class="prob-tabs" role="group" aria-label="Choose expiry">' + tabs + '</div>' +
+        '<div class="chart-wrap" style="padding:14px 18px"><table class="prob"><thead><tr><th>Price</th><th class="dir"></th><th>Chance at expiry (08:00 UTC)</th><th></th><th class="r">Touch before</th></tr></thead><tbody>' +
+        above.map(row).join('') +
+        '<tr class="now"><td>' + px(c.spot) + '</td><td class="dir">now</td><td colspan="3" style="color:var(--gray);font-size:12px">current price</td></tr>' +
+        below.map(row).join('') + '</tbody></table>' +
+        '<div class="chart-note">Calculated from Deribit option prices (each strike\'s implied volatility): it is what the options market is pricing in, not a forecast or a guarantee. <b style="color:var(--white)">Chance at expiry</b> = the price ends above (▲) or below (▼) that level at expiry. <b style="color:var(--white)">Touch before</b> = it trades there at any moment before expiry.</div></div>';
+    }
+    document.addEventListener('click', e => { const b = e.target.closest('[data-prob]'); if (!b) return; probIdx = +b.dataset.prob; render(); });
+
     function render() {
       const el = document.getElementById('app');
       const c = data && data[coin];
@@ -293,6 +336,7 @@
           '<div class="stat"><div class="k">Put wall · support</div><div class="v down">' + px(c.putWall) + '</div><div class="s">' + (c.putWall ? pctTxt(c.putWall, c.spot) + ' · most puts below the price' : '') + '</div></div>' +
           '<div class="stat"><div class="k">Expected range this week</div><div class="v" style="font-size:30px">' + (c.moveWeek ? px(c.spot - c.moveWeek) + ' – ' + px(c.spot + c.moveWeek) : '—') + '</div><div class="s">From implied volatility</div></div>' +
         '</div>' +
+        probHTML(c) +
         '<div class="sec-label">Open interest by strike</div><div class="chart-wrap">' + chart(c) + '</div>' +
         '<div class="sec-label">Upcoming expiries</div><div style="overflow-x:auto"><table class="ex"><thead><tr><th>Date (08:00 UTC)</th><th class="hide-m">Type</th><th>Expiring</th><th>Put/Call</th><th>Max pain</th><th class="hide-m">vs price</th></tr></thead><tbody>' + ex + '</tbody></table></div>' +
         (data.note ? '<div class="sec-label">Latest expiry preview</div><div class="note">' + esc(data.note) + '</div>' : '');
