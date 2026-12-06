@@ -57,6 +57,16 @@
     table.ex td { padding: 11px 10px; border-top: 1px solid var(--border); text-align: right; font-family: 'DM Mono', monospace; white-space: nowrap; }
     table.ex th:first-child, table.ex td:first-child { text-align: left; padding-left: 0; }
     table.ex td:first-child { font-family: 'DM Sans', sans-serif; font-weight: 500; }
+    .read { margin-top: 14px; background: var(--bg2); border: 1px solid var(--border); border-left: 3px solid var(--bias, #ffb800); border-radius: 14px; padding: 20px 22px; }
+    .read-head { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 12px; }
+    .read-title { font-family: 'Bebas Neue', sans-serif; font-size: 24px; letter-spacing: .03em; }
+    .read-meta { font-family: 'DM Mono', monospace; font-size: 11px; color: var(--gray2); }
+    .bias { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: .1em; text-transform: uppercase; padding: 3px 10px; border-radius: 100px; color: var(--bias); background: color-mix(in srgb, var(--bias) 15%, transparent); }
+    .read p { font-size: 14px; line-height: 1.75; color: #c8c8c8; margin: 0 0 12px; }
+    .read ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+    .read li { font-size: 14px; line-height: 1.6; color: #c8c8c8; padding-left: 0; }
+    .read li b { color: var(--white); font-weight: 500; margin-right: 4px; }
+    .read .disc { font-size: 11px; color: var(--gray2); margin-top: 12px; font-family: 'DM Mono', monospace; }
     .note { background: var(--bg2); border: 1px solid var(--border); border-radius: 14px; padding: 20px 22px; font-size: 14px; line-height: 1.75; color: #bbb; white-space: pre-line; }
     .faq details { border-bottom: 1px solid var(--border); padding: 14px 0; }
     .faq summary { cursor: pointer; font-weight: 500; font-size: 15px; list-style: none; display: flex; justify-content: space-between; gap: 12px; }
@@ -236,6 +246,23 @@
         line(c.spot, '#f0f0f0', 'Spot ' + px(c.spot), 20) + (exp ? line(exp.maxPain, '#ffb800', 'Max pain ' + px(exp.maxPain), 42) : '') + ticks + '</svg>';
     }
 
+    // AI read: "Bias: x — reason", a paragraph, then Base case / Upside / Downside / Watch lines
+    function readHTML(r) {
+      if (!r || !r.text) return '';
+      const lines = r.text.split(/\n+/).map(l => l.trim()).filter(Boolean);
+      const bm = (lines[0] || '').match(/^Bias:\s*([a-z ]+?)\s*[—–-]\s*(.*)$/i);
+      const bias = bm ? bm[1].trim() : (r.bias || 'neutral'), why = bm ? bm[2] : '';
+      const col = /bull/i.test(bias) ? '#4ade80' : /bear/i.test(bias) ? '#ff5c5c' : /cautious/i.test(bias) ? '#ff9f43' : '#ffb800';
+      const labelled = lines.filter(l => /^(Base case|Upside|Downside|Watch):/i.test(l));
+      const para = lines.slice(1).filter(l => !/^(Base case|Upside|Downside|Watch):/i.test(l)).join(' ');
+      const t = new Date(r.at);
+      return '<div class="read" style="--bias:' + col + '"><div class="read-head"><span class="read-title">🧭 Options read</span><span class="bias">' + esc(bias) + '</span>' +
+        '<span class="read-meta">AI analysis · updated ' + String(t.getUTCHours()).padStart(2, '0') + ':' + String(t.getUTCMinutes()).padStart(2, '0') + ' UTC</span></div>' +
+        (why ? '<p><b style="color:var(--white);font-weight:500">' + esc(why) + '</b></p>' : '') + (para ? '<p>' + esc(para) + '</p>' : '') +
+        '<ul>' + labelled.map(l => { const i = l.indexOf(':'); return '<li><b>' + esc(l.slice(0, i)) + ':</b>' + esc(l.slice(i + 1)) + '</li>'; }).join('') + '</ul>' +
+        '<div class="disc">The view (bias) comes from fixed rules on the options data; the text explains it. Not financial advice.</div></div>';
+    }
+
     function render() {
       const el = document.getElementById('app');
       const c = data && data[coin];
@@ -252,7 +279,7 @@
           '<div class="stat"><div class="k">Put / Call ratio</div><div class="v ' + pc[1] + '">' + c.putCall.toFixed(2) + '</div><div class="s">' + pc[0] + ' · all expiries</div></div>' +
           '<div class="stat"><div class="k">Implied volatility</div><div class="v">' + ivTxt + ivChg + '</div><div class="s">' + (c.moveDay ? 'Expected move ±' + px(c.moveDay) + ' a day, ±' + px(c.moveWeek) + ' a week' : '') + '</div></div>' +
           '<div class="stat"><div class="k">Open interest</div><div class="v">' + money(c.notional) + '</div><div class="s">' + Math.round(c.totalCallOI).toLocaleString('en-US') + ' calls · ' + Math.round(c.totalPutOI).toLocaleString('en-US') + ' puts (' + c.cur + ')</div></div>' +
-        '</div>' +
+        '</div>' + readHTML(data.read && data.read[coin]) +
         (next ? '<div class="sec-label">Next Friday expiry</div><div class="exp-card">' +
           '<div><div class="exp-when">' + dayTxt(next.date) + '</div><div class="exp-sub">08:00 UTC · in <span id="cd" data-ms="' + next.ms + '">' + countdown(next.ms) + '</span></div>' + (next.monthly || next.quarterly ? '<span class="tag">' + kind(next) + ' expiry</span>' : '') + '</div>' +
           '<div class="stat" style="background:none;border:0;padding:0"><div class="k">Expiring</div><div class="v">' + money(next.notional) + '</div></div>' +
