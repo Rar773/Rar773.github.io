@@ -74,10 +74,32 @@ function setupMenu() {
   document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
 }
 
+
+// Market bar under the nav: crypto prices, total market cap, BTC dominance, Fear & Greed (data: CoinGecko, alternative.me)
+const fgClass = v => 'fg-' + (v < 25 ? 0 : v < 45 ? 1 : v < 56 ? 2 : v < 76 ? 3 : 4);
+const usd = v => v >= 1e12 ? '$' + (v / 1e12).toFixed(2) + 'T' : v >= 1e9 ? '$' + (v / 1e9).toFixed(1) + 'B' : v >= 1000 ? '$' + Math.round(v).toLocaleString('en-US') : v >= 1 ? '$' + v.toFixed(2) : '$' + v.toFixed(4);
+const pct = v => v == null || isNaN(v) ? '' : '<em class="' + (v >= 0 ? 'up' : 'down') + '" style="font-style:normal">' + (v >= 0 ? '▲' : '▼') + Math.abs(v).toFixed(1) + '%</em>';
+async function loadMarkets() {
+  let bar = document.getElementById('mkt-bar');
+  const nav = document.querySelector('nav');
+  if (!bar && nav && !document.body.dataset.noMkt) { bar = document.createElement('div'); bar.id = 'mkt-bar'; bar.className = 'mkt-bar'; bar.setAttribute('aria-label', 'Crypto market'); nav.after(bar); }
+  try {
+    const m = await api('/api/markets');
+    window.__mkt = m; document.dispatchEvent(new CustomEvent('markets', { detail: m }));
+    if (!bar) return;
+    const parts = (m.coins || []).map((c, i) => '<span class="mi' + (i >= 4 ? ' minor' : '') + '"><b>' + esc(c.sym) + '</b><span>' + usd(c.price) + '</span>' + pct(c.change24h) + '</span>');
+    if (m.global && m.global.marketCap) parts.push('<span class="sep"></span><span class="mi"><b>Mkt cap</b><span>' + usd(m.global.marketCap) + '</span>' + pct(m.global.change24h) + '</span>', '<span class="mi"><b>BTC dom</b><span>' + m.global.btcDominance.toFixed(1) + '%</span></span>');
+    if (m.fearGreed) parts.push('<span class="sep"></span><span class="mi"><b>Fear &amp; Greed</b><span class="fg ' + fgClass(m.fearGreed.value) + '">' + m.fearGreed.value + ' · ' + esc(m.fearGreed.label) + '</span></span>');
+    parts.push('<a class="src" href="https://www.coingecko.com/" target="_blank" rel="noopener">Data: CoinGecko</a>');
+    bar.innerHTML = parts.join('');
+  } catch { if (bar && !bar.innerHTML) bar.remove(); }
+}
+
 document.addEventListener('DOMContentLoaded', () => {
   setupMenu();
   loadStatus();
   setInterval(loadStatus, 60000);
+  loadMarkets(); setInterval(loadMarkets, 60000);
   countView();
   const y = document.getElementById('year');
   if (y) y.textContent = new Date().getFullYear();
