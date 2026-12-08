@@ -57,6 +57,7 @@ button.hamburger { background: none; border: none; }
 .mkt-bar .mi { display: inline-flex; align-items: baseline; gap: 6px; }
 .mkt-bar .mi b { color: var(--gray2); font-weight: 500; }
 .mkt-bar .mi span { color: var(--white); }
+.mkt-bar .idx b { color: var(--gray); }
 .mkt-bar .up { color: var(--green2); } .mkt-bar .down { color: var(--red2); }
 .mkt-bar .sep { width: 1px; height: 14px; background: var(--border); flex-shrink: 0; }
 .mkt-bar .fg { padding: 1px 8px; border-radius: 100px; font-size: 11px; }

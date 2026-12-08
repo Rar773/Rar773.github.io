@@ -87,10 +87,13 @@ async function loadMarkets() {
     const m = await api('/api/markets');
     window.__mkt = m; document.dispatchEvent(new CustomEvent('markets', { detail: m }));
     if (!bar) return;
-    const parts = (m.coins || []).map((c, i) => '<span class="mi' + (i >= 4 ? ' minor' : '') + '"><b>' + esc(c.sym) + '</b><span>' + usd(c.price) + '</span>' + pct(c.change24h) + '</span>');
+    // Nasdaq 100 and S&P 500 futures first (traders' main reference), then crypto
+    const idx = (m.indices || []).map(x => '<span class="mi idx" title="' + esc(x.name) + '"><b>' + esc(x.sym) + '</b><span>' + Number(x.price).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + '</span>' + pct(x.change24h) + '</span>');
+    const parts = idx.length ? [...idx, '<span class="sep"></span>'] : [];
+    parts.push(...(m.coins || []).map((c, i) => '<span class="mi' + (i >= 4 ? ' minor' : '') + '"><b>' + esc(c.sym) + '</b><span>' + usd(c.price) + '</span>' + pct(c.change24h) + '</span>'));
     if (m.global && m.global.marketCap) parts.push('<span class="sep"></span><span class="mi"><b>Mkt cap</b><span>' + usd(m.global.marketCap) + '</span>' + pct(m.global.change24h) + '</span>', '<span class="mi"><b>BTC dom</b><span>' + m.global.btcDominance.toFixed(1) + '%</span></span>');
     if (m.fearGreed) parts.push('<span class="sep"></span><span class="mi"><b>Fear &amp; Greed</b><span class="fg ' + fgClass(m.fearGreed.value) + '">' + m.fearGreed.value + ' · ' + esc(m.fearGreed.label) + '</span></span>');
-    parts.push('<span class="src">Data: <a href="https://www.coingecko.com/" target="_blank" rel="noopener">CoinGecko</a> · <a href="https://alternative.me/crypto/fear-and-greed-index/" target="_blank" rel="noopener">Alternative.me</a></span>');
+    parts.push('<span class="src">Data: ' + (idx.length ? 'futures delayed · ' : '') + '<a href="https://www.coingecko.com/" target="_blank" rel="noopener">CoinGecko</a> · <a href="https://alternative.me/crypto/fear-and-greed-index/" target="_blank" rel="noopener">Alternative.me</a></span>');
     bar.innerHTML = parts.join('');
   } catch { if (bar && !bar.innerHTML) bar.remove(); }
 }
