@@ -473,7 +473,10 @@
         if (a) {
           banner.style.display = 'flex';
           banner.querySelector('.alert-banner-text').textContent = a.headline;
-          banner.querySelector('.alert-banner-time').textContent = timeFull(a.created_at);
+          // 8 Dec (Marian): a bare "19:07 · Dec 8" read like a stuck clock — say how long ago the alert came, kept up to date
+          const bt = banner.querySelector('.alert-banner-time');
+          bt.dataset.at = a.created_at; bt.title = 'Alert time: ' + timeFull(a.created_at);
+          bt.textContent = timeAgo(a.created_at) + ' · ' + timeFull(a.created_at).split(' · ')[0];
         } else banner.style.display = 'none';
       } catch {}
       try {
@@ -481,6 +484,8 @@
         if (top.length) document.querySelectorAll('.ticker-item').forEach(x => x.innerHTML = '⚡ LIVE <span>|</span> ' + top.map(n => esc(n.headline)).join(' <span>|</span> ') + ' <span>|</span> Follow @InstantNews73');
       } catch {}
     }
+
+    setInterval(() => { const bt = document.querySelector('.alert-banner-time'); if (bt && bt.dataset.at) bt.textContent = timeAgo(bt.dataset.at) + ' · ' + timeFull(bt.dataset.at).split(' · ')[0]; }, 30000);
 
     function digestHTML(d, max) {
       const parts = d.content.split(/\n\n+/).filter(p => p.trim()).slice(0, max || 5);
