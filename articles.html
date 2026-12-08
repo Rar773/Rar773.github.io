@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>News Articles — InstantNews</title>
+  <meta name="description" content="The biggest market and world stories of the day, explained in a few minutes, with sources.">
+  <!-- preview: not linked from the menu and not indexed until Marian approves the articles section -->
+  <meta name="robots" content="noindex, follow">
+  <!-- HEAD:START -->
+  <link rel="canonical" href="https://instantnews24.net/articles.html">
+  <meta name="theme-color" content="#0a0a0b">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="InstantNews">
+  <meta property="og:url" content="https://instantnews24.net/articles.html">
+  <meta property="og:title" content="News Articles — InstantNews">
+  <meta property="og:description" content="The biggest market and world stories of the day, explained in a few minutes, with sources.">
+  <meta property="og:image" content="https://instantnews24.net/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@InstantNews73">
+  <meta name="twitter:title" content="News Articles — InstantNews">
+  <meta name="twitter:description" content="The biggest market and world stories of the day, explained in a few minutes, with sources.">
+  <meta name="twitter:image" content="https://instantnews24.net/og-image.png">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/site.css?v=202612060745">
+  <script src="/assets/app.js?v=202612060745"></script>
+  <!-- HEAD:END -->
+  <link rel="preload" href="/assets/fonts/playfair-display-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/fonts.css">
+  <link rel="stylesheet" href="/assets/base.css">
+  <style>
+    .main { max-width: 1100px; margin: 0 auto; padding: 32px 24px 80px; }
+    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .card { display: flex; flex-direction: column; background: var(--bg2); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; text-decoration: none; color: var(--white); transition: border-color .2s, transform .2s; }
+    .card:hover { border-color: rgba(255,45,45,.4); transform: translateY(-2px); }
+    .card img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; background: var(--bg3); }
+    .card-in { padding: 16px 18px 20px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+    .card-meta { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--gray); display: flex; gap: 10px; }
+    .card-meta .c { color: var(--red2); }
+    .card b { font-family: 'Playfair Display', Georgia, serif; font-size: 19px; line-height: 1.3; font-weight: 700; }
+    .card p { font-size: 14px; color: #a9a9a9; line-height: 1.6; }
+    .card.lead { grid-column: 1 / -1; flex-direction: row; }
+    .card.lead img { width: 58%; aspect-ratio: auto; min-height: 320px; }
+    .card.lead .card-in { padding: 28px; justify-content: center; }
+    .card.lead b { font-size: 30px; }
+    .card.lead p { font-size: 16px; }
+    .more { display: block; margin: 26px auto 0; }
+    .note { font-size: 13px; color: var(--gray); line-height: 1.7; margin-top: 30px; text-align: center; }
+    .note a { color: var(--red2); }
+    @media (max-width: 900px) { .grid { grid-template-columns: 1fr 1fr; } .card.lead { flex-direction: column; } .card.lead img { width: 100%; min-height: 0; aspect-ratio: 16 / 9; } .card.lead b { font-size: 24px; } }
+    @media (max-width: 600px) { .grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <!-- NAV:START -->
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Menu">
+    <button class="mobile-menu-close" data-menu-close aria-label="Close menu">✕</button>
+    <a href="/">Home</a>
+    <a href="/news.html">News</a>
+    <a href="/moo-moc.html">Markets</a>
+    <a href="/crypto-options.html">Options</a>
+    <a href="/calendar.html">Calendar</a>
+    <a href="/index.html#faq">About</a>
+    <a href="https://x.com/InstantNews73" target="_blank" rel="noopener" class="mobile-cta">Follow on X</a>
+  </div>
+  <nav aria-label="Main">
+    <a href="/" class="logo" aria-label="InstantNews home">
+      <div class="logo-icon" aria-hidden="true">⚡</div>
+      <div class="logo-text">Instant<span>News</span></div>
+    </a>
+    <div class="nav-right">
+      <ul class="nav-links">
+      <li><a href="/">Home</a></li>
+      <li><a href="/news.html">News</a></li>
+      <li><a href="/moo-moc.html">Markets</a></li>
+      <li><a href="/crypto-options.html">Options</a></li>
+      <li><a href="/calendar.html">Calendar</a></li>
+      <li><a href="/index.html#faq">About</a></li>
+        <li><a href="https://x.com/InstantNews73" target="_blank" rel="noopener" class="nav-cta">Follow on X</a></li>
+      </ul>
+      <span class="live-status" id="live-status" title="Live feed status"><span class="live-dot" aria-hidden="true"></span><span class="live-text">Live</span></span>
+      <button class="hamburger" data-menu-open aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+  <!-- NAV:END -->
+
+  <main id="main">
+    <div class="page-header">
+      <h1 class="page-title">News <span>Articles</span></h1>
+      <div class="page-subtitle">The day's biggest market and world stories, explained in a few minutes — with the facts checked against the sources.</div>
+    </div>
+    <div class="main">
+      <div class="grid" id="grid"><div class="empty">Loading…</div></div>
+      <button class="btn-ghost more" id="more" hidden>Load more</button>
+      <p class="note">Want every headline the second it breaks? See the <a href="/news.html">live news feed</a> or join us on <a href="https://t.me/FastestNewsFeed" target="_blank" rel="noopener">Telegram</a>.</p>
+    </div>
+  </main>
+
+  <!-- FOOTER:START -->
+  <footer class="site-footer">
+    <div>
+      <a href="/" class="logo" aria-label="InstantNews home">
+        <div class="logo-icon" style="width:28px;height:28px;font-size:14px" aria-hidden="true">⚡</div>
+        <div class="logo-text" style="font-size:20px">Instant<span>News</span></div>
+      </a>
+      <p class="footer-about">Breaking financial and geopolitical news, 24/7. We publish market-moving headlines within seconds and add AI context to the numbers that matter.</p>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="/news.html">Latest news</a></li>
+        <li><a href="/moo-moc.html">MOO / MOC imbalances</a></li>
+        <li><a href="/moo-moc.html?view=cftc">CFTC positioning</a></li>
+        <li><a href="/calendar.html">Live releases &amp; calendar</a></li>
+        <li><a href="/crypto-options.html">Crypto options</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Follow</h4>
+      <ul>
+        <li><a href="https://t.me/FastestNewsFeed" target="_blank" rel="noopener">Telegram @FastestNewsFeed</a></li>
+        <li><a href="https://x.com/InstantNews73" target="_blank" rel="noopener">X @InstantNews73</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Legal</h4>
+      <ul>
+        <li><a href="/privacy.html">Privacy policy</a></li>
+        <li><a href="/terms.html">Terms of use</a></li>
+      </ul>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> InstantNews. News and information only — not financial advice.</span>
+      <span>No cookies. No tracking.</span>
+    </div>
+  </footer>
+  <!-- FOOTER:END -->
+
+  <script>
+    const SHARE = 'https://n.instantnews24.net';
+    let oldest = 0, first = true;
+    const card = (a, lead) => '<a class="card' + (lead ? ' lead' : '') + '" href="/article.html?s=' + encodeURIComponent(a.slug) + '">'
+      + '<img src="' + esc(a.image_url || (SHARE + '/og/a' + a.id + '.png')) + '" alt="" loading="' + (lead ? 'eager' : 'lazy') + '">'
+      + '<span class="card-in"><span class="card-meta"><span class="c">' + esc(catLabel(a.category)) + '</span><span>' + esc(timeAgo(a.created_at)) + '</span></span>'
+      + '<b>' + esc(a.title) + '</b>' + (a.dek ? '<p>' + esc(a.dek) + '</p>' : '') + '</span></a>';
+    async function load() {
+      const btn = document.getElementById('more'), grid = document.getElementById('grid');
+      btn.disabled = true;
+      try {
+        const rows = await api('/api/articles?limit=12' + (oldest ? '&before=' + oldest : ''));
+        if (first) grid.innerHTML = rows.length ? '' : '<div class="empty" style="grid-column:1/-1">No articles yet — the first ones are coming soon. Meanwhile, see the <a href="/news.html" style="color:var(--red2)">live news feed</a>.</div>';
+        grid.insertAdjacentHTML('beforeend', rows.map((a, i) => card(a, first && i === 0)).join(''));
+        if (rows.length) oldest = rows[rows.length - 1].id;
+        btn.hidden = rows.length < 12;
+        first = false;
+      } catch { if (first) grid.innerHTML = '<div class="empty" style="grid-column:1/-1">Could not load articles. Please try again in a moment.</div>'; }
+      btn.disabled = false;
+    }
+    document.getElementById('more').onclick = load;
+    load();
+  </script>
+</body>
+</html>
