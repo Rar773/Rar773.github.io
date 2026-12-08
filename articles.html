@@ -5,8 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>News Articles — InstantNews</title>
   <meta name="description" content="The biggest market and world stories of the day, explained in a few minutes, with sources.">
-  <!-- preview: not linked from the menu and not indexed until Marian approves the articles section -->
-  <meta name="robots" content="noindex, follow">
   <!-- HEAD:START -->
   <link rel="canonical" href="https://instantnews24.net/articles.html">
   <meta name="theme-color" content="#0a0a0b">
@@ -61,6 +59,7 @@
     <button class="mobile-menu-close" data-menu-close aria-label="Close menu">✕</button>
     <a href="/">Home</a>
     <a href="/news.html">News</a>
+    <a href="/articles.html">Articles</a>
     <a href="/moo-moc.html">Markets</a>
     <a href="/crypto-options.html">Options</a>
     <a href="/calendar.html">Calendar</a>
@@ -76,6 +75,7 @@
       <ul class="nav-links">
       <li><a href="/">Home</a></li>
       <li><a href="/news.html">News</a></li>
+      <li><a href="/articles.html" class="active" aria-current="page">Articles</a></li>
       <li><a href="/moo-moc.html">Markets</a></li>
       <li><a href="/crypto-options.html">Options</a></li>
       <li><a href="/calendar.html">Calendar</a></li>
@@ -94,7 +94,7 @@
       <div class="page-subtitle">The day's biggest market and world stories, explained in a few minutes — with the facts checked against the sources.</div>
     </div>
     <div class="main">
-      <div class="grid" id="grid"><div class="empty">Loading…</div></div>
+      <div class="grid" id="grid"><!-- LIST:START --><div class="empty">Loading…</div><!-- LIST:END --></div>
       <button class="btn-ghost more" id="more" hidden>Load more</button>
       <p class="note">Want every headline the second it breaks? See the <a href="/news.html">live news feed</a> or join us on <a href="https://t.me/FastestNewsFeed" target="_blank" rel="noopener">Telegram</a>.</p>
     </div>
@@ -113,6 +113,7 @@
       <h4>Explore</h4>
       <ul>
         <li><a href="/news.html">Latest news</a></li>
+        <li><a href="/articles.html">News articles</a></li>
         <li><a href="/moo-moc.html">MOO / MOC imbalances</a></li>
         <li><a href="/moo-moc.html?view=cftc">CFTC positioning</a></li>
         <li><a href="/calendar.html">Live releases &amp; calendar</a></li>
@@ -143,7 +144,7 @@
   <script>
     const SHARE = 'https://n.instantnews24.net';
     let oldest = 0, first = true;
-    const card = (a, lead) => '<a class="card' + (lead ? ' lead' : '') + '" href="/article.html?s=' + encodeURIComponent(a.slug) + '">'
+    const card = (a, lead) => '<a class="card' + (lead ? ' lead' : '') + '" href="/articles/' + encodeURIComponent(a.slug) + '.html">'
       + '<img src="' + esc(a.image_url || (SHARE + '/og/a' + a.id + '.png')) + '" alt="" loading="' + (lead ? 'eager' : 'lazy') + '">'
       + '<span class="card-in"><span class="card-meta"><span class="c">' + esc(catLabel(a.category)) + '</span><span>' + esc(timeAgo(a.created_at)) + '</span></span>'
       + '<b>' + esc(a.title) + '</b>' + (a.dek ? '<p>' + esc(a.dek) + '</p>' : '') + '</span></a>';

@@ -37,6 +37,7 @@
     <button class="mobile-menu-close" data-menu-close aria-label="Close menu">✕</button>
     <a href="/">Home</a>
     <a href="/news.html">News</a>
+    <a href="/articles.html">Articles</a>
     <a href="/moo-moc.html">Markets</a>
     <a href="/crypto-options.html">Options</a>
     <a href="/calendar.html">Calendar</a>
@@ -52,6 +53,7 @@
       <ul class="nav-links">
       <li><a href="/">Home</a></li>
       <li><a href="/news.html">News</a></li>
+      <li><a href="/articles.html">Articles</a></li>
       <li><a href="/moo-moc.html">Markets</a></li>
       <li><a href="/crypto-options.html">Options</a></li>
       <li><a href="/calendar.html">Calendar</a></li>
@@ -89,6 +91,7 @@
       <h4>Explore</h4>
       <ul>
         <li><a href="/news.html">Latest news</a></li>
+        <li><a href="/articles.html">News articles</a></li>
         <li><a href="/moo-moc.html">MOO / MOC imbalances</a></li>
         <li><a href="/moo-moc.html?view=cftc">CFTC positioning</a></li>
         <li><a href="/calendar.html">Live releases &amp; calendar</a></li>
@@ -115,5 +118,9 @@
     </div>
   </footer>
   <!-- FOOTER:END -->
+  <script>
+    // an article built a few minutes from now: show it through the loader meanwhile
+    (function () { var m = location.pathname.match(/^\/articles\/([a-z0-9-]{1,90})\.html$/); if (m) location.replace('/article.html?s=' + m[1]); })();
+  </script>
 </body>
 </html>

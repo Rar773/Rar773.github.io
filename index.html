@@ -690,6 +690,14 @@
     .px-row { display: flex; justify-content: space-between; align-items: baseline; padding: 8px 0; border-top: 1px solid var(--border); font-family: 'DM Mono', monospace; font-size: 13px; }
     .px-row:first-of-type { margin-top: 14px; }
     .px-row b { color: var(--gray); font-weight: 500; }
+    .agrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .acard { display: flex; flex-direction: column; background: var(--bg2); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; text-decoration: none; color: var(--white); transition: border-color .2s; }
+    .acard:hover { border-color: rgba(255,45,45,.4); }
+    .acard img { width: 100%; aspect-ratio: 1200 / 630; object-fit: cover; display: block; background: var(--bg3); }
+    .acard span { padding: 14px 16px 18px; display: flex; flex-direction: column; gap: 6px; }
+    .acard small { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--red2); }
+    .acard b { font-family: 'Playfair Display', Georgia, serif; font-size: 18px; line-height: 1.3; }
+    @media (max-width: 900px) { .agrid { grid-template-columns: 1fr; } }
     .card { background: var(--bg2); border: 1px solid var(--border); border-radius: 12px; padding: 24px; display: flex; flex-direction: column; min-height: 260px; }
     .card-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 18px; }
     .card-title { font-family: 'Bebas Neue', sans-serif; font-size: 22px; letter-spacing: .04em; }
@@ -740,6 +748,7 @@
     <button class="mobile-menu-close" data-menu-close aria-label="Close menu">✕</button>
     <a href="/">Home</a>
     <a href="/news.html">News</a>
+    <a href="/articles.html">Articles</a>
     <a href="/moo-moc.html">Markets</a>
     <a href="/crypto-options.html">Options</a>
     <a href="/calendar.html">Calendar</a>
@@ -755,6 +764,7 @@
       <ul class="nav-links">
       <li><a href="/" class="active" aria-current="page">Home</a></li>
       <li><a href="/news.html">News</a></li>
+      <li><a href="/articles.html">Articles</a></li>
       <li><a href="/moo-moc.html">Markets</a></li>
       <li><a href="/crypto-options.html">Options</a></li>
       <li><a href="/calendar.html">Calendar</a></li>
@@ -818,6 +828,13 @@
         <div id="dash-brief"><div class="empty">Loading…</div></div>
       </div>
     </div>
+  </section>
+
+  <section class="section" aria-labelledby="art-title" id="articles-sec" hidden>
+    <div class="section-label">// In depth</div>
+    <h2 class="section-title" id="art-title">Latest Articles</h2>
+    <div class="agrid" id="home-articles"></div>
+    <a class="card-link" href="/articles.html" style="display:inline-block;margin-top:18px">All articles →</a>
   </section>
 
   <section class="feed-section" id="coverage">
@@ -885,6 +902,7 @@
       <h4>Explore</h4>
       <ul>
         <li><a href="/news.html">Latest news</a></li>
+        <li><a href="/articles.html">News articles</a></li>
         <li><a href="/moo-moc.html">MOO / MOC imbalances</a></li>
         <li><a href="/moo-moc.html?view=cftc">CFTC positioning</a></li>
         <li><a href="/calendar.html">Live releases &amp; calendar</a></li>
@@ -989,6 +1007,14 @@
     }
     document.addEventListener('markets', e => renderPulse(e.detail));
     if (window.__mkt) renderPulse(window.__mkt);
+  </script>
+  <script>
+    // newest articles on the home page
+    api('/api/articles?limit=3').then(list => {
+      if (!list.length) return;
+      document.getElementById('home-articles').innerHTML = list.map(a => '<a class="acard" href="/articles/' + encodeURIComponent(a.slug) + '.html"><img src="' + esc(a.image_url || ('https://n.instantnews24.net/og/a' + a.id + '.png')) + '" alt="" loading="lazy"><span><small>' + esc(catLabel(a.category)) + ' · ' + esc(timeAgo(a.created_at)) + '</small><b>' + esc(a.title) + '</b></span></a>').join('');
+      document.getElementById('articles-sec').hidden = false;
+    }).catch(() => {});
   </script>
 </body>
 </html>

@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Article — InstantNews</title>
   <meta name="description" content="Market and world news explained: what happened, why it matters and how markets reacted.">
-  <!-- preview: not linked from the menu and not indexed until Marian approves the articles section -->
+  <!-- loader for fresh articles; the indexed copies are the built pages in /articles/ (tools/build_articles.py) -->
   <meta name="robots" content="noindex, follow">
   <!-- HEAD:START -->
   <meta name="theme-color" content="#0a0a0b">
@@ -90,6 +90,7 @@
     <button class="mobile-menu-close" data-menu-close aria-label="Close menu">✕</button>
     <a href="/">Home</a>
     <a href="/news.html">News</a>
+    <a href="/articles.html">Articles</a>
     <a href="/moo-moc.html">Markets</a>
     <a href="/crypto-options.html">Options</a>
     <a href="/calendar.html">Calendar</a>
@@ -105,6 +106,7 @@
       <ul class="nav-links">
       <li><a href="/">Home</a></li>
       <li><a href="/news.html">News</a></li>
+      <li><a href="/articles.html">Articles</a></li>
       <li><a href="/moo-moc.html">Markets</a></li>
       <li><a href="/crypto-options.html">Options</a></li>
       <li><a href="/calendar.html">Calendar</a></li>
@@ -168,6 +170,7 @@
       <h4>Explore</h4>
       <ul>
         <li><a href="/news.html">Latest news</a></li>
+        <li><a href="/articles.html">News articles</a></li>
         <li><a href="/moo-moc.html">MOO / MOC imbalances</a></li>
         <li><a href="/moo-moc.html?view=cftc">CFTC positioning</a></li>
         <li><a href="/calendar.html">Live releases &amp; calendar</a></li>
@@ -197,9 +200,9 @@
 
   <script>
     const SHARE = 'https://n.instantnews24.net';
-    const slug = new URLSearchParams(location.search).get('s') || '';
     const dateLong = iso => new Date(iso).toLocaleString('en-US', { timeZone: 'America/New_York', month: 'long', day: 'numeric', year: 'numeric', hour: 'numeric', minute: '2-digit' }) + ' ET';
     const host = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
+    const artUrl = s => '/articles/' + encodeURIComponent(s) + '.html';
     // [[1,2]] markers become numbered links to the source list
     const para = t => esc(t).replace(/\s*\[\[([\d,]+)\]\]/g, (_, l) => '<sup>' + l.split(',').map(n => '<a href="#src-' + n + '" aria-label="Source ' + n + '">[' + n + ']</a>').join('') + '</sup>');
     function notFound() {
@@ -207,48 +210,54 @@
       document.getElementById('a-body').innerHTML = '<p>This article does not exist or was removed. <a href="/articles.html" style="color:var(--red2)">See all articles</a> or the <a href="/news.html" style="color:var(--red2)">latest news</a>.</p>';
       document.getElementById('art').removeAttribute('aria-busy');
     }
-    async function load() {
-      if (!/^[a-z0-9-]{1,90}$/.test(slug)) return notFound();
-      let a;
-      try { a = (await api('/api/articles?s=' + encodeURIComponent(slug)))[0]; } catch { a = null; }
-      if (!a) return notFound();
-      document.title = a.title + ' — InstantNews';
-      const md = document.querySelector('meta[name="description"]'); if (md) md.content = a.dek || a.title;
-      document.getElementById('a-cat').textContent = catLabel(a.category);
-      document.getElementById('a-time').innerHTML = '<time datetime="' + esc(a.created_at) + '">' + esc(dateLong(a.created_at)) + '</time>';
-      document.getElementById('a-title').textContent = a.title;
-      document.getElementById('a-dek').textContent = a.dek || '';
-      document.getElementById('a-tickers').innerHTML = (a.tickers || '').split(/[,\s]+/).filter(Boolean).map(t => '<span>' + esc(t) + '</span>').join('');
-      const img = a.image_url || (SHARE + '/og/a' + a.id + '.png');
-      const fig = document.getElementById('a-fig'), im = document.getElementById('a-img');
-      im.src = img; im.alt = a.image_url ? 'Illustration: ' + a.title : a.title;
-      document.getElementById('a-cap').innerHTML = a.image_url
-        ? 'Illustrative photo: ' + esc(a.image_credit || 'Unknown author') + ' / <a href="' + esc(a.image_page) + '" target="_blank" rel="noopener">Wikimedia Commons</a>, ' + (a.image_license_url ? '<a href="' + esc(a.image_license_url) + '" target="_blank" rel="noopener">' + esc(a.image_license) + '</a>' : esc(a.image_license || ''))
-        : '';
-      fig.hidden = false;
-      document.getElementById('a-body').innerHTML = (a.body || []).map(p => '<p>' + para(p) + '</p>').join('');
-      const src = a.sources || [];
-      if (src.length) {
-        document.getElementById('a-src').innerHTML = src.map((s, i) => '<li id="src-' + (i + 1) + '"><a href="' + esc(s.url) + '" target="_blank" rel="noopener nofollow">' + esc(s.title) + '</a> <small>' + esc(host(s.url)) + '</small></li>').join('');
-        document.getElementById('a-sources').hidden = false;
+    function render(a, prebuilt) {
+      if (!prebuilt) {
+        document.title = a.title + ' — InstantNews';
+        const md = document.querySelector('meta[name="description"]'); if (md) md.content = a.dek || a.title;
+        document.getElementById('a-cat').textContent = catLabel(a.category);
+        document.getElementById('a-time').innerHTML = '<time datetime="' + esc(a.created_at) + '">' + esc(dateLong(a.created_at)) + '</time>';
+        document.getElementById('a-title').textContent = a.title;
+        document.getElementById('a-dek').textContent = a.dek || '';
+        document.getElementById('a-tickers').innerHTML = (a.tickers || '').split(/[,\s]+/).filter(Boolean).map(t => '<span>' + esc(t) + '</span>').join('');
+        const img = a.image_url || (SHARE + '/og/a' + a.id + '.png');
+        const im = document.getElementById('a-img');
+        im.src = img; im.alt = a.image_url ? 'Illustration: ' + a.title : a.title;
+        document.getElementById('a-cap').innerHTML = a.image_url
+          ? 'Illustrative photo: ' + esc(a.image_credit || 'Unknown author') + ' / <a href="' + esc(a.image_page) + '" target="_blank" rel="noopener">Wikimedia Commons</a>, ' + (a.image_license_url ? '<a href="' + esc(a.image_license_url) + '" target="_blank" rel="noopener">' + esc(a.image_license) + '</a>' : esc(a.image_license || ''))
+          : '';
+        document.getElementById('a-fig').hidden = false;
+        document.getElementById('a-body').innerHTML = (a.body || []).map(p => '<p>' + para(p) + '</p>').join('');
+        const src = a.sources || [];
+        if (src.length) {
+          document.getElementById('a-src').innerHTML = src.map((s, i) => '<li id="src-' + (i + 1) + '"><a href="' + esc(s.url) + '" target="_blank" rel="noopener nofollow">' + esc(s.title) + '</a> <small>' + esc(host(s.url)) + '</small></li>').join('');
+          document.getElementById('a-sources').hidden = false;
+        }
+        const ld = { '@context': 'https://schema.org', '@type': 'NewsArticle', headline: a.title, description: a.dek || '', image: [img], datePublished: a.created_at, publisher: { '@type': 'Organization', name: 'InstantNews', logo: { '@type': 'ImageObject', url: 'https://instantnews24.net/apple-touch-icon.png' } }, mainEntityOfPage: location.href };
+        const s = document.createElement('script'); s.type = 'application/ld+json'; s.textContent = JSON.stringify(ld); document.head.appendChild(s);
       }
-      const link = SHARE + '/a/' + a.slug;
+      const link = 'https://instantnews24.net' + artUrl(a.slug);
       document.getElementById('sh-x').href = 'https://x.com/intent/post?text=' + encodeURIComponent(a.title) + '&url=' + encodeURIComponent(link);
       document.getElementById('sh-tg').href = 'https://t.me/share/url?url=' + encodeURIComponent(link) + '&text=' + encodeURIComponent(a.title);
       document.getElementById('sh-copy').onclick = async e => { try { await navigator.clipboard.writeText(link); e.target.textContent = 'Copied ✓'; } catch { prompt('Copy this link:', link); } };
       document.getElementById('a-share').hidden = false;
       document.getElementById('art').removeAttribute('aria-busy');
-      const ld = { '@context': 'https://schema.org', '@type': 'NewsArticle', headline: a.title, description: a.dek || '', image: [img], datePublished: a.created_at, publisher: { '@type': 'Organization', name: 'InstantNews', logo: { '@type': 'ImageObject', url: 'https://instantnews24.net/apple-touch-icon.png' } }, mainEntityOfPage: location.href };
-      const s = document.createElement('script'); s.type = 'application/ld+json'; s.textContent = JSON.stringify(ld); document.head.appendChild(s);
-      try {
-        const more = (await api('/api/articles?limit=4')).filter(x => x.slug !== a.slug).slice(0, 3);
-        if (more.length) {
-          document.getElementById('a-more-list').innerHTML = more.map(m => '<a class="mini" href="/article.html?s=' + encodeURIComponent(m.slug) + '">' + (m.image_url ? '<img src="' + esc(m.image_url) + '" alt="" loading="lazy">' : '<img src="' + SHARE + '/og/a' + m.id + '.png" alt="" loading="lazy">') + '<span><b>' + esc(m.title) + '</b><small>' + esc(catLabel(m.category)) + ' · ' + esc(timeAgo(m.created_at)) + '</small></span></a>').join('');
-          document.getElementById('a-more').hidden = false;
-        }
-      } catch {}
+      api('/api/articles?limit=4').then(list => {
+        const more = list.filter(x => x.slug !== a.slug).slice(0, 3);
+        if (!more.length) return;
+        document.getElementById('a-more-list').innerHTML = more.map(m => '<a class="mini" href="' + artUrl(m.slug) + '"><img src="' + esc(m.image_url || (SHARE + '/og/a' + m.id + '.png')) + '" alt="" loading="lazy"><span><b>' + esc(m.title) + '</b><small>' + esc(catLabel(m.category)) + ' · ' + esc(timeAgo(m.created_at)) + '</small></span></a>').join('');
+        document.getElementById('a-more').hidden = false;
+      }).catch(() => {});
     }
-    load();
+    // a built page (/articles/<slug>.html) carries its article; article.html?s=<slug> loads it (fresh articles before the next build)
+    const pre = document.getElementById('article-data');
+    if (pre) render(JSON.parse(pre.textContent), true);
+    else (async () => {
+      const slug = new URLSearchParams(location.search).get('s') || '';
+      if (!/^[a-z0-9-]{1,90}$/.test(slug)) return notFound();
+      let a;
+      try { a = (await api('/api/articles?s=' + encodeURIComponent(slug)))[0]; } catch { a = null; }
+      a ? render(a, false) : notFound();
+    })();
   </script>
 </body>
 </html>
