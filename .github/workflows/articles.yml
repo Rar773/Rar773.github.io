@@ -26,6 +26,6 @@ jobs:
           git add -A articles articles.html sitemap.xml
           if git diff --cached --quiet; then echo "no change"; exit 0; fi
           git -c user.name=instantnews-articles -c user.email=articles-bot@users.noreply.github.com commit -qm "articles: build $(date -u +%FT%TZ)"
-          git push -q
+          git pull -q --rebase origin main && git push -q
           # a push made with the workflow token does not start the Pages build by itself
           gh api -X POST "repos/${GITHUB_REPOSITORY}/pages/builds" || echo "pages build request failed (the push may still deploy)"
