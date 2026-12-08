@@ -36,7 +36,7 @@
     .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
     .card { display: flex; flex-direction: column; background: var(--bg2); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; text-decoration: none; color: var(--white); transition: border-color .2s, transform .2s; }
     .card:hover { border-color: rgba(255,45,45,.4); transform: translateY(-2px); }
-    .card img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; background: var(--bg3); }
+    .card img { width: 100%; aspect-ratio: 1200 / 630; object-fit: cover; display: block; background: var(--bg3); }
     .card-in { padding: 16px 18px 20px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
     .card-meta { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--gray); display: flex; gap: 10px; }
     .card-meta .c { color: var(--red2); }
@@ -50,7 +50,7 @@
     .more { display: block; margin: 26px auto 0; }
     .note { font-size: 13px; color: var(--gray); line-height: 1.7; margin-top: 30px; text-align: center; }
     .note a { color: var(--red2); }
-    @media (max-width: 900px) { .grid { grid-template-columns: 1fr 1fr; } .card.lead { flex-direction: column; } .card.lead img { width: 100%; min-height: 0; aspect-ratio: 16 / 9; } .card.lead b { font-size: 24px; } }
+    @media (max-width: 900px) { .grid { grid-template-columns: 1fr 1fr; } .card.lead { flex-direction: column; } .card.lead img { width: 100%; min-height: 0; aspect-ratio: 1200 / 630; } .card.lead b { font-size: 24px; } }
     @media (max-width: 600px) { .grid { grid-template-columns: 1fr; } }
   </style>
 </head>
