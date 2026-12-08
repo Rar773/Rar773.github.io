@@ -47,7 +47,7 @@ async function loadStatus() {
   try {
     const s = await api('/api/stats');
     el.classList.toggle('offline', !s.online);
-    el.querySelector('.live-text').textContent = s.online ? s.today + ' today' : 'Reconnecting';
+    el.querySelector('.live-text').textContent = s.online ? s.today + ' news today' : 'Reconnecting';
     document.querySelectorAll('[data-stat]').forEach(n => {
       const v = s[n.dataset.stat];
       if (v !== null && v !== undefined) n.textContent = v;
