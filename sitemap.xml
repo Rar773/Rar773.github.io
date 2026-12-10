@@ -52,17 +52,17 @@
   <!-- TICKERS:START -->
   <url><loc>https://instantnews24.net/ticker/</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://instantnews24.net/ticker/NVDA.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://instantnews24.net/ticker/ANT.html</loc><lastmod>2026-12-09</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://instantnews24.net/ticker/ANT.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://instantnews24.net/ticker/GOOGL.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://instantnews24.net/ticker/AMZN.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://instantnews24.net/ticker/TSLA.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://instantnews24.net/ticker/META.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://instantnews24.net/ticker/CRWV.html</loc><lastmod>2026-12-07</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://instantnews24.net/ticker/CRWV.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://instantnews24.net/ticker/SPCX.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://instantnews24.net/ticker/AAPL.html</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://instantnews24.net/ticker/IBM.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://instantnews24.net/ticker/MSFT.html</loc><lastmod>2026-12-09</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://instantnews24.net/ticker/C.html</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://instantnews24.net/ticker/C.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://instantnews24.net/ticker/SPY.html</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://instantnews24.net/ticker/JPM.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://instantnews24.net/ticker/WLFI.html</loc><lastmod>2026-12-02</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
