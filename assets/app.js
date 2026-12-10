@@ -98,8 +98,67 @@ async function loadMarkets() {
   } catch { if (bar && !bar.innerHTML) bar.remove(); }
 }
 
+// 🔔 HIGH ALERTs as browser notifications (web push). Hidden where the browser can't do it (e.g. iPhone Safari outside an installed app).
+const pushOk = () => 'serviceWorker' in navigator && 'PushManager' in window && 'Notification' in window;
+function b64ToBytes(b64) { const s = atob((b64 + '='.repeat((4 - b64.length % 4) % 4)).replace(/-/g, '+').replace(/_/g, '/')); return Uint8Array.from(s, c => c.charCodeAt(0)); }
+async function pushState() {
+  if (!pushOk()) return 'unsupported';
+  if (Notification.permission === 'denied') return 'denied';
+  const reg = await navigator.serviceWorker.getRegistration('/');
+  const sub = reg && await reg.pushManager.getSubscription();
+  return sub ? 'on' : 'off';
+}
+function toast(msg) {
+  let t = document.getElementById('in-toast');
+  if (!t) { t = document.createElement('div'); t.id = 'in-toast'; t.setAttribute('role', 'status'); document.body.appendChild(t); }
+  t.textContent = msg; t.classList.add('show'); clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove('show'), 3600);
+}
+async function togglePush(btn) {
+  btn.disabled = true;
+  try {
+    const reg = await navigator.serviceWorker.register('/sw.js', { scope: '/' });
+    await navigator.serviceWorker.ready;
+    const cur = await reg.pushManager.getSubscription();
+    if (cur) {
+      await fetch(API + '/api/push/unsubscribe', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ endpoint: cur.endpoint }) }).catch(() => {});
+      await cur.unsubscribe();
+      toast('Alerts turned off.');
+    } else {
+      const perm = await Notification.requestPermission();
+      if (perm !== 'granted') { toast('Notifications are blocked in your browser settings.'); return; }
+      const { key } = await fetch(API + '/api/push/key').then(r => r.json());
+      const sub = await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: b64ToBytes(key) });
+      const r = await fetch(API + '/api/push/subscribe', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ subscription: sub.toJSON() }) });
+      if (!r.ok) throw new Error('subscribe failed');
+      toast('🔔 You will get HIGH ALERTs as notifications — at most a few a day.');
+    }
+  } catch { toast('Could not change alerts. Please try again.'); }
+  finally { btn.disabled = false; paintPush(btn); }
+}
+async function paintPush(btn) {
+  const st = await pushState().catch(() => 'unsupported');
+  if (st === 'unsupported') { btn.hidden = true; return; }
+  btn.hidden = false;
+  btn.classList.toggle('on', st === 'on');
+  btn.title = st === 'on' ? 'HIGH ALERT notifications are on — click to turn off' : st === 'denied' ? 'Notifications are blocked in your browser settings' : 'Get HIGH ALERTs as browser notifications';
+  btn.querySelector('span').textContent = st === 'on' ? 'Alerts on' : 'Alerts';
+}
+function setupPush() {
+  const right = document.querySelector('.nav-right');
+  if (!right || !pushOk()) return;
+  const btn = document.createElement('button');
+  btn.type = 'button'; btn.className = 'push-btn'; btn.hidden = true;
+  btn.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22a2.5 2.5 0 0 0 2.4-2h-4.8a2.5 2.5 0 0 0 2.4 2zm7-6V11a7 7 0 0 0-5.5-6.8V3a1.5 1.5 0 0 0-3 0v1.2A7 7 0 0 0 5 11v5l-2 2v1h18v-1z"/></svg><span>Alerts</span>';
+  btn.onclick = () => togglePush(btn);
+  right.insertBefore(btn, document.getElementById('live-status') || right.querySelector('.hamburger'));
+  paintPush(btn);
+  // an installable app (Add to Home Screen)
+  if (!document.querySelector('link[rel="manifest"]')) { const l = document.createElement('link'); l.rel = 'manifest'; l.href = '/manifest.webmanifest'; document.head.appendChild(l); }
+}
+
 document.addEventListener('DOMContentLoaded', () => {
   setupMenu();
+  setupPush();
   loadStatus();
   setInterval(loadStatus, 60000);
   loadMarkets(); setInterval(loadMarkets, 60000);
