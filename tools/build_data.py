@@ -165,7 +165,7 @@ def imbalance_pages(changed, days, eco_set):
             r = days[d].get(typ)
             if not r:
                 continue
-            cells = "".join(f'<div><span>{lbl}</span><b class="{"neg" if (r.get(k) or 0) < 0 else "pos"}">{mln(r.get(k))}</b></div>'
+            cells = "".join(f'<div><span>{lbl}</span><b class="{"neg" if int(r.get(k) or 0) < 0 else "pos"}">{mln(r.get(k))}</b></div>'
                             for k, lbl in (("sp500", "S&amp;P 500"), ("nasdaq", "Nasdaq 100"), ("dow30", "Dow 30"), ("mag7", "Mag 7")))
             ana = f'<div class="dtext">{esc(r.get("claude_analysis"))}</div>' if r.get("claude_analysis") else ""
             cards.append(f'      <section class="dcard"><h2>{typ} imbalance<small>{name} · {hm(r["created_at"])}</small></h2><div class="dgrid">{cells}</div>{ana}</section>')
