@@ -139,10 +139,12 @@ def main():
     # sitemap: the list page and every article
     sp = os.path.join(ROOT, "sitemap.xml")
     sm = open(sp, encoding="utf-8").read()
-    sm = re.sub(r"\s*<!-- ARTICLES:START -->.*?<!-- ARTICLES:END -->", "", sm, flags=re.S)
+
     urls = [f'  <url><loc>{SITE}/articles.html</loc><changefreq>hourly</changefreq><priority>0.9</priority></url>']
     urls += [f'  <url><loc>{SITE}/articles/{a["slug"]}.html</loc><lastmod>{a["created_at"][:10]}</lastmod><priority>0.7</priority></url>' for a in items]
-    sm = sm.replace("</urlset>", "  <!-- ARTICLES:START -->\n" + "\n".join(urls) + "\n  <!-- ARTICLES:END -->\n</urlset>")
+    block = "<!-- ARTICLES:START -->\n" + "\n".join(urls) + "\n  <!-- ARTICLES:END -->"
+    # replace the block where it is (the data builder keeps its own block in the same file), else add it at the end
+    sm = re.sub(r"<!-- ARTICLES:START -->.*?<!-- ARTICLES:END -->", lambda m: block, sm, count=1, flags=re.S) if "<!-- ARTICLES:START -->" in sm else sm.replace("</urlset>", "  " + block + "\n</urlset>")
     if write_if_changed(sp, sm):
         changed.append("sitemap.xml")
     print(f"{len(items)} articles, changed: {', '.join(changed) or 'nothing'}")

@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths-ignore: ["articles/**", "sitemap.xml", "articles.html"]
+    paths-ignore: ["articles/**", "data/**", "sitemap.xml", "articles.html"]
 permissions:
   contents: write
   pages: write
@@ -17,13 +17,13 @@ jobs:
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
-      - name: Build article pages
-        run: python3 tools/build_articles.py
+      - name: Build article and data pages
+        run: python3 tools/build_articles.py && python3 tools/build_data.py
       - name: Publish
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          git add -A articles articles.html sitemap.xml
+          git add -A articles articles.html data sitemap.xml
           if git diff --cached --quiet; then echo "no change"; exit 0; fi
           git -c user.name=instantnews-articles -c user.email=articles-bot@users.noreply.github.com commit -qm "articles: build $(date -u +%FT%TZ)"
           git pull -q --rebase origin main && git push -q
