@@ -1,0 +1,51 @@
+{
+ "updated": "2026-12-10T18:17:31.206652+00:00",
+ "items": [
+  {
+   "id": "20261206-1109-overview",
+   "format": "overview",
+   "hook": 0,
+   "voice": "af_heart",
+   "file": "",
+   "post_at": "2026-12-06T10:09:00+00:00",
+   "text": "(first promo, posted from the chat)",
+   "summary": "overview, first promo"
+  },
+  {
+   "id": "20261210-1521-breaking",
+   "format": "breaking",
+   "hook": 2,
+   "voice": "am_michael",
+   "file": "20261210-1521-breaking.mp4",
+   "post_at": "2026-12-07T21:40:00+00:00",
+   "text": "1,400+ market-moving headlines in the last 7 days. ⚡\n\nFed, data, geopolitics, crypto — seconds after they break. Free.\n\n👉 instantnews24.net\n📲 t.me/FastestNewsFeed",
+   "summary": "1438 headlines / 7 days (replaced: male voice)",
+   "data_at": "2026-12-07T21:37:58.841784+00:00",
+   "created_at": "2026-12-07T21:40:35.282528+00:00"
+  },
+  {
+   "id": "20261208-2030-breaking",
+   "format": "breaking",
+   "hook": 3,
+   "voice": "af_heart",
+   "file": "20261208-2030-breaking.mp4",
+   "post_at": "2026-12-08T18:02:00+00:00",
+   "text": "1,300+ market-moving headlines in the last 7 days. ⚡\n\nFed, data, geopolitics, crypto — seconds after they break. Free.\n\n👉 instantnews24.net\n📲 t.me/FastestNewsFeed",
+   "summary": "1373 headlines / 7 days",
+   "data_at": "2026-12-08T17:53:44.577055+00:00",
+   "created_at": "2026-12-08T17:56:27.279703+00:00"
+  },
+  {
+   "id": "20261211-1638-tools",
+   "format": "tools",
+   "hook": 1,
+   "voice": "af_heart",
+   "file": "20261211-1638-tools.mp4",
+   "post_at": "2026-12-11T15:38:00+00:00",
+   "text": "Free tools for traders 🔔\n\n• Personal Telegram alerts: follow $NVDA, the Fed, oil…\n• \"Why is it moving?\" alerts for Nasdaq, S&P 500 & BTC\n• Breaking news in your Discord server\n• News by ticker, RSS & calendar\n\n👉 instantnews24.net/tools.html",
+   "summary": "free tools: alerts, moves, tickers, Discord",
+   "data_at": "2026-12-10T18:14:32.145398+00:00",
+   "created_at": "2026-12-10T18:17:31.206631+00:00"
+  }
+ ]
+}
