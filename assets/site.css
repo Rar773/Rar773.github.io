@@ -109,7 +109,7 @@ button.hamburger { background: none; border: none; }
 .art-social { margin: 6px 0 30px; }
 .art-social h2 { font-family: 'DM Mono', monospace; font-size: 12px; font-weight: 500; color: var(--red); letter-spacing: .12em; text-transform: uppercase; margin-bottom: 12px; }
 .art-social .soc-bar { margin-bottom: 6px; }
-.soc-dlg { background: var(--bg2); color: var(--white); border: 1px solid var(--border); border-radius: 16px; padding: 28px 26px 22px; max-width: 400px; width: calc(100% - 32px); }
+.soc-dlg { margin: auto; position: fixed; inset: 0; height: fit-content; max-height: calc(100vh - 32px); overflow: auto; background: var(--bg2); color: var(--white); border: 1px solid var(--border); border-radius: 16px; padding: 28px 26px 22px; max-width: 400px; width: calc(100% - 32px); }
 .soc-dlg::backdrop { background: rgba(0,0,0,.65); backdrop-filter: blur(2px); }
 .soc-dlg h2 { font-family: 'Playfair Display', Georgia, serif; font-size: 24px; margin-bottom: 10px; }
 .soc-dlg p { font-size: 14px; color: #bdbdbd; line-height: 1.6; margin-bottom: 14px; }
