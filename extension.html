@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Live Market News on Your TradingView Chart — InstantNews Browser Extension</title>
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Free browser extension: breaking market news, US data (actual vs forecast) and HIGH ALERTs in a small panel right on your TradingView chart. Chrome, Edge, Firefox.">
+  <link rel="canonical" href="https://instantnews24.net/extension.html">
+  <meta property="og:url" content="https://instantnews24.net/extension.html">
+  <meta property="og:title" content="Live Market News on Your TradingView Chart — InstantNews Browser Extension">
+  <meta property="og:description" content="Free browser extension: breaking market news, US data (actual vs forecast) and HIGH ALERTs in a small panel right on your TradingView chart. Chrome, Edge, Firefox.">
+  <meta name="twitter:title" content="Live Market News on Your TradingView Chart — InstantNews Browser Extension">
+  <meta name="twitter:description" content="Free browser extension: breaking market news, US data (actual vs forecast) and HIGH ALERTs in a small panel right on your TradingView chart. Chrome, Edge, Firefox.">
+  <!-- HEAD:START -->
+  <meta name="theme-color" content="#0a0a0b">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="InstantNews">
+  <meta property="og:image" content="https://instantnews24.net/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@InstantNews73">
+  <meta name="twitter:image" content="https://instantnews24.net/og-image.png">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/site.css?v=202612101605">
+  <script src="/assets/app.js?v=202612101605"></script>
+  <!-- HEAD:END -->
+  <link rel="stylesheet" href="/assets/fonts.css">
+  <link rel="stylesheet" href="/assets/base.css">
+  <style>
+
+    .xshot { width: 100%; border-radius: 12px; border: 1px solid var(--border); display: block; margin: 16px 0 4px; }
+    .xlist { margin: 12px 0 0 18px; line-height: 1.7; color: var(--text2, #c9c9d1); }
+    .xbtns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+    .xbtn { display: inline-block; padding: 11px 18px; border-radius: 10px; background: var(--bg3); border: 1px solid var(--border); color: inherit; font-weight: 700; text-decoration: none; }
+    .xbtn.soon { opacity: .55; cursor: default; }
+    .xbtn small { display: block; font: 11px 'DM Mono', monospace; color: var(--gray); font-weight: 400; }
+    .dwrap { max-width: 860px; margin: 0 auto; padding: 32px 24px 80px; }
+    .dcrumb { font: 12px 'DM Mono', monospace; color: var(--gray); margin-bottom: 18px; }
+    .dcrumb a { color: var(--gray); }
+    .dcard { background: var(--bg2); border: 1px solid var(--border); border-radius: 14px; padding: 22px 24px; margin-bottom: 20px; }
+    .dcard h2 { font-family: 'Bebas Neue', sans-serif; font-size: 26px; font-weight: 400; letter-spacing: .03em; }
+    .dcard h2 small { font: 12px 'DM Mono', monospace; color: var(--gray); margin-left: 8px; letter-spacing: 0; }
+    .dgrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 14px 0 16px; }
+    .dgrid div { background: var(--bg3); border: 1px solid var(--border); border-radius: 10px; padding: 12px; }
+    .dgrid span { display: block; font: 11px 'DM Mono', monospace; color: var(--gray); text-transform: uppercase; letter-spacing: .08em; }
+    .dgrid b { font: 600 20px 'DM Mono', monospace; }
+    .pos { color: var(--green2); } .neg { color: var(--red2); }
+    .dtext { font-size: 15px; line-height: 1.75; color: #d6d6d6; white-space: pre-line; }
+    .dnav { display: flex; justify-content: space-between; gap: 12px; margin-top: 26px; font-size: 14px; flex-wrap: wrap; }
+    .dnav a, .dlinks a { color: var(--red2); text-decoration: none; }
+    .dlinks { font-size: 14px; color: var(--gray); line-height: 1.8; margin-top: 18px; }
+    .rel { border-top: 1px solid var(--border); padding: 16px 0; }
+    .rel:first-of-type { border-top: none; padding-top: 4px; }
+    .rel h3 { font-family: 'Playfair Display', Georgia, serif; font-size: 18px; margin-bottom: 6px; }
+    .rel time { font: 11px 'DM Mono', monospace; color: var(--gray2); }
+    .dlist { columns: 2; column-gap: 32px; list-style: none; padding: 0; }
+    .dlist li { padding: 6px 0; break-inside: avoid; font-size: 14px; }
+    .dlist a { color: #d6d6d6; text-decoration: none; } .dlist a:hover { color: var(--red2); }
+    .dnote { font-size: 12.5px; color: var(--gray2); line-height: 1.7; margin-top: 22px; }
+    @media (max-width: 640px) { .dgrid { grid-template-columns: 1fr 1fr; } .dlist { columns: 1; } .dcard { padding: 18px; } }
+    .wgrid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: start; }
+    .wopts { display: flex; gap: 10px; flex-wrap: wrap; margin: 6px 0 14px; }
+    .wopts label { font-size: 13px; color: var(--gray); display: flex; flex-direction: column; gap: 4px; }
+    .wopts select { background: var(--bg3); color: var(--white); border: 1px solid var(--border); border-radius: 8px; padding: 7px 10px; font: 14px 'DM Sans', sans-serif; }
+    .wcode { width: 100%; min-height: 150px; background: var(--bg3); color: #d6d6d6; border: 1px solid var(--border); border-radius: 10px; padding: 12px; font: 12.5px/1.5 'DM Mono', monospace; resize: vertical; }
+    .wcopy { margin-top: 10px; background: var(--red); color: #fff; border: none; border-radius: 8px; padding: 10px 18px; font: 500 14px 'DM Sans', sans-serif; cursor: pointer; }
+    .wprev iframe { width: 100%; height: 440px; border: 0; border-radius: 12px; background: #0d0d0e; }
+    @media (max-width: 760px) { .wgrid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <!-- NAV:START -->
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Menu">
+    <button class="mobile-menu-close" data-menu-close aria-label="Close menu">✕</button>
+    <a href="/">Home</a>
+    <a href="/news.html">News</a>
+    <a href="/articles.html">Articles</a>
+    <a href="/moo-moc.html">Markets</a>
+    <a href="/crypto-options.html">Options</a>
+    <a href="/calendar.html">Calendar</a>
+    <a href="/index.html#faq">About</a>
+    <a href="https://x.com/InstantNews73" target="_blank" rel="noopener" class="mobile-cta">Follow on X</a>
+  </div>
+  <nav aria-label="Main">
+    <a href="/" class="logo" aria-label="InstantNews home">
+      <div class="logo-icon" aria-hidden="true">⚡</div>
+      <div class="logo-text">Instant<span>News</span></div>
+    </a>
+    <div class="nav-right">
+      <ul class="nav-links">
+      <li><a href="/">Home</a></li>
+      <li><a href="/news.html">News</a></li>
+      <li><a href="/articles.html">Articles</a></li>
+      <li><a href="/moo-moc.html">Markets</a></li>
+      <li><a href="/crypto-options.html">Options</a></li>
+      <li><a href="/calendar.html">Calendar</a></li>
+      <li><a href="/index.html#faq">About</a></li>
+        <li><a href="https://x.com/InstantNews73" target="_blank" rel="noopener" class="nav-cta">Follow on X</a></li>
+      </ul>
+      <span class="live-status" id="live-status" title="Headlines published today"><span class="live-dot" aria-hidden="true"></span><span class="live-text">Live</span></span>
+      <button class="hamburger" data-menu-open aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+  <!-- NAV:END -->
+
+  <main id="main">
+    <div class="page-header">
+      <h1 class="page-title">Browser <span>Extension</span></h1>
+      <div class="page-subtitle">Live market news right on your TradingView chart</div>
+    </div>
+    <div class="dwrap">
+      <section class="dcard">
+        <h2>InstantNews for TradingView</h2>
+        <p class="dtext">Trade the chart and see the news at the same time. Our free extension adds a small live news panel to your TradingView chart — breaking headlines, US economic data with actual vs forecast, and HIGH ALERTs for the events that move markets.</p>
+        <img class="xshot" src="/assets/extension-screenshot.jpg" width="1280" height="800" alt="InstantNews news panel and toolbar popup on top of a Nasdaq futures chart" loading="lazy">
+        <ul class="xlist">
+          <li>Live headlines, updated every 30 seconds</li>
+          <li>HIGH ALERTs in red — optional desktop notification and sound</li>
+          <li>US data releases: actual vs forecast vs previous</li>
+          <li>Drag, resize or minimize the panel; it remembers where you put it</li>
+          <li>Works with the dark and light TradingView theme</li>
+          <li>Free, no account, no tracking</li>
+        </ul>
+        <div class="xbtns">
+          <span class="xbtn soon">Chrome<small>coming soon</small></span>
+          <span class="xbtn soon">Microsoft Edge<small>coming soon</small></span>
+          <span class="xbtn soon">Firefox<small>coming soon</small></span>
+        </div>
+        <p class="dnote">The extension loads our public headlines and nothing else — it does not read your charts or browsing. Details in our <a href="/privacy.html#extension">privacy policy</a>. Not affiliated with TradingView.</p>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER:START -->
+  <footer class="site-footer">
+    <div>
+      <a href="/" class="logo" aria-label="InstantNews home">
+        <div class="logo-icon" style="width:28px;height:28px;font-size:14px" aria-hidden="true">⚡</div>
+        <div class="logo-text" style="font-size:20px">Instant<span>News</span></div>
+      </a>
+      <p class="footer-about">Breaking financial and geopolitical news, 24/7. We publish market-moving headlines within seconds and add AI context to the numbers that matter.</p>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="/news.html">Latest news</a></li>
+        <li><a href="/articles.html">News articles</a></li>
+        <li><a href="/data/">Data archive</a></li>
+        <li><a href="/embed.html">Free news widget</a></li>
+        <li><a href="/moo-moc.html">MOO / MOC imbalances</a></li>
+        <li><a href="/moo-moc.html?view=cftc">CFTC positioning</a></li>
+        <li><a href="/calendar.html">Live releases &amp; calendar</a></li>
+        <li><a href="/crypto-options.html">Crypto options</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Follow</h4>
+      <ul>
+        <li><a href="https://t.me/FastestNewsFeed" target="_blank" rel="noopener">Telegram @FastestNewsFeed</a></li>
+        <li><a href="https://x.com/InstantNews73" target="_blank" rel="noopener">X @InstantNews73</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Legal</h4>
+      <ul>
+        <li><a href="/privacy.html">Privacy policy</a></li>
+        <li><a href="/terms.html">Terms of use</a></li>
+      </ul>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> InstantNews. News and information only — not financial advice.</span>
+      <span>No cookies. No tracking.</span>
+    </div>
+  </footer>
+  <!-- FOOTER:END -->
+</body>
+</html>
