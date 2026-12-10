@@ -6,9 +6,49 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 18:17:14 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 18:35:27 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Huang doesn&#x27;t talk to reporters on his way to hearing. $NVDA</title>
+      <link>https://n.instantnews24.net/n/3368</link>
+      <guid isPermaLink="false">instantnews-3368</guid>
+      <pubDate>Thu, 10 Dec 2026 18:35:27 +0000</pubDate>
+      <category>markets</category>
+      <description>Huang doesn&#x27;t talk to reporters on his way to hearing. $NVDA</description>
+    </item>
+    <item>
+      <title>EU&#x27;s Pierrakakis: War in middle east has damaged growth.</title>
+      <link>https://n.instantnews24.net/n/3367</link>
+      <guid isPermaLink="false">instantnews-3367</guid>
+      <pubDate>Thu, 10 Dec 2026 18:30:22 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>EU&#x27;s Pierrakakis: War in middle east has damaged growth.</description>
+    </item>
+    <item>
+      <title>Nvidia CEO Jensen Huang arrives at US House for closed-door testimony. $NVDA</title>
+      <link>https://n.instantnews24.net/n/3366</link>
+      <guid isPermaLink="false">instantnews-3366</guid>
+      <pubDate>Thu, 10 Dec 2026 18:29:21 +0000</pubDate>
+      <category>markets</category>
+      <description>Nvidia CEO Jensen Huang arrives at US House for closed-door testimony. $NVDA</description>
+    </item>
+    <item>
+      <title>EU&#x27;s Pierrakakis: Inflation has risen, driven by geopolitics.</title>
+      <link>https://n.instantnews24.net/n/3365</link>
+      <guid isPermaLink="false">instantnews-3365</guid>
+      <pubDate>Thu, 10 Dec 2026 18:29:21 +0000</pubDate>
+      <category>other</category>
+      <description>EU&#x27;s Pierrakakis: Inflation has risen, driven by geopolitics.</description>
+    </item>
+    <item>
+      <title>Cboe volatility index hits two week high; last up 4.8 points at 25.45</title>
+      <link>https://n.instantnews24.net/n/3364</link>
+      <guid isPermaLink="false">instantnews-3364</guid>
+      <pubDate>Thu, 10 Dec 2026 18:19:47 +0000</pubDate>
+      <category>fed</category>
+      <description>Cboe volatility index hits two week high; last up 4.8 points at 25.45</description>
+    </item>
     <item>
       <title>Republican Senator Moreno: Expects Senate to take up Chinese connected vehicle bill as soon as Friday</title>
       <link>https://n.instantnews24.net/n/3363</link>
@@ -380,46 +420,6 @@ US to sell $82 bln 6-month bills</description>
       <pubDate>Thu, 10 Dec 2026 15:31:21 +0000</pubDate>
       <category>markets</category>
       <description>IBM projects delivering ~$5 bln annual book of business by 2030. $IBM</description>
-    </item>
-    <item>
-      <title>EIA Natural Gas Change BCF Actual -23B (Forecast -28B, Previous -24B)</title>
-      <link>https://n.instantnews24.net/n/3318</link>
-      <guid isPermaLink="false">instantnews-3318</guid>
-      <pubDate>Thu, 10 Dec 2026 15:30:20 +0000</pubDate>
-      <category>markets</category>
-      <description>EIA Natural Gas Change BCF Actual -23B (Forecast -28B, Previous -24B)</description>
-    </item>
-    <item>
-      <title>🚨 Iran war funding talks stall, says Senator Murray</title>
-      <link>https://n.instantnews24.net/n/3317</link>
-      <guid isPermaLink="false">instantnews-3317</guid>
-      <pubDate>Thu, 10 Dec 2026 15:28:33 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Negotiations to secure financial support for military actions against Iran have made no progress, raising concerns about the future of these efforts and their impact on U.S. foreign policy and regional stability.</description>
-    </item>
-    <item>
-      <title>🚨 Senator Murray says Senate likely to vote on House&#x27;s temporary funding bill; Trump optimistic about avoiding shutdown.</title>
-      <link>https://n.instantnews24.net/n/3316</link>
-      <guid isPermaLink="false">instantnews-3316</guid>
-      <pubDate>Thu, 10 Dec 2026 15:28:08 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Senator Murray says Senate likely to vote on House&#x27;s temporary funding bill; Trump optimistic about avoiding shutdown.</description>
-    </item>
-    <item>
-      <title>WH Sr. Adviser Hassett on CPI report: We&#x27;ll see more months like this.</title>
-      <link>https://n.instantnews24.net/n/3315</link>
-      <guid isPermaLink="false">instantnews-3315</guid>
-      <pubDate>Thu, 10 Dec 2026 15:22:12 +0000</pubDate>
-      <category>other</category>
-      <description>WH Sr. Adviser Hassett on CPI report: We&#x27;ll see more months like this.</description>
-    </item>
-    <item>
-      <title>Playboy’s stock plunges 33% after secondary offering announcement</title>
-      <link>https://n.instantnews24.net/n/3314</link>
-      <guid isPermaLink="false">instantnews-3314</guid>
-      <pubDate>Thu, 10 Dec 2026 15:21:29 +0000</pubDate>
-      <category>markets</category>
-      <description>The secondary offering has triggered a sharp 33% decline in Playboy’s share price, prompting close investor scrutiny.</description>
     </item>
   </channel>
 </rss>
