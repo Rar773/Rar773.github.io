@@ -42,6 +42,22 @@
     .tgbtn { display: inline-block; padding: 9px 14px; border-radius: 10px; background: #229ed9; color: #fff; font-weight: 700; text-decoration: none; margin: 4px 6px 4px 0; font-size: 14px; }
     .tgbtn.alt { background: var(--bg3); border: 1px solid var(--border); color: #d6d6d6; }
     .dnote a { color: var(--red2); }
+    .pk-group { margin-top: 18px; }
+    .pk-label { font: 11px 'DM Mono', monospace; color: var(--gray); text-transform: uppercase; letter-spacing: .1em; margin-bottom: 8px; }
+    .pk-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .pk-chip { background: var(--bg3); color: #d6d6d6; border: 1px solid var(--border); border-radius: 999px; padding: 8px 14px; font: 500 14px 'DM Sans', sans-serif; cursor: pointer; transition: background .15s, border-color .15s; }
+    .pk-chip:hover { border-color: rgba(34,158,217,.6); }
+    .pk-chip[aria-pressed="true"] { background: #229ed9; border-color: #229ed9; color: #fff; }
+    .pk-chip[aria-pressed="true"]::before { content: "✓ "; }
+    .pk-add { display: flex; gap: 8px; max-width: 520px; }
+    .pk-add input { flex: 1; background: var(--bg3); color: var(--white); border: 1px solid var(--border); border-radius: 8px; padding: 10px 12px; font: 14px 'DM Sans', sans-serif; min-width: 0; }
+    .pk-add button { background: var(--bg3); color: #d6d6d6; border: 1px solid var(--border); border-radius: 8px; padding: 0 16px; font: 600 14px 'DM Sans', sans-serif; cursor: pointer; }
+    .pk-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--border); }
+    .pk-bar span { color: var(--gray); font-size: 14px; }
+    .pk-go { background: #229ed9; color: #fff; border: none; border-radius: 10px; padding: 13px 22px; font: 700 15px 'DM Sans', sans-serif; cursor: pointer; }
+    .pk-go:disabled { opacity: .45; cursor: default; }
+    .xmsg a { color: #229ed9; }
+    @media (max-width: 560px) { .pk-go { width: 100%; } .pk-bar span { width: 100%; text-align: center; } }
     .xcode { font: 13px 'DM Mono', monospace; background: var(--bg3); border: 1px solid var(--border); border-radius: 6px; padding: 1px 6px; }
     .dwrap { max-width: 860px; margin: 0 auto; padding: 32px 24px 80px; }
     .dcrumb { font: 12px 'DM Mono', monospace; color: var(--gray); margin-bottom: 18px; }
@@ -121,12 +137,62 @@
       <div class="page-subtitle">News on what you follow, straight to Telegram</div>
     </div>
     <div class="dwrap">
-      <section class="dcard">
-        <h2>Only the news you care about</h2>
-        <p class="dtext">Our Telegram bot sends you a private message the moment we publish news about what you follow — a stock, a coin, a topic or any word. Free, no sign-up: tap a button, then press <b>Start</b> in Telegram.</p>
-        <p style="margin-top:14px"><a class="tgbtn" href="https://t.me/InstantNewsLiveBot?start=follow_alerts" target="_blank" rel="noopener">🚨 All HIGH ALERTs</a><a class="tgbtn" href="https://t.me/InstantNewsLiveBot?start=follow_data" target="_blank" rel="noopener">📊 US economic data</a><a class="tgbtn" href="https://t.me/InstantNewsLiveBot?start=follow_fed" target="_blank" rel="noopener">🏦 Fed &amp; central banks</a><a class="tgbtn" href="https://t.me/InstantNewsLiveBot?start=follow_moves" target="_blank" rel="noopener">📉 Sharp market moves</a></p>
-        <p><a class="tgbtn alt" href="https://t.me/InstantNewsLiveBot?start=follow_NVDA" target="_blank" rel="noopener">$NVDA</a><a class="tgbtn alt" href="https://t.me/InstantNewsLiveBot?start=follow_TSLA" target="_blank" rel="noopener">$TSLA</a><a class="tgbtn alt" href="https://t.me/InstantNewsLiveBot?start=follow_AAPL" target="_blank" rel="noopener">$AAPL</a><a class="tgbtn alt" href="https://t.me/InstantNewsLiveBot?start=follow_MSFT" target="_blank" rel="noopener">$MSFT</a><a class="tgbtn alt" href="https://t.me/InstantNewsLiveBot?start=follow_AMZN" target="_blank" rel="noopener">$AMZN</a><a class="tgbtn alt" href="https://t.me/InstantNewsLiveBot?start=follow_META" target="_blank" rel="noopener">$META</a><a class="tgbtn alt" href="https://t.me/InstantNewsLiveBot?start=follow_BTC" target="_blank" rel="noopener">Bitcoin</a><a class="tgbtn alt" href="https://t.me/InstantNewsLiveBot?start=follow_ETH" target="_blank" rel="noopener">Ethereum</a><a class="tgbtn alt" href="https://t.me/InstantNewsLiveBot?start=follow_oil" target="_blank" rel="noopener">Oil</a><a class="tgbtn alt" href="https://t.me/InstantNewsLiveBot?start=follow_crypto" target="_blank" rel="noopener">Crypto</a><a class="tgbtn alt" href="https://t.me/InstantNewsLiveBot?start=follow_geopolitics" target="_blank" rel="noopener">Geopolitics</a></p>
+      <section class="dcard" id="picker">
+        <h2>Pick your alerts</h2>
+        <p class="dtext">Tap everything you want to follow, then one click sends it to our Telegram bot. Free, no sign-up — in Telegram just press <b>Start</b>.</p>
+        <div class="pk-group"><div class="pk-label">Topics</div><div class="pk-chips"><button type="button" class="pk-chip" data-term="alerts" aria-pressed="false">🚨 All HIGH ALERTs</button><button type="button" class="pk-chip" data-term="data" aria-pressed="false">📊 US economic data</button><button type="button" class="pk-chip" data-term="fed" aria-pressed="false">🏦 Fed &amp; central banks</button><button type="button" class="pk-chip" data-term="moves" aria-pressed="false">📉 Sharp market moves</button><button type="button" class="pk-chip" data-term="earnings" aria-pressed="false">💼 Earnings</button><button type="button" class="pk-chip" data-term="oil" aria-pressed="false">🛢️ Oil &amp; energy</button><button type="button" class="pk-chip" data-term="crypto" aria-pressed="false">₿ Crypto</button><button type="button" class="pk-chip" data-term="geopolitics" aria-pressed="false">🌍 Geopolitics</button></div></div>
+        <div class="pk-group"><div class="pk-label">Stocks &amp; crypto</div><div class="pk-chips" id="pk-tickers"><button type="button" class="pk-chip" data-term="$NVDA" aria-pressed="false" title="Nvidia">$NVDA</button><button type="button" class="pk-chip" data-term="$TSLA" aria-pressed="false" title="Tesla">$TSLA</button><button type="button" class="pk-chip" data-term="$AAPL" aria-pressed="false" title="Apple">$AAPL</button><button type="button" class="pk-chip" data-term="$MSFT" aria-pressed="false" title="Microsoft">$MSFT</button><button type="button" class="pk-chip" data-term="$AMZN" aria-pressed="false" title="Amazon">$AMZN</button><button type="button" class="pk-chip" data-term="$META" aria-pressed="false" title="Meta">$META</button><button type="button" class="pk-chip" data-term="$GOOGL" aria-pressed="false" title="Google">$GOOGL</button><button type="button" class="pk-chip" data-term="$AMD" aria-pressed="false" title="AMD">$AMD</button><button type="button" class="pk-chip" data-term="$PLTR" aria-pressed="false" title="Palantir">$PLTR</button><button type="button" class="pk-chip" data-term="$BTC" aria-pressed="false" title="Bitcoin">$BTC</button><button type="button" class="pk-chip" data-term="$ETH" aria-pressed="false" title="Ethereum">$ETH</button><button type="button" class="pk-chip" data-term="$SOL" aria-pressed="false" title="Solana">$SOL</button></div></div>
+        <div class="pk-group"><div class="pk-label">Add your own</div>
+          <form class="pk-add" id="pk-add" autocomplete="off"><input id="pk-in" maxlength="40" placeholder="Ticker or word, e.g. COIN, IBM, powell, tariffs" aria-label="Add a ticker or a word"><button type="submit">Add</button></form>
+        </div>
+        <div class="pk-bar"><span id="pk-count">Nothing selected yet</span><button type="button" class="pk-go" id="pk-go" disabled>Send to Telegram →</button></div>
+        <div class="xmsg" id="pk-msg" role="status" aria-live="polite"></div>
       </section>
+      <script>
+        (function () {
+          const API = 'https://bot-production-77f512be.up.railway.app/api/follow-preset';
+          const TOPICS = ['alerts', 'data', 'fed', 'moves', 'earnings', 'oil', 'energy', 'crypto', 'geopolitics'];
+          const NAMES = ['nvidia', 'apple', 'tesla', 'microsoft', 'amazon', 'google', 'alphabet', 'netflix', 'intel', 'broadcom', 'oracle', 'palantir', 'coinbase', 'bitcoin', 'ethereum', 'solana', 'boeing', 'disney', 'walmart', 'exxon', 'anthropic'];
+          const go = document.getElementById('pk-go'), count = document.getElementById('pk-count'), msg = document.getElementById('pk-msg'), box = document.getElementById('picker');
+          const chosen = () => [...box.querySelectorAll('.pk-chip[aria-pressed="true"]')].map(c => c.dataset.term);
+          function update() {
+            const n = chosen().length;
+            count.textContent = n ? n + (n === 1 ? ' alert selected' : ' alerts selected') + (n > 25 ? ' — max 25' : '') : 'Nothing selected yet';
+            go.disabled = !n || n > 25;
+          }
+          box.addEventListener('click', e => {
+            const c = e.target.closest('.pk-chip'); if (!c) return;
+            c.setAttribute('aria-pressed', c.getAttribute('aria-pressed') === 'true' ? 'false' : 'true'); update();
+          });
+          document.getElementById('pk-add').addEventListener('submit', e => {
+            e.preventDefault();
+            const inp = document.getElementById('pk-in'); let v = inp.value.trim().replace(/\s+/g, ' ');
+            if (!v) return;
+            if (!/^\$?[A-Za-z0-9][A-Za-z0-9 .&'-]{0,38}$/.test(v)) { msg.textContent = 'Use letters and numbers only, e.g. COIN or interest rates.'; msg.className = 'xmsg err'; return; }
+            const low = v.toLowerCase().replace(/^\$/, '');
+            let term = v, label = v;
+            if (TOPICS.includes(low) || NAMES.includes(low)) { term = low; label = v; }
+            else if (/^\$?[A-Za-z]{1,5}$/.test(v)) { term = '$' + low.toUpperCase(); label = term; }
+            else { term = low; label = '“' + low + '”'; }
+            let c = [...box.querySelectorAll('.pk-chip')].find(x => x.dataset.term.toLowerCase() === term.toLowerCase());
+            if (!c) { c = document.createElement('button'); c.type = 'button'; c.className = 'pk-chip'; c.dataset.term = term; c.textContent = label; document.getElementById('pk-tickers').append(c); }
+            c.setAttribute('aria-pressed', 'true'); inp.value = ''; msg.textContent = ''; update();
+          });
+          go.addEventListener('click', async () => {
+            go.disabled = true; msg.className = 'xmsg ok'; msg.textContent = 'Opening Telegram…';
+            try {
+              const r = await fetch(API, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ terms: chosen() }) });
+              const j = await r.json();
+              if (!j.success) throw new Error(j.error || 'error');
+              msg.innerHTML = 'If Telegram did not open, <a href="' + j.url + '" target="_blank" rel="noopener">tap here</a>, then press <b>Start</b>.';
+              location.href = j.url;
+            } catch (e) {
+              msg.className = 'xmsg err'; msg.textContent = (e && e.message && e.message !== 'error' && e.message.length < 120 ? e.message : 'Could not reach our server') + ' — please try again in a minute.';
+            } finally { update(); }
+          });
+          update();
+        })();
+      </script>
       <section class="dcard">
         <h2>Commands</h2>
         <ul class="xsteps" style="list-style:none;margin-left:0">
