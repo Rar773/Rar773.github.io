@@ -26,7 +26,7 @@ CSS_EXTRA = """  <style>
     .tk-btn { display: inline-block; padding: 10px 16px; border-radius: 10px; background: #229ed9; color: #fff; font-weight: 700; text-decoration: none; white-space: nowrap; }
     .tk-alert { color: var(--red2); font: 700 11px 'DM Mono', monospace; letter-spacing: .06em; margin-right: 6px; }
     .tk-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
-    .tk-grid a { display: block; background: var(--bg3); border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; text-decoration: none; color: inherit; }
+    .tk-grid a { display: block; padding-right: 52px !important; background: var(--bg3); border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; text-decoration: none; color: inherit; }
     .tk-grid b { display: block; font: 600 16px 'DM Mono', monospace; }
     .tk-grid span { font-size: 12px; color: var(--gray); }
     .rel h3 a { color: inherit; text-decoration: none; } .rel h3 a:hover { color: var(--red2); }
@@ -79,12 +79,21 @@ def main():
             continue
         bd.write(f"ticker/{t}.html", ticker_page(t, x["n"], rows), changed)
         built.append((t, x["n"], rows[0]["created_at"]))
-    grid = "\n".join(f'          <a href="/ticker/{t}.html"><b>{esc(t)}</b><span>{esc(name_of(t))} · {n} headlines</span></a>' for t, n, _ in built)
-    body = (f'      <section class="dcard"><h2>Stocks &amp; crypto in the news</h2>\n        <div class="tk-grid">\n{grid}\n        </div></section>\n'
-            f'      <div class="tk-cta"><p>🔔 Follow any ticker on Telegram: open our bot and type <b>/follow NVDA</b>.</p><a class="tk-btn" href="{BOT}?start=follow_alerts" target="_blank" rel="noopener">Open the bot</a></div>\n'
-            '      <p class="dlinks">Live: <a href="/news.html">breaking news</a> · <a href="/calendar.html">economic calendar</a> · <a href="/data/">data archive</a></p>')
+    grid = "\n".join(f'          <div class="tk-card-wrap"><a href="/ticker/{t}.html"><b>{esc(t)}</b><span>{esc(name_of(t))} · {n} headlines</span></a>'
+                     f'<button type="button" class="pk-chip" data-term="${esc(t)}" aria-pressed="false" aria-label="Alerts for {esc(t)}" title="Get {esc(t)} alerts on Telegram">🔔</button></div>' for t, n, _ in built)
+    body = (f'      <section class="dcard" data-picker><h2>Stocks &amp; crypto in the news</h2>\n'
+            '        <p class="dtext" style="margin-bottom:14px">Open a ticker for its latest headlines — or tap 🔔 on the ones you want alerts for, add your own, and send them all to Telegram in one click. Free.</p>\n'
+            f'        <div class="tk-grid">\n{grid}\n        </div>\n'
+            '        <div class="pk-group"><div class="pk-label">Add your own ticker or word</div>\n'
+            '          <form class="pk-add" autocomplete="off"><input maxlength="40" placeholder="e.g. COIN, NFLX, BTC, tariffs" aria-label="Add a ticker or a word"><button type="submit">Add</button></form>\n'
+            '          <div class="pk-chips pk-extra" style="margin-top:10px"></div></div>\n'
+            '        <div class="pk-bar pk-sticky"><span class="pk-count">Nothing selected yet</span><button type="button" class="pk-go" disabled>Send to Telegram →</button></div>\n'
+            '        <div class="pk-msg" role="status" aria-live="polite"></div>\n'
+            '      </section>\n'
+            '      <script src="/assets/picker.js" defer></script>\n'
+            '      <p class="dlinks">More alerts (Fed, US data, HIGH ALERTs): <a href="/alerts.html#picker">alerts page</a> · Live: <a href="/news.html">breaking news</a> · <a href="/calendar.html">economic calendar</a> · <a href="/data/">data archive</a></p>')
     idx = bd.page("ticker/", "Stock & Crypto News by Ticker — InstantNews", "Latest market-moving headlines for every stock and coin in the news: Nvidia, Tesla, Apple, Bitcoin and more — with free Telegram alerts per ticker.",
-                  'Ticker <span>News</span>', "Headlines by stock and coin", body)
+                  'Ticker <span>News</span>', "Headlines by stock and coin — tap 🔔 for free alerts", body)
     bd.write("ticker/index.html", idx.replace("</head>", CSS_EXTRA + "</head>", 1), changed)
     sp = os.path.join(ROOT, "sitemap.xml")
     sm = open(sp, encoding="utf-8").read()
