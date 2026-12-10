@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 18:06:28 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 18:17:14 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Republican Senator Moreno: Expects Senate to take up Chinese connected vehicle bill as soon as Friday</title>
+      <link>https://n.instantnews24.net/n/3363</link>
+      <guid isPermaLink="false">instantnews-3363</guid>
+      <pubDate>Thu, 10 Dec 2026 18:17:14 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Republican Senator Moreno: Expects Senate to take up Chinese connected vehicle bill as soon as Friday</description>
+    </item>
+    <item>
+      <title>U.S. AIR FORCE RESTRICTS SOFTWARE PLATFORM AFTER CHINESE CODE DISCOVERY</title>
+      <link>https://n.instantnews24.net/n/3362</link>
+      <guid isPermaLink="false">instantnews-3362</guid>
+      <pubDate>Thu, 10 Dec 2026 18:15:43 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>The Air Force has limited access to Platform One, its main software delivery platform, after an AI firm found Chinese-made code in some programs. The finding was reported by American Intelligence in November, marking the second major Air Force IT platform restriction in two months, following a cybersecurity breach involving Cloud One. The Pentagon says network upgrades are in progress and there is no impact on critical military operations or classified communications.</description>
+    </item>
     <item>
       <title>🇺🇸 FDIC officially establishes regulatory framework for US banks to issue crypto stablecoins through subsidiaries under the GENIUS Act.</title>
       <link>https://n.instantnews24.net/n/3361</link>
@@ -404,22 +420,6 @@ US to sell $82 bln 6-month bills</description>
       <pubDate>Thu, 10 Dec 2026 15:21:29 +0000</pubDate>
       <category>markets</category>
       <description>The secondary offering has triggered a sharp 33% decline in Playboy’s share price, prompting close investor scrutiny.</description>
-    </item>
-    <item>
-      <title>WH Sr. Adviser Hassett: Inflation story much better than it&#x27;s being covered.</title>
-      <link>https://n.instantnews24.net/n/3313</link>
-      <guid isPermaLink="false">instantnews-3313</guid>
-      <pubDate>Thu, 10 Dec 2026 15:20:10 +0000</pubDate>
-      <category>other</category>
-      <description>WH Sr. Adviser Hassett: Inflation story much better than it&#x27;s being covered.</description>
-    </item>
-    <item>
-      <title>U.S. stocks extend fall, nasdaq down 1.01 pct</title>
-      <link>https://n.instantnews24.net/n/3312</link>
-      <guid isPermaLink="false">instantnews-3312</guid>
-      <pubDate>Thu, 10 Dec 2026 15:19:48 +0000</pubDate>
-      <category>markets</category>
-      <description>U.S. stocks extend fall, nasdaq down 1.01 pct</description>
     </item>
   </channel>
 </rss>
