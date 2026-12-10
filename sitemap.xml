@@ -7,6 +7,7 @@
   <url><loc>https://instantnews24.net/crypto-options.html</loc><changefreq>hourly</changefreq><priority>0.8</priority></url>
   <url><loc>https://instantnews24.net/privacy.html</loc><changefreq>yearly</changefreq><priority>0.2</priority></url>
   <url><loc>https://instantnews24.net/terms.html</loc><changefreq>yearly</changefreq><priority>0.2</priority></url>
+  <url><loc>https://instantnews24.net/embed.html</loc><priority>0.4</priority></url>
   <!-- ARTICLES:START -->
   <url><loc>https://instantnews24.net/articles.html</loc><changefreq>hourly</changefreq><priority>0.9</priority></url>
   <url><loc>https://instantnews24.net/articles/bank-of-canada-raises-key-rate-25-basis-points-to-275-second-straight-7.html</loc><lastmod>2026-12-09</lastmod><priority>0.7</priority></url>

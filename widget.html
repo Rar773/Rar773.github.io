@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>InstantNews live widget</title>
+  <meta name="robots" content="noindex">
+  <!-- embeddable live widget for other websites: /widget.html?type=news|alerts|calendar&theme=dark|light&limit=8 (code on /embed.html) -->
+  <style>
+    :root { --bg: #0d0d0e; --bg2: #151517; --fg: #f0f0f0; --mute: #8a8a8a; --line: #242427; --red: #ff2d2d; --red2: #ff5a5a; }
+    .light { --bg: #ffffff; --bg2: #f6f6f7; --fg: #121212; --mute: #6b6b6b; --line: #e6e6e8; --red: #e11d1d; --red2: #d61f1f; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { height: 100%; }
+    body { background: var(--bg); color: var(--fg); font: 14px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; display: flex; flex-direction: column; }
+    header { display: flex; align-items: center; justify-content: space-between; padding: 10px 14px; border-bottom: 1px solid var(--line); }
+    header a { display: flex; align-items: center; gap: 8px; color: var(--fg); text-decoration: none; font-weight: 800; letter-spacing: .02em; font-size: 14px; }
+    header a i { width: 22px; height: 22px; border-radius: 6px; background: var(--red); display: grid; place-items: center; }
+    header a i svg { width: 12px; height: 12px; fill: #fff; }
+    header a b { color: var(--red2); }
+    .live { font: 600 10px ui-monospace, Menlo, monospace; color: var(--mute); letter-spacing: .08em; text-transform: uppercase; display: flex; align-items: center; gap: 6px; }
+    .live::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #22c55e; }
+    ul { list-style: none; overflow-y: auto; flex: 1; }
+    li { border-bottom: 1px solid var(--line); }
+    li a { display: block; padding: 10px 14px; color: var(--fg); text-decoration: none; }
+    li a:hover { background: var(--bg2); }
+    li .t { font: 11px ui-monospace, Menlo, monospace; color: var(--mute); margin-bottom: 2px; display: flex; gap: 8px; }
+    li .al { color: var(--red2); font-weight: 700; }
+    li .h { font-weight: 600; }
+    li .c { color: var(--mute); font-size: 12.5px; margin-top: 2px; white-space: pre-line; }
+    footer { padding: 8px 14px; border-top: 1px solid var(--line); font-size: 11.5px; color: var(--mute); display: flex; justify-content: space-between; gap: 8px; }
+    footer a { color: var(--red2); text-decoration: none; font-weight: 600; }
+    .empty { padding: 18px 14px; color: var(--mute); }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="https://instantnews24.net/?utm_source=widget" target="_blank" rel="noopener"><i><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></i><span>INSTANT<b>NEWS</b></span></a>
+    <span class="live" id="lbl">Live</span>
+  </header>
+  <ul id="list"><li class="empty">Loading…</li></ul>
+  <footer><span id="note">Breaking financial news</span><a href="https://t.me/FastestNewsFeed" target="_blank" rel="noopener">Telegram →</a></footer>
+  <script>
+    const API = 'https://bot-production-77f512be.up.railway.app';
+    const P = new URLSearchParams(location.search);
+    const type = ['news', 'alerts', 'calendar'].includes(P.get('type')) ? P.get('type') : 'news';
+    const limit = Math.min(Math.max(parseInt(P.get('limit')) || 8, 3), 20);
+    if (P.get('theme') === 'light') document.documentElement.classList.add('light');
+    const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    const ago = iso => { const m = Math.floor((Date.now() - new Date(iso)) / 60000); return m < 1 ? 'just now' : m < 60 ? m + 'm ago' : m < 1440 ? Math.floor(m / 60) + 'h ago' : new Date(iso).toLocaleDateString('en-US', { month: 'short', day: 'numeric' }); };
+    const et = iso => new Date(iso).toLocaleString('en-US', { timeZone: 'America/New_York', weekday: 'short', hour: 'numeric', minute: '2-digit' }) + ' ET';
+    document.getElementById('lbl').textContent = type === 'calendar' ? 'US data' : type === 'alerts' ? 'High alerts' : 'Live';
+    async function load() {
+      const ul = document.getElementById('list');
+      try {
+        if (type === 'calendar') {
+          const j = await fetch(API + '/api/calendar').then(r => r.json());
+          const ev = (j.data || []).filter(e => new Date(e.date) > Date.now() - 3600e3).slice(0, limit);
+          ul.innerHTML = ev.length ? ev.map(e => '<li><a href="https://instantnews24.net/calendar.html?utm_source=widget" target="_blank" rel="noopener"><div class="t"><span>' + esc(et(e.date)) + '</span>' + (e.impact === 'High' ? '<span class="al">HIGH</span>' : '') + '</div><div class="h">' + esc(e.title) + '</div>' + (e.forecast ? '<div class="c">Forecast ' + esc(e.forecast) + (e.previous ? ' · Previous ' + esc(e.previous) : '') + '</div>' : '') + '</a></li>').join('') : '<li class="empty">No US releases coming up.</li>';
+          document.getElementById('note').textContent = 'US economic calendar';
+        } else {
+          const j = await fetch(API + '/api/news?limit=' + limit + (type === 'alerts' ? '&alert=1' : '')).then(r => r.json());
+          const rows = j.data || [];
+          ul.innerHTML = rows.length ? rows.map(n => '<li><a href="https://instantnews24.net/news.html?id=' + n.id + '&utm_source=widget" target="_blank" rel="noopener"><div class="t"><span>' + esc(ago(n.created_at)) + '</span>' + (n.high_alert ? '<span class="al">🚨 HIGH ALERT</span>' : '') + '</div><div class="h">' + esc(n.headline) + '</div></a></li>').join('') : '<li class="empty">No headlines yet.</li>';
+        }
+      } catch { if (!ul.querySelector('a')) ul.innerHTML = '<li class="empty">Could not load — retrying…</li>'; }
+    }
+    load(); setInterval(load, 60000);
+  </script>
+</body>
+</html>
