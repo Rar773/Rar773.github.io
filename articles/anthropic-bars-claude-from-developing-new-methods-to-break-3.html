@@ -21,8 +21,9 @@
   <meta name="twitter:image" content="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/PDC_server_room.jpg/1280px-PDC_server_room.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="/assets/site.css?v=202612091613">
-  <script src="/assets/app.js?v=202612091613"></script>
+  <link rel="stylesheet" href="/assets/site.css?v=202612101545">
+  <script src="/assets/app.js?v=202612101545"></script>
+  <script src="/assets/social.js?v=202612101545"></script>
   <!-- HEAD:END -->
   <link rel="preload" href="/assets/fonts/playfair-display-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/fonts.css">
@@ -138,6 +139,7 @@
           <a id="sh-tg" target="_blank" rel="noopener">Telegram</a>
           <button type="button" id="sh-copy">Copy link</button>
         </div>
+        <section class="art-social" id="a-social" aria-label="Likes and comments"></section>
         <section class="art-sources" id="a-sources">
           <h2>Sources</h2>
           <ol id="a-src"><li id="src-1"><a href="https://www.theblock.co/news/markets/2026-12-08-anthropic-bans-claude-use-cryptography-451592" target="_blank" rel="noopener nofollow">Anthropic bans use of Claude to develop new ways to break cryptography</a> <small>theblock.co</small></li><li id="src-2"><a href="https://za.investing.com/news/stock-market-news/anthropic-bans-claude-ai-from-breaking-encryption-methods-4617746" target="_blank" rel="noopener nofollow">Anthropic bans Claude AI from breaking encryption methods By Investing.com</a> <small>za.investing.com</small></li><li id="src-3"><a href="https://www.bloomberg.com/news/articles/2026-12-08/anthropic-bans-its-claude-ai-from-attempts-to-break-cryptography" target="_blank" rel="noopener nofollow">Anthropic Bans Claude AI From Cryptography-Breaking Efforts in New Safeguards - Bloomberg</a> <small>bloomberg.com</small></li><li id="src-4"><a href="https://tech.yahoo.com/ai/claude/articles/anthropic-ban-claude-helping-break-181800541.html" target="_blank" rel="noopener nofollow">Anthropic to Ban Claude From Helping Break Encryption</a> <small>tech.yahoo.com</small></li><li id="src-5"><a href="https://qz.com/anthropic-claude-ban-break-encryption-usage-policy-120826" target="_blank" rel="noopener nofollow">Anthropic is barring Claude from new encryption-breaking methods</a> <small>qz.com</small></li><li id="src-6"><a href="https://sg.news.yahoo.com/anthropic-bars-claude-methods-break-181648264.html" target="_blank" rel="noopener nofollow">Anthropic bars Claude use for new methods to break encryption</a> <small>sg.news.yahoo.com</small></li></ol>
@@ -240,6 +242,7 @@
       document.getElementById('sh-tg').href = 'https://t.me/share/url?url=' + encodeURIComponent(link) + '&text=' + encodeURIComponent(a.title);
       document.getElementById('sh-copy').onclick = async e => { try { await navigator.clipboard.writeText(link); e.target.textContent = 'Copied ✓'; } catch { prompt('Copy this link:', link); } };
       document.getElementById('a-share').hidden = false;
+      Social.mount(document.getElementById('a-social'), 'a:' + a.id);
       document.getElementById('art').removeAttribute('aria-busy');
       api('/api/articles?limit=4').then(list => {
         const more = list.filter(x => x.slug !== a.slug).slice(0, 3);

@@ -21,8 +21,9 @@
   <meta name="twitter:image" content="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/US_Capitol_west_side.JPG/1280px-US_Capitol_west_side.JPG?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="/assets/site.css?v=202612091613">
-  <script src="/assets/app.js?v=202612091613"></script>
+  <link rel="stylesheet" href="/assets/site.css?v=202612101545">
+  <script src="/assets/app.js?v=202612101545"></script>
+  <script src="/assets/social.js?v=202612101545"></script>
   <!-- HEAD:END -->
   <link rel="preload" href="/assets/fonts/playfair-display-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/fonts.css">
@@ -138,6 +139,7 @@
           <a id="sh-tg" target="_blank" rel="noopener">Telegram</a>
           <button type="button" id="sh-copy">Copy link</button>
         </div>
+        <section class="art-social" id="a-social" aria-label="Likes and comments"></section>
         <section class="art-sources" id="a-sources">
           <h2>Sources</h2>
           <ol id="a-src"><li id="src-1"><a href="https://www.nbcnews.com/politics/congress/house-releases-short-term-bill-avert-government-shutdown-holiday-rcna613341" target="_blank" rel="noopener nofollow">House releases short-term bill to avert a holiday shutdown</a> <small>nbcnews.com</small></li><li id="src-2"><a href="https://www.nbcnews.com/politics/trump-administration/live-blog/trump-supreme-court-voting-congress-shutdown-live-updates-rcna613387" target="_blank" rel="noopener nofollow">Live updates: House Republicans unveil government funding bill ahead of shutdown deadline</a> <small>nbcnews.com</small></li><li id="src-3"><a href="https://seekingalpha.com/news/4680599-senate-appropriations-committee-releases-government-funding-bill-ahead-of-shutdown-deadline" target="_blank" rel="noopener nofollow">Senate Appropriations Committee releases government funding bill ahead of shutdown deadline</a> <small>seekingalpha.com</small></li><li id="src-4"><a href="https://www.washingtonsun.com/congress/senate-government-funding-bill-cr-showdown" target="_blank" rel="noopener nofollow">Senate Republicans Release Government Funding Bill - The Washington Sun</a> <small>washingtonsun.com</small></li><li id="src-5"><a href="https://usnewsamerica.com/house-releases-stopgap-bill-funding-the-government-through-march-19-and-sets-a-wednesday-vote/" target="_blank" rel="noopener nofollow">House releases stopgap bill funding the government through March 19 and sets a Wednesday vote - US News America</a> <small>usnewsamerica.com</small></li><li id="src-6"><a href="https://gsmglobalnews.com/article/d20261207-sub11015-stopgap1.html" target="_blank" rel="noopener nofollow">House Readies Narrow Stopgap Through March 19, 2027 as Senate Delays Funding Vote; December 11 Deadline Looms</a> <small>gsmglobalnews.com</small></li></ol>
@@ -240,6 +242,7 @@
       document.getElementById('sh-tg').href = 'https://t.me/share/url?url=' + encodeURIComponent(link) + '&text=' + encodeURIComponent(a.title);
       document.getElementById('sh-copy').onclick = async e => { try { await navigator.clipboard.writeText(link); e.target.textContent = 'Copied ✓'; } catch { prompt('Copy this link:', link); } };
       document.getElementById('a-share').hidden = false;
+      Social.mount(document.getElementById('a-social'), 'a:' + a.id);
       document.getElementById('art').removeAttribute('aria-busy');
       api('/api/articles?limit=4').then(list => {
         const more = list.filter(x => x.slug !== a.slug).slice(0, 3);

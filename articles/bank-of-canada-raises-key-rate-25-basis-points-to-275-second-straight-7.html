@@ -21,8 +21,9 @@
   <meta name="twitter:image" content="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Bank_of_Canada_Building_Ottawa_Windows.jpg/1280px-Bank_of_Canada_Building_Ottawa_Windows.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="/assets/site.css?v=202612091613">
-  <script src="/assets/app.js?v=202612091613"></script>
+  <link rel="stylesheet" href="/assets/site.css?v=202612101545">
+  <script src="/assets/app.js?v=202612101545"></script>
+  <script src="/assets/social.js?v=202612101545"></script>
   <!-- HEAD:END -->
   <link rel="preload" href="/assets/fonts/playfair-display-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/fonts.css">
@@ -138,6 +139,7 @@
           <a id="sh-tg" target="_blank" rel="noopener">Telegram</a>
           <button type="button" id="sh-copy">Copy link</button>
         </div>
+        <section class="art-social" id="a-social" aria-label="Likes and comments"></section>
         <section class="art-sources" id="a-sources">
           <h2>Sources</h2>
           <ol id="a-src"><li id="src-1"><a href="https://www.bankofcanada.ca/2026/12/bank-of-canada-interest-rate-announcement-2026-12-9/" target="_blank" rel="noopener nofollow">Bank of Canada interest rate announcement - Bank of Canada</a> <small>bankofcanada.ca</small></li><li id="src-2"><a href="https://www.cp24.com/news/money/2026/12/09/text-of-the-bank-of-canadas-latest-policy-interest-rate-decision/" target="_blank" rel="noopener nofollow">Text of the Bank of Canada&#x27;s latest policy interest rate decision</a> <small>cp24.com</small></li><li id="src-3"><a href="https://www.bnnbloomberg.ca/business/economics/2026/12/09/text-of-the-bank-of-canadas-latest-policy-interest-rate-decision/" target="_blank" rel="noopener nofollow">Text of the Bank of Canada&#x27;s latest policy interest rate decision</a> <small>bnnbloomberg.ca</small></li><li id="src-4"><a href="https://www.bankofcanada.ca/2026/12/opening-statement-2026-12-09/" target="_blank" rel="noopener nofollow">Monetary Policy Decision Press Conference Opening Statement - Bank of Canada</a> <small>bankofcanada.ca</small></li><li id="src-5"><a href="https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/" target="_blank" rel="noopener nofollow">Bank of Canada raises the policy rate by 25 basis points to 2¾% - Bank of Canada</a> <small>bankofcanada.ca</small></li><li id="src-6"><a href="https://www.bnnbloomberg.ca/business/economics/2026/12/09/bank-of-canada-hikes-rates-says-it-is-well-placed-to-manage-risks/" target="_blank" rel="noopener nofollow">Bank of Canada raises key interest rate</a> <small>bnnbloomberg.ca</small></li></ol>
@@ -240,6 +242,7 @@
       document.getElementById('sh-tg').href = 'https://t.me/share/url?url=' + encodeURIComponent(link) + '&text=' + encodeURIComponent(a.title);
       document.getElementById('sh-copy').onclick = async e => { try { await navigator.clipboard.writeText(link); e.target.textContent = 'Copied ✓'; } catch { prompt('Copy this link:', link); } };
       document.getElementById('a-share').hidden = false;
+      Social.mount(document.getElementById('a-social'), 'a:' + a.id);
       document.getElementById('art').removeAttribute('aria-busy');
       api('/api/articles?limit=4').then(list => {
         const more = list.filter(x => x.slug !== a.slug).slice(0, 3);

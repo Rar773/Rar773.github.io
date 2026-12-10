@@ -21,8 +21,9 @@
   <meta name="twitter:image" content="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/2788-2888_San_Tomas_Expwy.jpg/1280px-2788-2888_San_Tomas_Expwy.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="/assets/site.css?v=202612091613">
-  <script src="/assets/app.js?v=202612091613"></script>
+  <link rel="stylesheet" href="/assets/site.css?v=202612101545">
+  <script src="/assets/app.js?v=202612101545"></script>
+  <script src="/assets/social.js?v=202612101545"></script>
   <!-- HEAD:END -->
   <link rel="preload" href="/assets/fonts/playfair-display-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/fonts.css">
@@ -138,6 +139,7 @@
           <a id="sh-tg" target="_blank" rel="noopener">Telegram</a>
           <button type="button" id="sh-copy">Copy link</button>
         </div>
+        <section class="art-social" id="a-social" aria-label="Likes and comments"></section>
         <section class="art-sources" id="a-sources">
           <h2>Sources</h2>
           <ol id="a-src"><li id="src-1"><a href="https://qz.com/nvidia-10q-filing-deadline-sec-120126" target="_blank" rel="noopener nofollow">Nvidia nears Dec. 4 deadline to file Q3 10-Q report with the SEC</a> <small>qz.com</small></li><li id="src-2"><a href="https://finance.yahoo.com/markets/stocks/articles/nvidia-just-missed-10-q-171655122.html" target="_blank" rel="noopener nofollow">Nvidia Just Missed Its 10-Q Deadline. Here&#x27;s What I&#x27;m Doing With the Stock</a> <small>finance.yahoo.com</small></li><li id="src-3"><a href="https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-filing-risks-042559803.html" target="_blank" rel="noopener nofollow">Nvidia 10-Q filing risks: delay, disclosure, and governance concerns</a> <small>finance.yahoo.com</small></li><li id="src-4"><a href="https://www.fool.com/investing/2026/12/08/nvidia-is-supposed-to-submit-its-10-q-filing-by-dec-9-here-s-what-would-happen-if-it-misses-the-deadline/" target="_blank" rel="noopener nofollow">Nvidia Is Supposed to Submit Its 10-Q Filing by Dec. 9. Here’s What Would Happen If It Misses the Deadline.</a> <small>fool.com</small></li><li id="src-5"><a href="https://finance.yahoo.com/markets/article/nvidias-legal-headache-may-only-be-beginning-expert-193726679.html" target="_blank" rel="noopener nofollow">Nvidia&#x27;s legal headache may only be beginning: Expert</a> <small>finance.yahoo.com</small></li><li id="src-6"><a href="https://www.cfodive.com/news/nvidia-discloses-material-weaknesses-delays-10-q-Jensen-Huang/876614/" target="_blank" rel="noopener nofollow">Nvidia discloses material weaknesses, delays 10-Q</a> <small>cfodive.com</small></li></ol>
@@ -240,6 +242,7 @@
       document.getElementById('sh-tg').href = 'https://t.me/share/url?url=' + encodeURIComponent(link) + '&text=' + encodeURIComponent(a.title);
       document.getElementById('sh-copy').onclick = async e => { try { await navigator.clipboard.writeText(link); e.target.textContent = 'Copied ✓'; } catch { prompt('Copy this link:', link); } };
       document.getElementById('a-share').hidden = false;
+      Social.mount(document.getElementById('a-social'), 'a:' + a.id);
       document.getElementById('art').removeAttribute('aria-busy');
       api('/api/articles?limit=4').then(list => {
         const more = list.filter(x => x.slug !== a.slug).slice(0, 3);

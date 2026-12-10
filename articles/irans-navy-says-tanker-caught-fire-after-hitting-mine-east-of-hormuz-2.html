@@ -21,8 +21,9 @@
   <meta name="twitter:image" content="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Oil_tanker%2C_gas_tanker_in_the_high_sea_Refinery_Industry_cargo_ship_%2852848038105%29.jpg/1280px-Oil_tanker%2C_gas_tanker_in_the_high_sea_Refinery_Industry_cargo_ship_%2852848038105%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="/assets/site.css?v=202612091613">
-  <script src="/assets/app.js?v=202612091613"></script>
+  <link rel="stylesheet" href="/assets/site.css?v=202612101545">
+  <script src="/assets/app.js?v=202612101545"></script>
+  <script src="/assets/social.js?v=202612101545"></script>
   <!-- HEAD:END -->
   <link rel="preload" href="/assets/fonts/playfair-display-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/fonts.css">
@@ -138,6 +139,7 @@
           <a id="sh-tg" target="_blank" rel="noopener">Telegram</a>
           <button type="button" id="sh-copy">Copy link</button>
         </div>
+        <section class="art-social" id="a-social" aria-label="Likes and comments"></section>
         <section class="art-sources" id="a-sources">
           <h2>Sources</h2>
           <ol id="a-src"><li id="src-1"><a href="https://www.marineinsight.com/tanker-naval-mine-fire-strait-of-hormuz-iran/" target="_blank" rel="noopener nofollow">Iran&#x27;s Navy Reports Tanker Hit Naval Mine And Caught Fire After Ignoring Hormuz Warnings</a> <small>marineinsight.com</small></li><li id="src-2"><a href="https://gcaptain.com/iran-says-tanker-catches-fire-after-hitting-sea-mine-in-strait-of-hormuz/" target="_blank" rel="noopener nofollow">Iran Says Tanker Catches Fire After Hitting Sea Mine in Strait of Hormuz</a> <small>gcaptain.com</small></li><li id="src-3"><a href="https://aljazeera.com/news/2026/12/8/qatar-strongly-condemns-irans-attacks-on-gas-carrier-umm" target="_blank" rel="noopener nofollow">Qatar condemns Iran’s attacks on gas carrier ‘Umm Slal’</a> <small>aljazeera.com</small></li><li id="src-4"><a href="https://en.wikipedia.org/wiki/Operation_Project_Freedom" target="_blank" rel="noopener nofollow">Operation Project Freedom</a> <small>en.wikipedia.org</small></li><li id="src-5"><a href="https://dailytimes.com.pk/1592232/tanker-catches-fire-after-hitting-sea-mine-in-hormuz-iran-says/" target="_blank" rel="noopener nofollow">Tanker catches fire after hitting sea mine in Hormuz, Iran says - Daily Times</a> <small>dailytimes.com.pk</small></li><li id="src-6"><a href="https://en.mehrnews.com/news/249977/Oil-tanker-catches-fire-east-of-Hormuz-Strait-Iran-Navy" target="_blank" rel="noopener nofollow">Oil tanker catches fire east of Hormuz Strait: Iran Navy - Mehr News Agency</a> <small>en.mehrnews.com</small></li></ol>
@@ -240,6 +242,7 @@
       document.getElementById('sh-tg').href = 'https://t.me/share/url?url=' + encodeURIComponent(link) + '&text=' + encodeURIComponent(a.title);
       document.getElementById('sh-copy').onclick = async e => { try { await navigator.clipboard.writeText(link); e.target.textContent = 'Copied ✓'; } catch { prompt('Copy this link:', link); } };
       document.getElementById('a-share').hidden = false;
+      Social.mount(document.getElementById('a-social'), 'a:' + a.id);
       document.getElementById('art').removeAttribute('aria-busy');
       api('/api/articles?limit=4').then(list => {
         const more = list.filter(x => x.slug !== a.slug).slice(0, 3);
