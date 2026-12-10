@@ -23,8 +23,9 @@
   <meta name="twitter:image" content="https://instantnews24.net/og-image.png">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="/assets/site.css?v=202612091613">
-  <script src="/assets/app.js?v=202612091613"></script>
+  <link rel="stylesheet" href="/assets/site.css?v=202612101545">
+  <script src="/assets/app.js?v=202612101545"></script>
+  <script src="/assets/social.js?v=202612101545"></script>
   <!-- HEAD:END -->
   <link rel="preload" href="/assets/fonts/bebas-neue-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/fonts.css">
@@ -358,7 +359,7 @@
 
     function itemHTML(n) {
       const alert = n.high_alert;
-      return '<article class="news-item" data-id="' + n.id + '"' + (alert ? ' style="border-left:3px solid var(--red);padding-left:16px;"' : '') + '><div>' +
+      return '<article class="news-item" data-id="' + n.id + '"' + (alert ? ' style="border-left:3px solid var(--red);padding-left:16px;"' : '') + '><div data-soc-host>' +
         '<div class="news-item-category">' + esc(catLabel(n.category)) + '</div>' +
         '<h3 class="news-item-title" style="font-weight:700">' + esc(n.headline) + '</h3>' +
         (n.content ? '<div class="news-item-excerpt">' + esc(n.content) + '</div>' : '') +
@@ -366,6 +367,7 @@
         (n.ticker ? '<span class="news-item-tag">$' + esc(n.ticker) + '</span>' : '') +
         (alert ? '<span class="news-item-tag" style="color:var(--red);background:rgba(255,45,45,0.12);">🚨 HIGH ALERT</span>' : '') +
         (n.source ? '<span class="source-tag">' + esc(n.source) + '</span>' : '') +
+        '<span class="soc-mini" data-soc-target="n:' + n.id + '"></span>' +
         shareHTML(n) +
         '</div></div></article>';
     }
@@ -396,6 +398,11 @@
       b.innerHTML = ICON.ok; b.classList.add('ok'); b.setAttribute('aria-label', 'Link copied');
       setTimeout(() => { b.innerHTML = ICON.link; b.classList.remove('ok'); b.setAttribute('aria-label', 'Copy link'); }, 1600);
     });
+
+    // likes and comments under every headline (assets/social.js): fill the bars whenever headlines are added
+    const socObs = new MutationObserver(() => { Social.hydrate(document.getElementById('news-list')); Social.hydrate(document.getElementById('shared')); });
+    socObs.observe(document.getElementById('news-list'), { childList: true });
+    socObs.observe(document.getElementById('shared'), { childList: true });
 
     // a shared link (news.html?id=123): show that headline on top
     const sharedId = parseInt(params.get('id') || '') || 0;

@@ -72,3 +72,52 @@ button.hamburger { background: none; border: none; }
 .nav-cta { white-space: nowrap; }
 @media (min-width: 901px) and (max-width: 1180px) { .nav-links { gap: 18px !important; } .nav-links a { font-size: 13.5px !important; } }
 @media (min-width: 901px) and (max-width: 1040px) { .nav-right .live-status { display: none; } }
+
+/* likes and comments (assets/social.js) */
+.soc-mini { display: inline-flex; gap: 4px; }
+.soc-like, .soc-cm { display: inline-flex; align-items: center; gap: 5px; background: none; border: 1px solid var(--border); color: var(--gray); border-radius: 100px; padding: 4px 10px; font: 500 12px 'DM Mono', monospace; cursor: pointer; transition: color .15s, border-color .15s; min-height: 30px; }
+.soc-like svg, .soc-cm svg { width: 15px; height: 15px; fill: currentColor; }
+.soc-like:hover, .soc-cm:hover { color: var(--white); border-color: rgba(255,255,255,.25); }
+.soc-like.on { color: var(--red2); border-color: rgba(255,45,45,.45); }
+.soc-like span:empty, .soc-cm span:empty { display: none; }
+.soc-box { margin-top: 14px; }
+.soc-thread { border-top: 1px solid var(--border); padding-top: 12px; }
+.soc-list { display: flex; flex-direction: column; gap: 14px; }
+.soc-empty { color: var(--gray); font-size: 13px; }
+.soc-c { display: flex; gap: 10px; }
+.soc-av { width: 30px; height: 30px; border-radius: 50%; background: var(--bg3); border: 1px solid var(--border); color: var(--red2); display: grid; place-items: center; font: 700 13px 'DM Sans', sans-serif; flex-shrink: 0; }
+.soc-cb { min-width: 0; flex: 1; }
+.soc-ch { display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; font-size: 13px; }
+.soc-ch b { color: var(--white); font-weight: 600; }
+.soc-ch time { color: var(--gray2); font: 11px 'DM Mono', monospace; }
+.soc-held { color: var(--amber); font: 10px 'DM Mono', monospace; text-transform: uppercase; letter-spacing: .06em; }
+.soc-cb p { font-size: 14px; color: #d6d6d6; line-height: 1.6; margin: 3px 0 2px; white-space: pre-line; overflow-wrap: anywhere; }
+.soc-ca button, .soc-who button { background: none; border: none; color: var(--gray2); font: 12px 'DM Sans', sans-serif; cursor: pointer; padding: 2px 0; }
+.soc-ca button:hover, .soc-who button:hover { color: var(--white); }
+.soc-form { margin-top: 14px; }
+.soc-form textarea { width: 100%; background: var(--bg2); border: 1px solid var(--border); border-radius: 10px; color: var(--white); font: 14px/1.55 'DM Sans', sans-serif; padding: 10px 12px; resize: vertical; min-height: 70px; }
+.soc-form textarea:focus { outline: none; border-color: rgba(255,45,45,.5); }
+.soc-fr { display: flex; align-items: center; gap: 10px; margin-top: 8px; flex-wrap: wrap; }
+.soc-who { font-size: 12px; color: var(--gray); }
+.soc-msg { font-size: 12px; color: var(--amber); flex: 1; }
+.soc-post, .soc-login, .soc-save, .soc-out, .soc-delacc, .soc-back { background: var(--red); color: #fff; border: none; border-radius: 8px; padding: 8px 16px; font: 500 13px 'DM Sans', sans-serif; cursor: pointer; }
+.soc-out, .soc-back { background: var(--bg3); border: 1px solid var(--border); }
+.soc-delacc { background: none; border: 1px solid rgba(255,45,45,.4); color: var(--red2); }
+.soc-post:disabled { opacity: .6; }
+.soc-acct label { display: flex; flex-direction: column; gap: 6px; font-size: 12px; color: var(--gray); max-width: 320px; }
+.soc-acct input { background: var(--bg2); border: 1px solid var(--border); border-radius: 8px; color: var(--white); padding: 8px 10px; font: 14px 'DM Sans', sans-serif; }
+.art-social { margin: 6px 0 30px; }
+.art-social h2 { font-family: 'DM Mono', monospace; font-size: 12px; font-weight: 500; color: var(--red); letter-spacing: .12em; text-transform: uppercase; margin-bottom: 12px; }
+.art-social .soc-bar { margin-bottom: 6px; }
+.soc-dlg { background: var(--bg2); color: var(--white); border: 1px solid var(--border); border-radius: 16px; padding: 28px 26px 22px; max-width: 400px; width: calc(100% - 32px); }
+.soc-dlg::backdrop { background: rgba(0,0,0,.65); backdrop-filter: blur(2px); }
+.soc-dlg h2 { font-family: 'Playfair Display', Georgia, serif; font-size: 24px; margin-bottom: 10px; }
+.soc-dlg p { font-size: 14px; color: #bdbdbd; line-height: 1.6; margin-bottom: 14px; }
+.soc-dlg .soc-x { position: absolute; top: 10px; right: 14px; background: none; border: none; color: var(--gray); font-size: 26px; cursor: pointer; line-height: 1; }
+.soc-tg { display: flex; align-items: center; justify-content: center; gap: 10px; background: #2aabee; color: #fff; text-decoration: none; border-radius: 10px; padding: 12px 16px; font: 600 15px 'DM Sans', sans-serif; margin-bottom: 12px; }
+.soc-tg svg { width: 20px; height: 20px; fill: #fff; }
+.soc-tg.wait { opacity: .55; pointer-events: none; }
+.soc-step { min-height: 1em; }
+.soc-step a, .soc-fine a { color: var(--red2); }
+.soc-fine { font-size: 12px !important; color: var(--gray) !important; margin: 0 !important; }
+@media (max-width: 600px) { .soc-mini { width: 100%; } }
