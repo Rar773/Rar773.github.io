@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 15:28:33 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 20:54:07 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 US Dollar Index Surges as Traders Bet on More Fed Rate Hikes</title>
+      <link>https://n.instantnews24.net/n/3400</link>
+      <guid isPermaLink="false">instantnews-3400</guid>
+      <pubDate>Thu, 10 Dec 2026 20:54:07 +0000</pubDate>
+      <category>fed</category>
+      <description>The US dollar index (DXY) posted a strong daily gain, extending the rally that started in early November. Traders and investment firms are betting on additional Federal Reserve interest‑rate hikes, a move that historically weighs on risk assets such as stocks and cryptocurrency.</description>
+    </item>
     <item>
       <title>🚨 Iran war funding talks stall, says Senator Murray</title>
       <link>https://n.instantnews24.net/n/3317</link>
@@ -252,14 +260,6 @@ Markets await U.S. November CPI; an upside surprise could push U.S. 10‑year yi
       <pubDate>Tue, 08 Dec 2026 19:55:11 +0000</pubDate>
       <category>geopolitics</category>
       <description>Afghanistan Ministry of Defense: Afghanistan carried out airstrikes in Pakistan’s Balochistan province in retaliation for Pakistani strikes on Monday night.</description>
-    </item>
-    <item>
-      <title>🚨 Anthropic to ban Claude from work on breaking cryptography $ANT</title>
-      <link>https://n.instantnews24.net/n/2828</link>
-      <guid isPermaLink="false">instantnews-2828</guid>
-      <pubDate>Tue, 08 Dec 2026 18:07:14 +0000</pubDate>
-      <category>markets</category>
-      <description>Anthropic to ban Claude from work on breaking cryptography $ANT</description>
     </item>
   </channel>
 </rss>
