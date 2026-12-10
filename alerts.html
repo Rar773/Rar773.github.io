@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free Personal Stock & Market News Alerts on Telegram — InstantNews</title>
+  <meta name="description" content="Get a Telegram message the moment there is news on the stocks, coins and topics you follow: $NVDA, $TSLA, Bitcoin, Fed, US data, HIGH ALERTs. Free.">
+  <link rel="canonical" href="https://instantnews24.net/alerts.html">
+  <meta property="og:url" content="https://instantnews24.net/alerts.html">
+  <meta property="og:title" content="Free Personal Stock & Market News Alerts on Telegram — InstantNews">
+  <meta property="og:description" content="Get a Telegram message the moment there is news on the stocks, coins and topics you follow: $NVDA, $TSLA, Bitcoin, Fed, US data, HIGH ALERTs. Free.">
+  <meta name="twitter:title" content="Free Personal Stock & Market News Alerts on Telegram — InstantNews">
+  <meta name="twitter:description" content="Get a Telegram message the moment there is news on the stocks, coins and topics you follow: $NVDA, $TSLA, Bitcoin, Fed, US data, HIGH ALERTs. Free.">
+  <!-- HEAD:START -->
+  <meta name="theme-color" content="#0a0a0b">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="InstantNews">
+  <meta property="og:image" content="https://instantnews24.net/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@InstantNews73">
+  <meta name="twitter:image" content="https://instantnews24.net/og-image.png">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/site.css?v=202612101605">
+  <script src="/assets/app.js?v=202612101605"></script>
+  <link rel="alternate" type="application/rss+xml" title="InstantNews — Breaking Financial News" href="https://instantnews24.net/feed.xml">
+  <!-- HEAD:END -->
+  <link rel="stylesheet" href="/assets/fonts.css">
+  <link rel="stylesheet" href="/assets/base.css">
+  <style>
+    .xsteps { margin: 12px 0 0 20px; line-height: 1.8; color: #d6d6d6; font-size: 15px; }
+    .xform { display: grid; gap: 12px; margin-top: 16px; }
+    .xform input, .xform select { background: var(--bg3); color: var(--white); border: 1px solid var(--border); border-radius: 8px; padding: 10px 12px; font: 14px 'DM Sans', sans-serif; width: 100%; box-sizing: border-box; }
+    .xform label { font-size: 13px; color: var(--gray); display: grid; gap: 6px; }
+    .xrow { display: flex; gap: 10px; flex-wrap: wrap; }
+    .xbtn2 { background: #5865f2; color: #fff; border: none; border-radius: 8px; padding: 11px 18px; font: 600 14px 'DM Sans', sans-serif; cursor: pointer; }
+    .xbtn2.ghost { background: transparent; border: 1px solid var(--border); color: var(--gray); }
+    .xmsg { font-size: 14px; min-height: 20px; }
+    .xmsg.ok { color: var(--green2); } .xmsg.err { color: var(--red2); }
+    .tgbtn { display: inline-block; padding: 9px 14px; border-radius: 10px; background: #229ed9; color: #fff; font-weight: 700; text-decoration: none; margin: 4px 6px 4px 0; font-size: 14px; }
+    .tgbtn.alt { background: var(--bg3); border: 1px solid var(--border); color: #d6d6d6; }
+    .dnote a { color: var(--red2); }
+    .xcode { font: 13px 'DM Mono', monospace; background: var(--bg3); border: 1px solid var(--border); border-radius: 6px; padding: 1px 6px; }
+    .dwrap { max-width: 860px; margin: 0 auto; padding: 32px 24px 80px; }
+    .dcrumb { font: 12px 'DM Mono', monospace; color: var(--gray); margin-bottom: 18px; }
+    .dcrumb a { color: var(--gray); }
+    .dcard { background: var(--bg2); border: 1px solid var(--border); border-radius: 14px; padding: 22px 24px; margin-bottom: 20px; }
+    .dcard h2 { font-family: 'Bebas Neue', sans-serif; font-size: 26px; font-weight: 400; letter-spacing: .03em; }
+    .dcard h2 small { font: 12px 'DM Mono', monospace; color: var(--gray); margin-left: 8px; letter-spacing: 0; }
+    .dgrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 14px 0 16px; }
+    .dgrid div { background: var(--bg3); border: 1px solid var(--border); border-radius: 10px; padding: 12px; }
+    .dgrid span { display: block; font: 11px 'DM Mono', monospace; color: var(--gray); text-transform: uppercase; letter-spacing: .08em; }
+    .dgrid b { font: 600 20px 'DM Mono', monospace; }
+    .pos { color: var(--green2); } .neg { color: var(--red2); }
+    .dtext { font-size: 15px; line-height: 1.75; color: #d6d6d6; white-space: pre-line; }
+    .dnav { display: flex; justify-content: space-between; gap: 12px; margin-top: 26px; font-size: 14px; flex-wrap: wrap; }
+    .dnav a, .dlinks a { color: var(--red2); text-decoration: none; }
+    .dlinks { font-size: 14px; color: var(--gray); line-height: 1.8; margin-top: 18px; }
+    .rel { border-top: 1px solid var(--border); padding: 16px 0; }
+    .rel:first-of-type { border-top: none; padding-top: 4px; }
+    .rel h3 { font-family: 'Playfair Display', Georgia, serif; font-size: 18px; margin-bottom: 6px; }
+    .rel time { font: 11px 'DM Mono', monospace; color: var(--gray2); }
+    .dlist { columns: 2; column-gap: 32px; list-style: none; padding: 0; }
+    .dlist li { padding: 6px 0; break-inside: avoid; font-size: 14px; }
+    .dlist a { color: #d6d6d6; text-decoration: none; } .dlist a:hover { color: var(--red2); }
+    .dnote { font-size: 12.5px; color: var(--gray2); line-height: 1.7; margin-top: 22px; }
+    @media (max-width: 640px) { .dgrid { grid-template-columns: 1fr 1fr; } .dlist { columns: 1; } .dcard { padding: 18px; } }
+    .wgrid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: start; }
+    .wopts { display: flex; gap: 10px; flex-wrap: wrap; margin: 6px 0 14px; }
+    .wopts label { font-size: 13px; color: var(--gray); display: flex; flex-direction: column; gap: 4px; }
+    .wopts select { background: var(--bg3); color: var(--white); border: 1px solid var(--border); border-radius: 8px; padding: 7px 10px; font: 14px 'DM Sans', sans-serif; }
+    .wcode { width: 100%; min-height: 150px; background: var(--bg3); color: #d6d6d6; border: 1px solid var(--border); border-radius: 10px; padding: 12px; font: 12.5px/1.5 'DM Mono', monospace; resize: vertical; }
+    .wcopy { margin-top: 10px; background: var(--red); color: #fff; border: none; border-radius: 8px; padding: 10px 18px; font: 500 14px 'DM Sans', sans-serif; cursor: pointer; }
+    .wprev iframe { width: 100%; height: 440px; border: 0; border-radius: 12px; background: #0d0d0e; }
+    @media (max-width: 760px) { .wgrid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <!-- NAV:START -->
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Menu">
+    <button class="mobile-menu-close" data-menu-close aria-label="Close menu">✕</button>
+    <a href="/">Home</a>
+    <a href="/news.html">News</a>
+    <a href="/articles.html">Articles</a>
+    <a href="/moo-moc.html">Markets</a>
+    <a href="/crypto-options.html">Options</a>
+    <a href="/calendar.html">Calendar</a>
+    <a href="/index.html#faq">About</a>
+    <a href="https://x.com/InstantNews73" target="_blank" rel="noopener" class="mobile-cta">Follow on X</a>
+  </div>
+  <nav aria-label="Main">
+    <a href="/" class="logo" aria-label="InstantNews home">
+      <div class="logo-icon" aria-hidden="true">⚡</div>
+      <div class="logo-text">Instant<span>News</span></div>
+    </a>
+    <div class="nav-right">
+      <ul class="nav-links">
+      <li><a href="/">Home</a></li>
+      <li><a href="/news.html">News</a></li>
+      <li><a href="/articles.html">Articles</a></li>
+      <li><a href="/moo-moc.html">Markets</a></li>
+      <li><a href="/crypto-options.html">Options</a></li>
+      <li><a href="/calendar.html">Calendar</a></li>
+      <li><a href="/index.html#faq">About</a></li>
+        <li><a href="https://x.com/InstantNews73" target="_blank" rel="noopener" class="nav-cta">Follow on X</a></li>
+      </ul>
+      <span class="live-status" id="live-status" title="Headlines published today"><span class="live-dot" aria-hidden="true"></span><span class="live-text">Live</span></span>
+      <button class="hamburger" data-menu-open aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+  <!-- NAV:END -->
+
+  <main id="main">
+    <div class="page-header">
+      <h1 class="page-title">Personal <span>Alerts</span></h1>
+      <div class="page-subtitle">News on what you follow, straight to Telegram</div>
+    </div>
+    <div class="dwrap">
+      <section class="dcard">
+        <h2>Only the news you care about</h2>
+        <p class="dtext">Our Telegram bot sends you a private message the moment we publish news about what you follow — a stock, a coin, a topic or any word. Free, no sign-up: tap a button, then press <b>Start</b> in Telegram.</p>
+        <p style="margin-top:14px"><a class="tgbtn" href="https://t.me/InstantNewsLiveBot?start=follow_alerts" target="_blank" rel="noopener">🚨 All HIGH ALERTs</a><a class="tgbtn" href="https://t.me/InstantNewsLiveBot?start=follow_data" target="_blank" rel="noopener">📊 US economic data</a><a class="tgbtn" href="https://t.me/InstantNewsLiveBot?start=follow_fed" target="_blank" rel="noopener">🏦 Fed &amp; central banks</a><a class="tgbtn" href="https://t.me/InstantNewsLiveBot?start=follow_moves" target="_blank" rel="noopener">📉 Sharp market moves</a></p>
+        <p><a class="tgbtn alt" href="https://t.me/InstantNewsLiveBot?start=follow_NVDA" target="_blank" rel="noopener">$NVDA</a><a class="tgbtn alt" href="https://t.me/InstantNewsLiveBot?start=follow_TSLA" target="_blank" rel="noopener">$TSLA</a><a class="tgbtn alt" href="https://t.me/InstantNewsLiveBot?start=follow_AAPL" target="_blank" rel="noopener">$AAPL</a><a class="tgbtn alt" href="https://t.me/InstantNewsLiveBot?start=follow_MSFT" target="_blank" rel="noopener">$MSFT</a><a class="tgbtn alt" href="https://t.me/InstantNewsLiveBot?start=follow_AMZN" target="_blank" rel="noopener">$AMZN</a><a class="tgbtn alt" href="https://t.me/InstantNewsLiveBot?start=follow_META" target="_blank" rel="noopener">$META</a><a class="tgbtn alt" href="https://t.me/InstantNewsLiveBot?start=follow_BTC" target="_blank" rel="noopener">Bitcoin</a><a class="tgbtn alt" href="https://t.me/InstantNewsLiveBot?start=follow_ETH" target="_blank" rel="noopener">Ethereum</a><a class="tgbtn alt" href="https://t.me/InstantNewsLiveBot?start=follow_oil" target="_blank" rel="noopener">Oil</a><a class="tgbtn alt" href="https://t.me/InstantNewsLiveBot?start=follow_crypto" target="_blank" rel="noopener">Crypto</a><a class="tgbtn alt" href="https://t.me/InstantNewsLiveBot?start=follow_geopolitics" target="_blank" rel="noopener">Geopolitics</a></p>
+      </section>
+      <section class="dcard">
+        <h2>Commands</h2>
+        <ul class="xsteps" style="list-style:none;margin-left:0">
+          <li><span class="xcode">/follow NVDA</span> — a stock or coin (also by name: <span class="xcode">/follow tesla</span>)</li>
+          <li><span class="xcode">/follow alerts</span> — every HIGH ALERT · <span class="xcode">data</span> · <span class="xcode">fed</span> · <span class="xcode">oil</span> · <span class="xcode">crypto</span> · <span class="xcode">geopolitics</span> · <span class="xcode">earnings</span> · <span class="xcode">moves</span></li>
+          <li><span class="xcode">/follow powell</span> — any word or name</li>
+          <li><span class="xcode">/list</span> — what you follow · <span class="xcode">/unfollow NVDA</span> · <span class="xcode">/unfollow all</span></li>
+        </ul>
+        <p class="dnote">We store only your Telegram chat ID and what you follow, to send the alerts; /unfollow all deletes it. Want everything? Join <a href="https://t.me/FastestNewsFeed" target="_blank" rel="noopener">@FastestNewsFeed</a>. Stocks in the news: <a href="/ticker/">all tickers</a>.</p>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER:START -->
+  <footer class="site-footer">
+    <div>
+      <a href="/" class="logo" aria-label="InstantNews home">
+        <div class="logo-icon" style="width:28px;height:28px;font-size:14px" aria-hidden="true">⚡</div>
+        <div class="logo-text" style="font-size:20px">Instant<span>News</span></div>
+      </a>
+      <p class="footer-about">Breaking financial and geopolitical news, 24/7. We publish market-moving headlines within seconds and add AI context to the numbers that matter.</p>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="/news.html">Latest news</a></li>
+        <li><a href="/articles.html">News articles</a></li>
+        <li><a href="/data/">Data archive</a></li>
+        <li><a href="/ticker/">Stocks by ticker</a></li>
+        <li><a href="/embed.html">Free news widget</a></li>
+        <li><a href="/moo-moc.html">MOO / MOC imbalances</a></li>
+        <li><a href="/moo-moc.html?view=cftc">CFTC positioning</a></li>
+        <li><a href="/calendar.html">Live releases &amp; calendar</a></li>
+        <li><a href="/crypto-options.html">Crypto options</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Follow</h4>
+      <ul>
+        <li><a href="https://t.me/FastestNewsFeed" target="_blank" rel="noopener">Telegram @FastestNewsFeed</a></li>
+        <li><a href="https://x.com/InstantNews73" target="_blank" rel="noopener">X @InstantNews73</a></li>
+        <li><a href="/alerts.html">Personal Telegram alerts</a></li>
+        <li><a href="/discord.html">News for your Discord</a></li>
+        <li><a href="/feed.xml">RSS feed</a> · <a href="/calendar.ics">Calendar (.ics)</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Legal</h4>
+      <ul>
+        <li><a href="/privacy.html">Privacy policy</a></li>
+        <li><a href="/terms.html">Terms of use</a></li>
+      </ul>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> InstantNews. News and information only — not financial advice.</span>
+      <span>No cookies. No tracking.</span>
+    </div>
+  </footer>
+  <!-- FOOTER:END -->
+</body>
+</html>

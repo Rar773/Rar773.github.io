@@ -1,0 +1,102 @@
+#!/usr/bin/env python3
+"""Ticker pages (10 Dec 2026): /ticker/<T>.html for every stock or coin we have written about at least 3 times,
+plus /ticker/index.html. People search "NVDA news" or "why is Tesla stock down" — these pages answer with our
+latest headlines on that name and a button for personal Telegram alerts (t.me/InstantNewsLiveBot?start=follow_T).
+Uses the page shell of tools/build_data.py. Run by GitHub Actions every 15 minutes.
+"""
+import os, re, sys, datetime
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import build_data as bd
+
+SITE, ROOT, esc = bd.SITE, bd.ROOT, bd.esc
+SHARE = "https://n.instantnews24.net"
+BOT = "https://t.me/InstantNewsLiveBot"
+NAMES = {
+    "NVDA": "Nvidia", "AAPL": "Apple", "TSLA": "Tesla", "MSFT": "Microsoft", "AMZN": "Amazon", "META": "Meta Platforms",
+    "GOOGL": "Alphabet (Google)", "GOOG": "Alphabet (Google)", "AMD": "AMD", "NFLX": "Netflix", "INTC": "Intel", "AVGO": "Broadcom",
+    "TSM": "TSMC", "ORCL": "Oracle", "IBM": "IBM", "PLTR": "Palantir", "COIN": "Coinbase", "MSTR": "Strategy (MicroStrategy)",
+    "JPM": "JPMorgan Chase", "GS": "Goldman Sachs", "BA": "Boeing", "DIS": "Disney", "WMT": "Walmart", "XOM": "Exxon Mobil",
+    "CVX": "Chevron", "UNH": "UnitedHealth", "LLY": "Eli Lilly", "NVO": "Novo Nordisk", "BABA": "Alibaba", "SMCI": "Super Micro Computer",
+    "ARM": "Arm Holdings", "ANT": "Anthropic", "C": "Citigroup", "CRWV": "CoreWeave", "WLFI": "World Liberty Financial", "SPY": "SPDR S&P 500 ETF", "QQQ": "Invesco QQQ (Nasdaq 100)", "BTC": "Bitcoin", "ETH": "Ethereum", "SOL": "Solana", "XRP": "XRP", "DOGE": "Dogecoin", "SPCX": "SpaceX",
+}
+CRYPTO = {"BTC", "ETH", "SOL", "XRP", "DOGE"}
+CSS_EXTRA = """  <style>
+    .tk-cta { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; background: var(--bg2); border: 1px solid var(--border); border-radius: 14px; padding: 16px 20px; margin-bottom: 20px; }
+    .tk-cta p { margin: 0; font-size: 14px; color: #d6d6d6; }
+    .tk-btn { display: inline-block; padding: 10px 16px; border-radius: 10px; background: #229ed9; color: #fff; font-weight: 700; text-decoration: none; white-space: nowrap; }
+    .tk-alert { color: var(--red2); font: 700 11px 'DM Mono', monospace; letter-spacing: .06em; margin-right: 6px; }
+    .tk-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+    .tk-grid a { display: block; background: var(--bg3); border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; text-decoration: none; color: inherit; }
+    .tk-grid b { display: block; font: 600 16px 'DM Mono', monospace; }
+    .tk-grid span { font-size: 12px; color: var(--gray); }
+    .rel h3 a { color: inherit; text-decoration: none; } .rel h3 a:hover { color: var(--red2); }
+  </style>
+"""
+
+
+def name_of(t):
+    return NAMES.get(t, t)
+
+
+def ticker_page(t, n, rows):
+    nm = name_of(t)
+    kind = "crypto" if t in CRYPTO else "stock"
+    label = f"{nm} ({t})" if nm != t else f"${t}"
+    items = []
+    for r in rows:
+        h = re.sub(r"\s+", " ", r["headline"]).strip()
+        body = "\n".join([l for l in (r.get("content") or "").split("\n") if l.strip()][:3])
+        when = bd.to_et(r["created_at"])
+        stamp = f"{bd.short_date(when.date())}, {bd.hm(r['created_at'])}"
+        items.append(f'        <div class="rel"><h3>{"<span class=tk-alert>HIGH ALERT</span>" if r.get("high_alert") else ""}<a href="{SHARE}/n/{r["id"]}">{esc(h)}</a></h3><time datetime="{esc(r["created_at"])}">{stamp}</time>'
+                     + (f'<div class="dtext">{esc(body[:600])}</div>' if body else "") + "</div>")
+    latest = re.sub(r"\s+", " ", rows[0]["headline"]).strip() if rows else ""
+    title = f"{nm} ({t}) News Today — Latest Headlines | InstantNews"
+    desc = f"Latest {nm} ({t}) news and market-moving headlines, as they happen. Most recent: {latest}"[:300]
+    body = (f'      <div class="dcrumb"><a href="/ticker/">Tickers</a> / {esc(t)}</div>\n'
+            f'      <div class="tk-cta"><p>🔔 Get every <b>{esc(label)}</b> headline as a private Telegram message — free.</p><a class="tk-btn" href="{BOT}?start=follow_{t}" target="_blank" rel="noopener">Get {esc(t)} alerts</a></div>\n'
+            f'      <section class="dcard">\n' + ("\n".join(items) or '        <p class="dtext">No headlines yet.</p>') + '\n      </section>\n'
+            f'      <p class="dlinks">All market news live: <a href="/news.html">breaking news</a> · <a href="/calendar.html">economic calendar</a> · <a href="https://t.me/FastestNewsFeed" target="_blank" rel="noopener">Telegram @FastestNewsFeed</a> · <a href="/ticker/">all tickers</a></p>\n'
+            '      <p class="dnote">Headlines as published by InstantNews, newest first, times in New York time (ET). News and information only — not financial advice.</p>')
+    ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": title, "description": desc, "url": f"{SITE}/ticker/{t}.html",
+          "about": {"@type": "Thing", "name": nm}, "publisher": {"@type": "Organization", "name": "InstantNews", "url": SITE}}
+    html = bd.page(f"ticker/{t}.html", title, desc, f'{esc(nm)} <span>News</span>', f"${esc(t)} — latest headlines, as they happen", body, ld)
+    return html.replace("</head>", CSS_EXTRA + "</head>", 1)
+
+
+def main():
+    changed = []
+    tickers = [x for x in bd.get("/api/tickers?min=3") if re.fullmatch(r"[A-Z]{1,5}", x.get("ticker") or "")][:200]
+    built = []
+    for x in tickers:
+        t = x["ticker"]
+        try:
+            rows = bd.get(f"/api/news?ticker={t}&limit=30")
+        except Exception as e:
+            print("skip", t, e)
+            continue
+        if len(rows) < 3:
+            continue
+        bd.write(f"ticker/{t}.html", ticker_page(t, x["n"], rows), changed)
+        built.append((t, x["n"], rows[0]["created_at"]))
+    grid = "\n".join(f'          <a href="/ticker/{t}.html"><b>{esc(t)}</b><span>{esc(name_of(t))} · {n} headlines</span></a>' for t, n, _ in built)
+    body = (f'      <section class="dcard"><h2>Stocks &amp; crypto in the news</h2>\n        <div class="tk-grid">\n{grid}\n        </div></section>\n'
+            f'      <div class="tk-cta"><p>🔔 Follow any ticker on Telegram: open our bot and type <b>/follow NVDA</b>.</p><a class="tk-btn" href="{BOT}?start=follow_alerts" target="_blank" rel="noopener">Open the bot</a></div>\n'
+            '      <p class="dlinks">Live: <a href="/news.html">breaking news</a> · <a href="/calendar.html">economic calendar</a> · <a href="/data/">data archive</a></p>')
+    idx = bd.page("ticker/", "Stock & Crypto News by Ticker — InstantNews", "Latest market-moving headlines for every stock and coin in the news: Nvidia, Tesla, Apple, Bitcoin and more — with free Telegram alerts per ticker.",
+                  'Ticker <span>News</span>', "Headlines by stock and coin", body)
+    bd.write("ticker/index.html", idx.replace("</head>", CSS_EXTRA + "</head>", 1), changed)
+    sp = os.path.join(ROOT, "sitemap.xml")
+    sm = open(sp, encoding="utf-8").read()
+    urls = [f"  <url><loc>{SITE}/ticker/</loc><changefreq>daily</changefreq><priority>0.6</priority></url>"]
+    urls += [f"  <url><loc>{SITE}/ticker/{t}.html</loc><lastmod>{last[:10]}</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>" for t, _, last in built]
+    block = "<!-- TICKERS:START -->\n" + "\n".join(urls) + "\n  <!-- TICKERS:END -->"
+    sm2 = re.sub(r"<!-- TICKERS:START -->.*?<!-- TICKERS:END -->", lambda m: block, sm, count=1, flags=re.S) if "<!-- TICKERS:START -->" in sm else sm.replace("</urlset>", "  " + block + "\n</urlset>")
+    if sm2 != sm:
+        open(sp, "w", encoding="utf-8").write(sm2)
+        changed.append("sitemap.xml")
+    print(f"{len(built)} ticker pages, changed: {len(changed)} files")
+
+
+if __name__ == "__main__":
+    sys.exit(main())
