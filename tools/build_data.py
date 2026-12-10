@@ -206,13 +206,24 @@ def economic_pages(changed, days, imb_set):
     order = sorted(days)
     for i, d in enumerate(order):
         rel = sorted(days[d], key=lambda r: r["created_at"])
-        names = []
+        names, items = [], []
         for r in rel:
-            n = re.sub(r"^[^\w$]+", "", r["headline"]).strip()
-            if n and n not in names:
-                names.append(n)
-        items = "\n".join(f'        <div class="rel"><h3>{esc(re.sub(r"^[^A-Za-z0-9$]+", "", r["headline"]))}</h3><time>{hm(r["created_at"])}</time>'
-                          + (f'<div class="dtext">{esc(r.get("content"))}</div>' if r.get("content") else "") + "</div>" for r in rel)
+            h = re.sub(r"^[^A-Za-z0-9$]+", "", r["headline"]).strip()
+            m = re.match(r"^(.+?)\s+Actual\s+(\S+)\s*\((.*)\)\s*$", h)  # "US CPI YoY Actual 2.9% (Forecast 3.0%, Previous 3.0%)"
+            if m:
+                name = m.group(1).strip()
+                vals = [f"Actual {m.group(2)}"] + [v.strip() for v in m.group(3).split(",") if v.strip() and not re.match(r"^\w+ -$", v.strip())]
+                text = " · ".join(vals)
+            else:
+                name, text = (h, "") if len(h) <= 90 else ("Statement", h)
+            if r.get("content"):
+                text = (text + "\n" if text else "") + r["content"]
+            if name not in names and name != "Statement":
+                names.append(name)
+            items.append(f'        <div class="rel"><h3>{esc(name)}</h3><time>{hm(r["created_at"])}</time>' + (f'<div class="dtext">{esc(text)}</div>' if text else "") + "</div>")
+        items = "\n".join(items)
+        key = re.compile(r"Interest Rate|Funds Rate|CPI|Nonfarm|Payrolls|GDP|PCE|Retail Sales|Unemployment|ISM|PPI|JOLTS|Jobless|Consumer Confidence|Sentiment", re.I)
+        names = sorted(names, key=lambda n: 0 if key.search(n) else 1)
         prev = f'<a href="/data/us-economic/{order[i - 1]}.html">← {short_date(order[i - 1])}</a>' if i > 0 else "<span></span>"
         nxt = f'<a href="/data/us-economic/{order[i + 1]}.html">{short_date(order[i + 1])} →</a>' if i + 1 < len(order) else '<a href="/calendar.html">Live calendar →</a>'
         top = ", ".join(names[:3])
