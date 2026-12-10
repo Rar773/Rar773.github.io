@@ -23,8 +23,8 @@
   <meta name="twitter:image" content="https://instantnews24.net/og-image.png">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="/assets/site.css?v=202612101915">
-  <script src="/assets/app.js?v=202612101915"></script>
+  <link rel="stylesheet" href="/assets/site.css?v=202612102010">
+  <script src="/assets/app.js?v=202612102010"></script>
   <link rel="alternate" type="application/rss+xml" title="InstantNews — Breaking Financial News" href="https://instantnews24.net/feed.xml">
   <!-- HEAD:END -->
   <link rel="stylesheet" href="/assets/fonts.css">
@@ -61,7 +61,7 @@
     .tk-btn { display: inline-block; padding: 10px 16px; border-radius: 10px; background: #229ed9; color: #fff; font-weight: 700; text-decoration: none; white-space: nowrap; }
     .tk-alert { color: var(--red2); font: 700 11px 'DM Mono', monospace; letter-spacing: .06em; margin-right: 6px; }
     .tk-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
-    .tk-grid a { display: block; background: var(--bg3); border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; text-decoration: none; color: inherit; }
+    .tk-grid a { display: block; padding-right: 52px !important; background: var(--bg3); border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; text-decoration: none; color: inherit; }
     .tk-grid b { display: block; font: 600 16px 'DM Mono', monospace; }
     .tk-grid span { font-size: 12px; color: var(--gray); }
     .rel h3 a { color: inherit; text-decoration: none; } .rel h3 a:hover { color: var(--red2); }
@@ -108,30 +108,37 @@
   <main id="main">
     <div class="page-header">
       <h1 class="page-title">Ticker <span>News</span></h1>
-      <div class="page-subtitle">Headlines by stock and coin</div>
+      <div class="page-subtitle">Headlines by stock and coin — tap 🔔 for free alerts</div>
     </div>
     <div class="dwrap">
-      <section class="dcard"><h2>Stocks &amp; crypto in the news</h2>
+      <section class="dcard" data-picker><h2>Stocks &amp; crypto in the news</h2>
+        <p class="dtext" style="margin-bottom:14px">Open a ticker for its latest headlines — or tap 🔔 on the ones you want alerts for, add your own, and send them all to Telegram in one click. Free.</p>
         <div class="tk-grid">
-          <a href="/ticker/NVDA.html"><b>NVDA</b><span>Nvidia · 190 headlines</span></a>
-          <a href="/ticker/ANT.html"><b>ANT</b><span>Anthropic · 30 headlines</span></a>
-          <a href="/ticker/GOOGL.html"><b>GOOGL</b><span>Alphabet (Google) · 19 headlines</span></a>
-          <a href="/ticker/AMZN.html"><b>AMZN</b><span>Amazon · 15 headlines</span></a>
-          <a href="/ticker/TSLA.html"><b>TSLA</b><span>Tesla · 13 headlines</span></a>
-          <a href="/ticker/META.html"><b>META</b><span>Meta Platforms · 12 headlines</span></a>
-          <a href="/ticker/CRWV.html"><b>CRWV</b><span>CoreWeave · 11 headlines</span></a>
-          <a href="/ticker/SPCX.html"><b>SPCX</b><span>SpaceX · 9 headlines</span></a>
-          <a href="/ticker/AAPL.html"><b>AAPL</b><span>Apple · 9 headlines</span></a>
-          <a href="/ticker/IBM.html"><b>IBM</b><span>IBM · 5 headlines</span></a>
-          <a href="/ticker/MSFT.html"><b>MSFT</b><span>Microsoft · 5 headlines</span></a>
-          <a href="/ticker/C.html"><b>C</b><span>Citigroup · 5 headlines</span></a>
-          <a href="/ticker/SPY.html"><b>SPY</b><span>SPDR S&amp;P 500 ETF · 5 headlines</span></a>
-          <a href="/ticker/JPM.html"><b>JPM</b><span>JPMorgan Chase · 4 headlines</span></a>
-          <a href="/ticker/WLFI.html"><b>WLFI</b><span>World Liberty Financial · 4 headlines</span></a>
-          <a href="/ticker/XOM.html"><b>XOM</b><span>Exxon Mobil · 3 headlines</span></a>
-        </div></section>
-      <div class="tk-cta"><p>🔔 Follow any ticker on Telegram: open our bot and type <b>/follow NVDA</b>.</p><a class="tk-btn" href="https://t.me/InstantNewsLiveBot?start=follow_alerts" target="_blank" rel="noopener">Open the bot</a></div>
-      <p class="dlinks">Live: <a href="/news.html">breaking news</a> · <a href="/calendar.html">economic calendar</a> · <a href="/data/">data archive</a></p>
+          <div class="tk-card-wrap"><a href="/ticker/NVDA.html"><b>NVDA</b><span>Nvidia · 195 headlines</span></a><button type="button" class="pk-chip" data-term="$NVDA" aria-pressed="false" aria-label="Alerts for NVDA" title="Get NVDA alerts on Telegram">🔔</button></div>
+          <div class="tk-card-wrap"><a href="/ticker/ANT.html"><b>ANT</b><span>Anthropic · 30 headlines</span></a><button type="button" class="pk-chip" data-term="$ANT" aria-pressed="false" aria-label="Alerts for ANT" title="Get ANT alerts on Telegram">🔔</button></div>
+          <div class="tk-card-wrap"><a href="/ticker/GOOGL.html"><b>GOOGL</b><span>Alphabet (Google) · 19 headlines</span></a><button type="button" class="pk-chip" data-term="$GOOGL" aria-pressed="false" aria-label="Alerts for GOOGL" title="Get GOOGL alerts on Telegram">🔔</button></div>
+          <div class="tk-card-wrap"><a href="/ticker/AMZN.html"><b>AMZN</b><span>Amazon · 15 headlines</span></a><button type="button" class="pk-chip" data-term="$AMZN" aria-pressed="false" aria-label="Alerts for AMZN" title="Get AMZN alerts on Telegram">🔔</button></div>
+          <div class="tk-card-wrap"><a href="/ticker/TSLA.html"><b>TSLA</b><span>Tesla · 13 headlines</span></a><button type="button" class="pk-chip" data-term="$TSLA" aria-pressed="false" aria-label="Alerts for TSLA" title="Get TSLA alerts on Telegram">🔔</button></div>
+          <div class="tk-card-wrap"><a href="/ticker/META.html"><b>META</b><span>Meta Platforms · 12 headlines</span></a><button type="button" class="pk-chip" data-term="$META" aria-pressed="false" aria-label="Alerts for META" title="Get META alerts on Telegram">🔔</button></div>
+          <div class="tk-card-wrap"><a href="/ticker/CRWV.html"><b>CRWV</b><span>CoreWeave · 11 headlines</span></a><button type="button" class="pk-chip" data-term="$CRWV" aria-pressed="false" aria-label="Alerts for CRWV" title="Get CRWV alerts on Telegram">🔔</button></div>
+          <div class="tk-card-wrap"><a href="/ticker/SPCX.html"><b>SPCX</b><span>SpaceX · 9 headlines</span></a><button type="button" class="pk-chip" data-term="$SPCX" aria-pressed="false" aria-label="Alerts for SPCX" title="Get SPCX alerts on Telegram">🔔</button></div>
+          <div class="tk-card-wrap"><a href="/ticker/AAPL.html"><b>AAPL</b><span>Apple · 9 headlines</span></a><button type="button" class="pk-chip" data-term="$AAPL" aria-pressed="false" aria-label="Alerts for AAPL" title="Get AAPL alerts on Telegram">🔔</button></div>
+          <div class="tk-card-wrap"><a href="/ticker/IBM.html"><b>IBM</b><span>IBM · 5 headlines</span></a><button type="button" class="pk-chip" data-term="$IBM" aria-pressed="false" aria-label="Alerts for IBM" title="Get IBM alerts on Telegram">🔔</button></div>
+          <div class="tk-card-wrap"><a href="/ticker/MSFT.html"><b>MSFT</b><span>Microsoft · 5 headlines</span></a><button type="button" class="pk-chip" data-term="$MSFT" aria-pressed="false" aria-label="Alerts for MSFT" title="Get MSFT alerts on Telegram">🔔</button></div>
+          <div class="tk-card-wrap"><a href="/ticker/C.html"><b>C</b><span>Citigroup · 5 headlines</span></a><button type="button" class="pk-chip" data-term="$C" aria-pressed="false" aria-label="Alerts for C" title="Get C alerts on Telegram">🔔</button></div>
+          <div class="tk-card-wrap"><a href="/ticker/SPY.html"><b>SPY</b><span>SPDR S&amp;P 500 ETF · 5 headlines</span></a><button type="button" class="pk-chip" data-term="$SPY" aria-pressed="false" aria-label="Alerts for SPY" title="Get SPY alerts on Telegram">🔔</button></div>
+          <div class="tk-card-wrap"><a href="/ticker/JPM.html"><b>JPM</b><span>JPMorgan Chase · 4 headlines</span></a><button type="button" class="pk-chip" data-term="$JPM" aria-pressed="false" aria-label="Alerts for JPM" title="Get JPM alerts on Telegram">🔔</button></div>
+          <div class="tk-card-wrap"><a href="/ticker/WLFI.html"><b>WLFI</b><span>World Liberty Financial · 4 headlines</span></a><button type="button" class="pk-chip" data-term="$WLFI" aria-pressed="false" aria-label="Alerts for WLFI" title="Get WLFI alerts on Telegram">🔔</button></div>
+          <div class="tk-card-wrap"><a href="/ticker/XOM.html"><b>XOM</b><span>Exxon Mobil · 3 headlines</span></a><button type="button" class="pk-chip" data-term="$XOM" aria-pressed="false" aria-label="Alerts for XOM" title="Get XOM alerts on Telegram">🔔</button></div>
+        </div>
+        <div class="pk-group"><div class="pk-label">Add your own ticker or word</div>
+          <form class="pk-add" autocomplete="off"><input maxlength="40" placeholder="e.g. COIN, NFLX, BTC, tariffs" aria-label="Add a ticker or a word"><button type="submit">Add</button></form>
+          <div class="pk-chips pk-extra" style="margin-top:10px"></div></div>
+        <div class="pk-bar pk-sticky"><span class="pk-count">Nothing selected yet</span><button type="button" class="pk-go" disabled>Send to Telegram →</button></div>
+        <div class="pk-msg" role="status" aria-live="polite"></div>
+      </section>
+      <script src="/assets/picker.js" defer></script>
+      <p class="dlinks">More alerts (Fed, US data, HIGH ALERTs): <a href="/alerts.html#picker">alerts page</a> · Live: <a href="/news.html">breaking news</a> · <a href="/calendar.html">economic calendar</a> · <a href="/data/">data archive</a></p>
     </div>
   </main>
 
