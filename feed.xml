@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 16:52:44 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 17:11:00 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Senate is poised to take key procedural step to fund the government; senate procedural vote on stopgap funding bill is ongoing. Voting continues</title>
+      <link>https://n.instantnews24.net/n/3542</link>
+      <guid isPermaLink="false">instantnews-3542</guid>
+      <pubDate>Fri, 11 Dec 2026 17:11:00 +0000</pubDate>
+      <category>other</category>
+      <description>Senate is poised to take key procedural step to fund the government; senate procedural vote on stopgap funding bill is ongoing. Voting continues</description>
+    </item>
+    <item>
+      <title>Trump: We have additionally asked for ceasefires on December 24th, 25th, and 26th, and that is being considered by both sides.</title>
+      <link>https://n.instantnews24.net/n/3541</link>
+      <guid isPermaLink="false">instantnews-3541</guid>
+      <pubDate>Fri, 11 Dec 2026 17:07:57 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Trump: We have additionally asked for ceasefires on December 24th, 25th, and 26th, and that is being considered by both sides.</description>
+    </item>
+    <item>
+      <title>Trump: Putin agreed to a holiday ceasefire Dec 31-Jan 2, and again from January 6th through January 8th</title>
+      <link>https://n.instantnews24.net/n/3540</link>
+      <guid isPermaLink="false">instantnews-3540</guid>
+      <pubDate>Fri, 11 Dec 2026 17:06:56 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Trump: Putin agreed to a holiday ceasefire Dec 31-Jan 2, and again from January 6th through January 8th</description>
+    </item>
     <item>
       <title>French PM Lecornu: We have avoided, for now, risk of a financial crisis.</title>
       <link>https://n.instantnews24.net/n/3539</link>
@@ -395,30 +419,6 @@ Traders expect Bitcoin to stay between $41,000 and $51,000 into 2027, with FxPro
       <pubDate>Fri, 11 Dec 2026 14:49:43 +0000</pubDate>
       <category>fed</category>
       <description>Fed&#x27;s Goolsbee: Earlier favorable inflation readings were a blip.</description>
-    </item>
-    <item>
-      <title>GOOLSBEE: ON ECONOMIC DATA, WE WERE SNIFFING, NOW WE ARE WALKING</title>
-      <link>https://n.instantnews24.net/n/3492</link>
-      <guid isPermaLink="false">instantnews-3492</guid>
-      <pubDate>Fri, 11 Dec 2026 14:48:45 +0000</pubDate>
-      <category>other</category>
-      <description>GOOLSBEE: ON ECONOMIC DATA, WE WERE SNIFFING, NOW WE ARE WALKING</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Goolsbee: It&#x27;s definitely possible that the Fed is late.</title>
-      <link>https://n.instantnews24.net/n/3491</link>
-      <guid isPermaLink="false">instantnews-3491</guid>
-      <pubDate>Fri, 11 Dec 2026 14:48:42 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Goolsbee: It&#x27;s definitely possible that the Fed is late.</description>
-    </item>
-    <item>
-      <title>Senate democrats open probe into Trump administration&#x27;s use of $300 million TikTok settlement to fund arch, other projects -- letter</title>
-      <link>https://n.instantnews24.net/n/3490</link>
-      <guid isPermaLink="false">instantnews-3490</guid>
-      <pubDate>Fri, 11 Dec 2026 14:39:44 +0000</pubDate>
-      <category>other</category>
-      <description>Senate democrats open probe into Trump administration&#x27;s use of $300 million TikTok settlement to fund arch, other projects -- letter</description>
     </item>
   </channel>
 </rss>
