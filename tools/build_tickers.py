@@ -29,13 +29,18 @@ CSS_EXTRA = """  <style>
     .tk-grid a { display: block; padding-right: 52px !important; background: var(--bg3); border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; text-decoration: none; color: inherit; }
     .tk-grid b { display: block; font: 600 16px 'DM Mono', monospace; }
     .tk-grid span { font-size: 12px; color: var(--gray); }
+    .tk-about h2 { font-size: 17px; margin: 0 0 8px; } .tk-about .dtext { margin: 0; line-height: 1.6; }
+    .tk-upd { margin: 8px 0 0; font-size: 12px; color: var(--gray); }
     .rel h3 a { color: inherit; text-decoration: none; } .rel h3 a:hover { color: var(--red2); }
   </style>
 """
 
 
+ABOUT = {}  # ticker -> {"name", "about", "updated_at"} from the bot (/api/ticker-about), 11 Dec 2026
+
+
 def name_of(t):
-    return NAMES.get(t, t)
+    return NAMES.get(t) or (ABOUT.get(t) or {}).get("name") or t
 
 
 def ticker_page(t, n, rows):
@@ -52,8 +57,13 @@ def ticker_page(t, n, rows):
                      + (f'<div class="dtext">{esc(body[:600])}</div>' if body else "") + "</div>")
     latest = re.sub(r"\s+", " ", rows[0]["headline"]).strip() if rows else ""
     title = f"{nm} ({t}) News Today — Latest Headlines | InstantNews"
-    desc = f"Latest {nm} ({t}) news and market-moving headlines, as they happen. Most recent: {latest}"[:300]
+    ab = ABOUT.get(t) or {}
+    about = (ab.get("about") or "").strip()
+    desc = (f"{nm} ({t}) news today: {about}" if about else f"Latest {nm} ({t}) news and market-moving headlines, as they happen. Most recent: {latest}")[:300]
+    about_html = (f'      <section class="dcard tk-about"><h2>About {esc(label)}</h2><p class="dtext">{esc(about)}</p>'
+                  f'<p class="tk-upd">Summary of our recent headlines · updated {esc(bd.short_date(bd.to_et(ab["updated_at"]).date()))}</p></section>\n') if about else ""
     body = (f'      <div class="dcrumb"><a href="/ticker/">Tickers</a> / {esc(t)}</div>\n'
+            + about_html +
             f'      <div class="tk-cta"><p>🔔 Get every <b>{esc(label)}</b> headline as a private Telegram message — free.</p><a class="tk-btn" href="{BOT}?start=follow_{t}" target="_blank" rel="noopener">Get {esc(t)} alerts</a></div>\n'
             f'      <section class="dcard">\n' + ("\n".join(items) or '        <p class="dtext">No headlines yet.</p>') + '\n      </section>\n'
             f'      <p class="dlinks">All market news live: <a href="/news.html">breaking news</a> · <a href="/calendar.html">economic calendar</a> · <a href="https://t.me/FastestNewsFeed" target="_blank" rel="noopener">Telegram @FastestNewsFeed</a> · <a href="/ticker/">all tickers</a></p>\n'
@@ -66,6 +76,12 @@ def ticker_page(t, n, rows):
 
 def main():
     changed = []
+    try:
+        for a in bd.get("/api/ticker-about"):
+            if (a.get("about") or "").strip():
+                ABOUT[a["ticker"]] = a
+    except Exception as e:
+        print("ticker about: not available", e)
     tickers = [x for x in bd.get("/api/tickers?min=3") if re.fullmatch(r"[A-Z]{1,5}", x.get("ticker") or "")][:200]
     built = []
     for x in tickers:
