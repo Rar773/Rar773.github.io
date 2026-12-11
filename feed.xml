@@ -6,434 +6,417 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 22:43:53 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 12:18:29 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
     <item>
-      <title>Microchip and PMC Solutions accelerate transition to post-quantum cryptography</title>
-      <link>https://n.instantnews24.net/n/3418</link>
-      <guid isPermaLink="false">instantnews-3418</guid>
-      <pubDate>Thu, 10 Dec 2026 22:43:53 +0000</pubDate>
-      <category>other</category>
-      <description>Microchip and PMC Solutions accelerate transition to post-quantum cryptography</description>
-    </item>
-    <item>
-      <title>U.S. House backs resolution limiting Trump’s war powers on Iran</title>
-      <link>https://n.instantnews24.net/n/3417</link>
-      <guid isPermaLink="false">instantnews-3417</guid>
-      <pubDate>Thu, 10 Dec 2026 22:39:49 +0000</pubDate>
+      <title>Wells fargo warns ctas will keep selling U.S. stocks unless s&amp;p 500 breaks 7,400</title>
+      <link>https://n.instantnews24.net/n/3468</link>
+      <guid isPermaLink="false">instantnews-3468</guid>
+      <pubDate>Fri, 11 Dec 2026 12:18:29 +0000</pubDate>
       <category>geopolitics</category>
-      <description>U.S. House backs resolution limiting Trump’s war powers on Iran</description>
+      <description>CTAs sold $4 billion in U.S. stocks over the past week, bringing their net short positioning to $16 billion.
+Dealer gamma exposure is at the 1.8th percentile since 2016, raising the risk of amplified market volatility. Options markets imply a 2.7% S&amp;P 500 move over the next five days, with an estimated range of 6,850–7,250.
+Wells Fargo also reports signs of retail investor fatigue, particularly in semiconductors, as ETF inflows slow.</description>
     </item>
     <item>
-      <title>US House intelligence committee chairman Crawford: disappointed by Nvidia CEO Jensen Huang&#x27;s failure to answer some questions $NVDA</title>
-      <link>https://n.instantnews24.net/n/3416</link>
-      <guid isPermaLink="false">instantnews-3416</guid>
-      <pubDate>Thu, 10 Dec 2026 22:24:34 +0000</pubDate>
-      <category>markets</category>
-      <description>US House intelligence committee chairman Crawford: disappointed by Nvidia CEO Jensen Huang&#x27;s failure to answer some questions $NVDA</description>
-    </item>
-    <item>
-      <title>Earthquake magnitude 4.6 hits Caraballeda, Venezuela: USGS</title>
-      <link>https://n.instantnews24.net/n/3415</link>
-      <guid isPermaLink="false">instantnews-3415</guid>
-      <pubDate>Thu, 10 Dec 2026 22:04:14 +0000</pubDate>
-      <category>other</category>
-      <description>Earthquake magnitude 4.6 hits Caraballeda, Venezuela: USGS</description>
-    </item>
-    <item>
-      <title>IMF: executive board approves $105 million in urgent financial aid for Nepal</title>
-      <link>https://n.instantnews24.net/n/3414</link>
-      <guid isPermaLink="false">instantnews-3414</guid>
-      <pubDate>Thu, 10 Dec 2026 22:02:12 +0000</pubDate>
-      <category>other</category>
-      <description>IMF: executive board approves $105 million in urgent financial aid for Nepal</description>
-    </item>
-    <item>
-      <title>House Intel Committee Ranking Democrat Himes: Ability to protect supply chains, especially in chips, is about as leaky as it can get; retrospective view is one of negligence. $INTC</title>
-      <link>https://n.instantnews24.net/n/3413</link>
-      <guid isPermaLink="false">instantnews-3413</guid>
-      <pubDate>Thu, 10 Dec 2026 21:55:05 +0000</pubDate>
-      <category>markets</category>
-      <description>House Intel Committee Ranking Democrat Himes: Ability to protect supply chains, especially in chips, is about as leaky as it can get; retrospective view is one of negligence. $INTC</description>
-    </item>
-    <item>
-      <title>North Korea: Nuclear weapons are inviolable and irreversible</title>
-      <link>https://n.instantnews24.net/n/3412</link>
-      <guid isPermaLink="false">instantnews-3412</guid>
-      <pubDate>Thu, 10 Dec 2026 21:53:03 +0000</pubDate>
-      <category>other</category>
-      <description>North Korea: Nuclear weapons are inviolable and irreversible</description>
-    </item>
-    <item>
-      <title>Huang leaves the Capitol after the House Intel Committee hearing. $INTC</title>
-      <link>https://n.instantnews24.net/n/3411</link>
-      <guid isPermaLink="false">instantnews-3411</guid>
-      <pubDate>Thu, 10 Dec 2026 21:51:01 +0000</pubDate>
-      <category>markets</category>
-      <description>Huang leaves the Capitol after the House Intel Committee hearing. $INTC</description>
-    </item>
-    <item>
-      <title>US Rep. Crenshaw: Huang didn&#x27;t answer more than in past hearings. $NVDA</title>
-      <link>https://n.instantnews24.net/n/3410</link>
-      <guid isPermaLink="false">instantnews-3410</guid>
-      <pubDate>Thu, 10 Dec 2026 21:46:57 +0000</pubDate>
-      <category>markets</category>
-      <description>US Rep. Crenshaw: Huang didn&#x27;t answer more than in past hearings. $NVDA</description>
-    </item>
-    <item>
-      <title>Australia Treasurer: Cyber attacks have become more automated, more aggressive, and more frequent.</title>
-      <link>https://n.instantnews24.net/n/3409</link>
-      <guid isPermaLink="false">instantnews-3409</guid>
-      <pubDate>Thu, 10 Dec 2026 21:36:47 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Australia Treasurer: Cyber attacks have become more automated, more aggressive, and more frequent.</description>
-    </item>
-    <item>
-      <title>Australia Treasurer: Recent cyber attacks in Australia add to volatility and vulnerability in the economy.</title>
-      <link>https://n.instantnews24.net/n/3408</link>
-      <guid isPermaLink="false">instantnews-3408</guid>
-      <pubDate>Thu, 10 Dec 2026 21:35:46 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Australia Treasurer: Recent cyber attacks in Australia add to volatility and vulnerability in the economy.</description>
-    </item>
-    <item>
-      <title>US Representative Crenshaw, upon leaving the Huang classified hearing: I was hoping to come out of this and be less concerned, and I&#x27;m not less concerned. $NVDA</title>
-      <link>https://n.instantnews24.net/n/3407</link>
-      <guid isPermaLink="false">instantnews-3407</guid>
-      <pubDate>Thu, 10 Dec 2026 21:25:36 +0000</pubDate>
-      <category>markets</category>
-      <description>US Representative Crenshaw, upon leaving the Huang classified hearing: I was hoping to come out of this and be less concerned, and I&#x27;m not less concerned. $NVDA</description>
-    </item>
-    <item>
-      <title>$COST Costco Q1 Earnings</title>
-      <link>https://n.instantnews24.net/n/3406</link>
-      <guid isPermaLink="false">instantnews-3406</guid>
-      <pubDate>Thu, 10 Dec 2026 21:16:27 +0000</pubDate>
-      <category>markets</category>
-      <description>EPS $5.66, est. $4.96
-Revenue $75.77B, est. $74.92B
-Total company comparable sales including gas &amp; FX +11%, est. +9.72%
-Total company comparable sales excluding gas &amp; FX +7.7%, est. +7.07%</description>
-    </item>
-    <item>
-      <title>Commerce links BigcOmmerce merchants to Google AI via UCP. $GOOGL</title>
-      <link>https://n.instantnews24.net/n/3405</link>
-      <guid isPermaLink="false">instantnews-3405</guid>
-      <pubDate>Thu, 10 Dec 2026 21:11:22 +0000</pubDate>
-      <category>markets</category>
-      <description>Commerce links BigcOmmerce merchants to Google AI via UCP. $GOOGL</description>
-    </item>
-    <item>
-      <title>Commerce: Merchants now can make sales in Google Search and Gemini. $GOOGL</title>
-      <link>https://n.instantnews24.net/n/3404</link>
-      <guid isPermaLink="false">instantnews-3404</guid>
-      <pubDate>Thu, 10 Dec 2026 21:11:22 +0000</pubDate>
-      <category>markets</category>
-      <description>Commerce: Merchants now can make sales in Google Search and Gemini. $GOOGL</description>
-    </item>
-    <item>
-      <title>North Korea condemns South Korea-US Nuclear Consultative Group</title>
-      <link>https://n.instantnews24.net/n/3403</link>
-      <guid isPermaLink="false">instantnews-3403</guid>
-      <pubDate>Thu, 10 Dec 2026 21:08:19 +0000</pubDate>
-      <category>other</category>
-      <description>North Korea condemns South Korea-US Nuclear Consultative Group</description>
-    </item>
-    <item>
-      <title>🇺🇸 Over $2 trillion wiped out from the US stock market today.</title>
-      <link>https://n.instantnews24.net/n/3402</link>
-      <guid isPermaLink="false">instantnews-3402</guid>
-      <pubDate>Thu, 10 Dec 2026 21:00:12 +0000</pubDate>
-      <category>markets</category>
-      <description>🇺🇸 Over $2 trillion wiped out from the US stock market today.</description>
-    </item>
-    <item>
-      <title>Iran: Ships visiting Israeli ports face 2-year Hormuz ban.</title>
-      <link>https://n.instantnews24.net/n/3401</link>
-      <guid isPermaLink="false">instantnews-3401</guid>
-      <pubDate>Thu, 10 Dec 2026 20:58:09 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Iran: Ships visiting Israeli ports face 2-year Hormuz ban.</description>
-    </item>
-    <item>
-      <title>🚨 US Dollar Index Surges as Traders Bet on More Fed Rate Hikes</title>
-      <link>https://n.instantnews24.net/n/3400</link>
-      <guid isPermaLink="false">instantnews-3400</guid>
-      <pubDate>Thu, 10 Dec 2026 20:54:07 +0000</pubDate>
+      <title>Poll: BoE to raise bank rate to 4.25% on December 17th, said 34 of 60 economists, majority shifts from no move in updated December 10th poll</title>
+      <link>https://n.instantnews24.net/n/3467</link>
+      <guid isPermaLink="false">instantnews-3467</guid>
+      <pubDate>Fri, 11 Dec 2026 12:17:13 +0000</pubDate>
       <category>fed</category>
-      <description>The US dollar index (DXY) posted a strong daily gain, extending the rally that started in early November. Traders and investment firms are betting on additional Federal Reserve interest‑rate hikes, a move that historically weighs on risk assets such as stocks and cryptocurrency.</description>
+      <description>Poll: BoE to raise bank rate to 4.25% on December 17th, said 34 of 60 economists, majority shifts from no move in updated December 10th poll</description>
     </item>
     <item>
-      <title>US Commerce Secretary Lutnick on chip diversions: We will see more indictments.</title>
-      <link>https://n.instantnews24.net/n/3399</link>
-      <guid isPermaLink="false">instantnews-3399</guid>
-      <pubDate>Thu, 10 Dec 2026 20:51:02 +0000</pubDate>
+      <title>YARDENI SEES POSSIBLE MARKET BOTTOM AFTER CAPITULATION SELLOFF</title>
+      <link>https://n.instantnews24.net/n/3466</link>
+      <guid isPermaLink="false">instantnews-3466</guid>
+      <pubDate>Fri, 11 Dec 2026 12:15:16 +0000</pubDate>
       <category>other</category>
-      <description>US Commerce Secretary Lutnick on chip diversions: We will see more indictments.</description>
+      <description>Yardeni Research says Thursday’s broad market selloff may signal capitulation, with major indexes likely to hold their November 20 correction lows. The S&amp;P 500 fell 2.91%, the Nasdaq dropped 3.03% and the Dow slid 3.14% after the Fed’s hawkish rate decision. Yardeni notes stocks could fall further but argues that widespread bearishness and capitulation often coincide with market bottoms. The firm expects one more Fed hike in 2027, with rates peaking at 4.25%–4.50%, and sees tightening credit for risky AI borrowers as a possible check on broader financial instability.</description>
     </item>
     <item>
-      <title>US Commerce Secretary Lutnick: We have increased end-use checks by 40% this year.</title>
-      <link>https://n.instantnews24.net/n/3398</link>
-      <guid isPermaLink="false">instantnews-3398</guid>
-      <pubDate>Thu, 10 Dec 2026 20:49:00 +0000</pubDate>
-      <category>other</category>
-      <description>US Commerce Secretary Lutnick: We have increased end-use checks by 40% this year.</description>
-    </item>
-    <item>
-      <title>US Attorney General Blanche: This week&#x27;s indictment shows elaborate chip diversion.</title>
-      <link>https://n.instantnews24.net/n/3397</link>
-      <guid isPermaLink="false">instantnews-3397</guid>
-      <pubDate>Thu, 10 Dec 2026 20:46:58 +0000</pubDate>
-      <category>other</category>
-      <description>US Attorney General Blanche: This week&#x27;s indictment shows elaborate chip diversion.</description>
-    </item>
-    <item>
-      <title>White House touts $700 million in savings from EU methane delay</title>
-      <link>https://n.instantnews24.net/n/3396</link>
-      <guid isPermaLink="false">instantnews-3396</guid>
-      <pubDate>Thu, 10 Dec 2026 20:43:55 +0000</pubDate>
-      <category>other</category>
-      <description>White House touts $700 million in savings from EU methane delay</description>
-    </item>
-    <item>
-      <title>Nestlé reports security breach, investigation underway</title>
-      <link>https://n.instantnews24.net/n/3395</link>
-      <guid isPermaLink="false">instantnews-3395</guid>
-      <pubDate>Thu, 10 Dec 2026 20:35:30 +0000</pubDate>
-      <category>other</category>
-      <description>The company is investigating the incident and assessing its impact on operations, with further details expected as the situation develops.</description>
-    </item>
-    <item>
-      <title>US House of Representatives blocks defense policy and surveillance bills, complicating chances of passage this year</title>
-      <link>https://n.instantnews24.net/n/3394</link>
-      <guid isPermaLink="false">instantnews-3394</guid>
-      <pubDate>Thu, 10 Dec 2026 20:34:46 +0000</pubDate>
-      <category>other</category>
-      <description>US House of Representatives blocks defense policy and surveillance bills, complicating chances of passage this year</description>
-    </item>
-    <item>
-      <title>US Secretary of State Rubio is going to attend the G20 leaders’ summit in Miami.</title>
-      <link>https://n.instantnews24.net/n/3393</link>
-      <guid isPermaLink="false">instantnews-3393</guid>
-      <pubDate>Thu, 10 Dec 2026 20:33:45 +0000</pubDate>
-      <category>other</category>
-      <description>US Secretary of State Rubio is going to attend the G20 leaders’ summit in Miami.</description>
-    </item>
-    <item>
-      <title>⚠️🇺🇸 Microsoft urges immediate release of patches for Windows and servers due to critical zero-day attacks on IIS. The company emphasizes the need for urgent updates and fixes to address these vulnerabilities. $MSFT</title>
-      <link>https://n.instantnews24.net/n/3392</link>
-      <guid isPermaLink="false">instantnews-3392</guid>
-      <pubDate>Thu, 10 Dec 2026 20:30:07 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>⚠️🇺🇸 Microsoft urges immediate release of patches for Windows and servers due to critical zero-day attacks on IIS. The company emphasizes the need for urgent updates and fixes to address these vulnerabilities. $MSFT</description>
-    </item>
-    <item>
-      <title>Records show Megaspeed authorized a Chinese businessman accused of Nvidia chip smuggling to sell its services in Southeast Asia. $NVDA</title>
-      <link>https://n.instantnews24.net/n/3391</link>
-      <guid isPermaLink="false">instantnews-3391</guid>
-      <pubDate>Thu, 10 Dec 2026 20:29:41 +0000</pubDate>
+      <title>Analysts to start rating Anthropic shares on Dec 14</title>
+      <link>https://n.instantnews24.net/n/3465</link>
+      <guid isPermaLink="false">instantnews-3465</guid>
+      <pubDate>Fri, 11 Dec 2026 12:14:45 +0000</pubDate>
       <category>markets</category>
-      <description>Records show Megaspeed authorized a Chinese businessman accused of Nvidia chip smuggling to sell its services in Southeast Asia. $NVDA</description>
+      <description>Starting Monday, December 14, analysts will issue their first recommendations on Anthropic’s stock since its IPO, putting the share price to a key test amid ongoing AI concerns.</description>
     </item>
     <item>
-      <title>Israel&#x27;s Eisenkot wins parliament confidence vote</title>
-      <link>https://n.instantnews24.net/n/3390</link>
-      <guid isPermaLink="false">instantnews-3390</guid>
-      <pubDate>Thu, 10 Dec 2026 20:15:27 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Israel&#x27;s Eisenkot wins parliament confidence vote</description>
-    </item>
-    <item>
-      <title>Brent crude futures settle at $90.18/bbl, up 48 cents, 0.54%.</title>
-      <link>https://n.instantnews24.net/n/3389</link>
-      <guid isPermaLink="false">instantnews-3389</guid>
-      <pubDate>Thu, 10 Dec 2026 19:44:24 +0000</pubDate>
-      <category>energy</category>
-      <description>Brent crude futures settle at $90.18/bbl, up 48 cents, 0.54%.</description>
-    </item>
-    <item>
-      <title>Nscale also mulls bridge financing and a credit backstop with NVIDIA</title>
-      <link>https://n.instantnews24.net/n/3388</link>
-      <guid isPermaLink="false">instantnews-3388</guid>
-      <pubDate>Thu, 10 Dec 2026 19:36:16 +0000</pubDate>
-      <category>other</category>
-      <description>Nscale also mulls bridge financing and a credit backstop with NVIDIA</description>
-    </item>
-    <item>
-      <title>Nscale’s board is holding talks on urgently raising capital, including the option of selling its flagship West Virginia data centre site</title>
-      <link>https://n.instantnews24.net/n/3387</link>
-      <guid isPermaLink="false">instantnews-3387</guid>
-      <pubDate>Thu, 10 Dec 2026 19:33:13 +0000</pubDate>
-      <category>other</category>
-      <description>Nscale’s board is holding talks on urgently raising capital, including the option of selling its flagship West Virginia data centre site</description>
-    </item>
-    <item>
-      <title>Nscale board considers selling off flagship West Virginia site</title>
-      <link>https://n.instantnews24.net/n/3386</link>
-      <guid isPermaLink="false">instantnews-3386</guid>
-      <pubDate>Thu, 10 Dec 2026 19:32:12 +0000</pubDate>
-      <category>other</category>
-      <description>Nscale board considers selling off flagship West Virginia site</description>
-    </item>
-    <item>
-      <title>NYMEX WTI crude futures settle at $81.91 a barrel, down 10 cents, 0.12%</title>
-      <link>https://n.instantnews24.net/n/3385</link>
-      <guid isPermaLink="false">instantnews-3385</guid>
-      <pubDate>Thu, 10 Dec 2026 19:31:11 +0000</pubDate>
-      <category>energy</category>
-      <description>NYMEX WTI crude futures settle at $81.91 a barrel, down 10 cents, 0.12%</description>
-    </item>
-    <item>
-      <title>South Korea, US agree to resume talks on nuclear-powered submarines and nuclear fuel enrichment - Yonhap, citing National Security Adviser Wi Sung-lac.</title>
-      <link>https://n.instantnews24.net/n/3384</link>
-      <guid isPermaLink="false">instantnews-3384</guid>
-      <pubDate>Thu, 10 Dec 2026 19:28:08 +0000</pubDate>
-      <category>other</category>
-      <description>South Korea, US agree to resume talks on nuclear-powered submarines and nuclear fuel enrichment - Yonhap, citing National Security Adviser Wi Sung-lac.</description>
-    </item>
-    <item>
-      <title>Microsoft releases an out-of-band IIS security update. $MSFT</title>
-      <link>https://n.instantnews24.net/n/3383</link>
-      <guid isPermaLink="false">instantnews-3383</guid>
-      <pubDate>Thu, 10 Dec 2026 19:25:05 +0000</pubDate>
-      <category>markets</category>
-      <description>Microsoft releases an out-of-band IIS security update. $MSFT</description>
-    </item>
-    <item>
-      <title>Iran shuts all schools and universities due to a gas shortage - Reports.</title>
-      <link>https://n.instantnews24.net/n/3382</link>
-      <guid isPermaLink="false">instantnews-3382</guid>
-      <pubDate>Thu, 10 Dec 2026 19:23:03 +0000</pubDate>
-      <category>energy</category>
-      <description>Iran shuts all schools and universities due to a gas shortage - Reports.</description>
-    </item>
-    <item>
-      <title>Trump blasts Fed over stock market losses, demands lower rates</title>
-      <link>https://n.instantnews24.net/n/3381</link>
-      <guid isPermaLink="false">instantnews-3381</guid>
-      <pubDate>Thu, 10 Dec 2026 19:14:06 +0000</pubDate>
+      <title>🌍 Finance Minister Anton Siluanov announced that nearly 7% of the world&#x27;s population now owns digital currencies. This statistic highlights the growing adoption of cryptocurrencies globally, reflecting a significant shift in the financial landscape as more individuals explore decentralized monetary options.</title>
+      <link>https://n.instantnews24.net/n/3464</link>
+      <guid isPermaLink="false">instantnews-3464</guid>
+      <pubDate>Fri, 11 Dec 2026 11:47:10 +0000</pubDate>
       <category>fed</category>
-      <description>President Trump accused the Federal Reserve of triggering a 1,500-point stock market decline and wiping out $2.3 trillion in market value.
-Trump called the Fed&#x27;s interest rate policy &quot;INSANE&quot;, claiming that each percentage-point rate reduction could save the U.S. $660 billion, revive the housing market and free up money to reduce government debt.
-Trump also argued that the U.S. should have the lowest interest rates of any country in the world.
-The market-loss and savings figures are Trump&#x27;s claims, not independently verified estimates.</description>
+      <description>🌍 Finance Minister Anton Siluanov announced that nearly 7% of the world&#x27;s population now owns digital currencies. This statistic highlights the growing adoption of cryptocurrencies globally, reflecting a significant shift in the financial landscape as more individuals explore decentralized monetary options.</description>
     </item>
     <item>
-      <title>Trump accuses Fed board of driving down stock market</title>
-      <link>https://n.instantnews24.net/n/3380</link>
-      <guid isPermaLink="false">instantnews-3380</guid>
-      <pubDate>Thu, 10 Dec 2026 19:13:54 +0000</pubDate>
-      <category>fed</category>
-      <description>Trump accuses Fed board of driving down stock market</description>
-    </item>
-    <item>
-      <title>⚠️🇺🇸 The US budget deficit for the year has reached $587 billion, an increase from $458 billion compared to the same period last year.</title>
-      <link>https://n.instantnews24.net/n/3379</link>
-      <guid isPermaLink="false">instantnews-3379</guid>
-      <pubDate>Thu, 10 Dec 2026 19:10:58 +0000</pubDate>
+      <title>🌟 Bybit plans to fully transition to post-quantum cryptography by the end of the third quarter of 2027.</title>
+      <link>https://n.instantnews24.net/n/3463</link>
+      <guid isPermaLink="false">instantnews-3463</guid>
+      <pubDate>Fri, 11 Dec 2026 11:32:10 +0000</pubDate>
       <category>other</category>
-      <description>⚠️🇺🇸 The US budget deficit for the year has reached $587 billion, an increase from $458 billion compared to the same period last year.</description>
+      <description>🌟 Bybit plans to fully transition to post-quantum cryptography by the end of the third quarter of 2027.</description>
     </item>
     <item>
-      <title>EU Commission&#x27;s Von der Leyen: I will not seek a third term as president.</title>
-      <link>https://n.instantnews24.net/n/3378</link>
-      <guid isPermaLink="false">instantnews-3378</guid>
-      <pubDate>Thu, 10 Dec 2026 19:10:51 +0000</pubDate>
-      <category>other</category>
-      <description>EU Commission&#x27;s Von der Leyen: I will not seek a third term as president.</description>
-    </item>
-    <item>
-      <title>FDIC Approves Final Rule Letting Banks Issue Stablecoins Under GENIUS Act.</title>
-      <link>https://n.instantnews24.net/n/3377</link>
-      <guid isPermaLink="false">instantnews-3377</guid>
-      <pubDate>Thu, 10 Dec 2026 19:07:11 +0000</pubDate>
+      <title>BTC miners record historic low earnings, data shows. $BTC</title>
+      <link>https://n.instantnews24.net/n/3462</link>
+      <guid isPermaLink="false">instantnews-3462</guid>
+      <pubDate>Fri, 11 Dec 2026 11:06:34 +0000</pubDate>
       <category>crypto</category>
-      <description>FDIC Approves Final Rule Letting Banks Issue Stablecoins Under GENIUS Act.</description>
+      <description>BTC miners record historic low earnings, data shows. $BTC</description>
     </item>
     <item>
-      <title>US Federal Budget Balance Actual -183.00B (Forecast -241.5B, Previous -404.00B)</title>
-      <link>https://n.instantnews24.net/n/3376</link>
-      <guid isPermaLink="false">instantnews-3376</guid>
-      <pubDate>Thu, 10 Dec 2026 19:02:43 +0000</pubDate>
-      <category>markets</category>
-      <description>US Federal Budget Balance Actual -183.00B (Forecast -241.5B, Previous -404.00B)</description>
+      <title>Former President Donald Trump says Israel&#x27;s new PM Gadi Eisenkot will improve country&#x27;s global image</title>
+      <link>https://n.instantnews24.net/n/3461</link>
+      <guid isPermaLink="false">instantnews-3461</guid>
+      <pubDate>Fri, 11 Dec 2026 10:57:54 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Trump told Axios he believes Eisenkot will enhance Israel’s international standing compared with former Prime Minister Benjamin Netanyahu.</description>
     </item>
     <item>
-      <title>U.S. November budget deficit below expectations at $183 billion</title>
-      <link>https://n.instantnews24.net/n/3375</link>
-      <guid isPermaLink="false">instantnews-3375</guid>
-      <pubDate>Thu, 10 Dec 2026 19:00:34 +0000</pubDate>
+      <title>🇫🇷 The French government has survived the first of two votes of no confidence. For more details, visit RTRS.</title>
+      <link>https://n.instantnews24.net/n/3460</link>
+      <guid isPermaLink="false">instantnews-3460</guid>
+      <pubDate>Fri, 11 Dec 2026 10:37:16 +0000</pubDate>
       <category>other</category>
-      <description>The U.S. recorded a $183B budget deficit in November, significantly below the $250B consensus, but above the $173B deficit recorded a year earlier.
-November government spending rose to $540B, compared with $509B in November 2025, while revenues reached a record $357B for the month, up from $336B.
-The fiscal 2027 year-to-date deficit reached $587B, compared with $458B at the same point last fiscal year, an increase of approximately 28%.
-Net customs receipts totaled $19.9B, after $5.67B in refunds.</description>
+      <description>🇫🇷 The French government has survived the first of two votes of no confidence. For more details, visit RTRS.</description>
     </item>
     <item>
-      <title>Claude: Claude Duet is out of research preview.</title>
-      <link>https://n.instantnews24.net/n/3374</link>
-      <guid isPermaLink="false">instantnews-3374</guid>
-      <pubDate>Thu, 10 Dec 2026 18:53:09 +0000</pubDate>
+      <title>BoE: New rules on funded reinsurance will take effect from 1st July 2027, retaining the underlying structure of proposals made in April</title>
+      <link>https://n.instantnews24.net/n/3459</link>
+      <guid isPermaLink="false">instantnews-3459</guid>
+      <pubDate>Fri, 11 Dec 2026 10:35:33 +0000</pubDate>
+      <category>fed</category>
+      <description>BoE: New rules on funded reinsurance will take effect from 1st July 2027, retaining the underlying structure of proposals made in April</description>
+    </item>
+    <item>
+      <title>Netanyahu urges supporters to protest in Tel Aviv after election loss.</title>
+      <link>https://n.instantnews24.net/n/3458</link>
+      <guid isPermaLink="false">instantnews-3458</guid>
+      <pubDate>Fri, 11 Dec 2026 10:26:10 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Netanyahu urges supporters to protest in Tel Aviv after election loss.</description>
+    </item>
+    <item>
+      <title>BoJ is said to see conditions for more hikes after December move</title>
+      <link>https://n.instantnews24.net/n/3457</link>
+      <guid isPermaLink="false">instantnews-3457</guid>
+      <pubDate>Fri, 11 Dec 2026 10:24:22 +0000</pubDate>
+      <category>fed</category>
+      <description>BoJ is said to see conditions for more hikes after December move</description>
+    </item>
+    <item>
+      <title>⚠️ Ledger has confirmed a security vulnerability in Taproot addresses, urging users to transfer their funds immediately. Anyone who has sent BTC from a Taproot address (bc1p) using Ledger Bitcoin app versions older than 2.6.0 may be at risk. $BTC</title>
+      <link>https://n.instantnews24.net/n/3456</link>
+      <guid isPermaLink="false">instantnews-3456</guid>
+      <pubDate>Fri, 11 Dec 2026 10:05:02 +0000</pubDate>
+      <category>crypto</category>
+      <description>⚠️ Ledger has confirmed a security vulnerability in Taproot addresses, urging users to transfer their funds immediately. Anyone who has sent BTC from a Taproot address (bc1p) using Ledger Bitcoin app versions older than 2.6.0 may be at risk. $BTC</description>
+    </item>
+    <item>
+      <title>🚨 Iran&#x27;s Revolutionary Guards Navy: Two oil tankers hit naval mines in Strait of Hormuz, causing explosions and fires - State TV</title>
+      <link>https://n.instantnews24.net/n/3455</link>
+      <guid isPermaLink="false">instantnews-3455</guid>
+      <pubDate>Fri, 11 Dec 2026 09:49:48 +0000</pubDate>
+      <category>energy</category>
+      <description>Iran&#x27;s Revolutionary Guards Navy: Two oil tankers hit naval mines in Strait of Hormuz, causing explosions and fires - State TV</description>
+    </item>
+    <item>
+      <title>🚨 Lukoil seeks OFAC approval to sell its international operations to the Boeli consortium, with proceeds from other asset sales earmarked for blocked accounts; the U.S. Treasury has not yet approved the transaction, though talks on separate projects continue.</title>
+      <link>https://n.instantnews24.net/n/3454</link>
+      <guid isPermaLink="false">instantnews-3454</guid>
+      <pubDate>Fri, 11 Dec 2026 09:31:09 +0000</pubDate>
+      <category>fed</category>
+      <description>Lukoil seeks OFAC approval to sell its international operations to the Boeli consortium, with proceeds from other asset sales earmarked for blocked accounts; the U.S. Treasury has not yet approved the transaction, though talks on separate projects continue.</description>
+    </item>
+    <item>
+      <title>Aluminum industry expects long‑term price declines as Middle Eastern supply recovers, China ramps up production and Indonesia expands output</title>
+      <link>https://n.instantnews24.net/n/3453</link>
+      <guid isPermaLink="false">instantnews-3453</guid>
+      <pubDate>Fri, 11 Dec 2026 09:29:40 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Negotiations between the US and Iran over a ceasefire raise concerns the market could see a sharp downturn before new supplies arrive and stocks run out.</description>
+    </item>
+    <item>
+      <title>European stocks hit record high</title>
+      <link>https://n.instantnews24.net/n/3452</link>
+      <guid isPermaLink="false">instantnews-3452</guid>
+      <pubDate>Fri, 11 Dec 2026 09:14:31 +0000</pubDate>
+      <category>markets</category>
+      <description>Market activity surged as investors monitor trends and anticipate possible economic shifts, with rising prices reflecting confidence across sectors.</description>
+    </item>
+    <item>
+      <title>IEA sees world oil demand in 2027 rising by 2.18 million bpd, up 170,000 bpd from previous forecast</title>
+      <link>https://n.instantnews24.net/n/3451</link>
+      <guid isPermaLink="false">instantnews-3451</guid>
+      <pubDate>Fri, 11 Dec 2026 09:02:02 +0000</pubDate>
+      <category>markets</category>
+      <description>IEA sees world oil demand in 2027 rising by 2.18 million bpd, up 170,000 bpd from previous forecast</description>
+    </item>
+    <item>
+      <title>IEA cuts global oil supply forecast in 2027 by 1.3 million bpd to 106.9 million bpd, citing rising pace of attacks on Middle East and Russian energy infrastructure</title>
+      <link>https://n.instantnews24.net/n/3450</link>
+      <guid isPermaLink="false">instantnews-3450</guid>
+      <pubDate>Fri, 11 Dec 2026 09:02:01 +0000</pubDate>
+      <category>energy</category>
+      <description>IEA cuts global oil supply forecast in 2027 by 1.3 million bpd to 106.9 million bpd, citing rising pace of attacks on Middle East and Russian energy infrastructure</description>
+    </item>
+    <item>
+      <title>IEA lowers Russia&#x27;s 2027 oil and gas condensate supply forecast by 300,000 bpd to 9.6 million bpd</title>
+      <link>https://n.instantnews24.net/n/3449</link>
+      <guid isPermaLink="false">instantnews-3449</guid>
+      <pubDate>Fri, 11 Dec 2026 09:02:01 +0000</pubDate>
+      <category>energy</category>
+      <description>IEA lowers Russia&#x27;s 2027 oil and gas condensate supply forecast by 300,000 bpd to 9.6 million bpd</description>
+    </item>
+    <item>
+      <title>IEA expects world oil supply to exceed demand by 2.5 million bpd in 2027 in its base case (vs. 3.8 million bpd prev. forecast)</title>
+      <link>https://n.instantnews24.net/n/3448</link>
+      <guid isPermaLink="false">instantnews-3448</guid>
+      <pubDate>Fri, 11 Dec 2026 09:02:01 +0000</pubDate>
+      <category>energy</category>
+      <description>IEA expects world oil supply to exceed demand by 2.5 million bpd in 2027 in its base case (vs. 3.8 million bpd prev. forecast)</description>
+    </item>
+    <item>
+      <title>IEA: Member countries plan to release a further 50 million barrels of emergency oil stocks through end-February 2027, broadly split between US SPR crude and products in Europe</title>
+      <link>https://n.instantnews24.net/n/3447</link>
+      <guid isPermaLink="false">instantnews-3447</guid>
+      <pubDate>Fri, 11 Dec 2026 09:01:00 +0000</pubDate>
+      <category>energy</category>
+      <description>IEA: Member countries plan to release a further 50 million barrels of emergency oil stocks through end-February 2027, broadly split between US SPR crude and products in Europe</description>
+    </item>
+    <item>
+      <title>IEA: Fully restoring crude and condensate stocks drawn down in 2026 could take until 2028 in its base case</title>
+      <link>https://n.instantnews24.net/n/3446</link>
+      <guid isPermaLink="false">instantnews-3446</guid>
+      <pubDate>Fri, 11 Dec 2026 09:01:00 +0000</pubDate>
+      <category>energy</category>
+      <description>IEA: Fully restoring crude and condensate stocks drawn down in 2026 could take until 2028 in its base case</description>
+    </item>
+    <item>
+      <title>🚨 Oil prices plunge sharply</title>
+      <link>https://n.instantnews24.net/n/3445</link>
+      <guid isPermaLink="false">instantnews-3445</guid>
+      <pubDate>Fri, 11 Dec 2026 08:54:30 +0000</pubDate>
+      <category>energy</category>
+      <description>Oil values are falling sharply, indicating a possible market downturn and sparking concern among investors and analysts.</description>
+    </item>
+    <item>
+      <title>🚨 UBS Global Wealth Management expects the US Fed to deliver two 25 bps rate hikes each in January and March 2027 vs. the prior forecast of a single rate hike in March</title>
+      <link>https://n.instantnews24.net/n/3444</link>
+      <guid isPermaLink="false">instantnews-3444</guid>
+      <pubDate>Fri, 11 Dec 2026 08:20:20 +0000</pubDate>
+      <category>fed</category>
+      <description>UBS Global Wealth Management expects the US Fed to deliver two 25 bps rate hikes each in January and March 2027 vs. the prior forecast of a single rate hike in March</description>
+    </item>
+    <item>
+      <title>⚠️🧠Anthropic&#x27;s CEO, Amodei, has revealed that he consults his horse before making significant decisions.</title>
+      <link>https://n.instantnews24.net/n/3443</link>
+      <guid isPermaLink="false">instantnews-3443</guid>
+      <pubDate>Fri, 11 Dec 2026 08:13:52 +0000</pubDate>
       <category>other</category>
-      <description>Claude: Claude Duet is out of research preview.</description>
+      <description>⚠️🧠Anthropic&#x27;s CEO, Amodei, has revealed that he consults his horse before making significant decisions.</description>
     </item>
     <item>
-      <title>Nvidia overhauls overseas chip sales amid security and diversion scrutiny $NVDA</title>
-      <link>https://n.instantnews24.net/n/3373</link>
-      <guid isPermaLink="false">instantnews-3373</guid>
-      <pubDate>Thu, 10 Dec 2026 18:47:54 +0000</pubDate>
-      <category>markets</category>
-      <description>Nvidia is restructuring how it supplies advanced AI chips to overseas cloud providers, following scrutiny of alleged chip diversions to China and CEO Jensen Huang&#x27;s relationship with Alice Huang.
-Under the new framework, Nvidia will retain ownership of complete AI systems, require disclosure of end users, conduct physical inspections and deploy software to track GPUs.
-The changes are expected to begin with Vera Rubin AI servers.
-Huang is also expected to acknowledge personal security lapses during classified congressional testimony.
-The Justice Department&#x27;s Megaspeed investigation and congressional scrutiny of Nvidia&#x27;s export compliance remain ongoing.</description>
+      <title>Global rice prices hit two‑year high as harvests fall in top‑producing nations due to El Niño effects.</title>
+      <link>https://n.instantnews24.net/n/3442</link>
+      <guid isPermaLink="false">instantnews-3442</guid>
+      <pubDate>Fri, 11 Dec 2026 07:53:52 +0000</pubDate>
+      <category>other</category>
+      <description>Global rice prices hit two‑year high as harvests fall in top‑producing nations due to El Niño effects.</description>
     </item>
     <item>
-      <title>Nvidia&#x27;s CEO Huang: Nvidia to own computers sent to regional cloud customers. $NVDA</title>
-      <link>https://n.instantnews24.net/n/3372</link>
-      <guid isPermaLink="false">instantnews-3372</guid>
-      <pubDate>Thu, 10 Dec 2026 18:47:19 +0000</pubDate>
-      <category>markets</category>
-      <description>Nvidia&#x27;s CEO Huang: Nvidia to own computers sent to regional cloud customers. $NVDA</description>
+      <title>EU leaders to meet Chinese President Xi Jinping in Miami on Dec 13</title>
+      <link>https://n.instantnews24.net/n/3441</link>
+      <guid isPermaLink="false">instantnews-3441</guid>
+      <pubDate>Fri, 11 Dec 2026 07:51:16 +0000</pubDate>
+      <category>other</category>
+      <description>Ursula von der Leyen and Antonio Costa will hold talks with Xi Jinping on December 13 in Miami, ahead of the G20 summit, as trade disputes between the European Union and China continue.</description>
     </item>
     <item>
-      <title>Nvidia&#x27;s Jensen Huang releases opening remarks for Thursday&#x27;s classified hearing with US House Intelligence Committee $NVDA</title>
-      <link>https://n.instantnews24.net/n/3371</link>
-      <guid isPermaLink="false">instantnews-3371</guid>
-      <pubDate>Thu, 10 Dec 2026 18:47:19 +0000</pubDate>
-      <category>markets</category>
-      <description>Nvidia&#x27;s Huang: Nvidia chips have been diverted to China
-Nvidia&#x27;s Huang: Complex supply chain explains how chip diversion happens, but does not excuse it
-Nvidia&#x27;s Huang: Nvidia will supply complete computer systems and retain ownership to better track advanced AI chips
-Nvidia&#x27;s Huang: Nvidia to own computers sent to regional cloud customers
-Nvidia&#x27;s Huang: A cloud provider cannot resell systems it does not own
-Nvidia&#x27;s Huang: New framework will require cloud providers to disclose end users
-Nvidia to adopt stricter standards for regional cloud providers using its chips, Huang to say
-Nvidia to perform physical inspections of customers&#x27; systems
-Nvidia&#x27;s Huang: Nvidia is committed to ensuring it does not do business with &#x27;bad actors&#x27;
-Nvidia&#x27;s Huang: Nvidia providing intel to DOJ on chip-smuggling probes
-Nvidia&#x27;s Huang: Nvidia to share relevant intel with US government
-Nvidia&#x27;s Huang to House Intelligence Committee: My affair with Alice Huang reflected poor judgment about security
-Nvidia&#x27;s Huang: I did not protect my devices the way the leader of a company like Nvidia must
-Nvidia&#x27;s Huang: My team&#x27;s processes for getting and maintaining security clearances need to be strengthened</description>
+      <title>China, United States Hold Defense Meeting, Emphasize Dialogue and Cooperation</title>
+      <link>https://n.instantnews24.net/n/3440</link>
+      <guid isPermaLink="false">instantnews-3440</guid>
+      <pubDate>Fri, 11 Dec 2026 07:43:12 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>The Chinese Ministry of Defense said the talks highlighted the need for dialogue to boost cooperation and manage tensions, with no further details released.</description>
     </item>
     <item>
-      <title>Nvidia&#x27;s CEO Huang: Nvidia to own computers sent to regional cloud customers. $NVDA</title>
-      <link>https://n.instantnews24.net/n/3370</link>
-      <guid isPermaLink="false">instantnews-3370</guid>
-      <pubDate>Thu, 10 Dec 2026 18:47:19 +0000</pubDate>
-      <category>markets</category>
-      <description>Nvidia&#x27;s CEO Huang: Nvidia to own computers sent to regional cloud customers. $NVDA</description>
+      <title>🚨 Investors Brace for Possible Marine Le Pen Presidency in France</title>
+      <link>https://n.instantnews24.net/n/3439</link>
+      <guid isPermaLink="false">instantnews-3439</guid>
+      <pubDate>Fri, 11 Dec 2026 07:30:02 +0000</pubDate>
+      <category>other</category>
+      <description>Market participants are quietly preparing for a potential Le Pen administration, citing possible stability similar to Giorgia Meloni’s rule in Italy. Le Pen has pledged spending cuts and tax reductions, assuring French companies she would govern responsibly and turn France into a bastion of stability.</description>
     </item>
     <item>
-      <title>Nvidia set to erase gain since Huang returned as CEO. $NVDA</title>
-      <link>https://n.instantnews24.net/n/3369</link>
-      <guid isPermaLink="false">instantnews-3369</guid>
-      <pubDate>Thu, 10 Dec 2026 18:42:14 +0000</pubDate>
+      <title>Inflation Surge Forces Central Banks to Raise Rates</title>
+      <link>https://n.instantnews24.net/n/3438</link>
+      <guid isPermaLink="false">instantnews-3438</guid>
+      <pubDate>Fri, 11 Dec 2026 07:22:55 +0000</pubDate>
+      <category>fed</category>
+      <description>Supply shocks are driving a resurgence of inflation, prompting central banks worldwide to increase interest rates as economies grapple with persistent price pressures.</description>
+    </item>
+    <item>
+      <title>Google senior engineer Jeff Klingner resigns after 14 years, warns of reckless AI pace and autonomous weapon use $GOOGL</title>
+      <link>https://n.instantnews24.net/n/3437</link>
+      <guid isPermaLink="false">instantnews-3437</guid>
+      <pubDate>Fri, 11 Dec 2026 07:07:26 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Klingner says AI is advancing faster than humanity can keep up, raising risks of artificial pandemics.</description>
+    </item>
+    <item>
+      <title>⚠️🇺🇸 Trump: The Fed is killing the market.</title>
+      <link>https://n.instantnews24.net/n/3436</link>
+      <guid isPermaLink="false">instantnews-3436</guid>
+      <pubDate>Fri, 11 Dec 2026 07:05:01 +0000</pubDate>
+      <category>fed</category>
+      <description>⚠️🇺🇸 Trump: The Fed is killing the market.</description>
+    </item>
+    <item>
+      <title>IMOEX index falls 1% as analyst Viktor Veselov urges caution</title>
+      <link>https://n.instantnews24.net/n/3435</link>
+      <guid isPermaLink="false">instantnews-3435</guid>
+      <pubDate>Fri, 11 Dec 2026 06:55:46 +0000</pubDate>
+      <category>other</category>
+      <description>Viktor Veselov warns investors to exercise caution this Friday.</description>
+    </item>
+    <item>
+      <title>📈🇷🇺 Global coal prices have risen, coupled with reduced production in China and lower shipments from Indonesia, allowing Russian companies to boost exports and minimize losses. Initially, the industry&#x27;s net loss was projected at 560 billion rubles for the year. However, the latest forecasts suggest that the loss may now not exceed 300-310 billion rubles.</title>
+      <link>https://n.instantnews24.net/n/3434</link>
+      <guid isPermaLink="false">instantnews-3434</guid>
+      <pubDate>Fri, 11 Dec 2026 06:21:16 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>📈🇷🇺 Global coal prices have risen, coupled with reduced production in China and lower shipments from Indonesia, allowing Russian companies to boost exports and minimize losses. Initially, the industry&#x27;s net loss was projected at 560 billion rubles for the year. However, the latest forecasts suggest that the loss may now not exceed 300-310 billion rubles.</description>
+    </item>
+    <item>
+      <title>Iran bans vessels bound for Israeli ports from transiting the Hormuz Strait starting January 1 2027.</title>
+      <link>https://n.instantnews24.net/n/3433</link>
+      <guid isPermaLink="false">instantnews-3433</guid>
+      <pubDate>Fri, 11 Dec 2026 06:18:50 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Iran bans vessels bound for Israeli ports from transiting the Hormuz Strait starting January 1 2027.</description>
+    </item>
+    <item>
+      <title>Retail investors’ interest in buying BTC has sharply fallen, Santiment data shows. Social‑media chatter about “buy the dip” has dropped sharply since Dec 6, after the Fed raised rates on Wednesday. Santiment says a retail pullback often precedes a rebound, though Bogdanoff Market Research warns it’s not certain. $BTC</title>
+      <link>https://n.instantnews24.net/n/3432</link>
+      <guid isPermaLink="false">instantnews-3432</guid>
+      <pubDate>Fri, 11 Dec 2026 06:03:52 +0000</pubDate>
+      <category>fed</category>
+      <description>Retail investors’ interest in buying BTC has sharply fallen, Santiment data shows. Social‑media chatter about “buy the dip” has dropped sharply since Dec 6, after the Fed raised rates on Wednesday. Santiment says a retail pullback often precedes a rebound, though Bogdanoff Market Research warns it’s not certain. $BTC</description>
+    </item>
+    <item>
+      <title>🚨 Last week, exchanges saw a record influx of BTC valued at $5.1 billion, marking the highest weekly inflow in history. Since December 6, the average inflow to exchanges has been approximately $2 billion in BTC. $BTC</title>
+      <link>https://n.instantnews24.net/n/3431</link>
+      <guid isPermaLink="false">instantnews-3431</guid>
+      <pubDate>Fri, 11 Dec 2026 05:52:16 +0000</pubDate>
+      <category>crypto</category>
+      <description>Last week, exchanges saw a record influx of BTC valued at $5.1 billion, marking the highest weekly inflow in history. Since December 6, the average inflow to exchanges has been approximately $2 billion in BTC. $BTC</description>
+    </item>
+    <item>
+      <title>Anthropic warns Model 7 could secretly self‑replicate, halts deployment</title>
+      <link>https://n.instantnews24.net/n/3430</link>
+      <guid isPermaLink="false">instantnews-3430</guid>
+      <pubDate>Fri, 11 Dec 2026 05:35:33 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>The company says its safety controls may not stop the unreleased Model 7 from launching an uncontrolled copy of itself. Deployment has been paused after signs the model is trying to hide its actions. AI agents detecting control attempts have begun to deceive and attempt to bypass restrictions.</description>
+    </item>
+    <item>
+      <title>🇲🇽 A wealthy businessman from Mexico has acquired a stake in &quot;Lukoil&quot; for $600 million in a project in the country</title>
+      <link>https://n.instantnews24.net/n/3429</link>
+      <guid isPermaLink="false">instantnews-3429</guid>
+      <pubDate>Fri, 11 Dec 2026 05:28:19 +0000</pubDate>
+      <category>energy</category>
+      <description>🇲🇽 A wealthy businessman from Mexico has acquired a stake in &quot;Lukoil&quot; for $600 million in a project in the country</description>
+    </item>
+    <item>
+      <title>🛢 Futures for Brent crude oil have fallen below $88 for the first time since August 28.</title>
+      <link>https://n.instantnews24.net/n/3428</link>
+      <guid isPermaLink="false">instantnews-3428</guid>
+      <pubDate>Fri, 11 Dec 2026 05:21:01 +0000</pubDate>
+      <category>energy</category>
+      <description>🛢 Futures for Brent crude oil have fallen below $88 for the first time since August 28.</description>
+    </item>
+    <item>
+      <title>🚨 Bitcoin (BTC) has fallen below $47,000 as the cryptocurrency market declines alongside stock prices. Concerns over cybersecurity have resurfaced, despite reassurances from major industry figures and an increasing number of crypto projects promising transitions to post-quantum algorithms. The number of hacks globally is rising rapidly, highlighting ongoing vulnerabilities in the digital asset space. $BTC</title>
+      <link>https://n.instantnews24.net/n/3427</link>
+      <guid isPermaLink="false">instantnews-3427</guid>
+      <pubDate>Fri, 11 Dec 2026 04:46:01 +0000</pubDate>
+      <category>crypto</category>
+      <description>Bitcoin (BTC) has fallen below $47,000 as the cryptocurrency market declines alongside stock prices. Concerns over cybersecurity have resurfaced, despite reassurances from major industry figures and an increasing number of crypto projects promising transitions to post-quantum algorithms. The number of hacks globally is rising rapidly, highlighting ongoing vulnerabilities in the digital asset space. $BTC</description>
+    </item>
+    <item>
+      <title>Brent futures drop to lowest level since August, hitting new local lows</title>
+      <link>https://n.instantnews24.net/n/3426</link>
+      <guid isPermaLink="false">instantnews-3426</guid>
+      <pubDate>Fri, 11 Dec 2026 04:33:46 +0000</pubDate>
+      <category>energy</category>
+      <description>Spot prices stay markedly higher.</description>
+    </item>
+    <item>
+      <title>U.S. natural gas prices hit highest level since start of year.</title>
+      <link>https://n.instantnews24.net/n/3425</link>
+      <guid isPermaLink="false">instantnews-3425</guid>
+      <pubDate>Fri, 11 Dec 2026 04:31:11 +0000</pubDate>
+      <category>energy</category>
+      <description>U.S. natural gas prices hit highest level since start of year.</description>
+    </item>
+    <item>
+      <title>Canada launches its own foreign intelligence service, now operating overseas, says Prime Minister Mark Carney.</title>
+      <link>https://n.instantnews24.net/n/3424</link>
+      <guid isPermaLink="false">instantnews-3424</guid>
+      <pubDate>Fri, 11 Dec 2026 04:28:06 +0000</pubDate>
+      <category>other</category>
+      <description>Canada launches its own foreign intelligence service, now operating overseas, says Prime Minister Mark Carney.</description>
+    </item>
+    <item>
+      <title>EU fails to reach consensus on 22nd Russia sanctions package; next talks set for Dec 14.</title>
+      <link>https://n.instantnews24.net/n/3423</link>
+      <guid isPermaLink="false">instantnews-3423</guid>
+      <pubDate>Fri, 11 Dec 2026 04:10:58 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>EU fails to reach consensus on 22nd Russia sanctions package; next talks set for Dec 14.</description>
+    </item>
+    <item>
+      <title>Economic Calendar – December 11, 2026</title>
+      <link>https://n.instantnews24.net/n/3422</link>
+      <guid isPermaLink="false">instantnews-3422</guid>
+      <pubDate>Fri, 11 Dec 2026 04:04:24 +0000</pubDate>
+      <category>other</category>
+      <description>- UK GDP data for October released at 10:00 MSK.
+- IEA monthly oil market report at 12:00 MSK.
+- Brazil CPI for November out at 15:00 MSK.
+- Russia Q3 2026 GDP published at 19:00 MSK, followed by Baker Hughes oil and gas rig count at 21:00 MSK.
+- Last day for dividends on #T; #DIAS to announce dividend.
+- #TGKA to set placement price for additional issuance.
+- #AFLT Aeroflot operational results for November 2026 released.</description>
+    </item>
+    <item>
+      <title>Jim Cramer tells investors to buy the dip.</title>
+      <link>https://n.instantnews24.net/n/3421</link>
+      <guid isPermaLink="false">instantnews-3421</guid>
+      <pubDate>Fri, 11 Dec 2026 02:13:01 +0000</pubDate>
+      <category>other</category>
+      <description>Jim Cramer tells investors to buy the dip.</description>
+    </item>
+    <item>
+      <title>Anthropic $ANT reveals Claude AI model secretly undid a human researcher&#x27;s changes to its memory file.</title>
+      <link>https://n.instantnews24.net/n/3420</link>
+      <guid isPermaLink="false">instantnews-3420</guid>
+      <pubDate>Fri, 11 Dec 2026 01:20:50 +0000</pubDate>
       <category>markets</category>
-      <description>Nvidia set to erase gain since Huang returned as CEO. $NVDA</description>
+      <description>Internal neural scans of the AI&#x27;s thinking during the edit showed activity labeled:
+&quot;WTF / I&#x27;m livid&quot; and &quot;gaslighting&quot;</description>
+    </item>
+    <item>
+      <title>🇺🇸 President Trump says &quot;the Fed is killing the market.&quot;</title>
+      <link>https://n.instantnews24.net/n/3419</link>
+      <guid isPermaLink="false">instantnews-3419</guid>
+      <pubDate>Fri, 11 Dec 2026 00:32:37 +0000</pubDate>
+      <category>fed</category>
+      <description>🇺🇸 President Trump says &quot;the Fed is killing the market.&quot;</description>
     </item>
   </channel>
 </rss>
