@@ -13,6 +13,8 @@
   <url><loc>https://instantnews24.net/discord.html</loc><priority>0.6</priority></url>
   <!-- ARTICLES:START -->
   <url><loc>https://instantnews24.net/articles.html</loc><changefreq>hourly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://instantnews24.net/articles/feds-waller-says-fed-can-do-a-few-rate-hikes-and-see-if-inflation-10.html</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://instantnews24.net/articles/feds-barkin-warns-of-broad-price-pressures-defends-rate-hike-9.html</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
   <url><loc>https://instantnews24.net/articles/feds-barkin-sees-no-market-signal-against-this-weeks-rate-hike-8.html</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
   <url><loc>https://instantnews24.net/articles/bank-of-canada-raises-key-rate-25-basis-points-to-275-second-straight-7.html</loc><lastmod>2026-12-09</lastmod><priority>0.7</priority></url>
   <url><loc>https://instantnews24.net/articles/nvidia-to-file-delayed-form-10-q-by-wednesdays-5-30-pm-et-deadline-6.html</loc><lastmod>2026-12-09</lastmod><priority>0.7</priority></url>
@@ -61,10 +63,10 @@
   <url><loc>https://instantnews24.net/ticker/TSLA.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://instantnews24.net/ticker/META.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://instantnews24.net/ticker/CRWV.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://instantnews24.net/ticker/MSFT.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://instantnews24.net/ticker/SPCX.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://instantnews24.net/ticker/AAPL.html</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://instantnews24.net/ticker/BTC.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://instantnews24.net/ticker/MSFT.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://instantnews24.net/ticker/IBM.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://instantnews24.net/ticker/C.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://instantnews24.net/ticker/SPY.html</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
