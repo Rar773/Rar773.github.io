@@ -9,67 +9,11 @@ X-WR-CALDESC:High and medium impact US economic releases. Live numbers: htt
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:16d76345f92b790768fc@instantnews24.net
-DTSTAMP:20261208T143000Z
-DTSTART:20261208T143000Z
-DTEND:20261208T144500Z
-SUMMARY:🇺🇸 Treasury Sec Bessent Speaks
-DESCRIPTION:Impact: Medium\nActual number the second it is out: https://t.m
- e/FastestNewsFeed\nLive calendar: https://instantnews24.net/calendar.html
-URL:https://instantnews24.net/calendar.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:18d725f13ddd09a5a689@instantnews24.net
-DTSTAMP:20261208T143000Z
-DTSTART:20261209T190000Z
-DTEND:20261209T191500Z
-SUMMARY:★ 🇺🇸 Federal Funds Rate
-DESCRIPTION:Impact: High\nForecast: 4.25%\nPrevious: 4.00%\nActual number t
- he second it is out: https://t.me/FastestNewsFeed\nLive calendar: https://
- instantnews24.net/calendar.html
-URL:https://instantnews24.net/calendar.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:31ed8a1955b20cd2a6a8@instantnews24.net
-DTSTAMP:20261208T143000Z
-DTSTART:20261209T190000Z
-DTEND:20261209T191500Z
-SUMMARY:★ 🇺🇸 FOMC Economic Projections
-DESCRIPTION:Impact: High\nActual number the second it is out: https://t.me/
- FastestNewsFeed\nLive calendar: https://instantnews24.net/calendar.html
-URL:https://instantnews24.net/calendar.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:7c59058e9c0b62c8d4f3@instantnews24.net
-DTSTAMP:20261208T143000Z
-DTSTART:20261209T190000Z
-DTEND:20261209T191500Z
-SUMMARY:★ 🇺🇸 FOMC Statement
-DESCRIPTION:Impact: High\nActual number the second it is out: https://t.me/
- FastestNewsFeed\nLive calendar: https://instantnews24.net/calendar.html
-URL:https://instantnews24.net/calendar.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:6da30a31ea913ffa2637@instantnews24.net
-DTSTAMP:20261208T143000Z
-DTSTART:20261209T193000Z
-DTEND:20261209T194500Z
-SUMMARY:★ 🇺🇸 FOMC Press Conference
-DESCRIPTION:Impact: High\nActual number the second it is out: https://t.me/
- FastestNewsFeed\nLive calendar: https://instantnews24.net/calendar.html
-URL:https://instantnews24.net/calendar.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:53bc1d9c4fd47f409793@instantnews24.net
-DTSTAMP:20261208T143000Z
-DTSTART:20261210T133000Z
-DTEND:20261210T134500Z
-SUMMARY:★ 🇺🇸 Core CPI m/m
+UID:b67c1537b2902a9ae821@instantnews24.net
+DTSTAMP:20261215T133000Z
+DTSTART:20261215T133000Z
+DTEND:20261215T134500Z
+SUMMARY:★ 🇺🇸 Core PPI m/m
 DESCRIPTION:Impact: High\nForecast: 0.2%\nPrevious: 0.3%\nActual number the
   second it is out: https://t.me/FastestNewsFeed\nLive calendar: https://in
  stantnews24.net/calendar.html
@@ -77,49 +21,74 @@ URL:https://instantnews24.net/calendar.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:edda56448892f1a078ef@instantnews24.net
-DTSTAMP:20261208T143000Z
-DTSTART:20261210T133000Z
-DTEND:20261210T134500Z
-SUMMARY:★ 🇺🇸 Core CPI y/y
-DESCRIPTION:Impact: High\nForecast: 2.9%\nPrevious: 2.6%\nActual number the
-  second it is out: https://t.me/FastestNewsFeed\nLive calendar: https://in
- stantnews24.net/calendar.html
-URL:https://instantnews24.net/calendar.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:c2b1e0eab44b759e0b37@instantnews24.net
-DTSTAMP:20261208T143000Z
-DTSTART:20261210T133000Z
-DTEND:20261210T134500Z
-SUMMARY:★ 🇺🇸 CPI m/m
-DESCRIPTION:Impact: High\nForecast: -0.1%\nPrevious: 0.4%\nActual number th
+UID:4901732fede3156d7bd9@instantnews24.net
+DTSTAMP:20261215T133000Z
+DTSTART:20261215T133000Z
+DTEND:20261215T134500Z
+SUMMARY:★ 🇺🇸 PPI m/m
+DESCRIPTION:Impact: High\nForecast: -0.2%\nPrevious: 0.3%\nActual number th
  e second it is out: https://t.me/FastestNewsFeed\nLive calendar: https://i
  nstantnews24.net/calendar.html
 URL:https://instantnews24.net/calendar.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:42ba6a39c81884dc944a@instantnews24.net
-DTSTAMP:20261208T143000Z
-DTSTART:20261210T133000Z
-DTEND:20261210T134500Z
-SUMMARY:★ 🇺🇸 CPI y/y
-DESCRIPTION:Impact: High\nForecast: 3.7%\nPrevious: 3.7%\nActual number the
+UID:bd55fd3008c6b78314e0@instantnews24.net
+DTSTAMP:20261215T133000Z
+DTSTART:20261216T133000Z
+DTEND:20261216T134500Z
+SUMMARY:★ 🇺🇸 Core Retail Sales m/m
+DESCRIPTION:Impact: High\nForecast: -0.1%\nPrevious: 0.6%\nActual number th
+ e second it is out: https://t.me/FastestNewsFeed\nLive calendar: https://i
+ nstantnews24.net/calendar.html
+URL:https://instantnews24.net/calendar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:55d125e92c801d85cc21@instantnews24.net
+DTSTAMP:20261215T133000Z
+DTSTART:20261216T133000Z
+DTEND:20261216T134500Z
+SUMMARY:★ 🇺🇸 Retail Sales m/m
+DESCRIPTION:Impact: High\nForecast: 0.0%\nPrevious: 0.2%\nActual number the
   second it is out: https://t.me/FastestNewsFeed\nLive calendar: https://in
  stantnews24.net/calendar.html
 URL:https://instantnews24.net/calendar.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:78f7e1b9b0410a290824@instantnews24.net
-DTSTAMP:20261208T143000Z
-DTSTART:20261211T190000Z
-DTEND:20261211T191500Z
-SUMMARY:🇺🇸 FOMC Member Waller Speaks
-DESCRIPTION:Impact: Medium\nActual number the second it is out: https://t.m
- e/FastestNewsFeed\nLive calendar: https://instantnews24.net/calendar.html
+UID:1db5f0a1a7538f88cf01@instantnews24.net
+DTSTAMP:20261215T133000Z
+DTSTART:20261217T133000Z
+DTEND:20261217T134500Z
+SUMMARY:🇺🇸 Philly Fed Manufacturing Index
+DESCRIPTION:Impact: Medium\nForecast: 11.8\nPrevious: 6.3\nActual number th
+ e second it is out: https://t.me/FastestNewsFeed\nLive calendar: https://i
+ nstantnews24.net/calendar.html
+URL:https://instantnews24.net/calendar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:07da29c0f16f54701e10@instantnews24.net
+DTSTAMP:20261215T133000Z
+DTSTART:20261218T150000Z
+DTEND:20261218T151500Z
+SUMMARY:🇺🇸 Revised UoM Consumer Sentiment
+DESCRIPTION:Impact: Medium\nForecast: 55.8\nPrevious: 55.7\nActual number t
+ he second it is out: https://t.me/FastestNewsFeed\nLive calendar: https://
+ instantnews24.net/calendar.html
+URL:https://instantnews24.net/calendar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7d90828c7afa9d409ad8@instantnews24.net
+DTSTAMP:20261215T133000Z
+DTSTART:20261218T150000Z
+DTEND:20261218T151500Z
+SUMMARY:🇺🇸 Revised UoM Inflation Expectations
+DESCRIPTION:Impact: Medium\nPrevious: 3.5%\nActual number the second it is 
+ out: https://t.me/FastestNewsFeed\nLive calendar: https://instantnews24.ne
+ t/calendar.html
 URL:https://instantnews24.net/calendar.html
 TRANSP:TRANSPARENT
 END:VEVENT
