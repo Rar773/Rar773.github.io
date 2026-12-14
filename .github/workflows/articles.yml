@@ -10,26 +10,45 @@ on:
 permissions:
   contents: write
   pages: write
-concurrency: articles
+  actions: write
+# 14 Dec: GitHub ran the 15-minute schedule only 1–2 times a day, so new articles reached the site up to 15 h late.
+# Now a scheduled or manual run keeps building every 10 minutes for ~5.5 h and then starts the next run itself
+# (workflow_dispatch with the workflow token is allowed); the schedule stays as a backup restart. A push = one build.
+concurrency:
+  group: articles-${{ github.event_name == 'push' && 'push' || 'loop' }}
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 345
     steps:
       - uses: actions/checkout@v4
-      - name: Build article and data pages
-        run: |
-          python3 tools/build_articles.py && python3 tools/build_data.py
-          # 10 Dec: ticker pages and feeds — a failure there must not stop the articles from going out
-          python3 tools/build_tickers.py || echo "::warning::ticker pages failed"
-          python3 tools/build_feeds.py || echo "::warning::feeds failed"
-      - name: Publish
+      - name: Build and publish (loop)
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          LOOP: ${{ github.event_name == 'push' && '0' || '1' }}
         run: |
-          git add -A -- $(ls -d articles articles.html data ticker sitemap.xml feed.xml alerts.xml calendar.ics 2>/dev/null)
-          if git diff --cached --quiet; then echo "no change"; exit 0; fi
-          git -c user.name=instantnews-articles -c user.email=articles-bot@users.noreply.github.com commit -qm "articles: build $(date -u +%FT%TZ)"
-          git pull -q --rebase origin main && git push -q
-          # a push made with the workflow token does not start the Pages build by itself
-          gh api -X POST "repos/${GITHUB_REPOSITORY}/pages/builds" || echo "pages build request failed (the push may still deploy)"
+          end=$((SECONDS + 330*60))
+          while :; do
+            git pull -q --rebase origin main || true
+            if python3 tools/build_articles.py && python3 tools/build_data.py; then
+              # 10 Dec: ticker pages and feeds — a failure there must not stop the articles from going out
+              python3 tools/build_tickers.py || echo "::warning::ticker pages failed"
+              python3 tools/build_feeds.py || echo "::warning::feeds failed"
+              git add -A -- $(ls -d articles articles.html data ticker sitemap.xml feed.xml alerts.xml calendar.ics 2>/dev/null)
+              if git diff --cached --quiet; then echo "no change $(date -u +%T)"; else
+                git -c user.name=instantnews-articles -c user.email=articles-bot@users.noreply.github.com commit -qm "articles: build $(date -u +%FT%TZ)"
+                git pull -q --rebase origin main && git push -q && echo "published $(date -u +%T)"
+                # a push made with the workflow token does not start the Pages build by itself
+                gh api -X POST "repos/${GITHUB_REPOSITORY}/pages/builds" >/dev/null || echo "pages build request failed (the push may still deploy)"
+              fi
+            else
+              echo "::warning::build failed $(date -u +%T)"; git reset -q --hard origin/main || true
+            fi
+            [ "$LOOP" = "1" ] && [ $SECONDS -lt $end ] || break
+            sleep 600
+          done
+      - name: Start the next run
+        if: always() && github.event_name != 'push'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run articles.yml --ref main
