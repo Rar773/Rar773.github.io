@@ -75,6 +75,9 @@
     .wcopy { margin-top: 10px; background: var(--red); color: #fff; border: none; border-radius: 8px; padding: 10px 18px; font: 500 14px 'DM Sans', sans-serif; cursor: pointer; }
     .wprev iframe { width: 100%; height: 440px; border: 0; border-radius: 12px; background: #0d0d0e; }
     @media (max-width: 760px) { .wgrid { grid-template-columns: 1fr; } }
+    .dc-quick { margin: 4px 0 6px; } .dc-quick select { background: var(--bg3); color: inherit; border: 1px solid var(--border); border-radius: 8px; padding: 10px; font: inherit; }
+    .dc-add { display: inline-flex; align-items: center; gap: 8px; background: #5865f2; color: #fff; font-weight: 700; text-decoration: none; padding: 11px 18px; border-radius: 10px; }
+    .dc-add:hover { background: #4752c4; }
   </style>
 </head>
 <body>
@@ -124,6 +127,13 @@
       <section class="dcard">
         <h2>Breaking market news in your Discord server</h2>
         <p class="dtext">Running a trading community on Discord? We post breaking financial news into one of your channels within seconds — Fed decisions, US data with actual vs forecast, HIGH ALERTs for the events that move markets. Free, no bot to install, no permissions on your server.</p>
+        <div class="dc-quick" id="connect" hidden>
+          <p class="dtext"><b>Fastest way:</b> click the button, pick your server and channel in Discord, done.</p>
+          <div class="xrow"><select id="dc-qmode" aria-label="What to post"><option value="alerts">HIGH ALERTs only</option><option value="important" selected>HIGH ALERTs + US data + earnings</option><option value="all">All breaking news</option></select>
+          <a class="dc-add" id="dc-add" href="https://bot-production-77f512be.up.railway.app/discord/add?mode=important">Add to Discord</a></div>
+          <div class="xmsg" id="dc-qmsg" role="status" aria-live="polite"></div>
+          <p class="dtext" style="margin-top:14px">Or connect a webhook by hand:</p>
+        </div>
         <ol class="xsteps">
           <li>In Discord open <b>Server Settings → Integrations → Webhooks</b> and click <b>New Webhook</b>.</li>
           <li>Pick the channel for the news, then click <b>Copy Webhook URL</b>.</li>
@@ -143,6 +153,17 @@
         </form>
         <p class="dnote">We store only the webhook link and your choice, to post the news. To stop at any time, click Disconnect or simply delete the webhook in Discord. Details in our <a href="/privacy.html#discord">privacy policy</a>.</p>
       </section>
+      <script>
+        (function () { // 14 Dec: "Add to Discord" (Discord's own screen picks the channel) — shown once our Discord app is set up
+          const BOT = 'https://bot-production-77f512be.up.railway.app';
+          const box = document.getElementById('connect'), add = document.getElementById('dc-add'), qm = document.getElementById('dc-qmode'), qmsg = document.getElementById('dc-qmsg');
+          qm.addEventListener('change', () => { add.href = BOT + '/discord/add?mode=' + qm.value; });
+          const res = new URLSearchParams(location.search).get('added');
+          const text = { '1': ['✓ Connected — check your Discord channel for our welcome message.', 'ok'], cancelled: ['Cancelled — nothing was connected.', 'err'], expired: ['That took too long — please click Add to Discord again.', 'err'], error: ['Discord did not finish the connection — please try again.', 'err'] }[res];
+          fetch(BOT + '/api/discord/oauth').then(r => r.json()).then(j => { if (j.enabled || text) box.hidden = false; if (!j.enabled) add.hidden = qm.hidden = true; }).catch(() => {});
+          if (text) { qmsg.textContent = text[0]; qmsg.className = 'xmsg ' + text[1]; }
+        })();
+      </script>
       <script>
         (function () {
           const API = 'https://bot-production-77f512be.up.railway.app/api/discord';
