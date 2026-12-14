@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 18:21:18 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 18:24:44 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Apple announces 27.3 software updates to Siri AI, available today $AAPL</title>
+      <link>https://n.instantnews24.net/n/3837</link>
+      <guid isPermaLink="false">instantnews-3837</guid>
+      <pubDate>Mon, 14 Dec 2026 18:24:44 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Apple announces 27.3 software updates to Siri AI, available today $AAPL</description>
+    </item>
     <item>
       <title>EU&#x27;s von der Leyen criticizes overcapacity in remarks at G20: Overcapacity is politically unsustainable</title>
       <link>https://n.instantnews24.net/n/3836</link>
@@ -411,14 +419,6 @@ Low forward P/E ratios for chipmakers may reflect expectations of earnings norma
       <pubDate>Mon, 14 Dec 2026 15:00:43 +0000</pubDate>
       <category>markets</category>
       <description>Microsoft: Majority of reports on Microsoft 365 services have been from Europe, however, scope of issue is still under investigation. $MSFT</description>
-    </item>
-    <item>
-      <title>Larsen and Toubro: Nvidia holds 14.04% shareholding in LTN Compute; Vyoma holds 85.96% $NVDA</title>
-      <link>https://n.instantnews24.net/n/3787</link>
-      <guid isPermaLink="false">instantnews-3787</guid>
-      <pubDate>Mon, 14 Dec 2026 14:42:25 +0000</pubDate>
-      <category>markets</category>
-      <description>Larsen and Toubro: Nvidia holds 14.04% shareholding in LTN Compute; Vyoma holds 85.96% $NVDA</description>
     </item>
   </channel>
 </rss>
