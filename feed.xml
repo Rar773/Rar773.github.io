@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 22:00:11 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 22:07:18 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Kodiak AL files prospectus to offer up to $350 million in securities: SEC filing</title>
+      <link>https://n.instantnews24.net/n/3893</link>
+      <guid isPermaLink="false">instantnews-3893</guid>
+      <pubDate>Mon, 14 Dec 2026 22:07:18 +0000</pubDate>
+      <category>other</category>
+      <description>Kodiak AL files prospectus to offer up to $350 million in securities: SEC filing</description>
+    </item>
+    <item>
+      <title>US states sue to block new federal rules on prediction markets</title>
+      <link>https://n.instantnews24.net/n/3892</link>
+      <guid isPermaLink="false">instantnews-3892</guid>
+      <pubDate>Mon, 14 Dec 2026 22:04:15 +0000</pubDate>
+      <category>other</category>
+      <description>US states sue to block new federal rules on prediction markets</description>
+    </item>
     <item>
       <title>Google and Broadcom approached Nscale last month $GOOGL $AVGO</title>
       <link>https://n.instantnews24.net/n/3891</link>
@@ -410,22 +426,6 @@ Sees FY Adjusted EPS Above $8.10, prior above $8.10, est. $8.16</description>
       <pubDate>Mon, 14 Dec 2026 19:03:37 +0000</pubDate>
       <category>markets</category>
       <description>UK&#x27;s PM Burnham met Apple&#x27;s Tim Cook and OpenAI&#x27;s Sam Altman $AAPL</description>
-    </item>
-    <item>
-      <title>Iran&#x27;s IRGC claims 2 tankers that hit mines were under US escort</title>
-      <link>https://n.instantnews24.net/n/3843</link>
-      <guid isPermaLink="false">instantnews-3843</guid>
-      <pubDate>Mon, 14 Dec 2026 18:59:33 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Iran&#x27;s IRGC claims 2 tankers that hit mines were under US escort</description>
-    </item>
-    <item>
-      <title>US Treasury releases statement on US-UK sanctions cooperation</title>
-      <link>https://n.instantnews24.net/n/3842</link>
-      <guid isPermaLink="false">instantnews-3842</guid>
-      <pubDate>Mon, 14 Dec 2026 18:58:32 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>US Treasury releases statement on US-UK sanctions cooperation</description>
     </item>
   </channel>
 </rss>
