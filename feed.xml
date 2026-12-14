@@ -6,9 +6,41 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 20:47:16 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 20:53:22 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Trump, on chips and export controls: It&#x27;s difficult to legislate</title>
+      <link>https://n.instantnews24.net/n/3874</link>
+      <guid isPermaLink="false">instantnews-3874</guid>
+      <pubDate>Mon, 14 Dec 2026 20:53:22 +0000</pubDate>
+      <category>other</category>
+      <description>Trump, on chips and export controls: It&#x27;s difficult to legislate</description>
+    </item>
+    <item>
+      <title>Trump: Lots of people on both sides of the China chip sale issue</title>
+      <link>https://n.instantnews24.net/n/3873</link>
+      <guid isPermaLink="false">instantnews-3873</guid>
+      <pubDate>Mon, 14 Dec 2026 20:50:19 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Trump: Lots of people on both sides of the China chip sale issue</description>
+    </item>
+    <item>
+      <title>Trump: I think I would waive executive privilege for Lutnick</title>
+      <link>https://n.instantnews24.net/n/3872</link>
+      <guid isPermaLink="false">instantnews-3872</guid>
+      <pubDate>Mon, 14 Dec 2026 20:50:19 +0000</pubDate>
+      <category>other</category>
+      <description>Trump: I think I would waive executive privilege for Lutnick</description>
+    </item>
+    <item>
+      <title>US AG Blanche on Nvidia issue: Working with commerce, will keep probing $NVDA</title>
+      <link>https://n.instantnews24.net/n/3871</link>
+      <guid isPermaLink="false">instantnews-3871</guid>
+      <pubDate>Mon, 14 Dec 2026 20:49:18 +0000</pubDate>
+      <category>markets</category>
+      <description>US AG Blanche on Nvidia issue: Working with commerce, will keep probing $NVDA</description>
+    </item>
     <item>
       <title>Trump, asked how many F-35s for Turkey: A large number</title>
       <link>https://n.instantnews24.net/n/3870</link>
@@ -381,40 +413,6 @@ Jensen Haung and representatives of Nvidia $NVDA were not invited.</description>
       <pubDate>Mon, 14 Dec 2026 17:27:04 +0000</pubDate>
       <category>other</category>
       <description>Negotiations with Lockheed Martin are set to begin on a contract valued at approximately $24.3 billion.</description>
-    </item>
-    <item>
-      <title>Iran&#x27;s Rezaee: Will strike any country the US attacks from</title>
-      <link>https://n.instantnews24.net/n/3824</link>
-      <guid isPermaLink="false">instantnews-3824</guid>
-      <pubDate>Mon, 14 Dec 2026 17:25:40 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Iran&#x27;s Rezaee: Will strike any country the US attacks from</description>
-    </item>
-    <item>
-      <title>Iran&#x27;s army claims a sixth tanker caught fire in Hormuz</title>
-      <link>https://n.instantnews24.net/n/3823</link>
-      <guid isPermaLink="false">instantnews-3823</guid>
-      <pubDate>Mon, 14 Dec 2026 17:19:34 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Iran&#x27;s army claims a sixth tanker caught fire in Hormuz</description>
-    </item>
-    <item>
-      <title>Spot gold deepens its decline, falling almost 2% to $3,656.99/oz</title>
-      <link>https://n.instantnews24.net/n/3822</link>
-      <guid isPermaLink="false">instantnews-3822</guid>
-      <pubDate>Mon, 14 Dec 2026 17:19:34 +0000</pubDate>
-      <category>other</category>
-      <description>Spot gold deepens its decline, falling almost 2% to $3,656.99/oz</description>
-    </item>
-    <item>
-      <title>📉 S&amp;P 500 −0.40% in 5 min</title>
-      <link>https://n.instantnews24.net/n/3821</link>
-      <guid isPermaLink="false">instantnews-3821</guid>
-      <pubDate>Mon, 14 Dec 2026 17:19:03 +0000</pubDate>
-      <category>markets</category>
-      <description>SPY 700.27
-Likely driver (just now):
-🚨 Aliyev calls Trump a &quot;peacemaker&quot; at G20, says no more war with Armenia</description>
     </item>
   </channel>
 </rss>
