@@ -141,7 +141,19 @@ async function paintPush(btn) {
   btn.hidden = false;
   btn.classList.toggle('on', st === 'on');
   btn.title = st === 'on' ? 'HIGH ALERT notifications are on — click to turn off' : st === 'denied' ? 'Notifications are blocked in your browser settings' : 'Get HIGH ALERTs as browser notifications';
-  btn.querySelector('span').textContent = st === 'on' ? 'Alerts on' : 'Alerts';
+  btn.querySelector('span').textContent = btn.hasAttribute('data-push') ? (st === 'on' ? '✓ HIGH ALERT notifications are on' : 'Turn on HIGH ALERT notifications') : (st === 'on' ? 'Alerts on' : 'Alerts');
+  const box = btn.closest('section'), s = box && box.querySelector('[data-push-state]');
+  if (s) s.textContent = st === 'on' ? 'Click again to turn them off.' : st === 'denied' ? 'Notifications are blocked — allow them for instantnews24.net in your browser settings.' : '';
+  for (const o of document.querySelectorAll('.push-btn, [data-push]')) if (o !== btn && !o._painting) { o._painting = true; paintPush(o).finally(() => { o._painting = false; }); }
+}
+// 14 Dec: the same switch as a big button on the alerts page; iPhone gets the Add-to-Home-Screen steps instead
+function setupPushCards() {
+  const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  for (const b of document.querySelectorAll('[data-push]')) {
+    const box = b.closest('section');
+    if (pushOk()) { b.onclick = () => togglePush(b); paintPush(b); }
+    else if (box) { const el = box.querySelector(isIOS ? '[data-push-ios]' : '[data-push-no]'); if (el) el.hidden = false; }
+  }
 }
 function setupPush() {
   const right = document.querySelector('.nav-right');
@@ -159,6 +171,7 @@ function setupPush() {
 document.addEventListener('DOMContentLoaded', () => {
   setupMenu();
   setupPush();
+  setupPushCards();
   loadStatus();
   setInterval(loadStatus, 60000);
   loadMarkets(); setInterval(loadMarkets, 60000);

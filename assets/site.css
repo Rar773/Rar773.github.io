@@ -169,3 +169,10 @@ button.hamburger { background: none; border: none; }
 .tk-card-wrap { position: relative; }
 .tk-card-wrap .pk-chip { position: absolute; top: 8px; right: 8px; padding: 4px 9px; font-size: 12px; }
 @media (max-width: 560px) { .pk-go { width: 100%; } .pk-bar .pk-count { width: 100%; text-align: center; } .pk-sticky { margin: 18px -18px -18px; padding: 12px 18px; } }
+
+/* 14 Dec: browser alerts button on /alerts.html */
+.pb-row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 14px 0 6px; }
+.pb-btn { display: inline-flex; align-items: center; gap: 8px; background: var(--red, #ff2d2d); color: #fff; border: 0; border-radius: 10px; padding: 12px 18px; font: 700 15px 'DM Sans', sans-serif; cursor: pointer; }
+.pb-btn.on { background: var(--bg3); color: var(--white); border: 1px solid var(--border); }
+.pb-btn:disabled { opacity: .6; cursor: wait; }
+.pb-state { font-size: 13px; color: var(--gray); }
