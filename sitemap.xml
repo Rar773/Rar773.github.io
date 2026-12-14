@@ -13,6 +13,8 @@
   <url><loc>https://instantnews24.net/discord.html</loc><priority>0.6</priority></url>
   <!-- ARTICLES:START -->
   <url><loc>https://instantnews24.net/articles.html</loc><changefreq>hourly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://instantnews24.net/articles/eu-to-keep-working-on-new-russia-sanctions-after-expected-22nd-package-14.html</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://instantnews24.net/articles/israels-new-prime-minister-eisenkot-sees-no-need-for-immediate-strike-13.html</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
   <url><loc>https://instantnews24.net/articles/houthis-say-55-killed-in-saudi-air-strikes-on-saada-security-facility-12.html</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
   <url><loc>https://instantnews24.net/articles/explosions-at-serbian-explosives-plant-near-belgrade-injure-about-300-11.html</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
   <url><loc>https://instantnews24.net/articles/feds-waller-says-fed-can-do-a-few-rate-hikes-and-see-if-inflation-10.html</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
@@ -61,12 +63,12 @@
   <url><loc>https://instantnews24.net/ticker/NVDA.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://instantnews24.net/ticker/ANT.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://instantnews24.net/ticker/GOOGL.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://instantnews24.net/ticker/AMZN.html</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://instantnews24.net/ticker/MSFT.html</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://instantnews24.net/ticker/AMZN.html</loc><lastmod>2026-12-13</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://instantnews24.net/ticker/MSFT.html</loc><lastmod>2026-12-13</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://instantnews24.net/ticker/TSLA.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://instantnews24.net/ticker/META.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://instantnews24.net/ticker/CRWV.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://instantnews24.net/ticker/BTC.html</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://instantnews24.net/ticker/BTC.html</loc><lastmod>2026-12-13</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://instantnews24.net/ticker/SPCX.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://instantnews24.net/ticker/AAPL.html</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://instantnews24.net/ticker/IBM.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>

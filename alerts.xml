@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 16:39:05 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:54:50 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Killed in earthquake in China&#x27;s Gansu</title>
+      <link>https://n.instantnews24.net/n/3701</link>
+      <guid isPermaLink="false">instantnews-3701</guid>
+      <pubDate>Mon, 14 Dec 2026 00:54:50 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Killed in earthquake in China&#x27;s Gansu</description>
+    </item>
+    <item>
+      <title>🚨 The EU will keep working on new sanctions against Russia after the expected adoption of the 22nd sanctions package next week, Kallas said.</title>
+      <link>https://n.instantnews24.net/n/3685</link>
+      <guid isPermaLink="false">instantnews-3685</guid>
+      <pubDate>Sun, 13 Dec 2026 20:45:50 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>The EU will keep working on new sanctions against Russia after the expected adoption of the 22nd sanctions package next week, Kallas said.</description>
+    </item>
+    <item>
+      <title>🚨 🇮🇷 The new Prime Minister of Israel, Eizenkot, has voiced opposition to any new attacks on Iran</title>
+      <link>https://n.instantnews24.net/n/3680</link>
+      <guid isPermaLink="false">instantnews-3680</guid>
+      <pubDate>Sun, 13 Dec 2026 17:42:28 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>🇮🇷 The new Prime Minister of Israel, Eizenkot, has voiced opposition to any new attacks on Iran</description>
+    </item>
     <item>
       <title>🚨 Houthi-run Saba news agency: 55 killed, 27 injured in Saudi air strikes on security facility in Saada on Friday; no immediate Saudi confirmation</title>
       <link>https://n.instantnews24.net/n/3655</link>
@@ -236,30 +260,6 @@ Markets await U.S. November CPI; an upside surprise could push U.S. 10‑year yi
       <pubDate>Thu, 10 Dec 2026 11:21:26 +0000</pubDate>
       <category>energy</category>
       <description>Putin says Russia has many ideas for U.S. economic cooperation, including a proposal to build a liquefied natural gas plant in Alaska that could involve Novatek.</description>
-    </item>
-    <item>
-      <title>🚨 EU&#x27;s Kallas: Will keep proposing new sanctions against Russia for as long as necessary</title>
-      <link>https://n.instantnews24.net/n/3239</link>
-      <guid isPermaLink="false">instantnews-3239</guid>
-      <pubDate>Thu, 10 Dec 2026 11:12:05 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>EU&#x27;s Kallas: Will keep proposing new sanctions against Russia for as long as necessary</description>
-    </item>
-    <item>
-      <title>🚨 UBS expects Fed to deliver an additional 25 bp rate hike in March 2027 vs prior forecast of a single hike in January.</title>
-      <link>https://n.instantnews24.net/n/3219</link>
-      <guid isPermaLink="false">instantnews-3219</guid>
-      <pubDate>Thu, 10 Dec 2026 09:03:59 +0000</pubDate>
-      <category>fed</category>
-      <description>UBS expects Fed to deliver an additional 25 bp rate hike in March 2027 vs prior forecast of a single hike in January.</description>
-    </item>
-    <item>
-      <title>🚨 BTC volatility hits highest level since late‑2021 crypto ban panic, Glassnode data shows.</title>
-      <link>https://n.instantnews24.net/n/3211</link>
-      <guid isPermaLink="false">instantnews-3211</guid>
-      <pubDate>Thu, 10 Dec 2026 07:58:30 +0000</pubDate>
-      <category>crypto</category>
-      <description>BTC volatility hits highest level since late‑2021 crypto ban panic, Glassnode data shows.</description>
     </item>
   </channel>
 </rss>
