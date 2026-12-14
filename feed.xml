@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 20:09:42 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 20:37:27 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>President Trump Participates in a Bilateral Signing Ceremony with the General Secretary of Vietnam</title>
+      <link>https://n.instantnews24.net/n/3862</link>
+      <guid isPermaLink="false">instantnews-3862</guid>
+      <pubDate>Mon, 14 Dec 2026 20:37:27 +0000</pubDate>
+      <category>other</category>
+      <description>President Trump Participates in a Bilateral Signing Ceremony with the General Secretary of Vietnam</description>
+    </item>
+    <item>
+      <title>🚨 US Dollar Index (DXY) keeps climbing as markets price in a 0.25% Federal Reserve rate hike in January</title>
+      <link>https://n.instantnews24.net/n/3861</link>
+      <guid isPermaLink="false">instantnews-3861</guid>
+      <pubDate>Mon, 14 Dec 2026 20:29:05 +0000</pubDate>
+      <category>fed</category>
+      <description>Traders see a likelihood of over 82% for the move, based on CME FedWatch data. A rising DXY has historically been bearish for risk assets, including stocks and cryptocurrencies.</description>
+    </item>
     <item>
       <title>SK Hynix plans to build its first Japan chip plant</title>
       <link>https://n.instantnews24.net/n/3860</link>
@@ -399,22 +415,6 @@ Likely driver (just now):
       <pubDate>Mon, 14 Dec 2026 16:50:29 +0000</pubDate>
       <category>geopolitics</category>
       <description>Putin at G20: Sanctions could only raise costs for everyone, and severing ties with Russia has weighed on Europe.</description>
-    </item>
-    <item>
-      <title>Microsoft $MSFT acknowledges network outage disrupting several Microsoft 365 services.</title>
-      <link>https://n.instantnews24.net/n/3812</link>
-      <guid isPermaLink="false">instantnews-3812</guid>
-      <pubDate>Mon, 14 Dec 2026 16:36:53 +0000</pubDate>
-      <category>markets</category>
-      <description>Microsoft $MSFT acknowledges network outage disrupting several Microsoft 365 services.</description>
-    </item>
-    <item>
-      <title>XI: PROTECTIONISM WON&#x27;T BOOST COMPETITIVENESS</title>
-      <link>https://n.instantnews24.net/n/3811</link>
-      <guid isPermaLink="false">instantnews-3811</guid>
-      <pubDate>Mon, 14 Dec 2026 16:33:06 +0000</pubDate>
-      <category>other</category>
-      <description>CHINESE PRESIDENT XI: COUNTRIES MUST COLLABORATE TO KEEP SUPPLY CHAINS STABLE</description>
     </item>
   </channel>
 </rss>

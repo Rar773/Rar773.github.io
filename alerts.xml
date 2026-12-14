@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 17:18:59 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 20:29:05 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 US Dollar Index (DXY) keeps climbing as markets price in a 0.25% Federal Reserve rate hike in January</title>
+      <link>https://n.instantnews24.net/n/3861</link>
+      <guid isPermaLink="false">instantnews-3861</guid>
+      <pubDate>Mon, 14 Dec 2026 20:29:05 +0000</pubDate>
+      <category>fed</category>
+      <description>Traders see a likelihood of over 82% for the move, based on CME FedWatch data. A rising DXY has historically been bearish for risk assets, including stocks and cryptocurrencies.</description>
+    </item>
     <item>
       <title>🚨 Aliyev calls Trump a &quot;peacemaker&quot; at G20, says no more war with Armenia</title>
       <link>https://n.instantnews24.net/n/3820</link>
@@ -240,14 +248,6 @@
       <pubDate>Thu, 10 Dec 2026 15:10:50 +0000</pubDate>
       <category>fed</category>
       <description>HSBC expects US Fed to deliver a 25 bp rate hike in March 2027 vs prior forecast of no change</description>
-    </item>
-    <item>
-      <title>🚨 Former President Donald Trump says he expects a government shutdown to be avoided</title>
-      <link>https://n.instantnews24.net/n/3294</link>
-      <guid isPermaLink="false">instantnews-3294</guid>
-      <pubDate>Thu, 10 Dec 2026 14:26:11 +0000</pubDate>
-      <category>markets</category>
-      <description>He made the comment while lawmakers continue negotiating funding measures, with both parties working to reach a consensus as the deadline approaches.</description>
     </item>
   </channel>
 </rss>
