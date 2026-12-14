@@ -160,7 +160,7 @@
           qm.addEventListener('change', () => { add.href = BOT + '/discord/add?mode=' + qm.value; });
           const res = new URLSearchParams(location.search).get('added');
           const text = { '1': ['✓ Connected — check your Discord channel for our welcome message.', 'ok'], cancelled: ['Cancelled — nothing was connected.', 'err'], expired: ['That took too long — please click Add to Discord again.', 'err'], error: ['Discord did not finish the connection — please try again.', 'err'] }[res];
-          fetch(BOT + '/api/discord/oauth').then(r => r.json()).then(j => { if (j.enabled || text) box.hidden = false; if (!j.enabled) add.hidden = qm.hidden = true; }).catch(() => {});
+          fetch(BOT + '/api/discord/oauth', { cache: 'no-store' }).then(r => r.json()).then(j => { if (j.enabled || text) box.hidden = false; if (!j.enabled) add.hidden = qm.hidden = true; }).catch(() => {});
           if (text) { qmsg.textContent = text[0]; qmsg.className = 'xmsg ' + text[1]; }
         })();
       </script>
