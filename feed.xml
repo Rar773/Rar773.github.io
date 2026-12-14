@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 22:07:18 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 22:14:25 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>2% of Americans say more divides the country than unites it: Ipsos poll</title>
+      <link>https://n.instantnews24.net/n/3895</link>
+      <guid isPermaLink="false">instantnews-3895</guid>
+      <pubDate>Mon, 14 Dec 2026 22:14:25 +0000</pubDate>
+      <category>other</category>
+      <description>2% of Americans say more divides the country than unites it: Ipsos poll</description>
+    </item>
+    <item>
+      <title>Trump approval steady at 32% for sixth consecutive time: source Ipsos poll</title>
+      <link>https://n.instantnews24.net/n/3894</link>
+      <guid isPermaLink="false">instantnews-3894</guid>
+      <pubDate>Mon, 14 Dec 2026 22:14:25 +0000</pubDate>
+      <category>other</category>
+      <description>Trump approval steady at 32% for sixth consecutive time: source Ipsos poll</description>
+    </item>
     <item>
       <title>Kodiak AL files prospectus to offer up to $350 million in securities: SEC filing</title>
       <link>https://n.instantnews24.net/n/3893</link>
@@ -410,22 +426,6 @@ Sees FY Adjusted EPS Above $8.10, prior above $8.10, est. $8.16</description>
       <pubDate>Mon, 14 Dec 2026 19:15:49 +0000</pubDate>
       <category>geopolitics</category>
       <description>Iran to form economic security council to counter blockade</description>
-    </item>
-    <item>
-      <title>UK&#x27;s PM Burnham: American tech bosses agreed to help on AI safety</title>
-      <link>https://n.instantnews24.net/n/3845</link>
-      <guid isPermaLink="false">instantnews-3845</guid>
-      <pubDate>Mon, 14 Dec 2026 19:04:38 +0000</pubDate>
-      <category>other</category>
-      <description>UK&#x27;s PM Burnham: American tech bosses agreed to help on AI safety</description>
-    </item>
-    <item>
-      <title>UK&#x27;s PM Burnham met Apple&#x27;s Tim Cook and OpenAI&#x27;s Sam Altman $AAPL</title>
-      <link>https://n.instantnews24.net/n/3844</link>
-      <guid isPermaLink="false">instantnews-3844</guid>
-      <pubDate>Mon, 14 Dec 2026 19:03:37 +0000</pubDate>
-      <category>markets</category>
-      <description>UK&#x27;s PM Burnham met Apple&#x27;s Tim Cook and OpenAI&#x27;s Sam Altman $AAPL</description>
     </item>
   </channel>
 </rss>
