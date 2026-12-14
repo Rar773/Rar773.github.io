@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 18:15:12 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 18:21:18 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>EU&#x27;s von der Leyen criticizes overcapacity in remarks at G20: Overcapacity is politically unsustainable</title>
+      <link>https://n.instantnews24.net/n/3836</link>
+      <guid isPermaLink="false">instantnews-3836</guid>
+      <pubDate>Mon, 14 Dec 2026 18:21:18 +0000</pubDate>
+      <category>other</category>
+      <description>EU&#x27;s von der Leyen criticizes overcapacity in remarks at G20: Overcapacity is politically unsustainable</description>
+    </item>
     <item>
       <title>UK&#x27;s CMA: CMA’s investigation on whether Meta has broken UK competition law is ongoing $META</title>
       <link>https://n.instantnews24.net/n/3835</link>
@@ -411,14 +419,6 @@ Low forward P/E ratios for chipmakers may reflect expectations of earnings norma
       <pubDate>Mon, 14 Dec 2026 14:42:25 +0000</pubDate>
       <category>markets</category>
       <description>Larsen and Toubro: Nvidia holds 14.04% shareholding in LTN Compute; Vyoma holds 85.96% $NVDA</description>
-    </item>
-    <item>
-      <title>US Supreme Court declines to hear Apple, Masimo patent dispute that led to Apple Watch import ban $AAPL</title>
-      <link>https://n.instantnews24.net/n/3786</link>
-      <guid isPermaLink="false">instantnews-3786</guid>
-      <pubDate>Mon, 14 Dec 2026 14:33:16 +0000</pubDate>
-      <category>markets</category>
-      <description>AAPL</description>
     </item>
   </channel>
 </rss>
