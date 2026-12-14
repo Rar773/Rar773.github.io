@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 19:35:08 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 19:46:19 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Brent crude futures settle at $84.78/bbl, up 1 cents, 0.01%</title>
+      <link>https://n.instantnews24.net/n/3859</link>
+      <guid isPermaLink="false">instantnews-3859</guid>
+      <pubDate>Mon, 14 Dec 2026 19:46:19 +0000</pubDate>
+      <category>energy</category>
+      <description>Brent crude futures settle at $84.78/bbl, up 1 cents, 0.01%</description>
+    </item>
+    <item>
+      <title>US: Over 4500 commercial ships transited Hormuz in recent months</title>
+      <link>https://n.instantnews24.net/n/3858</link>
+      <guid isPermaLink="false">instantnews-3858</guid>
+      <pubDate>Mon, 14 Dec 2026 19:41:14 +0000</pubDate>
+      <category>other</category>
+      <description>US: Over 4500 commercial ships transited Hormuz in recent months</description>
+    </item>
+    <item>
+      <title>Nvidia CEO Huang invited by White House to G20 but won&#x27;t attend $NVDA</title>
+      <link>https://n.instantnews24.net/n/3857</link>
+      <guid isPermaLink="false">instantnews-3857</guid>
+      <pubDate>Mon, 14 Dec 2026 19:38:11 +0000</pubDate>
+      <category>markets</category>
+      <description>Nvidia CEO Huang invited by White House to G20 but won&#x27;t attend $NVDA</description>
+    </item>
     <item>
       <title>Trump: Signing trade deal with Vietnam</title>
       <link>https://n.instantnews24.net/n/3856</link>
@@ -391,30 +415,6 @@ Likely driver (just now):
       <pubDate>Mon, 14 Dec 2026 16:32:13 +0000</pubDate>
       <category>markets</category>
       <description>US 6-Month Bill High Yield Actual 4.435% (Forecast -, Previous 4.390%)</description>
-    </item>
-    <item>
-      <title>US 3-Month Bill High Yield Actual 4.28% (Forecast -, Previous 4.255%)</title>
-      <link>https://n.instantnews24.net/n/3809</link>
-      <guid isPermaLink="false">instantnews-3809</guid>
-      <pubDate>Mon, 14 Dec 2026 16:32:13 +0000</pubDate>
-      <category>markets</category>
-      <description>US 3-Month Bill High Yield Actual 4.28% (Forecast -, Previous 4.255%)</description>
-    </item>
-    <item>
-      <title>EU plans to sell up to €110b of EU-bonds in first half of 2027.</title>
-      <link>https://n.instantnews24.net/n/3808</link>
-      <guid isPermaLink="false">instantnews-3808</guid>
-      <pubDate>Mon, 14 Dec 2026 16:32:13 +0000</pubDate>
-      <category>markets</category>
-      <description>EU plans to sell up to €110b of EU-bonds in first half of 2027.</description>
-    </item>
-    <item>
-      <title>China’s President Xi: Important to build a robust foundation for global growth. Need to prevent risk in financial sector</title>
-      <link>https://n.instantnews24.net/n/3807</link>
-      <guid isPermaLink="false">instantnews-3807</guid>
-      <pubDate>Mon, 14 Dec 2026 16:32:13 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China’s President Xi: Important to build a robust foundation for global growth. Need to prevent risk in financial sector</description>
     </item>
   </channel>
 </rss>
