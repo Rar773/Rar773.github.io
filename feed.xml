@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 21:28:30 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 21:45:57 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>SK Hynix is also planning to set up an R&amp;D hub in Japan</title>
+      <link>https://n.instantnews24.net/n/3889</link>
+      <guid isPermaLink="false">instantnews-3889</guid>
+      <pubDate>Mon, 14 Dec 2026 21:45:57 +0000</pubDate>
+      <category>other</category>
+      <description>SK Hynix is also planning to set up an R&amp;D hub in Japan</description>
+    </item>
+    <item>
+      <title>Whales have started rebuilding their buying power, piling up billions of dollars in USDT and USDC since late November. $BTC</title>
+      <link>https://n.instantnews24.net/n/3888</link>
+      <guid isPermaLink="false">instantnews-3888</guid>
+      <pubDate>Mon, 14 Dec 2026 21:43:15 +0000</pubDate>
+      <category>crypto</category>
+      <description>Historically, this trend is bullish if the funds are directed toward purchasing BTC and altcoins.</description>
+    </item>
     <item>
       <title>US and India formally sign trade agreement</title>
       <link>https://n.instantnews24.net/n/3887</link>
@@ -410,22 +426,6 @@ Sees FY Adjusted EPS Above $8.10, prior above $8.10, est. $8.16</description>
       <pubDate>Mon, 14 Dec 2026 18:39:59 +0000</pubDate>
       <category>other</category>
       <description>EU Parliament agreed on changes to draft EU rules to help European manufacturing companies</description>
-    </item>
-    <item>
-      <title>EU Parliament agrees &#x27;Made in EU&#x27; changes: only EU, EFTA firms auto-qualify; steel, cement, aluminium tenders need 25% EU origin, low-carbon threshold from 2029</title>
-      <link>https://n.instantnews24.net/n/3839</link>
-      <guid isPermaLink="false">instantnews-3839</guid>
-      <pubDate>Mon, 14 Dec 2026 18:39:59 +0000</pubDate>
-      <category>other</category>
-      <description>EU Parliament agrees &#x27;Made in EU&#x27; changes: only EU, EFTA firms auto-qualify; steel, cement, aluminium tenders need 25% EU origin, low-carbon threshold from 2029</description>
-    </item>
-    <item>
-      <title>Apple delays controversial watch AI always-listening features $AAPL</title>
-      <link>https://n.instantnews24.net/n/3838</link>
-      <guid isPermaLink="false">instantnews-3838</guid>
-      <pubDate>Mon, 14 Dec 2026 18:36:56 +0000</pubDate>
-      <category>markets</category>
-      <description>Apple delays controversial watch AI always-listening features $AAPL</description>
     </item>
   </channel>
 </rss>
