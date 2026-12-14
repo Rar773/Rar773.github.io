@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 21:18:47 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 21:28:30 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>US and India formally sign trade agreement</title>
+      <link>https://n.instantnews24.net/n/3887</link>
+      <guid isPermaLink="false">instantnews-3887</guid>
+      <pubDate>Mon, 14 Dec 2026 21:28:30 +0000</pubDate>
+      <category>other</category>
+      <description>US and India formally sign trade agreement</description>
+    </item>
+    <item>
+      <title>Trump, asked on China trade extension: Good relation with Xi</title>
+      <link>https://n.instantnews24.net/n/3886</link>
+      <guid isPermaLink="false">instantnews-3886</guid>
+      <pubDate>Mon, 14 Dec 2026 21:21:50 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Trump, asked on China trade extension: Good relation with Xi</description>
+    </item>
     <item>
       <title>Cloudflare&#x27;s $8.6B+ AI deal includes $7.9B CPU infrastructure contract, over $1.2B average annual value across seven years estimates $2.30B CAPEX through Q3 FY2027</title>
       <link>https://n.instantnews24.net/n/3885</link>
@@ -410,22 +426,6 @@
       <pubDate>Mon, 14 Dec 2026 18:36:56 +0000</pubDate>
       <category>markets</category>
       <description>Apple delays controversial watch AI always-listening features $AAPL</description>
-    </item>
-    <item>
-      <title>Apple announces 27.3 software updates to Siri AI, available today $AAPL</title>
-      <link>https://n.instantnews24.net/n/3837</link>
-      <guid isPermaLink="false">instantnews-3837</guid>
-      <pubDate>Mon, 14 Dec 2026 18:24:44 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Apple announces 27.3 software updates to Siri AI, available today $AAPL</description>
-    </item>
-    <item>
-      <title>EU&#x27;s von der Leyen criticizes overcapacity in remarks at G20: Overcapacity is politically unsustainable</title>
-      <link>https://n.instantnews24.net/n/3836</link>
-      <guid isPermaLink="false">instantnews-3836</guid>
-      <pubDate>Mon, 14 Dec 2026 18:21:18 +0000</pubDate>
-      <category>other</category>
-      <description>EU&#x27;s von der Leyen criticizes overcapacity in remarks at G20: Overcapacity is politically unsustainable</description>
     </item>
   </channel>
 </rss>
