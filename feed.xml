@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 19:46:19 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 20:09:42 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>SK Hynix plans to build its first Japan chip plant</title>
+      <link>https://n.instantnews24.net/n/3860</link>
+      <guid isPermaLink="false">instantnews-3860</guid>
+      <pubDate>Mon, 14 Dec 2026 20:09:42 +0000</pubDate>
+      <category>other</category>
+      <description>SK Hynix plans to build its first Japan chip plant</description>
+    </item>
     <item>
       <title>Brent crude futures settle at $84.78/bbl, up 1 cents, 0.01%</title>
       <link>https://n.instantnews24.net/n/3859</link>
@@ -407,14 +415,6 @@ Likely driver (just now):
       <pubDate>Mon, 14 Dec 2026 16:33:06 +0000</pubDate>
       <category>other</category>
       <description>CHINESE PRESIDENT XI: COUNTRIES MUST COLLABORATE TO KEEP SUPPLY CHAINS STABLE</description>
-    </item>
-    <item>
-      <title>US 6-Month Bill High Yield Actual 4.435% (Forecast -, Previous 4.390%)</title>
-      <link>https://n.instantnews24.net/n/3810</link>
-      <guid isPermaLink="false">instantnews-3810</guid>
-      <pubDate>Mon, 14 Dec 2026 16:32:13 +0000</pubDate>
-      <category>markets</category>
-      <description>US 6-Month Bill High Yield Actual 4.435% (Forecast -, Previous 4.390%)</description>
     </item>
   </channel>
 </rss>
