@@ -133,7 +133,7 @@ async function togglePush(btn) {
       toast('🔔 You will get HIGH ALERTs as notifications — at most a few a day.');
     }
   } catch { toast('Could not change alerts. Please try again.'); }
-  finally { btn.disabled = false; paintPush(btn); }
+  finally { btn.disabled = false; paintAllPush(); }
 }
 async function paintPush(btn) {
   const st = await pushState().catch(() => 'unsupported');
@@ -144,8 +144,9 @@ async function paintPush(btn) {
   btn.querySelector('span').textContent = btn.hasAttribute('data-push') ? (st === 'on' ? '✓ HIGH ALERT notifications are on' : 'Turn on HIGH ALERT notifications') : (st === 'on' ? 'Alerts on' : 'Alerts');
   const box = btn.closest('section'), s = box && box.querySelector('[data-push-state]');
   if (s) s.textContent = st === 'on' ? 'Click again to turn them off.' : st === 'denied' ? 'Notifications are blocked — allow them for instantnews24.net in your browser settings.' : '';
-  for (const o of document.querySelectorAll('.push-btn, [data-push]')) if (o !== btn && !o._painting) { o._painting = true; paintPush(o).finally(() => { o._painting = false; }); }
 }
+// after a change every switch on the page shows the new state (nav button + the big one on /alerts.html)
+const paintAllPush = () => { for (const o of document.querySelectorAll('.push-btn, [data-push]')) paintPush(o); };
 // 14 Dec: the same switch as a big button on the alerts page; iPhone gets the Add-to-Home-Screen steps instead
 function setupPushCards() {
   const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
