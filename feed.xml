@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 19:04:38 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 19:15:49 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Iran to form economic security council to counter blockade</title>
+      <link>https://n.instantnews24.net/n/3846</link>
+      <guid isPermaLink="false">instantnews-3846</guid>
+      <pubDate>Mon, 14 Dec 2026 19:15:49 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Iran to form economic security council to counter blockade</description>
+    </item>
     <item>
       <title>UK&#x27;s PM Burnham: American tech bosses agreed to help on AI safety</title>
       <link>https://n.instantnews24.net/n/3845</link>
@@ -407,14 +415,6 @@ Likely driver (just now):
       <pubDate>Mon, 14 Dec 2026 15:58:40 +0000</pubDate>
       <category>geopolitics</category>
       <description>Sen. Warren requests Commerce Dept information on chip export licenses be submitted no later than Dec. 14th</description>
-    </item>
-    <item>
-      <title>Trezor discloses new data breach tied to third-party vendor Skladon</title>
-      <link>https://n.instantnews24.net/n/3796</link>
-      <guid isPermaLink="false">instantnews-3796</guid>
-      <pubDate>Mon, 14 Dec 2026 15:34:34 +0000</pubDate>
-      <category>other</category>
-      <description>Hackers stole order information on 114,133 buyers.</description>
     </item>
   </channel>
 </rss>
