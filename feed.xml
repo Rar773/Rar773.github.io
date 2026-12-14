@@ -6,9 +6,57 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 19:15:49 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 19:24:25 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>CFTC to hold meeting tomorrow on tokenization and shifting US derivatives markets to 24/7 trading</title>
+      <link>https://n.instantnews24.net/n/3852</link>
+      <guid isPermaLink="false">instantnews-3852</guid>
+      <pubDate>Mon, 14 Dec 2026 19:24:25 +0000</pubDate>
+      <category>other</category>
+      <description>CFTC to hold meeting tomorrow on tokenization and shifting US derivatives markets to 24/7 trading</description>
+    </item>
+    <item>
+      <title>France’s President Macron calls for reporting model on major AI incidents</title>
+      <link>https://n.instantnews24.net/n/3851</link>
+      <guid isPermaLink="false">instantnews-3851</guid>
+      <pubDate>Mon, 14 Dec 2026 19:20:54 +0000</pubDate>
+      <category>other</category>
+      <description>France’s President Macron calls for reporting model on major AI incidents</description>
+    </item>
+    <item>
+      <title>Mexico&#x27;s President Sheinbaum: Mexico agreed on Friday with the US that no bilateral trade agreement will be signed at the G20 summit - Local Media</title>
+      <link>https://n.instantnews24.net/n/3850</link>
+      <guid isPermaLink="false">instantnews-3850</guid>
+      <pubDate>Mon, 14 Dec 2026 19:19:53 +0000</pubDate>
+      <category>other</category>
+      <description>Mexico&#x27;s President Sheinbaum: Mexico agreed on Friday with the US that no bilateral trade agreement will be signed at the G20 summit - Local Media</description>
+    </item>
+    <item>
+      <title>France&#x27;s President Macron calls for audits on frontier AI models</title>
+      <link>https://n.instantnews24.net/n/3849</link>
+      <guid isPermaLink="false">instantnews-3849</guid>
+      <pubDate>Mon, 14 Dec 2026 19:19:53 +0000</pubDate>
+      <category>other</category>
+      <description>France&#x27;s President Macron calls for audits on frontier AI models</description>
+    </item>
+    <item>
+      <title>S&amp;P: Believe Canada&#x27;s creditworthiness will remain strong in face of trade uncertainties and geopolitical risk</title>
+      <link>https://n.instantnews24.net/n/3848</link>
+      <guid isPermaLink="false">instantnews-3848</guid>
+      <pubDate>Mon, 14 Dec 2026 19:18:52 +0000</pubDate>
+      <category>markets</category>
+      <description>S&amp;P: Believe Canada&#x27;s creditworthiness will remain strong in face of trade uncertainties and geopolitical risk</description>
+    </item>
+    <item>
+      <title>S&amp;P affirms &#x27;AAA/A-1+&#x27; credit ratings on Canada</title>
+      <link>https://n.instantnews24.net/n/3847</link>
+      <guid isPermaLink="false">instantnews-3847</guid>
+      <pubDate>Mon, 14 Dec 2026 19:16:50 +0000</pubDate>
+      <category>markets</category>
+      <description>S&amp;P affirms &#x27;AAA/A-1+&#x27; credit ratings on Canada</description>
+    </item>
     <item>
       <title>Iran to form economic security council to counter blockade</title>
       <link>https://n.instantnews24.net/n/3846</link>
@@ -367,54 +415,6 @@ Likely driver (just now):
       <pubDate>Mon, 14 Dec 2026 16:22:03 +0000</pubDate>
       <category>other</category>
       <description>Trump touts tariffs as he sits next to Xi at G20 session.</description>
-    </item>
-    <item>
-      <title>Trump Says Fed Is Holding Back US Economic Growth at G20</title>
-      <link>https://n.instantnews24.net/n/3802</link>
-      <guid isPermaLink="false">instantnews-3802</guid>
-      <pubDate>Mon, 14 Dec 2026 16:19:21 +0000</pubDate>
-      <category>fed</category>
-      <description>Trump Says Fed Is Holding Back US Economic Growth at G20</description>
-    </item>
-    <item>
-      <title>FDIC adopts final rule on payment stablecoin issuance by IDIs.</title>
-      <link>https://n.instantnews24.net/n/3801</link>
-      <guid isPermaLink="false">instantnews-3801</guid>
-      <pubDate>Mon, 14 Dec 2026 16:13:55 +0000</pubDate>
-      <category>crypto</category>
-      <description>FDIC adopts final rule on payment stablecoin issuance by IDIs.</description>
-    </item>
-    <item>
-      <title>Iran claims another tanker caught fire in Hormuz on Monday</title>
-      <link>https://n.instantnews24.net/n/3800</link>
-      <guid isPermaLink="false">instantnews-3800</guid>
-      <pubDate>Mon, 14 Dec 2026 16:06:48 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Iran claims another tanker caught fire in Hormuz on Monday</description>
-    </item>
-    <item>
-      <title>Microsoft: Confirmed an issue affecting Azure Front Door networking routing layer in West Europe, impacting multiple Microsoft 365 services. $MSFT</title>
-      <link>https://n.instantnews24.net/n/3799</link>
-      <guid isPermaLink="false">instantnews-3799</guid>
-      <pubDate>Mon, 14 Dec 2026 16:04:46 +0000</pubDate>
-      <category>markets</category>
-      <description>Microsoft: Confirmed an issue affecting Azure Front Door networking routing layer in West Europe, impacting multiple Microsoft 365 services. $MSFT</description>
-    </item>
-    <item>
-      <title>Perplexity CEO: Last round closed at $35 bln. Last round substantial backing from Nvidia. $NVDA</title>
-      <link>https://n.instantnews24.net/n/3798</link>
-      <guid isPermaLink="false">instantnews-3798</guid>
-      <pubDate>Mon, 14 Dec 2026 15:59:41 +0000</pubDate>
-      <category>markets</category>
-      <description>Perplexity CEO: Last round closed at $35 bln. Last round substantial backing from Nvidia. $NVDA</description>
-    </item>
-    <item>
-      <title>Sen. Warren requests Commerce Dept information on chip export licenses be submitted no later than Dec. 14th</title>
-      <link>https://n.instantnews24.net/n/3797</link>
-      <guid isPermaLink="false">instantnews-3797</guid>
-      <pubDate>Mon, 14 Dec 2026 15:58:40 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Sen. Warren requests Commerce Dept information on chip export licenses be submitted no later than Dec. 14th</description>
     </item>
   </channel>
 </rss>
