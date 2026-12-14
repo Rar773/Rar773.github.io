@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 22:14:25 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 22:31:42 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Reserve Bank of Australia assistant gov Kent: RBA has sold about 36 tonnes of gold — just below half of its reserves</title>
+      <link>https://n.instantnews24.net/n/3896</link>
+      <guid isPermaLink="false">instantnews-3896</guid>
+      <pubDate>Mon, 14 Dec 2026 22:31:42 +0000</pubDate>
+      <category>other</category>
+      <description>Reserve Bank of Australia assistant gov Kent: RBA has sold about 36 tonnes of gold — just below half of its reserves</description>
+    </item>
     <item>
       <title>2% of Americans say more divides the country than unites it: Ipsos poll</title>
       <link>https://n.instantnews24.net/n/3895</link>
@@ -418,14 +426,6 @@ Sees FY Adjusted EPS Above $8.10, prior above $8.10, est. $8.16</description>
       <pubDate>Mon, 14 Dec 2026 19:16:50 +0000</pubDate>
       <category>markets</category>
       <description>S&amp;P affirms &#x27;AAA/A-1+&#x27; credit ratings on Canada</description>
-    </item>
-    <item>
-      <title>Iran to form economic security council to counter blockade</title>
-      <link>https://n.instantnews24.net/n/3846</link>
-      <guid isPermaLink="false">instantnews-3846</guid>
-      <pubDate>Mon, 14 Dec 2026 19:15:49 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Iran to form economic security council to counter blockade</description>
     </item>
   </channel>
 </rss>
