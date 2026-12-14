@@ -4,14 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Live Market News on Your TradingView Chart — InstantNews Browser Extension</title>
-  <meta name="robots" content="noindex">
-  <meta name="description" content="Free browser extension: breaking market news, US data (actual vs forecast) and HIGH ALERTs in a small panel right on your TradingView chart. Chrome, Edge, Firefox.">
+  <meta name="description" content="Free browser extension: breaking market news, US data (actual vs forecast) and HIGH ALERTs in a small panel right on your TradingView chart. Chrome and Firefox.">
   <link rel="canonical" href="https://instantnews24.net/extension.html">
   <meta property="og:url" content="https://instantnews24.net/extension.html">
   <meta property="og:title" content="Live Market News on Your TradingView Chart — InstantNews Browser Extension">
-  <meta property="og:description" content="Free browser extension: breaking market news, US data (actual vs forecast) and HIGH ALERTs in a small panel right on your TradingView chart. Chrome, Edge, Firefox.">
+  <meta property="og:description" content="Free browser extension: breaking market news, US data (actual vs forecast) and HIGH ALERTs in a small panel right on your TradingView chart. Chrome and Firefox.">
   <meta name="twitter:title" content="Live Market News on Your TradingView Chart — InstantNews Browser Extension">
-  <meta name="twitter:description" content="Free browser extension: breaking market news, US data (actual vs forecast) and HIGH ALERTs in a small panel right on your TradingView chart. Chrome, Edge, Firefox.">
+  <meta name="twitter:description" content="Free browser extension: breaking market news, US data (actual vs forecast) and HIGH ALERTs in a small panel right on your TradingView chart. Chrome and Firefox.">
   <!-- HEAD:START -->
   <meta name="theme-color" content="#0a0a0b">
   <meta property="og:type" content="website">
@@ -37,6 +36,7 @@
     .xbtns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
     .xbtn { display: inline-block; padding: 11px 18px; border-radius: 10px; background: var(--bg3); border: 1px solid var(--border); color: inherit; font-weight: 700; text-decoration: none; }
     .xbtn.soon { opacity: .55; cursor: default; }
+    .xsteps { margin: 12px 0 0 20px; line-height: 1.7; color: var(--text2, #c9c9d1); } .xsteps li { margin-bottom: 8px; } .xsteps b { color: var(--text, #fff); }
     .xbtn small { display: block; font: 11px 'DM Mono', monospace; color: var(--gray); font-weight: 400; }
     .dwrap { max-width: 860px; margin: 0 auto; padding: 32px 24px 80px; }
     .dcrumb { font: 12px 'DM Mono', monospace; color: var(--gray); margin-bottom: 18px; }
@@ -130,10 +130,25 @@
         </ul>
         <div class="xbtns">
           <a class="xbtn" href="https://chromewebstore.google.com/detail/eplbhegccflkjoempehoiagdoebajkpi" target="_blank" rel="noopener">Chrome<small>Add to Chrome — free</small></a>
-          <span class="xbtn soon">Microsoft Edge<small>in review</small></span>
+          <span class="xbtn soon">Microsoft Edge<small>coming soon</small></span>
           <a class="xbtn" href="https://addons.mozilla.org/firefox/addon/instantnews-tradingview/" target="_blank" rel="noopener">Firefox<small>Add to Firefox — free</small></a>
         </div>
         <p class="dnote">The extension loads our public headlines and nothing else — it does not read your charts or browsing. Details in our <a href="/privacy.html#extension">privacy policy</a>. Not affiliated with TradingView.</p>
+      </section>
+      <section class="dcard" id="how-to">
+        <h2>How to use it</h2>
+        <ol class="xsteps">
+          <li><b>Install it.</b> Click <i>Add to Chrome</i> or <i>Add to Firefox</i> above and confirm. It is free and needs no account.</li>
+          <li><b>Open any chart on TradingView</b> (tradingview.com/chart). The InstantNews panel appears on the chart. If TradingView was already open, reload the page (F5) once.</li>
+          <li><b>Move the panel:</b> hold the left mouse button on the top bar with “⚡ InstantNews” and drag it wherever you want — the middle of the chart or a corner. It stays there next time.</li>
+          <li><b>Resize it:</b> drag the bottom-right corner of the panel.</li>
+          <li><b>Hide it:</b> the <b>—</b> button shrinks the panel to a small “⚡ InstantNews” button (you can drag that too). Click the button to open the panel again; it shows how many new headlines you missed.</li>
+          <li><b>Only the big stuff:</b> <i>Alerts only</i> in the top bar shows just the HIGH ALERTs (in red). Click it again for all headlines.</li>
+          <li><b>Read more:</b> click any headline for the details and a link to the full story.</li>
+          <li><b>News on any website:</b> click the puzzle icon 🧩 in your browser's toolbar and pin InstantNews. A click on the ⚡ icon then shows the latest headlines on any page. This little window is your browser's own pop-up, so it cannot be moved — the panel on the chart can.</li>
+          <li><b>Settings</b> (⚡ icon → <i>Settings</i>): turn the chart panel on or off, desktop notifications for every HIGH ALERT (on by default) and a sound for HIGH ALERTs on the chart.</li>
+        </ol>
+        <p class="dnote">Panel not showing? Check that you are on a chart page (the address contains /chart), reload it, and that “Show the news panel on TradingView charts” is on in Settings.</p>
       </section>
     </div>
   </main>
@@ -155,6 +170,7 @@
         <li><a href="/data/">Data archive</a></li>
         <li><a href="/ticker/">Stocks by ticker</a></li>
         <li><a href="/tools.html">Free tools</a></li>
+        <li><a href="/extension.html">TradingView extension</a></li>
         <li><a href="/embed.html">Free news widget</a></li>
         <li><a href="/moo-moc.html">MOO / MOC imbalances</a></li>
         <li><a href="/moo-moc.html?view=cftc">CFTC positioning</a></li>

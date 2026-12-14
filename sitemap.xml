@@ -9,6 +9,7 @@
   <url><loc>https://instantnews24.net/terms.html</loc><changefreq>yearly</changefreq><priority>0.2</priority></url>
   <url><loc>https://instantnews24.net/embed.html</loc><priority>0.4</priority></url>
   <url><loc>https://instantnews24.net/tools.html</loc><priority>0.7</priority></url>
+  <url><loc>https://instantnews24.net/extension.html</loc><priority>0.7</priority></url>
   <url><loc>https://instantnews24.net/alerts.html</loc><priority>0.6</priority></url>
   <url><loc>https://instantnews24.net/discord.html</loc><priority>0.6</priority></url>
   <!-- ARTICLES:START -->
