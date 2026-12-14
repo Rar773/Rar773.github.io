@@ -6,9 +6,41 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 22:51:01 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 23:09:19 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Venezuela&#x27;s interim president Delcy Rodriguez declares amnesty for 1,000 prisoners</title>
+      <link>https://n.instantnews24.net/n/3901</link>
+      <guid isPermaLink="false">instantnews-3901</guid>
+      <pubDate>Mon, 14 Dec 2026 23:09:19 +0000</pubDate>
+      <category>other</category>
+      <description>Venezuela&#x27;s interim president Delcy Rodriguez declares amnesty for 1,000 prisoners</description>
+    </item>
+    <item>
+      <title>IMF: approves new 36-month extended credit facility for Zambia totaling SDR 1,076.02 million</title>
+      <link>https://n.instantnews24.net/n/3900</link>
+      <guid isPermaLink="false">instantnews-3900</guid>
+      <pubDate>Mon, 14 Dec 2026 23:03:13 +0000</pubDate>
+      <category>other</category>
+      <description>IMF: approves new 36-month extended credit facility for Zambia totaling SDR 1,076.02 million</description>
+    </item>
+    <item>
+      <title>US Senate pushes five-year farm bill toward full chamber vote</title>
+      <link>https://n.instantnews24.net/n/3899</link>
+      <guid isPermaLink="false">instantnews-3899</guid>
+      <pubDate>Mon, 14 Dec 2026 23:03:13 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>US Senate pushes five-year farm bill toward full chamber vote</description>
+    </item>
+    <item>
+      <title>IMF: executive board authorizes new 36-month extended credit facility for Zambia</title>
+      <link>https://n.instantnews24.net/n/3898</link>
+      <guid isPermaLink="false">instantnews-3898</guid>
+      <pubDate>Mon, 14 Dec 2026 23:02:12 +0000</pubDate>
+      <category>other</category>
+      <description>IMF: executive board authorizes new 36-month extended credit facility for Zambia</description>
+    </item>
     <item>
       <title>Turkey&#x27;s Erdogan: pleased with positive progress in Turkey-US talks on Ankara&#x27;s return to F-35 fighter jet program, Erdogan&#x27;s office says</title>
       <link>https://n.instantnews24.net/n/3897</link>
@@ -394,38 +426,6 @@ Sees FY Adjusted EPS Above $8.10, prior above $8.10, est. $8.16</description>
       <pubDate>Mon, 14 Dec 2026 19:24:25 +0000</pubDate>
       <category>other</category>
       <description>CFTC to hold meeting tomorrow on tokenization and shifting US derivatives markets to 24/7 trading</description>
-    </item>
-    <item>
-      <title>France’s President Macron calls for reporting model on major AI incidents</title>
-      <link>https://n.instantnews24.net/n/3851</link>
-      <guid isPermaLink="false">instantnews-3851</guid>
-      <pubDate>Mon, 14 Dec 2026 19:20:54 +0000</pubDate>
-      <category>other</category>
-      <description>France’s President Macron calls for reporting model on major AI incidents</description>
-    </item>
-    <item>
-      <title>Mexico&#x27;s President Sheinbaum: Mexico agreed on Friday with the US that no bilateral trade agreement will be signed at the G20 summit - Local Media</title>
-      <link>https://n.instantnews24.net/n/3850</link>
-      <guid isPermaLink="false">instantnews-3850</guid>
-      <pubDate>Mon, 14 Dec 2026 19:19:53 +0000</pubDate>
-      <category>other</category>
-      <description>Mexico&#x27;s President Sheinbaum: Mexico agreed on Friday with the US that no bilateral trade agreement will be signed at the G20 summit - Local Media</description>
-    </item>
-    <item>
-      <title>France&#x27;s President Macron calls for audits on frontier AI models</title>
-      <link>https://n.instantnews24.net/n/3849</link>
-      <guid isPermaLink="false">instantnews-3849</guid>
-      <pubDate>Mon, 14 Dec 2026 19:19:53 +0000</pubDate>
-      <category>other</category>
-      <description>France&#x27;s President Macron calls for audits on frontier AI models</description>
-    </item>
-    <item>
-      <title>S&amp;P: Believe Canada&#x27;s creditworthiness will remain strong in face of trade uncertainties and geopolitical risk</title>
-      <link>https://n.instantnews24.net/n/3848</link>
-      <guid isPermaLink="false">instantnews-3848</guid>
-      <pubDate>Mon, 14 Dec 2026 19:18:52 +0000</pubDate>
-      <category>markets</category>
-      <description>S&amp;P: Believe Canada&#x27;s creditworthiness will remain strong in face of trade uncertainties and geopolitical risk</description>
     </item>
   </channel>
 </rss>
