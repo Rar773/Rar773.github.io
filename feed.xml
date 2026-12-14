@@ -6,9 +6,22 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 17:46:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 17:54:21 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Top US tech executives to join President Trump and world leaders at tonight&#x27;s G20 dinner</title>
+      <link>https://n.instantnews24.net/n/3832</link>
+      <guid isPermaLink="false">instantnews-3832</guid>
+      <pubDate>Mon, 14 Dec 2026 17:54:21 +0000</pubDate>
+      <category>other</category>
+      <description>• Tim Cook (Apple)
+• Sam Altman (OpenAI)
+• Sundar Pichai (Google)
+• Dario Amodei (Anthropic)
+• Elon Musk (SpaceX, Tesla)
+Jensen Haung and representatives of Nvidia $NVDA were not invited.</description>
+    </item>
     <item>
       <title>Senator Blumenthal asks two dozen companies, including Google, Apple, Microsoft, Comcast and T-Mobile, if they made donations to Trump White House ballroom in exchange for favorable treatment - Letters. $GOOGL $AAPL $MSFT $TMUS</title>
       <link>https://n.instantnews24.net/n/3831</link>
@@ -411,14 +424,6 @@ Cybersecurity experts warn AI could let attackers work up to 100 times faster th
       <pubDate>Mon, 14 Dec 2026 14:15:49 +0000</pubDate>
       <category>geopolitics</category>
       <description>Yemen&#x27;s Houthis have warned of an evacuation of Saudi Arabia&#x27;s port of Jeddah.</description>
-    </item>
-    <item>
-      <title>Trump accounts receive first SpaceX shares - Treasury Dept. $SPCX</title>
-      <link>https://n.instantnews24.net/n/3782</link>
-      <guid isPermaLink="false">instantnews-3782</guid>
-      <pubDate>Mon, 14 Dec 2026 14:05:49 +0000</pubDate>
-      <category>markets</category>
-      <description>Trump accounts receive first SpaceX shares - Treasury Dept. $SPCX</description>
     </item>
   </channel>
 </rss>
