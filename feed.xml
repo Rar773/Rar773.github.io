@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 17:54:21 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 18:15:12 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>UK&#x27;s CMA: CMA’s investigation on whether Meta has broken UK competition law is ongoing $META</title>
+      <link>https://n.instantnews24.net/n/3835</link>
+      <guid isPermaLink="false">instantnews-3835</guid>
+      <pubDate>Mon, 14 Dec 2026 18:15:12 +0000</pubDate>
+      <category>markets</category>
+      <description>UK&#x27;s CMA: CMA’s investigation on whether Meta has broken UK competition law is ongoing $META</description>
+    </item>
+    <item>
+      <title>UK&#x27;S CMA: Imposed interim measures requiring Meta to allow rival AI assistants &amp; agents to continue operating on WhatsApp $META</title>
+      <link>https://n.instantnews24.net/n/3834</link>
+      <guid isPermaLink="false">instantnews-3834</guid>
+      <pubDate>Mon, 14 Dec 2026 18:14:11 +0000</pubDate>
+      <category>markets</category>
+      <description>UK&#x27;S CMA: Imposed interim measures requiring Meta to allow rival AI assistants &amp; agents to continue operating on WhatsApp $META</description>
+    </item>
+    <item>
+      <title>The CMA orders Meta to allow rival AI agents access to WhatsApp $META</title>
+      <link>https://n.instantnews24.net/n/3833</link>
+      <guid isPermaLink="false">instantnews-3833</guid>
+      <pubDate>Mon, 14 Dec 2026 18:13:10 +0000</pubDate>
+      <category>markets</category>
+      <description>The CMA orders Meta to allow rival AI agents access to WhatsApp $META</description>
+    </item>
     <item>
       <title>Top US tech executives to join President Trump and world leaders at tonight&#x27;s G20 dinner</title>
       <link>https://n.instantnews24.net/n/3832</link>
@@ -395,35 +419,6 @@ Low forward P/E ratios for chipmakers may reflect expectations of earnings norma
       <pubDate>Mon, 14 Dec 2026 14:33:16 +0000</pubDate>
       <category>markets</category>
       <description>AAPL</description>
-    </item>
-    <item>
-      <title>AI-ASSISTED CYBERATTACKS TARGET NASA, U.S. ENERGY DEPARTMENT AND DOZENS OF GOVERNMENT AGENCIES $MSFT</title>
-      <link>https://n.instantnews24.net/n/3785</link>
-      <guid isPermaLink="false">instantnews-3785</guid>
-      <pubDate>Mon, 14 Dec 2026 14:31:49 +0000</pubDate>
-      <category>energy</category>
-      <description>A new wave of AI-assisted cyberattacks has targeted nearly 80 U.S. government agencies.
-Hacker logs name NASA, the Department of Energy, the Patent Office and nuclear research facilities among the victims.
-The attackers exploited a recently disclosed vulnerability in Microsoft&#x27;s IIS software.
-Cybersecurity firms estimate more than 300 potential victims worldwide are tied to just two hackers.
-NASA-related logs pointed to stolen credentials and mailbox files, though the full extent of the intrusions has not been confirmed.
-Cybersecurity experts warn AI could let attackers work up to 100 times faster than before.</description>
-    </item>
-    <item>
-      <title>Morgan Stanley starts coverage of Anthropic shares with a &quot;buy&quot; rating</title>
-      <link>https://n.instantnews24.net/n/3784</link>
-      <guid isPermaLink="false">instantnews-3784</guid>
-      <pubDate>Mon, 14 Dec 2026 14:17:45 +0000</pubDate>
-      <category>markets</category>
-      <description>Morgan Stanley starts coverage of Anthropic shares with a &quot;buy&quot; rating</description>
-    </item>
-    <item>
-      <title>Yemen&#x27;s Houthis have warned of an evacuation of Saudi Arabia&#x27;s port of Jeddah.</title>
-      <link>https://n.instantnews24.net/n/3783</link>
-      <guid isPermaLink="false">instantnews-3783</guid>
-      <pubDate>Mon, 14 Dec 2026 14:15:49 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Yemen&#x27;s Houthis have warned of an evacuation of Saudi Arabia&#x27;s port of Jeddah.</description>
     </item>
   </channel>
 </rss>
