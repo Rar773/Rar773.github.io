@@ -6,408 +6,427 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 00:54:50 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 16:19:21 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
     <item>
-      <title>🚨 Killed in earthquake in China&#x27;s Gansu</title>
-      <link>https://n.instantnews24.net/n/3701</link>
-      <guid isPermaLink="false">instantnews-3701</guid>
-      <pubDate>Mon, 14 Dec 2026 00:54:50 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Killed in earthquake in China&#x27;s Gansu</description>
-    </item>
-    <item>
-      <title>Trump on Iran war: we may go offensive</title>
-      <link>https://n.instantnews24.net/n/3700</link>
-      <guid isPermaLink="false">instantnews-3700</guid>
-      <pubDate>Mon, 14 Dec 2026 00:33:29 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Trump on Iran war: we may go offensive</description>
-    </item>
-    <item>
-      <title>China PBOC projected to fix yuan midpoint at 6.6842 per dollar: estimate</title>
-      <link>https://n.instantnews24.net/n/3699</link>
-      <guid isPermaLink="false">instantnews-3699</guid>
-      <pubDate>Mon, 14 Dec 2026 00:27:23 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China PBOC projected to fix yuan midpoint at 6.6842 per dollar: estimate</description>
-    </item>
-    <item>
-      <title>China&#x27;s Xi meets German chancellor in Miami</title>
-      <link>https://n.instantnews24.net/n/3698</link>
-      <guid isPermaLink="false">instantnews-3698</guid>
-      <pubDate>Mon, 14 Dec 2026 00:04:00 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China&#x27;s Xi meets German chancellor in Miami</description>
-    </item>
-    <item>
-      <title>BOJ Dec Tankan corporate price outlook: Japan firms anticipate 2.5% consumer price increase in a year vs 2.6% before</title>
-      <link>https://n.instantnews24.net/n/3697</link>
-      <guid isPermaLink="false">instantnews-3697</guid>
-      <pubDate>Sun, 13 Dec 2026 23:50:47 +0000</pubDate>
+      <title>Trump Says Fed Is Holding Back US Economic Growth at G20</title>
+      <link>https://n.instantnews24.net/n/3802</link>
+      <guid isPermaLink="false">instantnews-3802</guid>
+      <pubDate>Mon, 14 Dec 2026 16:19:21 +0000</pubDate>
       <category>fed</category>
-      <description>BOJ Dec Tankan corporate price outlook: Japan firms anticipate 2.5% consumer price increase in a year vs 2.6% before</description>
+      <description>Trump Says Fed Is Holding Back US Economic Growth at G20</description>
     </item>
     <item>
-      <title>BoJ Tankan: December All Firms Financial Condition Index Climbs to +11 From September&#x27;s +11</title>
-      <link>https://n.instantnews24.net/n/3696</link>
-      <guid isPermaLink="false">instantnews-3696</guid>
-      <pubDate>Sun, 13 Dec 2026 23:50:47 +0000</pubDate>
-      <category>fed</category>
-      <description>BoJ Tankan: December All Firms Financial Condition Index Climbs to +11 From September&#x27;s +11</description>
-    </item>
-    <item>
-      <title>Trump: to meet with leaders of France and Italy</title>
-      <link>https://n.instantnews24.net/n/3695</link>
-      <guid isPermaLink="false">instantnews-3695</guid>
-      <pubDate>Sun, 13 Dec 2026 23:39:36 +0000</pubDate>
-      <category>other</category>
-      <description>Trump: to meet with leaders of France and Italy</description>
-    </item>
-    <item>
-      <title>China&#x27;s Xi meets EU&#x27;s Costa and von der Leyen in Miami</title>
-      <link>https://n.instantnews24.net/n/3694</link>
-      <guid isPermaLink="false">instantnews-3694</guid>
-      <pubDate>Sun, 13 Dec 2026 23:07:04 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China&#x27;s Xi meets EU&#x27;s Costa and von der Leyen in Miami</description>
-    </item>
-    <item>
-      <title>Chinese President Xi Jinping is worried that AI is growing too powerful to control</title>
-      <link>https://n.instantnews24.net/n/3693</link>
-      <guid isPermaLink="false">instantnews-3693</guid>
-      <pubDate>Sun, 13 Dec 2026 22:57:48 +0000</pubDate>
-      <category>other</category>
-      <description>Chinese President Xi Jinping is worried that AI is growing too powerful to control</description>
-    </item>
-    <item>
-      <title>Former Canadian Prime Minister Paul Martin has died: Canadian media reports</title>
-      <link>https://n.instantnews24.net/n/3692</link>
-      <guid isPermaLink="false">instantnews-3692</guid>
-      <pubDate>Sun, 13 Dec 2026 21:47:46 +0000</pubDate>
-      <category>other</category>
-      <description>Former Canadian Prime Minister Paul Martin has died: Canadian media reports</description>
-    </item>
-    <item>
-      <title>NZ actual electronic card retail sales decline 3.3% in November from year earlier</title>
-      <link>https://n.instantnews24.net/n/3691</link>
-      <guid isPermaLink="false">instantnews-3691</guid>
-      <pubDate>Sun, 13 Dec 2026 21:45:44 +0000</pubDate>
-      <category>other</category>
-      <description>NZ actual electronic card retail sales decline 3.3% in November from year earlier</description>
-    </item>
-    <item>
-      <title>NZ s/adj electronic card retail sales decline 0.5% in Nov vs previous month</title>
-      <link>https://n.instantnews24.net/n/3690</link>
-      <guid isPermaLink="false">instantnews-3690</guid>
-      <pubDate>Sun, 13 Dec 2026 21:45:44 +0000</pubDate>
-      <category>other</category>
-      <description>NZ s/adj electronic card retail sales decline 0.5% in Nov vs previous month</description>
-    </item>
-    <item>
-      <title>Earthquake of magnitude 5.82 hits Gansu, China: GFZ</title>
-      <link>https://n.instantnews24.net/n/3689</link>
-      <guid isPermaLink="false">instantnews-3689</guid>
-      <pubDate>Sun, 13 Dec 2026 21:21:20 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Earthquake of magnitude 5.82 hits Gansu, China: GFZ</description>
-    </item>
-    <item>
-      <title>Israel&#x27;s new Foreign Minister Yair Lapid says the country is not &quot;Super Sparta&quot; and wants to escape international isolation, signaling a rethink of its foreign policy.</title>
-      <link>https://n.instantnews24.net/n/3688</link>
-      <guid isPermaLink="false">instantnews-3688</guid>
-      <pubDate>Sun, 13 Dec 2026 21:06:28 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Israel&#x27;s new Foreign Minister Yair Lapid says the country is not &quot;Super Sparta&quot; and wants to escape international isolation, signaling a rethink of its foreign policy.</description>
-    </item>
-    <item>
-      <title>Developer reportedly embeds unnamed open-source AI model directly into the BTC blockchain, making it impossible to block $BTC</title>
-      <link>https://n.instantnews24.net/n/3687</link>
-      <guid isPermaLink="false">instantnews-3687</guid>
-      <pubDate>Sun, 13 Dec 2026 20:59:34 +0000</pubDate>
+      <title>FDIC adopts final rule on payment stablecoin issuance by IDIs.</title>
+      <link>https://n.instantnews24.net/n/3801</link>
+      <guid isPermaLink="false">instantnews-3801</guid>
+      <pubDate>Mon, 14 Dec 2026 16:13:55 +0000</pubDate>
       <category>crypto</category>
-      <description>The claim has yet to be verified.</description>
+      <description>FDIC adopts final rule on payment stablecoin issuance by IDIs.</description>
     </item>
     <item>
-      <title>Microsoft on Azure storage issue: initial review finds no sign of cybersecurity breach $MSFT</title>
-      <link>https://n.instantnews24.net/n/3686</link>
-      <guid isPermaLink="false">instantnews-3686</guid>
-      <pubDate>Sun, 13 Dec 2026 20:58:58 +0000</pubDate>
+      <title>Iran claims another tanker caught fire in Hormuz on Monday</title>
+      <link>https://n.instantnews24.net/n/3800</link>
+      <guid isPermaLink="false">instantnews-3800</guid>
+      <pubDate>Mon, 14 Dec 2026 16:06:48 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Iran claims another tanker caught fire in Hormuz on Monday</description>
+    </item>
+    <item>
+      <title>Microsoft: Confirmed an issue affecting Azure Front Door networking routing layer in West Europe, impacting multiple Microsoft 365 services. $MSFT</title>
+      <link>https://n.instantnews24.net/n/3799</link>
+      <guid isPermaLink="false">instantnews-3799</guid>
+      <pubDate>Mon, 14 Dec 2026 16:04:46 +0000</pubDate>
       <category>markets</category>
-      <description>Microsoft on Azure storage issue: initial review finds no sign of cybersecurity breach $MSFT</description>
+      <description>Microsoft: Confirmed an issue affecting Azure Front Door networking routing layer in West Europe, impacting multiple Microsoft 365 services. $MSFT</description>
     </item>
     <item>
-      <title>🚨 The EU will keep working on new sanctions against Russia after the expected adoption of the 22nd sanctions package next week, Kallas said.</title>
-      <link>https://n.instantnews24.net/n/3685</link>
-      <guid isPermaLink="false">instantnews-3685</guid>
-      <pubDate>Sun, 13 Dec 2026 20:45:50 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>The EU will keep working on new sanctions against Russia after the expected adoption of the 22nd sanctions package next week, Kallas said.</description>
-    </item>
-    <item>
-      <title>🧠🌎 By the year 2300, artificial intelligence (AI) could reduce the global population to just 100 million people, a scenario described as &quot;devastating.&quot; This decline is not expected to result from a nuclear catastrophe like in &quot;Terminator,&quot; but rather from AI replacing humans in the workforce. For more information, visit NDTV, 2025.</title>
-      <link>https://n.instantnews24.net/n/3684</link>
-      <guid isPermaLink="false">instantnews-3684</guid>
-      <pubDate>Sun, 13 Dec 2026 20:41:34 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>🧠🌎 By the year 2300, artificial intelligence (AI) could reduce the global population to just 100 million people, a scenario described as &quot;devastating.&quot; This decline is not expected to result from a nuclear catastrophe like in &quot;Terminator,&quot; but rather from AI replacing humans in the workforce. For more information, visit NDTV, 2025.</description>
-    </item>
-    <item>
-      <title>By 2040, work may become optional as AI allows people to live comfortably on $10,000 to $30,000 a year, versus $100,000 today</title>
-      <link>https://n.instantnews24.net/n/3683</link>
-      <guid isPermaLink="false">instantnews-3683</guid>
-      <pubDate>Sun, 13 Dec 2026 20:24:54 +0000</pubDate>
-      <category>other</category>
-      <description>AI could take over up to 80% of existing jobs, sharply cutting product prices, says OpenAI investor Vinod Khosla. Elon Musk believes AI will let everyone live better than today&#x27;s billionaires, while Bill Gates envisions a future of universal abundance.</description>
-    </item>
-    <item>
-      <title>US military: no vessels struck sea mines while passing internationally through Strait of Hormuz</title>
-      <link>https://n.instantnews24.net/n/3682</link>
-      <guid isPermaLink="false">instantnews-3682</guid>
-      <pubDate>Sun, 13 Dec 2026 19:42:43 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>US military: no vessels struck sea mines while passing internationally through Strait of Hormuz</description>
-    </item>
-    <item>
-      <title>Microsoft: Azure storage facing disruptions across several regions $MSFT</title>
-      <link>https://n.instantnews24.net/n/3681</link>
-      <guid isPermaLink="false">instantnews-3681</guid>
-      <pubDate>Sun, 13 Dec 2026 19:09:10 +0000</pubDate>
+      <title>Perplexity CEO: Last round closed at $35 bln. Last round substantial backing from Nvidia. $NVDA</title>
+      <link>https://n.instantnews24.net/n/3798</link>
+      <guid isPermaLink="false">instantnews-3798</guid>
+      <pubDate>Mon, 14 Dec 2026 15:59:41 +0000</pubDate>
       <category>markets</category>
-      <description>Microsoft: Azure storage facing disruptions across several regions $MSFT</description>
+      <description>Perplexity CEO: Last round closed at $35 bln. Last round substantial backing from Nvidia. $NVDA</description>
     </item>
     <item>
-      <title>🚨 🇮🇷 The new Prime Minister of Israel, Eizenkot, has voiced opposition to any new attacks on Iran</title>
-      <link>https://n.instantnews24.net/n/3680</link>
-      <guid isPermaLink="false">instantnews-3680</guid>
-      <pubDate>Sun, 13 Dec 2026 17:42:28 +0000</pubDate>
+      <title>Sen. Warren requests Commerce Dept information on chip export licenses be submitted no later than Dec. 14th</title>
+      <link>https://n.instantnews24.net/n/3797</link>
+      <guid isPermaLink="false">instantnews-3797</guid>
+      <pubDate>Mon, 14 Dec 2026 15:58:40 +0000</pubDate>
       <category>geopolitics</category>
-      <description>🇮🇷 The new Prime Minister of Israel, Eizenkot, has voiced opposition to any new attacks on Iran</description>
+      <description>Sen. Warren requests Commerce Dept information on chip export licenses be submitted no later than Dec. 14th</description>
     </item>
     <item>
-      <title>Israeli PM Eisenkot likely to meet Trump in Florida next week: senior Israeli official</title>
-      <link>https://n.instantnews24.net/n/3679</link>
-      <guid isPermaLink="false">instantnews-3679</guid>
-      <pubDate>Sun, 13 Dec 2026 17:37:40 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Israeli PM Eisenkot likely to meet Trump in Florida next week: senior Israeli official</description>
-    </item>
-    <item>
-      <title>Israeli PM Eisenkot to visit Trump in Mar-a-Lago next week: Israeli broadcaster</title>
-      <link>https://n.instantnews24.net/n/3678</link>
-      <guid isPermaLink="false">instantnews-3678</guid>
-      <pubDate>Sun, 13 Dec 2026 17:35:38 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Israeli PM Eisenkot to visit Trump in Mar-a-Lago next week: Israeli broadcaster</description>
-    </item>
-    <item>
-      <title>Michael Saylor urges calm, hinting Strategy will likely report more BTC purchases tomorrow $BTC</title>
-      <link>https://n.instantnews24.net/n/3677</link>
-      <guid isPermaLink="false">instantnews-3677</guid>
-      <pubDate>Sun, 13 Dec 2026 17:20:06 +0000</pubDate>
-      <category>crypto</category>
-      <description>Meanwhile, Strive head Matt Cole announced he is also buying BTC.</description>
-    </item>
-    <item>
-      <title>Jordanian foreign minister to Israeli counterpart: Achieving progress requires addressing repercussions of former Israel government policies - Jordan state news agency</title>
-      <link>https://n.instantnews24.net/n/3676</link>
-      <guid isPermaLink="false">instantnews-3676</guid>
-      <pubDate>Sun, 13 Dec 2026 16:30:34 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Jordanian foreign minister to Israeli counterpart: Achieving progress requires addressing repercussions of former Israel government policies - Jordan state news agency</description>
-    </item>
-    <item>
-      <title>Jordanian foreign minister tells Israeli counterpart: Jordan opposes displacement, stays committed to two-state solution - Jordan state news agency</title>
-      <link>https://n.instantnews24.net/n/3675</link>
-      <guid isPermaLink="false">instantnews-3675</guid>
-      <pubDate>Sun, 13 Dec 2026 16:28:32 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Jordanian foreign minister tells Israeli counterpart: Jordan opposes displacement, stays committed to two-state solution - Jordan state news agency</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Kashkari: No current signs that AI industry is a &#x27;complete bubble&#x27;</title>
-      <link>https://n.instantnews24.net/n/3674</link>
-      <guid isPermaLink="false">instantnews-3674</guid>
-      <pubDate>Sun, 13 Dec 2026 16:20:24 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Kashkari: No current signs that AI industry is a &#x27;complete bubble&#x27;</description>
-    </item>
-    <item>
-      <title>Republican Blake Miguez wins runoff in Louisiana&#x27;s 6th congressional district, NBC News projects</title>
-      <link>https://n.instantnews24.net/n/3673</link>
-      <guid isPermaLink="false">instantnews-3673</guid>
-      <pubDate>Sun, 13 Dec 2026 16:20:24 +0000</pubDate>
+      <title>Trezor discloses new data breach tied to third-party vendor Skladon</title>
+      <link>https://n.instantnews24.net/n/3796</link>
+      <guid isPermaLink="false">instantnews-3796</guid>
+      <pubDate>Mon, 14 Dec 2026 15:34:34 +0000</pubDate>
       <category>other</category>
-      <description>Republican Blake Miguez wins runoff in Louisiana&#x27;s 6th congressional district, NBC News projects</description>
+      <description>Hackers stole order information on 114,133 buyers.</description>
     </item>
     <item>
-      <title>Saudi defense minister to meet Trump: urge reduction of tensions in Iran</title>
-      <link>https://n.instantnews24.net/n/3672</link>
-      <guid isPermaLink="false">instantnews-3672</guid>
-      <pubDate>Sun, 13 Dec 2026 16:03:07 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Saudi defense minister to meet Trump: urge reduction of tensions in Iran</description>
-    </item>
-    <item>
-      <title>Redlands Amazon employees launch Teamsters union drive $AMZN</title>
-      <link>https://n.instantnews24.net/n/3671</link>
-      <guid isPermaLink="false">instantnews-3671</guid>
-      <pubDate>Sun, 13 Dec 2026 14:46:52 +0000</pubDate>
-      <category>markets</category>
-      <description>Redlands Amazon employees launch Teamsters union drive $AMZN</description>
-    </item>
-    <item>
-      <title>EU&#x27;s von der Leyen: spoke with Gadi Eisenkot, Israel&#x27;s new PM, by phone to congratulate him on election</title>
-      <link>https://n.instantnews24.net/n/3670</link>
-      <guid isPermaLink="false">instantnews-3670</guid>
-      <pubDate>Sun, 13 Dec 2026 14:28:34 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>EU&#x27;s von der Leyen: spoke with Gadi Eisenkot, Israel&#x27;s new PM, by phone to congratulate him on election</description>
-    </item>
-    <item>
-      <title>U.S.-China AI dialogue stalled ahead of Xi-Trump meeting in Miami</title>
-      <link>https://n.instantnews24.net/n/3669</link>
-      <guid isPermaLink="false">instantnews-3669</guid>
-      <pubDate>Sun, 13 Dec 2026 14:21:27 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>U.S.-China AI dialogue stalled ahead of Xi-Trump meeting in Miami</description>
-    </item>
-    <item>
-      <title>President Trump directs US government to deploy AI in defending against cyberattacks</title>
-      <link>https://n.instantnews24.net/n/3668</link>
-      <guid isPermaLink="false">instantnews-3668</guid>
-      <pubDate>Sun, 13 Dec 2026 00:35:42 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>President Trump directs US government to deploy AI in defending against cyberattacks</description>
-    </item>
-    <item>
-      <title>India govt: Canada and India finalize talks on comprehensive economic partnership agreement</title>
-      <link>https://n.instantnews24.net/n/3667</link>
-      <guid isPermaLink="false">instantnews-3667</guid>
-      <pubDate>Sat, 12 Dec 2026 22:10:32 +0000</pubDate>
-      <category>other</category>
-      <description>India govt: Canada and India finalize talks on comprehensive economic partnership agreement</description>
-    </item>
-    <item>
-      <title>India govt: Canada-India trade pact targets bilateral commerce of CAD 70 billion by 2030</title>
-      <link>https://n.instantnews24.net/n/3666</link>
-      <guid isPermaLink="false">instantnews-3666</guid>
-      <pubDate>Sat, 12 Dec 2026 22:10:32 +0000</pubDate>
-      <category>other</category>
-      <description>India govt: Canada-India trade pact targets bilateral commerce of CAD 70 billion by 2030</description>
-    </item>
-    <item>
-      <title>Israel&#x27;s PM Eisenkot has appointed Ron Prosor as Israel&#x27;s next ambassador to US</title>
-      <link>https://n.instantnews24.net/n/3665</link>
-      <guid isPermaLink="false">instantnews-3665</guid>
-      <pubDate>Sat, 12 Dec 2026 22:07:29 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Israel&#x27;s PM Eisenkot has appointed Ron Prosor as Israel&#x27;s next ambassador to US</description>
-    </item>
-    <item>
-      <title>Tariffs on over 95% of Canada-India trade to be cut or removed: Carney</title>
-      <link>https://n.instantnews24.net/n/3664</link>
-      <guid isPermaLink="false">instantnews-3664</guid>
-      <pubDate>Sat, 12 Dec 2026 21:46:08 +0000</pubDate>
-      <category>other</category>
-      <description>Tariffs on over 95% of Canada-India trade to be cut or removed: Carney</description>
-    </item>
-    <item>
-      <title>Canada&#x27;s PM Carney: Canada and India conclude talks on broad free trade deal</title>
-      <link>https://n.instantnews24.net/n/3663</link>
-      <guid isPermaLink="false">instantnews-3663</guid>
-      <pubDate>Sat, 12 Dec 2026 21:46:08 +0000</pubDate>
-      <category>other</category>
-      <description>Canada&#x27;s PM Carney: Canada and India conclude talks on broad free trade deal</description>
-    </item>
-    <item>
-      <title>no immediate Saudi confirmation of Houthi claim</title>
-      <link>https://n.instantnews24.net/n/3662</link>
-      <guid isPermaLink="false">instantnews-3662</guid>
-      <pubDate>Sat, 12 Dec 2026 20:40:03 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>no immediate Saudi confirmation of Houthi claim</description>
-    </item>
-    <item>
-      <title>Yemen&#x27;s Houthis: attack on Saudi Arabia&#x27;s Jeddah port</title>
-      <link>https://n.instantnews24.net/n/3661</link>
-      <guid isPermaLink="false">instantnews-3661</guid>
-      <pubDate>Sat, 12 Dec 2026 20:34:57 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Yemen&#x27;s Houthis: attack on Saudi Arabia&#x27;s Jeddah port</description>
-    </item>
-    <item>
-      <title>Yemen&#x27;s Houthis: pumping station targeted on Saudi Arabia&#x27;s east-west pipeline</title>
-      <link>https://n.instantnews24.net/n/3660</link>
-      <guid isPermaLink="false">instantnews-3660</guid>
-      <pubDate>Sat, 12 Dec 2026 20:33:56 +0000</pubDate>
+      <title>US Permits Certain Russia Transactions Linked to Civil Nuclear Energy</title>
+      <link>https://n.instantnews24.net/n/3795</link>
+      <guid isPermaLink="false">instantnews-3795</guid>
+      <pubDate>Mon, 14 Dec 2026 15:31:48 +0000</pubDate>
       <category>energy</category>
-      <description>Yemen&#x27;s Houthis: pumping station targeted on Saudi Arabia&#x27;s east-west pipeline</description>
+      <description>US Permits Certain Russia Transactions Linked to Civil Nuclear Energy</description>
     </item>
     <item>
-      <title>Microsoft: sign-in problem with Microsoft 365 desktop clients resolved after user confirmation $MSFT</title>
-      <link>https://n.instantnews24.net/n/3659</link>
-      <guid isPermaLink="false">instantnews-3659</guid>
-      <pubDate>Sat, 12 Dec 2026 18:19:44 +0000</pubDate>
-      <category>markets</category>
-      <description>Microsoft: sign-in problem with Microsoft 365 desktop clients resolved after user confirmation $MSFT</description>
-    </item>
-    <item>
-      <title>Microsoft: remediation steps implemented for users with sign-in errors on 365 desktop clients; telemetry shows recovery $MSFT</title>
-      <link>https://n.instantnews24.net/n/3658</link>
-      <guid isPermaLink="false">instantnews-3658</guid>
-      <pubDate>Sat, 12 Dec 2026 17:29:55 +0000</pubDate>
-      <category>markets</category>
-      <description>Microsoft: remediation steps implemented for users with sign-in errors on 365 desktop clients; telemetry shows recovery $MSFT</description>
-    </item>
-    <item>
-      <title>Trump accuses Zelenskyy of blocking peace talks in tense call</title>
-      <link>https://n.instantnews24.net/n/3657</link>
-      <guid isPermaLink="false">instantnews-3657</guid>
-      <pubDate>Sat, 12 Dec 2026 17:15:41 +0000</pubDate>
+      <title>US patent office confirms cyber breach. Impact was very limited.</title>
+      <link>https://n.instantnews24.net/n/3794</link>
+      <guid isPermaLink="false">instantnews-3794</guid>
+      <pubDate>Mon, 14 Dec 2026 15:25:07 +0000</pubDate>
       <category>other</category>
-      <description>Trump accuses Zelenskyy of blocking peace talks in tense call</description>
+      <description>US patent office confirms cyber breach. Impact was very limited.</description>
     </item>
     <item>
-      <title>US president urges Ukrainian counterpart to visit Moscow for direct talks with Vladimir Putin in 50-minute call between leaders</title>
-      <link>https://n.instantnews24.net/n/3656</link>
-      <guid isPermaLink="false">instantnews-3656</guid>
-      <pubDate>Sat, 12 Dec 2026 17:15:41 +0000</pubDate>
+      <title>ECB names Hernández de Cos as next president, effective February 8, 2027</title>
+      <link>https://n.instantnews24.net/n/3793</link>
+      <guid isPermaLink="false">instantnews-3793</guid>
+      <pubDate>Mon, 14 Dec 2026 15:18:55 +0000</pubDate>
+      <category>fed</category>
+      <description>Current president Christine Lagarde will step down on February 7</description>
+    </item>
+    <item>
+      <title>AI CHIP BOOM MAY RUN INTO A MAJOR DATA CENTER SHORTAGE BY 2030</title>
+      <link>https://n.instantnews24.net/n/3792</link>
+      <guid isPermaLink="false">instantnews-3792</guid>
+      <pubDate>Mon, 14 Dec 2026 15:13:07 +0000</pubDate>
+      <category>other</category>
+      <description>The next big AI bottleneck could move from semiconductor supply to data center capacity.
+From 2029, U.S. data center construction could struggle to keep up with the growing inventory of AI chips.
+In an upper-bound scenario, the capacity shortfall could reach nearly 20 GW by 2030 and 40 GW by 2033.
+Data centers typically take 5–8 years to develop, so power constraints and local opposition could leave expensive AI chips without facilities to run in.
+Low forward P/E ratios for chipmakers may reflect expectations of earnings normalization rather than undervaluation.</description>
+    </item>
+    <item>
+      <title>Microsoft: Some users may be unable to access 365 services. $MSFT</title>
+      <link>https://n.instantnews24.net/n/3791</link>
+      <guid isPermaLink="false">instantnews-3791</guid>
+      <pubDate>Mon, 14 Dec 2026 15:05:48 +0000</pubDate>
+      <category>markets</category>
+      <description>Microsoft: Some users may be unable to access 365 services. $MSFT</description>
+    </item>
+    <item>
+      <title>ECB names Hernandez de Cos as next President from 8 Feb; ECB&#x27;s Lagarde to step down Feb 8 2027.</title>
+      <link>https://n.instantnews24.net/n/3790</link>
+      <guid isPermaLink="false">instantnews-3790</guid>
+      <pubDate>Mon, 14 Dec 2026 15:02:45 +0000</pubDate>
+      <category>fed</category>
+      <description>ECB names Hernandez de Cos as next President from 8 Feb; ECB&#x27;s Lagarde to step down Feb 8 2027.</description>
+    </item>
+    <item>
+      <title>Microsoft: Identified a network-level issue in West Europe impacting multiple Microsoft 365 services - Status Page. $MSFT</title>
+      <link>https://n.instantnews24.net/n/3789</link>
+      <guid isPermaLink="false">instantnews-3789</guid>
+      <pubDate>Mon, 14 Dec 2026 15:00:43 +0000</pubDate>
+      <category>markets</category>
+      <description>Microsoft: Identified a network-level issue in West Europe impacting multiple Microsoft 365 services - Status Page. $MSFT</description>
+    </item>
+    <item>
+      <title>Microsoft: Majority of reports on Microsoft 365 services have been from Europe, however, scope of issue is still under investigation. $MSFT</title>
+      <link>https://n.instantnews24.net/n/3788</link>
+      <guid isPermaLink="false">instantnews-3788</guid>
+      <pubDate>Mon, 14 Dec 2026 15:00:43 +0000</pubDate>
+      <category>markets</category>
+      <description>Microsoft: Majority of reports on Microsoft 365 services have been from Europe, however, scope of issue is still under investigation. $MSFT</description>
+    </item>
+    <item>
+      <title>Larsen and Toubro: Nvidia holds 14.04% shareholding in LTN Compute; Vyoma holds 85.96% $NVDA</title>
+      <link>https://n.instantnews24.net/n/3787</link>
+      <guid isPermaLink="false">instantnews-3787</guid>
+      <pubDate>Mon, 14 Dec 2026 14:42:25 +0000</pubDate>
+      <category>markets</category>
+      <description>Larsen and Toubro: Nvidia holds 14.04% shareholding in LTN Compute; Vyoma holds 85.96% $NVDA</description>
+    </item>
+    <item>
+      <title>US Supreme Court declines to hear Apple, Masimo patent dispute that led to Apple Watch import ban $AAPL</title>
+      <link>https://n.instantnews24.net/n/3786</link>
+      <guid isPermaLink="false">instantnews-3786</guid>
+      <pubDate>Mon, 14 Dec 2026 14:33:16 +0000</pubDate>
+      <category>markets</category>
+      <description>AAPL</description>
+    </item>
+    <item>
+      <title>AI-ASSISTED CYBERATTACKS TARGET NASA, U.S. ENERGY DEPARTMENT AND DOZENS OF GOVERNMENT AGENCIES $MSFT</title>
+      <link>https://n.instantnews24.net/n/3785</link>
+      <guid isPermaLink="false">instantnews-3785</guid>
+      <pubDate>Mon, 14 Dec 2026 14:31:49 +0000</pubDate>
+      <category>energy</category>
+      <description>A new wave of AI-assisted cyberattacks has targeted nearly 80 U.S. government agencies.
+Hacker logs name NASA, the Department of Energy, the Patent Office and nuclear research facilities among the victims.
+The attackers exploited a recently disclosed vulnerability in Microsoft&#x27;s IIS software.
+Cybersecurity firms estimate more than 300 potential victims worldwide are tied to just two hackers.
+NASA-related logs pointed to stolen credentials and mailbox files, though the full extent of the intrusions has not been confirmed.
+Cybersecurity experts warn AI could let attackers work up to 100 times faster than before.</description>
+    </item>
+    <item>
+      <title>Morgan Stanley starts coverage of Anthropic shares with a &quot;buy&quot; rating</title>
+      <link>https://n.instantnews24.net/n/3784</link>
+      <guid isPermaLink="false">instantnews-3784</guid>
+      <pubDate>Mon, 14 Dec 2026 14:17:45 +0000</pubDate>
+      <category>markets</category>
+      <description>Morgan Stanley starts coverage of Anthropic shares with a &quot;buy&quot; rating</description>
+    </item>
+    <item>
+      <title>Yemen&#x27;s Houthis have warned of an evacuation of Saudi Arabia&#x27;s port of Jeddah.</title>
+      <link>https://n.instantnews24.net/n/3783</link>
+      <guid isPermaLink="false">instantnews-3783</guid>
+      <pubDate>Mon, 14 Dec 2026 14:15:49 +0000</pubDate>
       <category>geopolitics</category>
-      <description>US president urges Ukrainian counterpart to visit Moscow for direct talks with Vladimir Putin in 50-minute call between leaders</description>
+      <description>Yemen&#x27;s Houthis have warned of an evacuation of Saudi Arabia&#x27;s port of Jeddah.</description>
     </item>
     <item>
-      <title>🚨 Houthi-run Saba news agency: 55 killed, 27 injured in Saudi air strikes on security facility in Saada on Friday; no immediate Saudi confirmation</title>
-      <link>https://n.instantnews24.net/n/3655</link>
-      <guid isPermaLink="false">instantnews-3655</guid>
-      <pubDate>Sat, 12 Dec 2026 16:39:05 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Houthi-run Saba news agency: 55 killed, 27 injured in Saudi air strikes on security facility in Saada on Friday; no immediate Saudi confirmation</description>
+      <title>Trump accounts receive first SpaceX shares - Treasury Dept. $SPCX</title>
+      <link>https://n.instantnews24.net/n/3782</link>
+      <guid isPermaLink="false">instantnews-3782</guid>
+      <pubDate>Mon, 14 Dec 2026 14:05:49 +0000</pubDate>
+      <category>markets</category>
+      <description>Trump accounts receive first SpaceX shares - Treasury Dept. $SPCX</description>
     </item>
     <item>
-      <title>Bitcoin long liquidations top $10,000,000,000 in Q4 2026, the second-highest quarterly total ever recorded. $BTC</title>
-      <link>https://n.instantnews24.net/n/3654</link>
-      <guid isPermaLink="false">instantnews-3654</guid>
-      <pubDate>Sat, 12 Dec 2026 16:09:59 +0000</pubDate>
+      <title>Oil demand hits new records every year, defying many forecasts of a decline, the OPEC Secretary General says in an interview.</title>
+      <link>https://n.instantnews24.net/n/3781</link>
+      <guid isPermaLink="false">instantnews-3781</guid>
+      <pubDate>Mon, 14 Dec 2026 13:47:33 +0000</pubDate>
+      <category>energy</category>
+      <description>Oil demand hits new records every year, defying many forecasts of a decline, the OPEC Secretary General says in an interview.</description>
+    </item>
+    <item>
+      <title>BIS implements global licensing requirements on some chip tech.</title>
+      <link>https://n.instantnews24.net/n/3780</link>
+      <guid isPermaLink="false">instantnews-3780</guid>
+      <pubDate>Mon, 14 Dec 2026 13:47:31 +0000</pubDate>
+      <category>other</category>
+      <description>BIS implements global licensing requirements on some chip tech.</description>
+    </item>
+    <item>
+      <title>LME makes third market intervention to rein in aluminum squeeze</title>
+      <link>https://n.instantnews24.net/n/3779</link>
+      <guid isPermaLink="false">instantnews-3779</guid>
+      <pubDate>Mon, 14 Dec 2026 13:41:25 +0000</pubDate>
+      <category>other</category>
+      <description>LME makes third market intervention to rein in aluminum squeeze</description>
+    </item>
+    <item>
+      <title>INSURERS EYE CATASTROPHE BONDS TO OFFLOAD AI DATA CENTER RISK $JPM</title>
+      <link>https://n.instantnews24.net/n/3778</link>
+      <guid isPermaLink="false">instantnews-3778</guid>
+      <pubDate>Mon, 14 Dec 2026 13:40:30 +0000</pubDate>
+      <category>markets</category>
+      <description>Insurers are looking at catastrophe bonds as a way to shift risks tied to massive AI data centers to investors, with a first deal possibly coming by mid-2027.
+JPMorgan forecasts $7 trillion of data center investment from 2027 to 2031, while AI-related capital spending could hit $1.4 trillion next year.
+One fully equipped data center can cost as much as $40 billion, leaving insurers heavily exposed to natural disasters, power outages and cyberattacks.
+SCOR says parametric catastrophe bonds could help insurers boost coverage capacity as AI infrastructure investment speeds up.</description>
+    </item>
+    <item>
+      <title>STRIVE Buys Another 99 BTC Last Week $BTC</title>
+      <link>https://n.instantnews24.net/n/3777</link>
+      <guid isPermaLink="false">instantnews-3777</guid>
+      <pubDate>Mon, 14 Dec 2026 13:38:43 +0000</pubDate>
       <category>crypto</category>
-      <description>Bitcoin long liquidations top $10,000,000,000 in Q4 2026, the second-highest quarterly total ever recorded. $BTC</description>
+      <description>STRIVE acquired an additional 99 BTC last week, strengthening its position in the cryptocurrency market. The purchase underscores the company&#x27;s commitment to growing its digital asset portfolio.</description>
     </item>
     <item>
-      <title>Wide-ranging talks expected between Trump and Xi</title>
-      <link>https://n.instantnews24.net/n/3653</link>
-      <guid isPermaLink="false">instantnews-3653</guid>
-      <pubDate>Sat, 12 Dec 2026 15:46:13 +0000</pubDate>
+      <title>Coreweave: Financing carries implied yield of 7.4%, lowers cost of debt to 7.9% at Q3 2026.</title>
+      <link>https://n.instantnews24.net/n/3776</link>
+      <guid isPermaLink="false">instantnews-3776</guid>
+      <pubDate>Mon, 14 Dec 2026 13:34:18 +0000</pubDate>
+      <category>markets</category>
+      <description>Coreweave: Financing carries implied yield of 7.4%, lowers cost of debt to 7.9% at Q3 2026.</description>
+    </item>
+    <item>
+      <title>Canada&#x27;s inflation drops to 2.4%, undershooting every major forecast</title>
+      <link>https://n.instantnews24.net/n/3775</link>
+      <guid isPermaLink="false">instantnews-3775</guid>
+      <pubDate>Mon, 14 Dec 2026 13:33:06 +0000</pubDate>
       <category>other</category>
-      <description>Wide-ranging talks expected between Trump and Xi</description>
+      <description>November inflation in Canada cooled sharply to 2.4% YoY from 3.1%, versus the 2.6% consensus, marking the lowest reading since June.
+- Headline CPI MoM: -0.6% (Est. -0.4%)
+- Headline CPI YoY: +2.4% (Est. +2.6%)
+- Core CPI YoY: +1.9% (Est. +2.1%)
+- CPI Median: +2.0% (Est. +2.1%)
+- CPI Trim: +1.7% (Est. +1.9%)
+Gasoline inflation slowed to 11.1% from 30.9%, and food inflation eased to 2.0%.
+The slowdown comes after two straight Bank of Canada rate hikes, which lifted its policy rate to 2.75%.</description>
     </item>
     <item>
-      <title>We don&#x27;t foresee a major negotiation with China, US official says</title>
-      <link>https://n.instantnews24.net/n/3652</link>
-      <guid isPermaLink="false">instantnews-3652</guid>
-      <pubDate>Sat, 12 Dec 2026 15:46:13 +0000</pubDate>
+      <title>Fed&#x27;s Musalem: Likely scenario is for continued strong economy.</title>
+      <link>https://n.instantnews24.net/n/3774</link>
+      <guid isPermaLink="false">instantnews-3774</guid>
+      <pubDate>Mon, 14 Dec 2026 13:30:14 +0000</pubDate>
+      <category>fed</category>
+      <description>Fed&#x27;s Musalem: Likely scenario is for continued strong economy.</description>
+    </item>
+    <item>
+      <title>Fed&#x27;s Musalem: Accommodative monetary policy is also contributing to inflation right now</title>
+      <link>https://n.instantnews24.net/n/3773</link>
+      <guid isPermaLink="false">instantnews-3773</guid>
+      <pubDate>Mon, 14 Dec 2026 13:29:13 +0000</pubDate>
+      <category>fed</category>
+      <description>Fed&#x27;s Musalem: Accommodative monetary policy is also contributing to inflation right now</description>
+    </item>
+    <item>
+      <title>UK PM Spokesman: UK&#x27;s PM Burnham to hold meeting with China&#x27;s Xi today at G20.</title>
+      <link>https://n.instantnews24.net/n/3772</link>
+      <guid isPermaLink="false">instantnews-3772</guid>
+      <pubDate>Mon, 14 Dec 2026 13:29:13 +0000</pubDate>
       <category>geopolitics</category>
-      <description>We don&#x27;t foresee a major negotiation with China, US official says</description>
+      <description>UK PM Spokesman: UK&#x27;s PM Burnham to hold meeting with China&#x27;s Xi today at G20.</description>
+    </item>
+    <item>
+      <title>Fed&#x27;s Musalem: Monetary policy still somewhat accommodative.</title>
+      <link>https://n.instantnews24.net/n/3771</link>
+      <guid isPermaLink="false">instantnews-3771</guid>
+      <pubDate>Mon, 14 Dec 2026 13:29:13 +0000</pubDate>
+      <category>fed</category>
+      <description>Fed&#x27;s Musalem: Monetary policy still somewhat accommodative.</description>
+    </item>
+    <item>
+      <title>Fed&#x27;s Musalem: Inflation right now is caused by both the recent supply shocks and by strong demand from the AI buildout</title>
+      <link>https://n.instantnews24.net/n/3770</link>
+      <guid isPermaLink="false">instantnews-3770</guid>
+      <pubDate>Mon, 14 Dec 2026 13:29:13 +0000</pubDate>
+      <category>fed</category>
+      <description>Fed&#x27;s Musalem: Inflation right now is caused by both the recent supply shocks and by strong demand from the AI buildout</description>
+    </item>
+    <item>
+      <title>Fed&#x27;s Musalem: The economy is strong and can support higher rates</title>
+      <link>https://n.instantnews24.net/n/3769</link>
+      <guid isPermaLink="false">instantnews-3769</guid>
+      <pubDate>Mon, 14 Dec 2026 13:28:12 +0000</pubDate>
+      <category>fed</category>
+      <description>Fed&#x27;s Musalem: The economy is strong and can support higher rates</description>
+    </item>
+    <item>
+      <title>Fed&#x27;s Musalem: The economy is growing at or above potential right now.</title>
+      <link>https://n.instantnews24.net/n/3768</link>
+      <guid isPermaLink="false">instantnews-3768</guid>
+      <pubDate>Mon, 14 Dec 2026 13:28:12 +0000</pubDate>
+      <category>fed</category>
+      <description>Fed&#x27;s Musalem: The economy is growing at or above potential right now.</description>
+    </item>
+    <item>
+      <title>Fed&#x27;s Musalem: It is important for a central bank to communicate how and why it turns information into monetary policy</title>
+      <link>https://n.instantnews24.net/n/3767</link>
+      <guid isPermaLink="false">instantnews-3767</guid>
+      <pubDate>Mon, 14 Dec 2026 13:27:11 +0000</pubDate>
+      <category>fed</category>
+      <description>Fed&#x27;s Musalem: It is important for a central bank to communicate how and why it turns information into monetary policy</description>
+    </item>
+    <item>
+      <title>Fed&#x27;s Musalem: To bring inflation to 2%, we need ‘a few&quot; rate increases</title>
+      <link>https://n.instantnews24.net/n/3766</link>
+      <guid isPermaLink="false">instantnews-3766</guid>
+      <pubDate>Mon, 14 Dec 2026 13:26:10 +0000</pubDate>
+      <category>fed</category>
+      <description>Fed&#x27;s Musalem: To bring inflation to 2%, we need ‘a few&quot; rate increases</description>
+    </item>
+    <item>
+      <title>Fed&#x27;s Musalem: The dot-plot is a valuable communications tool.</title>
+      <link>https://n.instantnews24.net/n/3765</link>
+      <guid isPermaLink="false">instantnews-3765</guid>
+      <pubDate>Mon, 14 Dec 2026 13:25:09 +0000</pubDate>
+      <category>fed</category>
+      <description>Fed&#x27;s Musalem: The dot-plot is a valuable communications tool.</description>
+    </item>
+    <item>
+      <title>Fed&#x27;s Musalem: Moving the inflation goalpost would detract from the Fed&#x27;s credibility and erode purchasing power</title>
+      <link>https://n.instantnews24.net/n/3764</link>
+      <guid isPermaLink="false">instantnews-3764</guid>
+      <pubDate>Mon, 14 Dec 2026 13:25:09 +0000</pubDate>
+      <category>fed</category>
+      <description>Fed&#x27;s Musalem: Moving the inflation goalpost would detract from the Fed&#x27;s credibility and erode purchasing power</description>
+    </item>
+    <item>
+      <title>Fed&#x27;s Musalem: Committed to reaching 2%; there is a big distance with where core inflation is today.</title>
+      <link>https://n.instantnews24.net/n/3763</link>
+      <guid isPermaLink="false">instantnews-3763</guid>
+      <pubDate>Mon, 14 Dec 2026 13:24:08 +0000</pubDate>
+      <category>fed</category>
+      <description>Fed&#x27;s Musalem: Committed to reaching 2%; there is a big distance with where core inflation is today.</description>
+    </item>
+    <item>
+      <title>Fed&#x27;s Musalem: Sense is that financial conditions are not restrictive now; capital markets and banks are providing a healthy amount of financing.</title>
+      <link>https://n.instantnews24.net/n/3762</link>
+      <guid isPermaLink="false">instantnews-3762</guid>
+      <pubDate>Mon, 14 Dec 2026 13:23:07 +0000</pubDate>
+      <category>fed</category>
+      <description>Fed&#x27;s Musalem: Sense is that financial conditions are not restrictive now; capital markets and banks are providing a healthy amount of financing.</description>
+    </item>
+    <item>
+      <title>Fed&#x27;s Musalem: September and December hikes were about removing accommodation</title>
+      <link>https://n.instantnews24.net/n/3761</link>
+      <guid isPermaLink="false">instantnews-3761</guid>
+      <pubDate>Mon, 14 Dec 2026 13:23:07 +0000</pubDate>
+      <category>fed</category>
+      <description>Fed&#x27;s Musalem: September and December hikes were about removing accommodation</description>
+    </item>
+    <item>
+      <title>Fed&#x27;s Musalem: Monetary policy is meant to tighten financial conditions</title>
+      <link>https://n.instantnews24.net/n/3760</link>
+      <guid isPermaLink="false">instantnews-3760</guid>
+      <pubDate>Mon, 14 Dec 2026 13:22:06 +0000</pubDate>
+      <category>fed</category>
+      <description>Fed&#x27;s Musalem: Monetary policy is meant to tighten financial conditions</description>
+    </item>
+    <item>
+      <title>Fed&#x27;s Musalem: The best thing for the economy is to bring inflation down</title>
+      <link>https://n.instantnews24.net/n/3759</link>
+      <guid isPermaLink="false">instantnews-3759</guid>
+      <pubDate>Mon, 14 Dec 2026 13:21:05 +0000</pubDate>
+      <category>fed</category>
+      <description>Fed&#x27;s Musalem: The best thing for the economy is to bring inflation down</description>
+    </item>
+    <item>
+      <title>Fed&#x27;s Musalem: Economy is strong and labor market balanced.</title>
+      <link>https://n.instantnews24.net/n/3758</link>
+      <guid isPermaLink="false">instantnews-3758</guid>
+      <pubDate>Mon, 14 Dec 2026 13:21:05 +0000</pubDate>
+      <category>fed</category>
+      <description>Fed&#x27;s Musalem: Economy is strong and labor market balanced.</description>
+    </item>
+    <item>
+      <title>Saudi Arabia tells OPEC that crude output fell 12% last month</title>
+      <link>https://n.instantnews24.net/n/3757</link>
+      <guid isPermaLink="false">instantnews-3757</guid>
+      <pubDate>Mon, 14 Dec 2026 13:03:48 +0000</pubDate>
+      <category>energy</category>
+      <description>Saudi Arabia tells OPEC that crude output fell 12% last month</description>
+    </item>
+    <item>
+      <title>OPEC: OPEC+ crude output (including former member UAE) averaged 41.45 million bpd in November, up about 110,000 bpd from October</title>
+      <link>https://n.instantnews24.net/n/3756</link>
+      <guid isPermaLink="false">instantnews-3756</guid>
+      <pubDate>Mon, 14 Dec 2026 13:03:48 +0000</pubDate>
+      <category>energy</category>
+      <description>OPEC: OPEC+ crude output (including former member UAE) averaged 41.45 million bpd in November, up about 110,000 bpd from October</description>
+    </item>
+    <item>
+      <title>China urges US to correct mistakes.</title>
+      <link>https://n.instantnews24.net/n/3755</link>
+      <guid isPermaLink="false">instantnews-3755</guid>
+      <pubDate>Mon, 14 Dec 2026 13:02:47 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China urges US to correct mistakes.</description>
+    </item>
+    <item>
+      <title>China: US is abusing export control measures.</title>
+      <link>https://n.instantnews24.net/n/3754</link>
+      <guid isPermaLink="false">instantnews-3754</guid>
+      <pubDate>Mon, 14 Dec 2026 13:02:47 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China: US is abusing export control measures.</description>
+    </item>
+    <item>
+      <title>Saudi Arabia tells OPEC that it produced 9.30 million barrels per day of crude in November, down from 10.563 mbpd in October - Monthly report</title>
+      <link>https://n.instantnews24.net/n/3753</link>
+      <guid isPermaLink="false">instantnews-3753</guid>
+      <pubDate>Mon, 14 Dec 2026 13:02:47 +0000</pubDate>
+      <category>energy</category>
+      <description>Saudi Arabia tells OPEC that it produced 9.30 million barrels per day of crude in November, down from 10.563 mbpd in October - Monthly report</description>
     </item>
   </channel>
 </rss>

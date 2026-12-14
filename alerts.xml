@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 00:54:50 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 09:00:54 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Microsoft calls on Congress to fast-track AI safety legislation before it&#x27;s too late $MSFT</title>
+      <link>https://n.instantnews24.net/n/3730</link>
+      <guid isPermaLink="false">instantnews-3730</guid>
+      <pubDate>Mon, 14 Dec 2026 09:00:54 +0000</pubDate>
+      <category>markets</category>
+      <description>The tech giant stresses that regulation is needed to ensure artificial intelligence is developed and deployed responsibly. With concerns about AI&#x27;s impact rising, Microsoft is pushing for prompt action to protect the public interest and set a framework for innovation.</description>
+    </item>
+    <item>
+      <title>🚨 Iran widens tanker attacks beyond the Strait of Hormuz, putting Persian Gulf oil exports at risk</title>
+      <link>https://n.instantnews24.net/n/3723</link>
+      <guid isPermaLink="false">instantnews-3723</guid>
+      <pubDate>Mon, 14 Dec 2026 07:05:31 +0000</pubDate>
+      <category>energy</category>
+      <description>Oil exports from the Persian Gulf are starting to decline again as a result.</description>
+    </item>
+    <item>
+      <title>🚨 Gansu earthquake death toll climbs to 59: China state media</title>
+      <link>https://n.instantnews24.net/n/3709</link>
+      <guid isPermaLink="false">instantnews-3709</guid>
+      <pubDate>Mon, 14 Dec 2026 04:56:48 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Gansu earthquake death toll climbs to 59: China state media</description>
+    </item>
     <item>
       <title>🚨 Killed in earthquake in China&#x27;s Gansu</title>
       <link>https://n.instantnews24.net/n/3701</link>
@@ -230,36 +254,6 @@
 - 2027 core PCE forecast: 2.7% (up from 2.5%)
 - Long‑run rate projection: 3.4% (up from 3.2%)
 Citi says higher rates will damp AI investment and growth, eventually prompting the Fed to reverse.</description>
-    </item>
-    <item>
-      <title>🚨 Hungarian MOL agrees to buy Russian stake in Serbian NIS; negotiations finished, now awaiting U.S. approval.</title>
-      <link>https://n.instantnews24.net/n/3254</link>
-      <guid isPermaLink="false">instantnews-3254</guid>
-      <pubDate>Thu, 10 Dec 2026 12:25:19 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Hungarian MOL agrees to buy Russian stake in Serbian NIS; negotiations finished, now awaiting U.S. approval.</description>
-    </item>
-    <item>
-      <title>🚨 GLOBAL BOND YIELDS NEAR MULTI-MONTH LOWS DESPITE FED RATE HIKE</title>
-      <link>https://n.instantnews24.net/n/3251</link>
-      <guid isPermaLink="false">instantnews-3251</guid>
-      <pubDate>Thu, 10 Dec 2026 12:05:17 +0000</pubDate>
-      <category>fed</category>
-      <description>Global government bonds keep rallying after the Fed’s 25‑basis‑point hike to 4.00%–4.25% and its forecast of two more hikes in 2027.
-Germany 10Y: 3.174% (near four‑month low)
-Germany 2Y: 3.047%
-Japan 10Y: 2.636% (two‑week low)
-Australia 10Y: 4.752%
-Safe‑haven demand, AI‑stock volatility and falling oil prices are supporting bonds.
-Markets await U.S. November CPI; an upside surprise could push U.S. 10‑year yields above 5%.</description>
-    </item>
-    <item>
-      <title>🚨 Putin says Russia has many ideas for U.S. economic cooperation, including a proposal to build a liquefied natural gas plant in Alaska that could involve Novatek.</title>
-      <link>https://n.instantnews24.net/n/3242</link>
-      <guid isPermaLink="false">instantnews-3242</guid>
-      <pubDate>Thu, 10 Dec 2026 11:21:26 +0000</pubDate>
-      <category>energy</category>
-      <description>Putin says Russia has many ideas for U.S. economic cooperation, including a proposal to build a liquefied natural gas plant in Alaska that could involve Novatek.</description>
     </item>
   </channel>
 </rss>
