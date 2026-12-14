@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 16:50:29 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 17:18:59 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Aliyev calls Trump a &quot;peacemaker&quot; at G20, says no more war with Armenia</title>
+      <link>https://n.instantnews24.net/n/3820</link>
+      <guid isPermaLink="false">instantnews-3820</guid>
+      <pubDate>Mon, 14 Dec 2026 17:18:59 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Azerbaijani President Ilham Aliyev said at the G20 summit that there will be no further war between Azerbaijan and Armenia. He also announced that trade relations will resume.</description>
+    </item>
     <item>
       <title>🚨 Putin at G20: Sanctions could only raise costs for everyone, and severing ties with Russia has weighed on Europe.</title>
       <link>https://n.instantnews24.net/n/3813</link>
@@ -240,14 +248,6 @@
       <pubDate>Thu, 10 Dec 2026 14:26:11 +0000</pubDate>
       <category>markets</category>
       <description>He made the comment while lawmakers continue negotiating funding measures, with both parties working to reach a consensus as the deadline approaches.</description>
-    </item>
-    <item>
-      <title>🚨 Former President Donald Trump criticizes Fed’s rate hike, says rates should be lower.</title>
-      <link>https://n.instantnews24.net/n/3289</link>
-      <guid isPermaLink="false">instantnews-3289</guid>
-      <pubDate>Thu, 10 Dec 2026 14:18:37 +0000</pubDate>
-      <category>fed</category>
-      <description>Former President Donald Trump criticizes Fed’s rate hike, says rates should be lower.</description>
     </item>
   </channel>
 </rss>
