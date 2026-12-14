@@ -6,9 +6,41 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 19:24:25 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 19:35:08 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Trump: Signing trade deal with Vietnam</title>
+      <link>https://n.instantnews24.net/n/3856</link>
+      <guid isPermaLink="false">instantnews-3856</guid>
+      <pubDate>Mon, 14 Dec 2026 19:35:08 +0000</pubDate>
+      <category>other</category>
+      <description>Trump: Signing trade deal with Vietnam</description>
+    </item>
+    <item>
+      <title>NYMEX WTI crude Jan. futures settle at $77.52 a barrel, up 32 cents, 0.41%</title>
+      <link>https://n.instantnews24.net/n/3855</link>
+      <guid isPermaLink="false">instantnews-3855</guid>
+      <pubDate>Mon, 14 Dec 2026 19:31:04 +0000</pubDate>
+      <category>energy</category>
+      <description>NYMEX WTI crude Jan. futures settle at $77.52 a barrel, up 32 cents, 0.41%</description>
+    </item>
+    <item>
+      <title>Germany&#x27;s Chancellor Merz: Jamie Dimon likened AI risks to Pearl Harbor</title>
+      <link>https://n.instantnews24.net/n/3854</link>
+      <guid isPermaLink="false">instantnews-3854</guid>
+      <pubDate>Mon, 14 Dec 2026 19:29:02 +0000</pubDate>
+      <category>other</category>
+      <description>Germany&#x27;s Chancellor Merz: Jamie Dimon likened AI risks to Pearl Harbor</description>
+    </item>
+    <item>
+      <title>Germany’s Chancellor Merz tells G20: Don&#x27;t underestimate the risks of AI</title>
+      <link>https://n.instantnews24.net/n/3853</link>
+      <guid isPermaLink="false">instantnews-3853</guid>
+      <pubDate>Mon, 14 Dec 2026 19:27:00 +0000</pubDate>
+      <category>other</category>
+      <description>Germany’s Chancellor Merz tells G20: Don&#x27;t underestimate the risks of AI</description>
+    </item>
     <item>
       <title>CFTC to hold meeting tomorrow on tokenization and shifting US derivatives markets to 24/7 trading</title>
       <link>https://n.instantnews24.net/n/3852</link>
@@ -383,38 +415,6 @@ Likely driver (just now):
       <pubDate>Mon, 14 Dec 2026 16:32:13 +0000</pubDate>
       <category>geopolitics</category>
       <description>China’s President Xi: Important to build a robust foundation for global growth. Need to prevent risk in financial sector</description>
-    </item>
-    <item>
-      <title>Chinese President Xi at G20: Risks in the financial sector and from emerging technologies must be prevented and defused</title>
-      <link>https://n.instantnews24.net/n/3806</link>
-      <guid isPermaLink="false">instantnews-3806</guid>
-      <pubDate>Mon, 14 Dec 2026 16:31:52 +0000</pubDate>
-      <category>other</category>
-      <description>Chinese President Xi at G20: Risks in the financial sector and from emerging technologies must be prevented and defused</description>
-    </item>
-    <item>
-      <title>G20 summit nears with Donald Trump, Vladimir Putin, Xi Jinping and Burnham set to speak</title>
-      <link>https://n.instantnews24.net/n/3805</link>
-      <guid isPermaLink="false">instantnews-3805</guid>
-      <pubDate>Mon, 14 Dec 2026 16:28:06 +0000</pubDate>
-      <category>other</category>
-      <description>The event will be streamed live, with real-time coverage of the latest developments.</description>
-    </item>
-    <item>
-      <title>Trump on Russia: Just spoke with Putin. Russia agrees to additional ceasefire.</title>
-      <link>https://n.instantnews24.net/n/3804</link>
-      <guid isPermaLink="false">instantnews-3804</guid>
-      <pubDate>Mon, 14 Dec 2026 16:26:07 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Trump on Russia: Just spoke with Putin. Russia agrees to additional ceasefire.</description>
-    </item>
-    <item>
-      <title>Trump touts tariffs as he sits next to Xi at G20 session.</title>
-      <link>https://n.instantnews24.net/n/3803</link>
-      <guid isPermaLink="false">instantnews-3803</guid>
-      <pubDate>Mon, 14 Dec 2026 16:22:03 +0000</pubDate>
-      <category>other</category>
-      <description>Trump touts tariffs as he sits next to Xi at G20 session.</description>
     </item>
   </channel>
 </rss>
