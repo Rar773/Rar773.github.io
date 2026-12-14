@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 09:00:54 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 16:50:29 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Putin at G20: Sanctions could only raise costs for everyone, and severing ties with Russia has weighed on Europe.</title>
+      <link>https://n.instantnews24.net/n/3813</link>
+      <guid isPermaLink="false">instantnews-3813</guid>
+      <pubDate>Mon, 14 Dec 2026 16:50:29 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Putin at G20: Sanctions could only raise costs for everyone, and severing ties with Russia has weighed on Europe.</description>
+    </item>
     <item>
       <title>🚨 Microsoft calls on Congress to fast-track AI safety legislation before it&#x27;s too late $MSFT</title>
       <link>https://n.instantnews24.net/n/3730</link>
@@ -240,20 +248,6 @@
       <pubDate>Thu, 10 Dec 2026 14:18:37 +0000</pubDate>
       <category>fed</category>
       <description>Former President Donald Trump criticizes Fed’s rate hike, says rates should be lower.</description>
-    </item>
-    <item>
-      <title>🚨 CITI EXPECTS FED TO PIVOT TO RATE CUTS BEFORE END OF 2027</title>
-      <link>https://n.instantnews24.net/n/3263</link>
-      <guid isPermaLink="false">instantnews-3263</guid>
-      <pubDate>Thu, 10 Dec 2026 12:55:50 +0000</pubDate>
-      <category>fed</category>
-      <description>Citi projects a 25 bp Fed rate increase in January, then 75 bp of cuts later in 2027, putting rates 50 bp below current levels.
-- January: +25 bp
-- Rest of 2027: –75 bp
-- 2027 dot plot: two additional 25 bp hikes
-- 2027 core PCE forecast: 2.7% (up from 2.5%)
-- Long‑run rate projection: 3.4% (up from 3.2%)
-Citi says higher rates will damp AI investment and growth, eventually prompting the Fed to reverse.</description>
     </item>
   </channel>
 </rss>
