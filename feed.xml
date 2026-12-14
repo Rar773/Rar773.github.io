@@ -6,9 +6,41 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 18:44:19 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 19:04:38 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>UK&#x27;s PM Burnham: American tech bosses agreed to help on AI safety</title>
+      <link>https://n.instantnews24.net/n/3845</link>
+      <guid isPermaLink="false">instantnews-3845</guid>
+      <pubDate>Mon, 14 Dec 2026 19:04:38 +0000</pubDate>
+      <category>other</category>
+      <description>UK&#x27;s PM Burnham: American tech bosses agreed to help on AI safety</description>
+    </item>
+    <item>
+      <title>UK&#x27;s PM Burnham met Apple&#x27;s Tim Cook and OpenAI&#x27;s Sam Altman $AAPL</title>
+      <link>https://n.instantnews24.net/n/3844</link>
+      <guid isPermaLink="false">instantnews-3844</guid>
+      <pubDate>Mon, 14 Dec 2026 19:03:37 +0000</pubDate>
+      <category>markets</category>
+      <description>UK&#x27;s PM Burnham met Apple&#x27;s Tim Cook and OpenAI&#x27;s Sam Altman $AAPL</description>
+    </item>
+    <item>
+      <title>Iran&#x27;s IRGC claims 2 tankers that hit mines were under US escort</title>
+      <link>https://n.instantnews24.net/n/3843</link>
+      <guid isPermaLink="false">instantnews-3843</guid>
+      <pubDate>Mon, 14 Dec 2026 18:59:33 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Iran&#x27;s IRGC claims 2 tankers that hit mines were under US escort</description>
+    </item>
+    <item>
+      <title>US Treasury releases statement on US-UK sanctions cooperation</title>
+      <link>https://n.instantnews24.net/n/3842</link>
+      <guid isPermaLink="false">instantnews-3842</guid>
+      <pubDate>Mon, 14 Dec 2026 18:58:32 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>US Treasury releases statement on US-UK sanctions cooperation</description>
+    </item>
     <item>
       <title>US housing market slips into recession</title>
       <link>https://n.instantnews24.net/n/3841</link>
@@ -383,42 +415,6 @@ Likely driver (just now):
       <pubDate>Mon, 14 Dec 2026 15:34:34 +0000</pubDate>
       <category>other</category>
       <description>Hackers stole order information on 114,133 buyers.</description>
-    </item>
-    <item>
-      <title>US Permits Certain Russia Transactions Linked to Civil Nuclear Energy</title>
-      <link>https://n.instantnews24.net/n/3795</link>
-      <guid isPermaLink="false">instantnews-3795</guid>
-      <pubDate>Mon, 14 Dec 2026 15:31:48 +0000</pubDate>
-      <category>energy</category>
-      <description>US Permits Certain Russia Transactions Linked to Civil Nuclear Energy</description>
-    </item>
-    <item>
-      <title>US patent office confirms cyber breach. Impact was very limited.</title>
-      <link>https://n.instantnews24.net/n/3794</link>
-      <guid isPermaLink="false">instantnews-3794</guid>
-      <pubDate>Mon, 14 Dec 2026 15:25:07 +0000</pubDate>
-      <category>other</category>
-      <description>US patent office confirms cyber breach. Impact was very limited.</description>
-    </item>
-    <item>
-      <title>ECB names Hernández de Cos as next president, effective February 8, 2027</title>
-      <link>https://n.instantnews24.net/n/3793</link>
-      <guid isPermaLink="false">instantnews-3793</guid>
-      <pubDate>Mon, 14 Dec 2026 15:18:55 +0000</pubDate>
-      <category>fed</category>
-      <description>Current president Christine Lagarde will step down on February 7</description>
-    </item>
-    <item>
-      <title>AI CHIP BOOM MAY RUN INTO A MAJOR DATA CENTER SHORTAGE BY 2030</title>
-      <link>https://n.instantnews24.net/n/3792</link>
-      <guid isPermaLink="false">instantnews-3792</guid>
-      <pubDate>Mon, 14 Dec 2026 15:13:07 +0000</pubDate>
-      <category>other</category>
-      <description>The next big AI bottleneck could move from semiconductor supply to data center capacity.
-From 2029, U.S. data center construction could struggle to keep up with the growing inventory of AI chips.
-In an upper-bound scenario, the capacity shortfall could reach nearly 20 GW by 2030 and 40 GW by 2033.
-Data centers typically take 5–8 years to develop, so power constraints and local opposition could leave expensive AI chips without facilities to run in.
-Low forward P/E ratios for chipmakers may reflect expectations of earnings normalization rather than undervaluation.</description>
     </item>
   </channel>
 </rss>
