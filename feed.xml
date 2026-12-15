@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 22:21:16 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 22:37:32 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Trump: Nvidia situation has definitely damaged the economy $NVDA</title>
+      <link>https://n.instantnews24.net/n/4174</link>
+      <guid isPermaLink="false">instantnews-4174</guid>
+      <pubDate>Tue, 15 Dec 2026 22:37:32 +0000</pubDate>
+      <category>markets</category>
+      <description>Trump: Nvidia situation has definitely damaged the economy $NVDA</description>
+    </item>
+    <item>
+      <title>Trump: spoke with Xi about Nvidia&#x27;s Huang $NVDA</title>
+      <link>https://n.instantnews24.net/n/4173</link>
+      <guid isPermaLink="false">instantnews-4173</guid>
+      <pubDate>Tue, 15 Dec 2026 22:36:31 +0000</pubDate>
+      <category>markets</category>
+      <description>Trump: spoke with Xi about Nvidia&#x27;s Huang $NVDA</description>
+    </item>
+    <item>
+      <title>Japan PM Takaichi talks with US President Trump for about 35 minutes on sidelines of G20, NHK reports citing Japan government</title>
+      <link>https://n.instantnews24.net/n/4172</link>
+      <guid isPermaLink="false">instantnews-4172</guid>
+      <pubDate>Tue, 15 Dec 2026 22:36:31 +0000</pubDate>
+      <category>other</category>
+      <description>Japan PM Takaichi talks with US President Trump for about 35 minutes on sidelines of G20, NHK reports citing Japan government</description>
+    </item>
     <item>
       <title>Amazon to face labor grievance over Chicago-area delivery drivers, NLRB emails reveal $AMZN</title>
       <link>https://n.instantnews24.net/n/4171</link>
@@ -387,30 +411,6 @@ Greer favors shorter extensions to keep pressure on China to carry out its exist
       <pubDate>Tue, 15 Dec 2026 19:08:06 +0000</pubDate>
       <category>fed</category>
       <description>Fed&#x27;s Williams: Inflation-targeting central banks have had better experiences with inflation expectations</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Williams: Don&#x27;t see financial stability risk from AI</title>
-      <link>https://n.instantnews24.net/n/4124</link>
-      <guid isPermaLink="false">instantnews-4124</guid>
-      <pubDate>Tue, 15 Dec 2026 19:05:03 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Williams: Don&#x27;t see financial stability risk from AI</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Williams: Hard for financial conditions indexes to capture needed levels of nuance</title>
-      <link>https://n.instantnews24.net/n/4123</link>
-      <guid isPermaLink="false">instantnews-4123</guid>
-      <pubDate>Tue, 15 Dec 2026 19:04:02 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Williams: Hard for financial conditions indexes to capture needed levels of nuance</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Williams: Fed is providing a &#x27;pretty clear view&#x27; on its thinking on the economy and policy</title>
-      <link>https://n.instantnews24.net/n/4122</link>
-      <guid isPermaLink="false">instantnews-4122</guid>
-      <pubDate>Tue, 15 Dec 2026 18:59:58 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Williams: Fed is providing a &#x27;pretty clear view&#x27; on its thinking on the economy and policy</description>
     </item>
   </channel>
 </rss>
