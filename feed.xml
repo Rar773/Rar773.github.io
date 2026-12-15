@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:38:07 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 15:00:09 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Tesla ($TSLA) shares climb 4% after EU approves its Full Self-Driving (FSD) autopilot system</title>
+      <link>https://n.instantnews24.net/n/4056</link>
+      <guid isPermaLink="false">instantnews-4056</guid>
+      <pubDate>Tue, 15 Dec 2026 15:00:09 +0000</pubDate>
+      <category>markets</category>
+      <description>The approval is a significant milestone as the company expands its presence in the EU market.</description>
+    </item>
+    <item>
+      <title>Ford enters second amendment to term loan credit agreement on December 15th, 2026 - SEC Filing. $F</title>
+      <link>https://n.instantnews24.net/n/4055</link>
+      <guid isPermaLink="false">instantnews-4055</guid>
+      <pubDate>Tue, 15 Dec 2026 15:00:08 +0000</pubDate>
+      <category>markets</category>
+      <description>Ford enters second amendment to term loan credit agreement on December 15th, 2026 - SEC Filing. $F</description>
+    </item>
+    <item>
+      <title>Senator Blumenthal gives Ripple CEO Garlinghouse until January 4 to explain who asked Ripple to help fund White House ballroom for President Trump $COIN</title>
+      <link>https://n.instantnews24.net/n/4054</link>
+      <guid isPermaLink="false">instantnews-4054</guid>
+      <pubDate>Tue, 15 Dec 2026 14:58:59 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>He also wants to know whether Ripple received any benefits in return. Coinbase has likewise received a request for information. Crypto companies donated $400 million for the ballroom renovation, prompting Democrats to launch an investigation into potential bribery.</description>
+    </item>
     <item>
       <title>Pfizer shares ($PFE) slid 3% after the company updated its 2027 forecast.</title>
       <link>https://n.instantnews24.net/n/4053</link>
@@ -394,30 +418,6 @@ Whales are withdrawing ETH to sell on exchanges at prices of $1400, then $1000, 
       <pubDate>Tue, 15 Dec 2026 09:53:06 +0000</pubDate>
       <category>geopolitics</category>
       <description>Saudi-led coalition: Intercepted 3 drones launched by Yemen&#x27;s Houthis towards the west of the kingdom</description>
-    </item>
-    <item>
-      <title>Goldman Sachs projects gold will climb to $4,650 by the end of 2027 and hit $5,600 by the end of 2028. $GS</title>
-      <link>https://n.instantnews24.net/n/4006</link>
-      <guid isPermaLink="false">instantnews-4006</guid>
-      <pubDate>Tue, 15 Dec 2026 09:40:43 +0000</pubDate>
-      <category>markets</category>
-      <description>Goldman Sachs projects gold will climb to $4,650 by the end of 2027 and hit $5,600 by the end of 2028. $GS</description>
-    </item>
-    <item>
-      <title>🚨 Iran IRGC claims 2 tankers hit mines in Hormuz overnight</title>
-      <link>https://n.instantnews24.net/n/4005</link>
-      <guid isPermaLink="false">instantnews-4005</guid>
-      <pubDate>Tue, 15 Dec 2026 09:32:46 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Iran IRGC claims 2 tankers hit mines in Hormuz overnight</description>
-    </item>
-    <item>
-      <title>Italy&#x27;s general government debt grew to €3.253 trillion in October</title>
-      <link>https://n.instantnews24.net/n/4004</link>
-      <guid isPermaLink="false">instantnews-4004</guid>
-      <pubDate>Tue, 15 Dec 2026 09:30:44 +0000</pubDate>
-      <category>other</category>
-      <description>Italy&#x27;s general government debt grew to €3.253 trillion in October</description>
     </item>
   </channel>
 </rss>
