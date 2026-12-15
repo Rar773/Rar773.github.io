@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 15:18:26 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 15:26:20 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Long-dormant Bitcoin wallet transfers 1,000 $BTC, valued at $45.8 million, in its first activity since 2011.</title>
+      <link>https://n.instantnews24.net/n/4061</link>
+      <guid isPermaLink="false">instantnews-4061</guid>
+      <pubDate>Tue, 15 Dec 2026 15:26:20 +0000</pubDate>
+      <category>crypto</category>
+      <description>Long-dormant Bitcoin wallet transfers 1,000 $BTC, valued at $45.8 million, in its first activity since 2011.</description>
+    </item>
     <item>
       <title>Fear and Greed Index: 24/100 = Extreme Fear</title>
       <link>https://n.instantnews24.net/n/4060</link>
@@ -412,14 +420,6 @@ Whales are withdrawing ETH to sell on exchanges at prices of $1400, then $1000, 
       <pubDate>Tue, 15 Dec 2026 10:38:51 +0000</pubDate>
       <category>markets</category>
       <description>JP Morgan cuts 2027 year-end target for s&amp;p 500 index to 7,700 from 8,200 $JPM</description>
-    </item>
-    <item>
-      <title>Tesla: EU countries have voted to approve assisted driving across the continent $TSLA</title>
-      <link>https://n.instantnews24.net/n/4011</link>
-      <guid isPermaLink="false">instantnews-4011</guid>
-      <pubDate>Tue, 15 Dec 2026 10:29:42 +0000</pubDate>
-      <category>markets</category>
-      <description>Tesla: EU countries have voted to approve assisted driving across the continent $TSLA</description>
     </item>
   </channel>
 </rss>
