@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 01:21:09 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 01:34:22 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>China Nov Beijing new home prices fall 0.2% m/m (Oct -0.1%): stats bureau</title>
+      <link>https://n.instantnews24.net/n/3927</link>
+      <guid isPermaLink="false">instantnews-3927</guid>
+      <pubDate>Tue, 15 Dec 2026 01:34:22 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China Nov Beijing new home prices fall 0.2% m/m (Oct -0.1%): stats bureau</description>
+    </item>
+    <item>
+      <title>China Nov new home prices fall 2.2% y/y, down from Oct 2.4%</title>
+      <link>https://n.instantnews24.net/n/3926</link>
+      <guid isPermaLink="false">instantnews-3926</guid>
+      <pubDate>Tue, 15 Dec 2026 01:34:22 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China Nov new home prices fall 2.2% y/y, down from Oct 2.4%</description>
+    </item>
+    <item>
+      <title>China Nov Guangzhou new home prices rise 0.1% m/m (Oct 0%) : stats bureau</title>
+      <link>https://n.instantnews24.net/n/3925</link>
+      <guid isPermaLink="false">instantnews-3925</guid>
+      <pubDate>Tue, 15 Dec 2026 01:34:22 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China Nov Guangzhou new home prices rise 0.1% m/m (Oct 0%) : stats bureau</description>
+    </item>
     <item>
       <title>Shares of Tanboer Group 2437.hk to start trading at HK$11 versus offer price of HK$11 apiece</title>
       <link>https://n.instantnews24.net/n/3924</link>
@@ -402,30 +426,6 @@ Sees FY Adjusted EPS Above $8.10, prior above $8.10, est. $8.16</description>
       <pubDate>Mon, 14 Dec 2026 21:05:58 +0000</pubDate>
       <category>markets</category>
       <description>Oracle reported its second-quarter adjusted revenue at $22.09 billion, surpassing estimates of $21.31 billion. The company&#x27;s cloud infrastructure revenue reached $10.04 billion, significantly exceeding the expected $9.06 billion. $ORCL</description>
-    </item>
-    <item>
-      <title>Meta signs AI MoUs with Vietnam ministries in deal - White House $META</title>
-      <link>https://n.instantnews24.net/n/3877</link>
-      <guid isPermaLink="false">instantnews-3877</guid>
-      <pubDate>Mon, 14 Dec 2026 21:04:33 +0000</pubDate>
-      <category>markets</category>
-      <description>Meta signs AI MoUs with Vietnam ministries in deal - White House $META</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Bowman Testimony: The proposal includes a mechanism to automatically adjust thresholds every five years</title>
-      <link>https://n.instantnews24.net/n/3876</link>
-      <guid isPermaLink="false">instantnews-3876</guid>
-      <pubDate>Mon, 14 Dec 2026 21:01:30 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Bowman Testimony: The proposal includes a mechanism to automatically adjust thresholds every five years</description>
-    </item>
-    <item>
-      <title>Fed Vice Chair for Supervision Bowman in testimony: Supervisors are engaging with firms and service providers on AI systems, frontier models and agentic tools, and related cyber threats</title>
-      <link>https://n.instantnews24.net/n/3875</link>
-      <guid isPermaLink="false">instantnews-3875</guid>
-      <pubDate>Mon, 14 Dec 2026 21:01:30 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed Vice Chair for Supervision Bowman in testimony: Supervisors are engaging with firms and service providers on AI systems, frontier models and agentic tools, and related cyber threats</description>
     </item>
   </channel>
 </rss>
