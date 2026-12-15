@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 09:22:52 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 09:32:46 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Iran IRGC claims 2 tankers hit mines in Hormuz overnight</title>
+      <link>https://n.instantnews24.net/n/4005</link>
+      <guid isPermaLink="false">instantnews-4005</guid>
+      <pubDate>Tue, 15 Dec 2026 09:32:46 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Iran IRGC claims 2 tankers hit mines in Hormuz overnight</description>
+    </item>
+    <item>
+      <title>Italy&#x27;s general government debt grew to €3.253 trillion in October</title>
+      <link>https://n.instantnews24.net/n/4004</link>
+      <guid isPermaLink="false">instantnews-4004</guid>
+      <pubDate>Tue, 15 Dec 2026 09:30:44 +0000</pubDate>
+      <category>other</category>
+      <description>Italy&#x27;s general government debt grew to €3.253 trillion in October</description>
+    </item>
+    <item>
+      <title>Metaplanet sells more BTC into the market $BTC</title>
+      <link>https://n.instantnews24.net/n/4003</link>
+      <guid isPermaLink="false">instantnews-4003</guid>
+      <pubDate>Tue, 15 Dec 2026 09:29:48 +0000</pubDate>
+      <category>crypto</category>
+      <description>Metaplanet, the world&#x27;s second-largest publicly traded BTC holder (Asian Strategy), has sold BTC again. The company has offloaded nearly 16,000 BTC from its balance since the start of December.</description>
+    </item>
     <item>
       <title>AstraZeneca agrees to buy Rhythm Pharmaceuticals in an $11.2 billion deal.</title>
       <link>https://n.instantnews24.net/n/4002</link>
@@ -384,30 +408,6 @@
       <pubDate>Tue, 15 Dec 2026 03:45:31 +0000</pubDate>
       <category>other</category>
       <description>Korea&#x27;s won drops 1% against dollar</description>
-    </item>
-    <item>
-      <title>India foreign secy: trade pact with US to have a highly beneficial effect on India-US ties</title>
-      <link>https://n.instantnews24.net/n/3955</link>
-      <guid isPermaLink="false">instantnews-3955</guid>
-      <pubDate>Tue, 15 Dec 2026 03:15:01 +0000</pubDate>
-      <category>other</category>
-      <description>India foreign secy: trade pact with US to have a highly beneficial effect on India-US ties</description>
-    </item>
-    <item>
-      <title>India foreign secy: anticipate much quicker progress on key aspects of India-US relations after this deal</title>
-      <link>https://n.instantnews24.net/n/3954</link>
-      <guid isPermaLink="false">instantnews-3954</guid>
-      <pubDate>Tue, 15 Dec 2026 03:15:01 +0000</pubDate>
-      <category>other</category>
-      <description>India foreign secy: anticipate much quicker progress on key aspects of India-US relations after this deal</description>
-    </item>
-    <item>
-      <title>India trade minister: no easing of ethanol imports from US under deal</title>
-      <link>https://n.instantnews24.net/n/3953</link>
-      <guid isPermaLink="false">instantnews-3953</guid>
-      <pubDate>Tue, 15 Dec 2026 03:08:55 +0000</pubDate>
-      <category>other</category>
-      <description>India trade minister: no easing of ethanol imports from US under deal</description>
     </item>
   </channel>
 </rss>
