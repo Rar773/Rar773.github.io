@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 16:34:41 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 16:57:03 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Bessent and Macron held a meeting at the US Treasury&#x27;s request - Elysee.</title>
+      <link>https://n.instantnews24.net/n/4077</link>
+      <guid isPermaLink="false">instantnews-4077</guid>
+      <pubDate>Tue, 15 Dec 2026 16:57:03 +0000</pubDate>
+      <category>markets</category>
+      <description>Bessent and Macron held a meeting at the US Treasury&#x27;s request - Elysee.</description>
+    </item>
+    <item>
+      <title>Foreign oil tanker hit in drone attack off Iraq&#x27;s Basrah - INA.</title>
+      <link>https://n.instantnews24.net/n/4076</link>
+      <guid isPermaLink="false">instantnews-4076</guid>
+      <pubDate>Tue, 15 Dec 2026 16:51:58 +0000</pubDate>
+      <category>energy</category>
+      <description>Foreign oil tanker hit in drone attack off Iraq&#x27;s Basrah - INA.</description>
+    </item>
     <item>
       <title>Trump praises fusion technology at G20.</title>
       <link>https://n.instantnews24.net/n/4075</link>
@@ -400,23 +416,6 @@ Goldman still treats a recession as a minority scenario.</description>
       <pubDate>Tue, 15 Dec 2026 13:19:23 +0000</pubDate>
       <category>other</category>
       <description>Spot silver jumps nearly 3% to $43.20/oz</description>
-    </item>
-    <item>
-      <title>India and EU Miss Agreement on Key Terms of Investment Protection Pact</title>
-      <link>https://n.instantnews24.net/n/4027</link>
-      <guid isPermaLink="false">instantnews-4027</guid>
-      <pubDate>Tue, 15 Dec 2026 13:17:52 +0000</pubDate>
-      <category>other</category>
-      <description>EU aimed to finalise the investment pact by December 16
-India is reluctant to shift its position on taxation and international arbitration</description>
-    </item>
-    <item>
-      <title>US ADP employment rose by just 1,250 jobs, missing expectations. The previous reading was a gain of 9,000 jobs.</title>
-      <link>https://n.instantnews24.net/n/4026</link>
-      <guid isPermaLink="false">instantnews-4026</guid>
-      <pubDate>Tue, 15 Dec 2026 13:15:36 +0000</pubDate>
-      <category>other</category>
-      <description>US ADP employment rose by just 1,250 jobs, missing expectations. The previous reading was a gain of 9,000 jobs.</description>
     </item>
   </channel>
 </rss>
