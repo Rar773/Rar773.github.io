@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 03:45:31 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 04:04:30 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Bitcoin tumbles back below $45,000 $BTC</title>
+      <link>https://n.instantnews24.net/n/3957</link>
+      <guid isPermaLink="false">instantnews-3957</guid>
+      <pubDate>Tue, 15 Dec 2026 04:04:30 +0000</pubDate>
+      <category>crypto</category>
+      <description>Bitcoin tumbles back below $45,000 $BTC</description>
+    </item>
     <item>
       <title>Korea&#x27;s won drops 1% against dollar</title>
       <link>https://n.instantnews24.net/n/3956</link>
@@ -400,14 +408,6 @@
       <pubDate>Mon, 14 Dec 2026 23:37:27 +0000</pubDate>
       <category>other</category>
       <description>UKMTO: all crew accounted for, no major damage; environmental impact currently unclear</description>
-    </item>
-    <item>
-      <title>UKMTO: transiting tanker reports being hit by unidentified projectile</title>
-      <link>https://n.instantnews24.net/n/3907</link>
-      <guid isPermaLink="false">instantnews-3907</guid>
-      <pubDate>Mon, 14 Dec 2026 23:37:27 +0000</pubDate>
-      <category>other</category>
-      <description>UKMTO: transiting tanker reports being hit by unidentified projectile</description>
     </item>
   </channel>
 </rss>
