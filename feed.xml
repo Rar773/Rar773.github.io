@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 08:00:42 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 08:52:06 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Iran&#x27;s Revolutionary Guards&#x27; Navy: Two tankers caught fire last night after striking naval mines in the Strait of Hormuz - State Media</title>
+      <link>https://n.instantnews24.net/n/3993</link>
+      <guid isPermaLink="false">instantnews-3993</guid>
+      <pubDate>Tue, 15 Dec 2026 08:52:06 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Iran&#x27;s Revolutionary Guards&#x27; Navy: Two tankers caught fire last night after striking naval mines in the Strait of Hormuz - State Media</description>
+    </item>
+    <item>
+      <title>UK PM Burnham, in a meeting with Indian PM Modi, pressed him for a resolution on Scotch whisky</title>
+      <link>https://n.instantnews24.net/n/3992</link>
+      <guid isPermaLink="false">instantnews-3992</guid>
+      <pubDate>Tue, 15 Dec 2026 08:47:01 +0000</pubDate>
+      <category>other</category>
+      <description>UK PM Burnham, in a meeting with Indian PM Modi, pressed him for a resolution on Scotch whisky</description>
+    </item>
+    <item>
+      <title>UKMTO: Received a report of an incident 11 nm west of Oman&#x27;s Khasab, within the Strait of Hormuz, incident date December 14th</title>
+      <link>https://n.instantnews24.net/n/3991</link>
+      <guid isPermaLink="false">instantnews-3991</guid>
+      <pubDate>Tue, 15 Dec 2026 08:44:59 +0000</pubDate>
+      <category>other</category>
+      <description>UKMTO: Received a report of an incident 11 nm west of Oman&#x27;s Khasab, within the Strait of Hormuz, incident date December 14th</description>
+    </item>
     <item>
       <title>Libya Hamada field output loss: 634k barrels as of December 14th - NOC</title>
       <link>https://n.instantnews24.net/n/3990</link>
@@ -384,30 +408,6 @@
       <pubDate>Tue, 15 Dec 2026 02:38:25 +0000</pubDate>
       <category>geopolitics</category>
       <description>China&#x27;s statistics bureau: china has solid basis and conditions for reaching 2026 economic growth goal</description>
-    </item>
-    <item>
-      <title>India trade minister: agreement includes safeguards to manage future tariffs and maintain competitive edge</title>
-      <link>https://n.instantnews24.net/n/3943</link>
-      <guid isPermaLink="false">instantnews-3943</guid>
-      <pubDate>Tue, 15 Dec 2026 02:38:25 +0000</pubDate>
-      <category>other</category>
-      <description>India trade minister: agreement includes safeguards to manage future tariffs and maintain competitive edge</description>
-    </item>
-    <item>
-      <title>Minister: $3 billion worth of auto components India exports won&#x27;t incur extra Section 232 tariffs</title>
-      <link>https://n.instantnews24.net/n/3942</link>
-      <guid isPermaLink="false">instantnews-3942</guid>
-      <pubDate>Tue, 15 Dec 2026 02:38:25 +0000</pubDate>
-      <category>other</category>
-      <description>Minister: $3 billion worth of auto components India exports won&#x27;t incur extra Section 232 tariffs</description>
-    </item>
-    <item>
-      <title>China property investment declines 22.1% y/y Jan-Nov</title>
-      <link>https://n.instantnews24.net/n/3941</link>
-      <guid isPermaLink="false">instantnews-3941</guid>
-      <pubDate>Tue, 15 Dec 2026 02:33:20 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China property investment declines 22.1% y/y Jan-Nov</description>
     </item>
   </channel>
 </rss>
