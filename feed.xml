@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 07:06:49 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 07:20:47 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>NVIDIA stock is falling faster and more sharply than Cisco&#x27;s did during the dot-com bubble, yet the slide is largely overlooked by anyone other than $NVDA investors.</title>
+      <link>https://n.instantnews24.net/n/3988</link>
+      <guid isPermaLink="false">instantnews-3988</guid>
+      <pubDate>Tue, 15 Dec 2026 07:20:47 +0000</pubDate>
+      <category>markets</category>
+      <description>Experts note that today&#x27;s market bubbles are deflating gently and pleasantly, at least for now, compared to the collapses of previous years.</description>
+    </item>
+    <item>
+      <title>Circle files for VASP license in Brazil to expand USDC stablecoin across LatAm</title>
+      <link>https://n.instantnews24.net/n/3987</link>
+      <guid isPermaLink="false">instantnews-3987</guid>
+      <pubDate>Tue, 15 Dec 2026 07:12:02 +0000</pubDate>
+      <category>crypto</category>
+      <description>Circle files for VASP license in Brazil to expand USDC stablecoin across LatAm</description>
+    </item>
     <item>
       <title>UK ONS: HMRC data issues since January 2026 have led to an issue that may be causing a 0.2 percentage point understatement of average weekly earnings growth</title>
       <link>https://n.instantnews24.net/n/3986</link>
@@ -392,22 +408,6 @@
       <pubDate>Tue, 15 Dec 2026 02:28:15 +0000</pubDate>
       <category>other</category>
       <description>Ister: India guaranteed essential US supplies for data centers</description>
-    </item>
-    <item>
-      <title>India trade minister: $3 billion worth of auto components India exports will avoid additional section 232 tariffs</title>
-      <link>https://n.instantnews24.net/n/3938</link>
-      <guid isPermaLink="false">instantnews-3938</guid>
-      <pubDate>Tue, 15 Dec 2026 02:26:13 +0000</pubDate>
-      <category>other</category>
-      <description>India trade minister: $3 billion worth of auto components India exports will avoid additional section 232 tariffs</description>
-    </item>
-    <item>
-      <title>India trade minister: India guaranteed crucial US supplies for data centres</title>
-      <link>https://n.instantnews24.net/n/3937</link>
-      <guid isPermaLink="false">instantnews-3937</guid>
-      <pubDate>Tue, 15 Dec 2026 02:26:13 +0000</pubDate>
-      <category>other</category>
-      <description>India trade minister: India guaranteed crucial US supplies for data centres</description>
     </item>
   </channel>
 </rss>
