@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 02:00:48 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 02:14:08 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>OpenAI to help Australia counter surge of cyberattacks</title>
+      <link>https://n.instantnews24.net/n/3935</link>
+      <guid isPermaLink="false">instantnews-3935</guid>
+      <pubDate>Tue, 15 Dec 2026 02:14:08 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Its most advanced AI models are now being used to protect critical government infrastructure from hackers.</description>
+    </item>
     <item>
       <title>China jan-nov new construction starts drop 24.8% y/y</title>
       <link>https://n.instantnews24.net/n/3934</link>
@@ -400,14 +408,6 @@
       <pubDate>Mon, 14 Dec 2026 21:21:50 +0000</pubDate>
       <category>geopolitics</category>
       <description>Trump, asked on China trade extension: Good relation with Xi</description>
-    </item>
-    <item>
-      <title>Cloudflare&#x27;s $8.6B+ AI deal includes $7.9B CPU infrastructure contract, over $1.2B average annual value across seven years estimates $2.30B CAPEX through Q3 FY2027</title>
-      <link>https://n.instantnews24.net/n/3885</link>
-      <guid isPermaLink="false">instantnews-3885</guid>
-      <pubDate>Mon, 14 Dec 2026 21:18:47 +0000</pubDate>
-      <category>other</category>
-      <description>Cloudflare&#x27;s $8.6B+ AI deal includes $7.9B CPU infrastructure contract, over $1.2B average annual value across seven years estimates $2.30B CAPEX through Q3 FY2027</description>
     </item>
   </channel>
 </rss>
