@@ -6,9 +6,65 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 20:53:50 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 21:04:00 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Nvidia drops 50% from record, erasing $2.9 trillion in value $NVDA</title>
+      <link>https://n.instantnews24.net/n/4153</link>
+      <guid isPermaLink="false">instantnews-4153</guid>
+      <pubDate>Tue, 15 Dec 2026 21:04:00 +0000</pubDate>
+      <category>markets</category>
+      <description>Nvidia drops 50% from record, erasing $2.9 trillion in value $NVDA</description>
+    </item>
+    <item>
+      <title>China&#x27;s US Treasury securities holdings $559 bln in Oct vs 564 bln in Sept.</title>
+      <link>https://n.instantnews24.net/n/4152</link>
+      <guid isPermaLink="false">instantnews-4152</guid>
+      <pubDate>Tue, 15 Dec 2026 21:01:58 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China&#x27;s US Treasury securities holdings $559 bln in Oct vs 564 bln in Sept.</description>
+    </item>
+    <item>
+      <title>Japan&#x27;s US Treasury holdings 1.094 trln dlrs in Oct vs 1.063 trln in Sept.</title>
+      <link>https://n.instantnews24.net/n/4151</link>
+      <guid isPermaLink="false">instantnews-4151</guid>
+      <pubDate>Tue, 15 Dec 2026 21:01:58 +0000</pubDate>
+      <category>markets</category>
+      <description>Japan&#x27;s US Treasury holdings 1.094 trln dlrs in Oct vs 1.063 trln in Sept.</description>
+    </item>
+    <item>
+      <title>United Kingdom&#x27;s US Treasury holdings $945 bln in Oct vs 986 bln in Sept.</title>
+      <link>https://n.instantnews24.net/n/4150</link>
+      <guid isPermaLink="false">instantnews-4150</guid>
+      <pubDate>Tue, 15 Dec 2026 21:01:58 +0000</pubDate>
+      <category>markets</category>
+      <description>United Kingdom&#x27;s US Treasury holdings $945 bln in Oct vs 986 bln in Sept.</description>
+    </item>
+    <item>
+      <title>US Overall Net Capital Flows Actual 19.1B (Forecast -, Previous 261.0B ,Revision 265.6B)</title>
+      <link>https://n.instantnews24.net/n/4149</link>
+      <guid isPermaLink="false">instantnews-4149</guid>
+      <pubDate>Tue, 15 Dec 2026 21:00:57 +0000</pubDate>
+      <category>markets</category>
+      <description>US Overall Net Capital Flows Actual 19.1B (Forecast -, Previous 261.0B ,Revision 265.6B)</description>
+    </item>
+    <item>
+      <title>US TIC Long-Term Transactions Actual -13.7B (Forecast -, Previous 155.3B ,Revision 160.1B)</title>
+      <link>https://n.instantnews24.net/n/4148</link>
+      <guid isPermaLink="false">instantnews-4148</guid>
+      <pubDate>Tue, 15 Dec 2026 21:00:57 +0000</pubDate>
+      <category>markets</category>
+      <description>US TIC Long-Term Transactions Actual -13.7B (Forecast -, Previous 155.3B ,Revision 160.1B)</description>
+    </item>
+    <item>
+      <title>Nvidia gives Amazon a full year to pay for chips $NVDA $AMZN</title>
+      <link>https://n.instantnews24.net/n/4147</link>
+      <guid isPermaLink="false">instantnews-4147</guid>
+      <pubDate>Tue, 15 Dec 2026 20:54:51 +0000</pubDate>
+      <category>markets</category>
+      <description>Nvidia gives Amazon a full year to pay for chips $NVDA $AMZN</description>
+    </item>
     <item>
       <title>Nvidia extends favorable payment terms to Amazon $NVDA $AMZN</title>
       <link>https://n.instantnews24.net/n/4146</link>
@@ -355,62 +411,6 @@ Greer favors shorter extensions to keep pressure on China to carry out its exist
       <pubDate>Tue, 15 Dec 2026 18:35:34 +0000</pubDate>
       <category>fed</category>
       <description>Fed&#x27;s Williams: Cybersecurity is always on mind and relevant to think about</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Williams: AI will be a driver of solid growth in 2027</title>
-      <link>https://n.instantnews24.net/n/4103</link>
-      <guid isPermaLink="false">instantnews-4103</guid>
-      <pubDate>Tue, 15 Dec 2026 18:35:34 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Williams: AI will be a driver of solid growth in 2027</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Williams: Expects AI build-out to continue, will be a big driver of good growth</title>
-      <link>https://n.instantnews24.net/n/4102</link>
-      <guid isPermaLink="false">instantnews-4102</guid>
-      <pubDate>Tue, 15 Dec 2026 18:35:34 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Williams: Expects AI build-out to continue, will be a big driver of good growth</description>
-    </item>
-    <item>
-      <title>USTR Greer: Would like to make a push for a trade deal with Mexico during the final two weeks of the year</title>
-      <link>https://n.instantnews24.net/n/4101</link>
-      <guid isPermaLink="false">instantnews-4101</guid>
-      <pubDate>Tue, 15 Dec 2026 18:32:31 +0000</pubDate>
-      <category>other</category>
-      <description>USTR Greer: Would like to make a push for a trade deal with Mexico during the final two weeks of the year</description>
-    </item>
-    <item>
-      <title>USTR Greer: China is in the market for things like sorghum.</title>
-      <link>https://n.instantnews24.net/n/4100</link>
-      <guid isPermaLink="false">instantnews-4100</guid>
-      <pubDate>Tue, 15 Dec 2026 18:26:31 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>USTR Greer: China is in the market for things like sorghum.</description>
-    </item>
-    <item>
-      <title>USTR Greer: Want to see more rare earths come to the US from China</title>
-      <link>https://n.instantnews24.net/n/4099</link>
-      <guid isPermaLink="false">instantnews-4099</guid>
-      <pubDate>Tue, 15 Dec 2026 18:26:31 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>USTR Greer: Want to see more rare earths come to the US from China</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Williams: Inflation pressures from AI boom now clearly persistent.</title>
-      <link>https://n.instantnews24.net/n/4098</link>
-      <guid isPermaLink="false">instantnews-4098</guid>
-      <pubDate>Tue, 15 Dec 2026 18:18:23 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Williams: Inflation pressures from AI boom now clearly persistent.</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Williams: Economy is strong, labor market is solid</title>
-      <link>https://n.instantnews24.net/n/4097</link>
-      <guid isPermaLink="false">instantnews-4097</guid>
-      <pubDate>Tue, 15 Dec 2026 18:16:21 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Williams: Economy is strong, labor market is solid</description>
     </item>
   </channel>
 </rss>
