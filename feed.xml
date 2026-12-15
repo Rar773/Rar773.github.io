@@ -6,9 +6,49 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 02:25:12 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 02:33:20 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>China property investment declines 22.1% y/y Jan-Nov</title>
+      <link>https://n.instantnews24.net/n/3941</link>
+      <guid isPermaLink="false">instantnews-3941</guid>
+      <pubDate>Tue, 15 Dec 2026 02:33:20 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China property investment declines 22.1% y/y Jan-Nov</description>
+    </item>
+    <item>
+      <title>Minister: deal offers protections to manage any future tariffs and maintain competitive edge</title>
+      <link>https://n.instantnews24.net/n/3940</link>
+      <guid isPermaLink="false">instantnews-3940</guid>
+      <pubDate>Tue, 15 Dec 2026 02:33:20 +0000</pubDate>
+      <category>other</category>
+      <description>Minister: deal offers protections to manage any future tariffs and maintain competitive edge</description>
+    </item>
+    <item>
+      <title>Ister: India guaranteed essential US supplies for data centers</title>
+      <link>https://n.instantnews24.net/n/3939</link>
+      <guid isPermaLink="false">instantnews-3939</guid>
+      <pubDate>Tue, 15 Dec 2026 02:28:15 +0000</pubDate>
+      <category>other</category>
+      <description>Ister: India guaranteed essential US supplies for data centers</description>
+    </item>
+    <item>
+      <title>India trade minister: $3 billion worth of auto components India exports will avoid additional section 232 tariffs</title>
+      <link>https://n.instantnews24.net/n/3938</link>
+      <guid isPermaLink="false">instantnews-3938</guid>
+      <pubDate>Tue, 15 Dec 2026 02:26:13 +0000</pubDate>
+      <category>other</category>
+      <description>India trade minister: $3 billion worth of auto components India exports will avoid additional section 232 tariffs</description>
+    </item>
+    <item>
+      <title>India trade minister: India guaranteed crucial US supplies for data centres</title>
+      <link>https://n.instantnews24.net/n/3937</link>
+      <guid isPermaLink="false">instantnews-3937</guid>
+      <pubDate>Tue, 15 Dec 2026 02:26:13 +0000</pubDate>
+      <category>other</category>
+      <description>India trade minister: India guaranteed crucial US supplies for data centres</description>
+    </item>
     <item>
       <title>India trade minister: smartphone, generic drug exports will keep zero US duty</title>
       <link>https://n.instantnews24.net/n/3936</link>
@@ -368,46 +408,6 @@
       <pubDate>Mon, 14 Dec 2026 22:04:15 +0000</pubDate>
       <category>other</category>
       <description>US states sue to block new federal rules on prediction markets</description>
-    </item>
-    <item>
-      <title>Google and Broadcom approached Nscale last month $GOOGL $AVGO</title>
-      <link>https://n.instantnews24.net/n/3891</link>
-      <guid isPermaLink="false">instantnews-3891</guid>
-      <pubDate>Mon, 14 Dec 2026 22:00:11 +0000</pubDate>
-      <category>markets</category>
-      <description>Google and Broadcom approached Nscale last month $GOOGL $AVGO</description>
-    </item>
-    <item>
-      <title>Nscale explored merger with Ionic Digital</title>
-      <link>https://n.instantnews24.net/n/3890</link>
-      <guid isPermaLink="false">instantnews-3890</guid>
-      <pubDate>Mon, 14 Dec 2026 21:59:10 +0000</pubDate>
-      <category>other</category>
-      <description>Nscale explored merger with Ionic Digital</description>
-    </item>
-    <item>
-      <title>SK Hynix is also planning to set up an R&amp;D hub in Japan</title>
-      <link>https://n.instantnews24.net/n/3889</link>
-      <guid isPermaLink="false">instantnews-3889</guid>
-      <pubDate>Mon, 14 Dec 2026 21:45:57 +0000</pubDate>
-      <category>other</category>
-      <description>SK Hynix is also planning to set up an R&amp;D hub in Japan</description>
-    </item>
-    <item>
-      <title>Whales have started rebuilding their buying power, piling up billions of dollars in USDT and USDC since late November. $BTC</title>
-      <link>https://n.instantnews24.net/n/3888</link>
-      <guid isPermaLink="false">instantnews-3888</guid>
-      <pubDate>Mon, 14 Dec 2026 21:43:15 +0000</pubDate>
-      <category>crypto</category>
-      <description>Historically, this trend is bullish if the funds are directed toward purchasing BTC and altcoins.</description>
-    </item>
-    <item>
-      <title>US and India formally sign trade agreement</title>
-      <link>https://n.instantnews24.net/n/3887</link>
-      <guid isPermaLink="false">instantnews-3887</guid>
-      <pubDate>Mon, 14 Dec 2026 21:28:30 +0000</pubDate>
-      <category>other</category>
-      <description>US and India formally sign trade agreement</description>
     </item>
   </channel>
 </rss>
