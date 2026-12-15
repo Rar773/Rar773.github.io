@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 04:25:35 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 04:37:44 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>The MIOEX index is down 0.3%.</title>
+      <link>https://n.instantnews24.net/n/3961</link>
+      <guid isPermaLink="false">instantnews-3961</guid>
+      <pubDate>Tue, 15 Dec 2026 04:37:44 +0000</pubDate>
+      <category>markets</category>
+      <description>The MIOEX index is down 0.3%.</description>
+    </item>
+    <item>
+      <title>US and India formally sign trade agreement at G20 summit</title>
+      <link>https://n.instantnews24.net/n/3960</link>
+      <guid isPermaLink="false">instantnews-3960</guid>
+      <pubDate>Tue, 15 Dec 2026 04:35:41 +0000</pubDate>
+      <category>other</category>
+      <description>US and India formally sign trade agreement at G20 summit</description>
+    </item>
     <item>
       <title>NATO&#x27;s claims about blockading Kaliningrad are viewed as a diversion</title>
       <link>https://n.instantnews24.net/n/3959</link>
@@ -392,22 +408,6 @@
       <pubDate>Tue, 15 Dec 2026 00:27:16 +0000</pubDate>
       <category>geopolitics</category>
       <description>Saudi-led coalition: intercepts and destroys missile launched by Yemen&#x27;s Houthis toward Riyadh</description>
-    </item>
-    <item>
-      <title>China PBOC likely to set yuan mid-point at 6.6933 per dollar: estimate</title>
-      <link>https://n.instantnews24.net/n/3911</link>
-      <guid isPermaLink="false">instantnews-3911</guid>
-      <pubDate>Tue, 15 Dec 2026 00:24:13 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China PBOC likely to set yuan mid-point at 6.6933 per dollar: estimate</description>
-    </item>
-    <item>
-      <title>Saudi civil defense issues warning of possible threat in Riyadh province</title>
-      <link>https://n.instantnews24.net/n/3910</link>
-      <guid isPermaLink="false">instantnews-3910</guid>
-      <pubDate>Tue, 15 Dec 2026 00:14:03 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Saudi civil defense issues warning of possible threat in Riyadh province</description>
     </item>
   </channel>
 </rss>
