@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 00:09:59 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:14:03 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Saudi civil defense issues warning of possible threat in Riyadh province</title>
+      <link>https://n.instantnews24.net/n/3910</link>
+      <guid isPermaLink="false">instantnews-3910</guid>
+      <pubDate>Tue, 15 Dec 2026 00:14:03 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Saudi civil defense issues warning of possible threat in Riyadh province</description>
+    </item>
     <item>
       <title>Japan economy minister Kiuchi: no decision yet on attending BoJ policy meeting this week</title>
       <link>https://n.instantnews24.net/n/3909</link>
@@ -418,14 +426,6 @@ Sees FY Adjusted EPS Above $8.10, prior above $8.10, est. $8.16</description>
       <pubDate>Mon, 14 Dec 2026 20:29:05 +0000</pubDate>
       <category>fed</category>
       <description>Traders see a likelihood of over 82% for the move, based on CME FedWatch data. A rising DXY has historically been bearish for risk assets, including stocks and cryptocurrencies.</description>
-    </item>
-    <item>
-      <title>SK Hynix plans to build its first Japan chip plant</title>
-      <link>https://n.instantnews24.net/n/3860</link>
-      <guid isPermaLink="false">instantnews-3860</guid>
-      <pubDate>Mon, 14 Dec 2026 20:09:42 +0000</pubDate>
-      <category>other</category>
-      <description>SK Hynix plans to build its first Japan chip plant</description>
     </item>
   </channel>
 </rss>
