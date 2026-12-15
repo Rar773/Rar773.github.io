@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 12:28:39 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:47:19 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>BP aims to restart share buybacks next year if oil prices stay elevated, the company&#x27;s CEO says.</title>
+      <link>https://n.instantnews24.net/n/4022</link>
+      <guid isPermaLink="false">instantnews-4022</guid>
+      <pubDate>Tue, 15 Dec 2026 12:47:19 +0000</pubDate>
+      <category>energy</category>
+      <description>BP aims to restart share buybacks next year if oil prices stay elevated, the company&#x27;s CEO says.</description>
+    </item>
     <item>
       <title>ABSI shares plunge 40% after surging 50% moments earlier</title>
       <link>https://n.instantnews24.net/n/4021</link>
@@ -400,14 +408,6 @@
       <pubDate>Tue, 15 Dec 2026 05:25:09 +0000</pubDate>
       <category>geopolitics</category>
       <description>Russia and Ukraine to conduct POW exchange in Belarus on December 15-16, BelTA reports</description>
-    </item>
-    <item>
-      <title>Saudi civil defense issues warning of possible risk in Jazan province</title>
-      <link>https://n.instantnews24.net/n/3972</link>
-      <guid isPermaLink="false">instantnews-3972</guid>
-      <pubDate>Tue, 15 Dec 2026 05:24:08 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Saudi civil defense issues warning of possible risk in Jazan province</description>
     </item>
   </channel>
 </rss>
