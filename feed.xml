@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 19:42:40 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 19:48:46 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Jensen Huang set to appear at CES in January $NVDA</title>
+      <link>https://n.instantnews24.net/n/4132</link>
+      <guid isPermaLink="false">instantnews-4132</guid>
+      <pubDate>Tue, 15 Dec 2026 19:48:46 +0000</pubDate>
+      <category>markets</category>
+      <description>Jensen Huang set to appear at CES in January $NVDA</description>
+    </item>
+    <item>
+      <title>Iran&#x27;s Rezaei: requisite orders have been issued to the armed forces, and the operation will begin as scheduled, with each step following in due course</title>
+      <link>https://n.instantnews24.net/n/4131</link>
+      <guid isPermaLink="false">instantnews-4131</guid>
+      <pubDate>Tue, 15 Dec 2026 19:43:41 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Iran&#x27;s Rezaei: requisite orders have been issued to the armed forces, and the operation will begin as scheduled, with each step following in due course</description>
+    </item>
     <item>
       <title>Iran&#x27;s Top Security Official Rezaei: Concrete steps are now being taken to break the US blockade - X</title>
       <link>https://n.instantnews24.net/n/4130</link>
@@ -401,22 +417,6 @@ With 16 days left in 2026, prediction markets are treating $3,700 as a coin flip
       <pubDate>Tue, 15 Dec 2026 17:57:02 +0000</pubDate>
       <category>other</category>
       <description>OpenAI&#x27;s Altman: AI safety plan should target model development</description>
-    </item>
-    <item>
-      <title>Italy&#x27;s PM Meloni: Leaders discussed moratorium on development of al in some sectors at the G20 summit.</title>
-      <link>https://n.instantnews24.net/n/4082</link>
-      <guid isPermaLink="false">instantnews-4082</guid>
-      <pubDate>Tue, 15 Dec 2026 17:55:00 +0000</pubDate>
-      <category>other</category>
-      <description>Italy&#x27;s PM Meloni: Leaders discussed moratorium on development of al in some sectors at the G20 summit.</description>
-    </item>
-    <item>
-      <title>🚨 Trump Opposes Excessive AI Regulation in US</title>
-      <link>https://n.instantnews24.net/n/4081</link>
-      <guid isPermaLink="false">instantnews-4081</guid>
-      <pubDate>Tue, 15 Dec 2026 17:25:05 +0000</pubDate>
-      <category>other</category>
-      <description>Donald Trump has strongly opposed excessive regulation of artificial intelligence in the United States. He stressed the need for innovation and cautioned against stifling technological progress with heavy-handed rules. His comments come as global discussions on AI regulation gain momentum, particularly at events like the G20 summit.</description>
     </item>
   </channel>
 </rss>
