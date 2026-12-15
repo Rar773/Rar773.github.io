@@ -6,9 +6,39 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:20:54 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:35:44 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>BofA Global Research adds Disney to its US1 list, raises price objective to $195 from $135 $DIS</title>
+      <link>https://n.instantnews24.net/n/4052</link>
+      <guid isPermaLink="false">instantnews-4052</guid>
+      <pubDate>Tue, 15 Dec 2026 14:35:44 +0000</pubDate>
+      <category>markets</category>
+      <description>BofA Global Research adds Disney to its US1 list, raises price objective to $195 from $135 $DIS</description>
+    </item>
+    <item>
+      <title>NASDAQ Opens 1% Higher Today</title>
+      <link>https://n.instantnews24.net/n/4051</link>
+      <guid isPermaLink="false">instantnews-4051</guid>
+      <pubDate>Tue, 15 Dec 2026 14:32:14 +0000</pubDate>
+      <category>markets</category>
+      <description>Positive market sentiment lifts the index at the start of trading, with investors optimistic and pointing to a potential upward trend.</description>
+    </item>
+    <item>
+      <title>GOLDMAN SACHS LIFTS RECESSION ODDS AS FED RISKS GROW $GS</title>
+      <link>https://n.instantnews24.net/n/4050</link>
+      <guid isPermaLink="false">instantnews-4050</guid>
+      <pubDate>Tue, 15 Dec 2026 14:32:00 +0000</pubDate>
+      <category>fed</category>
+      <description>Goldman Sachs has increased its 12-month US recession probability from 15% to 20%, while prediction markets put the chance of a 2027 recession at 27.5%.
+🔸 Goldman recession odds: 20%
+🔸 Prediction market odds: 27.5%
+🔸 2027 GDP growth forecast: 2.0%, down from 2.3%
+🔸 Financial conditions: 100bps tighter since summer
+Goldman&#x27;s Jan Hatzius cautions that monetary policy is the largest risk to the equity outlook, as higher borrowing costs and slowing AI investment threaten economic growth.
+Goldman still treats a recession as a minority scenario.</description>
+    </item>
     <item>
       <title>BP CEO forecasts oil and gas demand to rise 5% to 10% over the next ten years</title>
       <link>https://n.instantnews24.net/n/4049</link>
@@ -388,30 +418,6 @@ Whales are withdrawing ETH to sell on exchanges at prices of $1400, then $1000, 
       <pubDate>Tue, 15 Dec 2026 09:29:48 +0000</pubDate>
       <category>crypto</category>
       <description>Metaplanet, the world&#x27;s second-largest publicly traded BTC holder (Asian Strategy), has sold BTC again. The company has offloaded nearly 16,000 BTC from its balance since the start of December.</description>
-    </item>
-    <item>
-      <title>AstraZeneca agrees to buy Rhythm Pharmaceuticals in an $11.2 billion deal.</title>
-      <link>https://n.instantnews24.net/n/4002</link>
-      <guid isPermaLink="false">instantnews-4002</guid>
-      <pubDate>Tue, 15 Dec 2026 09:22:52 +0000</pubDate>
-      <category>other</category>
-      <description>AstraZeneca agrees to buy Rhythm Pharmaceuticals in an $11.2 billion deal.</description>
-    </item>
-    <item>
-      <title>EU&#x27;s Foreign Minister Kallas: There is an opportunity to put EU/Israel relations on a new footing</title>
-      <link>https://n.instantnews24.net/n/4001</link>
-      <guid isPermaLink="false">instantnews-4001</guid>
-      <pubDate>Tue, 15 Dec 2026 09:22:36 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>EU&#x27;s Foreign Minister Kallas: There is an opportunity to put EU/Israel relations on a new footing</description>
-    </item>
-    <item>
-      <title>EU&#x27;s Foreign Minister Kallas: Recent Israel policies in the West Bank must be addressed</title>
-      <link>https://n.instantnews24.net/n/4000</link>
-      <guid isPermaLink="false">instantnews-4000</guid>
-      <pubDate>Tue, 15 Dec 2026 09:21:35 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>EU&#x27;s Foreign Minister Kallas: Recent Israel policies in the West Bank must be addressed</description>
     </item>
   </channel>
 </rss>
