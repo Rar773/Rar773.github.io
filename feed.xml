@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 06:10:48 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 06:48:31 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Nvidia gives Amazon &#x27;buy now, pay later&#x27; deal on chips $NVDA $AMZN</title>
+      <link>https://n.instantnews24.net/n/3984</link>
+      <guid isPermaLink="false">instantnews-3984</guid>
+      <pubDate>Tue, 15 Dec 2026 06:48:31 +0000</pubDate>
+      <category>markets</category>
+      <description>Nvidia gives Amazon &#x27;buy now, pay later&#x27; deal on chips $NVDA $AMZN</description>
+    </item>
+    <item>
+      <title>Bitcoin slips below $44,000 $BTC</title>
+      <link>https://n.instantnews24.net/n/3983</link>
+      <guid isPermaLink="false">instantnews-3983</guid>
+      <pubDate>Tue, 15 Dec 2026 06:43:14 +0000</pubDate>
+      <category>crypto</category>
+      <description>Crypto market sees $745 million in liquidations over the past 24 hours.</description>
+    </item>
     <item>
       <title>Reserve Bank of Australia sells 36 tons of gold this year, close to half of its reserves</title>
       <link>https://n.instantnews24.net/n/3982</link>
@@ -392,22 +408,6 @@
       <pubDate>Tue, 15 Dec 2026 02:14:08 +0000</pubDate>
       <category>geopolitics</category>
       <description>Its most advanced AI models are now being used to protect critical government infrastructure from hackers.</description>
-    </item>
-    <item>
-      <title>China jan-nov new construction starts drop 24.8% y/y</title>
-      <link>https://n.instantnews24.net/n/3934</link>
-      <guid isPermaLink="false">instantnews-3934</guid>
-      <pubDate>Tue, 15 Dec 2026 02:00:48 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China jan-nov new construction starts drop 24.8% y/y</description>
-    </item>
-    <item>
-      <title>China Jan-Nov private sector fixed-asset investment declines 12.1% y/y</title>
-      <link>https://n.instantnews24.net/n/3933</link>
-      <guid isPermaLink="false">instantnews-3933</guid>
-      <pubDate>Tue, 15 Dec 2026 02:00:48 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China Jan-Nov private sector fixed-asset investment declines 12.1% y/y</description>
     </item>
   </channel>
 </rss>
