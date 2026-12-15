@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 06:02:56 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 06:10:48 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Reserve Bank of Australia sells 36 tons of gold this year, close to half of its reserves</title>
+      <link>https://n.instantnews24.net/n/3982</link>
+      <guid isPermaLink="false">instantnews-3982</guid>
+      <pubDate>Tue, 15 Dec 2026 06:10:48 +0000</pubDate>
+      <category>other</category>
+      <description>Reserve Bank of Australia sells 36 tons of gold this year, close to half of its reserves</description>
+    </item>
     <item>
       <title>🚨 Global LNG Market Faces Major Shortage as Supply Drops by 85 Million Tons a Year, Novak Says</title>
       <link>https://n.instantnews24.net/n/3981</link>
@@ -400,14 +408,6 @@
       <pubDate>Tue, 15 Dec 2026 02:00:48 +0000</pubDate>
       <category>geopolitics</category>
       <description>China Jan-Nov private sector fixed-asset investment declines 12.1% y/y</description>
-    </item>
-    <item>
-      <title>China&#x27;s infrastructure investment fell 6% year on year in January-November</title>
-      <link>https://n.instantnews24.net/n/3932</link>
-      <guid isPermaLink="false">instantnews-3932</guid>
-      <pubDate>Tue, 15 Dec 2026 02:00:48 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China&#x27;s infrastructure investment fell 6% year on year in January-November</description>
     </item>
   </channel>
 </rss>
