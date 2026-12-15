@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 10:44:57 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 11:50:54 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>💼 Pfizer has updated its forecasts for 2027, projecting an adjusted earnings per share (EPS) of $2.70 to $2.90, lower than the estimated $2.96. The company anticipates revenues between $58.0 billion and $61.0 billion, compared to the estimated $60.79 billion. Additionally, Pfizer expects a $5 billion negative impact from the loss of exclusivity in 2027 while reaffirming its guidance for fiscal year 2026.</title>
+      <link>https://n.instantnews24.net/n/4014</link>
+      <guid isPermaLink="false">instantnews-4014</guid>
+      <pubDate>Tue, 15 Dec 2026 11:50:54 +0000</pubDate>
+      <category>markets</category>
+      <description>💼 Pfizer has updated its forecasts for 2027, projecting an adjusted earnings per share (EPS) of $2.70 to $2.90, lower than the estimated $2.96. The company anticipates revenues between $58.0 billion and $61.0 billion, compared to the estimated $60.79 billion. Additionally, Pfizer expects a $5 billion negative impact from the loss of exclusivity in 2027 while reaffirming its guidance for fiscal year 2026.</description>
+    </item>
     <item>
       <title>Iran&#x27;s Acting Oil Minister Bovard: We have oil, we sell it and we have no problems</title>
       <link>https://n.instantnews24.net/n/4013</link>
@@ -400,14 +408,6 @@
       <pubDate>Tue, 15 Dec 2026 04:53:38 +0000</pubDate>
       <category>other</category>
       <description>also offered no concessions to US for certain animal feed, groundnut, honey, tobacco</description>
-    </item>
-    <item>
-      <title>Russia hits cargo ship in Black Sea used for Ukraine military, Russian newswires quote defense ministry</title>
-      <link>https://n.instantnews24.net/n/3964</link>
-      <guid isPermaLink="false">instantnews-3964</guid>
-      <pubDate>Tue, 15 Dec 2026 04:53:38 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Russia hits cargo ship in Black Sea used for Ukraine military, Russian newswires quote defense ministry</description>
     </item>
   </channel>
 </rss>
