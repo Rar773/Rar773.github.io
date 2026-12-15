@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 18:59:58 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 19:08:06 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Fed&#x27;s Williams: Inflation-targeting central banks have had better experiences with inflation expectations</title>
+      <link>https://n.instantnews24.net/n/4125</link>
+      <guid isPermaLink="false">instantnews-4125</guid>
+      <pubDate>Tue, 15 Dec 2026 19:08:06 +0000</pubDate>
+      <category>fed</category>
+      <description>Fed&#x27;s Williams: Inflation-targeting central banks have had better experiences with inflation expectations</description>
+    </item>
+    <item>
+      <title>Fed&#x27;s Williams: Don&#x27;t see financial stability risk from AI</title>
+      <link>https://n.instantnews24.net/n/4124</link>
+      <guid isPermaLink="false">instantnews-4124</guid>
+      <pubDate>Tue, 15 Dec 2026 19:05:03 +0000</pubDate>
+      <category>fed</category>
+      <description>Fed&#x27;s Williams: Don&#x27;t see financial stability risk from AI</description>
+    </item>
+    <item>
+      <title>Fed&#x27;s Williams: Hard for financial conditions indexes to capture needed levels of nuance</title>
+      <link>https://n.instantnews24.net/n/4123</link>
+      <guid isPermaLink="false">instantnews-4123</guid>
+      <pubDate>Tue, 15 Dec 2026 19:04:02 +0000</pubDate>
+      <category>fed</category>
+      <description>Fed&#x27;s Williams: Hard for financial conditions indexes to capture needed levels of nuance</description>
+    </item>
     <item>
       <title>Fed&#x27;s Williams: Fed is providing a &#x27;pretty clear view&#x27; on its thinking on the economy and policy</title>
       <link>https://n.instantnews24.net/n/4122</link>
@@ -390,30 +414,6 @@ With 16 days left in 2026, prediction markets are treating $3,700 as a coin flip
       <pubDate>Tue, 15 Dec 2026 16:51:58 +0000</pubDate>
       <category>energy</category>
       <description>Foreign oil tanker hit in drone attack off Iraq&#x27;s Basrah - INA.</description>
-    </item>
-    <item>
-      <title>Trump praises fusion technology at G20.</title>
-      <link>https://n.instantnews24.net/n/4075</link>
-      <guid isPermaLink="false">instantnews-4075</guid>
-      <pubDate>Tue, 15 Dec 2026 16:34:41 +0000</pubDate>
-      <category>other</category>
-      <description>Trump praises fusion technology at G20.</description>
-    </item>
-    <item>
-      <title>TRUMP ON AI: GUARDRAILS COULD BE SET SEPARATELY OR JOINTLY WITH CHINA</title>
-      <link>https://n.instantnews24.net/n/4074</link>
-      <guid isPermaLink="false">instantnews-4074</guid>
-      <pubDate>Tue, 15 Dec 2026 16:27:53 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>TRUMP ON AI: GUARDRAILS COULD BE SET SEPARATELY OR JOINTLY WITH CHINA</description>
-    </item>
-    <item>
-      <title>Trump on AI: We will see if guardrails will be necessary.</title>
-      <link>https://n.instantnews24.net/n/4073</link>
-      <guid isPermaLink="false">instantnews-4073</guid>
-      <pubDate>Tue, 15 Dec 2026 16:25:32 +0000</pubDate>
-      <category>other</category>
-      <description>Trump on AI: We will see if guardrails will be necessary.</description>
     </item>
   </channel>
 </rss>
