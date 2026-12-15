@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 05:56:40 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 06:02:56 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Global LNG Market Faces Major Shortage as Supply Drops by 85 Million Tons a Year, Novak Says</title>
+      <link>https://n.instantnews24.net/n/3981</link>
+      <guid isPermaLink="false">instantnews-3981</guid>
+      <pubDate>Tue, 15 Dec 2026 06:02:56 +0000</pubDate>
+      <category>energy</category>
+      <description>Global LNG Market Faces Major Shortage as Supply Drops by 85 Million Tons a Year, Novak Says</description>
+    </item>
     <item>
       <title>India to issue 140 billion rupees of 7.71% GS 2066 bonds: DEA</title>
       <link>https://n.instantnews24.net/n/3980</link>
@@ -400,14 +408,6 @@
       <pubDate>Tue, 15 Dec 2026 02:00:48 +0000</pubDate>
       <category>geopolitics</category>
       <description>China&#x27;s infrastructure investment fell 6% year on year in January-November</description>
-    </item>
-    <item>
-      <title>China jan-nov fixed-asset investment down 8.9% y/y versus poll -8.3%</title>
-      <link>https://n.instantnews24.net/n/3931</link>
-      <guid isPermaLink="false">instantnews-3931</guid>
-      <pubDate>Tue, 15 Dec 2026 02:00:48 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China jan-nov fixed-asset investment down 8.9% y/y versus poll -8.3%</description>
     </item>
   </channel>
 </rss>
