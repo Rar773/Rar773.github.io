@@ -6,9 +6,41 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 04:55:40 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 05:07:57 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Oil keeps consolidating below its August lows</title>
+      <link>https://n.instantnews24.net/n/3971</link>
+      <guid isPermaLink="false">instantnews-3971</guid>
+      <pubDate>Tue, 15 Dec 2026 05:07:57 +0000</pubDate>
+      <category>energy</category>
+      <description>Iran has sharply stepped up attacks on oil tankers in and around the Strait of Hormuz and ordered a breach of the maritime blockade, yet the market has not responded so far. The formation of a new Israeli government led by PM Eizenkot, who has begun opposing further strikes, may be the main reason for the recent decline in prices, experts note.</description>
+    </item>
+    <item>
+      <title>In separate deal, Meta given 90 days to settle payment for Nvidia GPUs $NVDA $META</title>
+      <link>https://n.instantnews24.net/n/3970</link>
+      <guid isPermaLink="false">instantnews-3970</guid>
+      <pubDate>Tue, 15 Dec 2026 05:03:48 +0000</pubDate>
+      <category>markets</category>
+      <description>In separate deal, Meta given 90 days to settle payment for Nvidia GPUs $NVDA $META</description>
+    </item>
+    <item>
+      <title>Nvidia tells Amazon it can postpone chip payments for up to a year $NVDA $AMZN</title>
+      <link>https://n.instantnews24.net/n/3969</link>
+      <guid isPermaLink="false">instantnews-3969</guid>
+      <pubDate>Tue, 15 Dec 2026 05:02:47 +0000</pubDate>
+      <category>markets</category>
+      <description>Nvidia tells Amazon it can postpone chip payments for up to a year $NVDA $AMZN</description>
+    </item>
+    <item>
+      <title>Crypto hack losses hit a record $9 billion by 2026, with North Korean hackers responsible for 83% of the total, TRM Labs says.</title>
+      <link>https://n.instantnews24.net/n/3968</link>
+      <guid isPermaLink="false">instantnews-3968</guid>
+      <pubDate>Tue, 15 Dec 2026 04:59:05 +0000</pubDate>
+      <category>crypto</category>
+      <description>Crypto hack losses hit a record $9 billion by 2026, with North Korean hackers responsible for 83% of the total, TRM Labs says.</description>
+    </item>
     <item>
       <title>Russia strikes power substations in Vinnytsia and Sumy regions: Ifax quotes defense ministry</title>
       <link>https://n.instantnews24.net/n/3967</link>
@@ -376,38 +408,6 @@
       <pubDate>Tue, 15 Dec 2026 01:15:03 +0000</pubDate>
       <category>other</category>
       <description>Colombia&#x27;s president: signed new decree to cut public spending by 3.2 trillion</description>
-    </item>
-    <item>
-      <title>Saudi civil defense issues warning of possible threat in eastern province</title>
-      <link>https://n.instantnews24.net/n/3921</link>
-      <guid isPermaLink="false">instantnews-3921</guid>
-      <pubDate>Tue, 15 Dec 2026 01:15:03 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Saudi civil defense issues warning of possible threat in eastern province</description>
-    </item>
-    <item>
-      <title>Macquarie Technology Group Ltd forecasts FY27 ebitda materially in line with FY26 actuals</title>
-      <link>https://n.instantnews24.net/n/3920</link>
-      <guid isPermaLink="false">instantnews-3920</guid>
-      <pubDate>Tue, 15 Dec 2026 01:09:58 +0000</pubDate>
-      <category>other</category>
-      <description>Macquarie Technology Group Ltd forecasts FY27 ebitda materially in line with FY26 actuals</description>
-    </item>
-    <item>
-      <title>Macquarie Technology Group: total group capital expenditure forecast to range between A$737 million and A$798 million for FY27</title>
-      <link>https://n.instantnews24.net/n/3919</link>
-      <guid isPermaLink="false">instantnews-3919</guid>
-      <pubDate>Tue, 15 Dec 2026 01:09:58 +0000</pubDate>
-      <category>other</category>
-      <description>Macquarie Technology Group: total group capital expenditure forecast to range between A$737 million and A$798 million for FY27</description>
-    </item>
-    <item>
-      <title>Macquarie Technology Group expects fy27 capex for ic3sw to reach A$420 million to A$470 million</title>
-      <link>https://n.instantnews24.net/n/3918</link>
-      <guid isPermaLink="false">instantnews-3918</guid>
-      <pubDate>Tue, 15 Dec 2026 01:09:58 +0000</pubDate>
-      <category>other</category>
-      <description>Macquarie Technology Group expects fy27 capex for ic3sw to reach A$420 million to A$470 million</description>
     </item>
   </channel>
 </rss>

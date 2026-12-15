@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 20:29:05 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 05:07:57 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Oil keeps consolidating below its August lows</title>
+      <link>https://n.instantnews24.net/n/3971</link>
+      <guid isPermaLink="false">instantnews-3971</guid>
+      <pubDate>Tue, 15 Dec 2026 05:07:57 +0000</pubDate>
+      <category>energy</category>
+      <description>Iran has sharply stepped up attacks on oil tankers in and around the Strait of Hormuz and ordered a breach of the maritime blockade, yet the market has not responded so far. The formation of a new Israeli government led by PM Eizenkot, who has begun opposing further strikes, may be the main reason for the recent decline in prices, experts note.</description>
+    </item>
     <item>
       <title>🚨 US Dollar Index (DXY) keeps climbing as markets price in a 0.25% Federal Reserve rate hike in January</title>
       <link>https://n.instantnews24.net/n/3861</link>
@@ -240,14 +248,6 @@
       <pubDate>Thu, 10 Dec 2026 15:28:08 +0000</pubDate>
       <category>geopolitics</category>
       <description>Senator Murray says Senate likely to vote on House&#x27;s temporary funding bill; Trump optimistic about avoiding shutdown.</description>
-    </item>
-    <item>
-      <title>🚨 HSBC expects US Fed to deliver a 25 bp rate hike in March 2027 vs prior forecast of no change</title>
-      <link>https://n.instantnews24.net/n/3306</link>
-      <guid isPermaLink="false">instantnews-3306</guid>
-      <pubDate>Thu, 10 Dec 2026 15:10:50 +0000</pubDate>
-      <category>fed</category>
-      <description>HSBC expects US Fed to deliver a 25 bp rate hike in March 2027 vs prior forecast of no change</description>
     </item>
   </channel>
 </rss>
