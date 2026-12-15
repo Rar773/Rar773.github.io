@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 09:40:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 09:53:06 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>UKMTO: Received a report of an incident 98 nm south of Nishtun, Yemen</title>
+      <link>https://n.instantnews24.net/n/4008</link>
+      <guid isPermaLink="false">instantnews-4008</guid>
+      <pubDate>Tue, 15 Dec 2026 09:53:06 +0000</pubDate>
+      <category>other</category>
+      <description>UKMTO: Received a report of an incident 98 nm south of Nishtun, Yemen</description>
+    </item>
+    <item>
+      <title>Saudi-led coalition: Intercepted 3 drones launched by Yemen&#x27;s Houthis towards the west of the kingdom</title>
+      <link>https://n.instantnews24.net/n/4007</link>
+      <guid isPermaLink="false">instantnews-4007</guid>
+      <pubDate>Tue, 15 Dec 2026 09:53:06 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Saudi-led coalition: Intercepted 3 drones launched by Yemen&#x27;s Houthis towards the west of the kingdom</description>
+    </item>
     <item>
       <title>Goldman Sachs projects gold will climb to $4,650 by the end of 2027 and hit $5,600 by the end of 2028. $GS</title>
       <link>https://n.instantnews24.net/n/4006</link>
@@ -392,22 +408,6 @@
       <pubDate>Tue, 15 Dec 2026 04:25:35 +0000</pubDate>
       <category>geopolitics</category>
       <description>Experts suggest the real focus is the strategically important northern region, with the aim of disrupting the Northern Fleet&#x27;s communications and logistics in Murmansk. The North Sea Route is also seen as a key target. While the Kaliningrad blockade is being discussed, NATO countries have markedly stepped up military exercises in the northern direction and deployed a large intelligence group with various reconnaissance aircraft.</description>
-    </item>
-    <item>
-      <title>Iran sharply escalates attacks on oil tankers in and around the Strait of Hormuz</title>
-      <link>https://n.instantnews24.net/n/3958</link>
-      <guid isPermaLink="false">instantnews-3958</guid>
-      <pubDate>Tue, 15 Dec 2026 04:12:28 +0000</pubDate>
-      <category>energy</category>
-      <description>Gulf oil exports dropped to 14.9 million barrels per day over the past week, 71% of pre-conflict levels with Iran.</description>
-    </item>
-    <item>
-      <title>Bitcoin tumbles back below $45,000 $BTC</title>
-      <link>https://n.instantnews24.net/n/3957</link>
-      <guid isPermaLink="false">instantnews-3957</guid>
-      <pubDate>Tue, 15 Dec 2026 04:04:30 +0000</pubDate>
-      <category>crypto</category>
-      <description>Bitcoin tumbles back below $45,000 $BTC</description>
     </item>
   </channel>
 </rss>
