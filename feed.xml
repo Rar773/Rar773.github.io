@@ -6,9 +6,41 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 17:25:05 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 18:01:06 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Google: Introducing Lyria 4 in Google Flow Music - Blog $GOOGL</title>
+      <link>https://n.instantnews24.net/n/4085</link>
+      <guid isPermaLink="false">instantnews-4085</guid>
+      <pubDate>Tue, 15 Dec 2026 18:01:06 +0000</pubDate>
+      <category>markets</category>
+      <description>Google: Introducing Lyria 4 in Google Flow Music - Blog $GOOGL</description>
+    </item>
+    <item>
+      <title>Putin tells aides he’ll take all of Ukraine’s Donbas by June.</title>
+      <link>https://n.instantnews24.net/n/4084</link>
+      <guid isPermaLink="false">instantnews-4084</guid>
+      <pubDate>Tue, 15 Dec 2026 17:58:03 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Putin tells aides he’ll take all of Ukraine’s Donbas by June.</description>
+    </item>
+    <item>
+      <title>OpenAI&#x27;s Altman: AI safety plan should target model development</title>
+      <link>https://n.instantnews24.net/n/4083</link>
+      <guid isPermaLink="false">instantnews-4083</guid>
+      <pubDate>Tue, 15 Dec 2026 17:57:02 +0000</pubDate>
+      <category>other</category>
+      <description>OpenAI&#x27;s Altman: AI safety plan should target model development</description>
+    </item>
+    <item>
+      <title>Italy&#x27;s PM Meloni: Leaders discussed moratorium on development of al in some sectors at the G20 summit.</title>
+      <link>https://n.instantnews24.net/n/4082</link>
+      <guid isPermaLink="false">instantnews-4082</guid>
+      <pubDate>Tue, 15 Dec 2026 17:55:00 +0000</pubDate>
+      <category>other</category>
+      <description>Italy&#x27;s PM Meloni: Leaders discussed moratorium on development of al in some sectors at the G20 summit.</description>
+    </item>
     <item>
       <title>🚨 Trump Opposes Excessive AI Regulation in US</title>
       <link>https://n.instantnews24.net/n/4081</link>
@@ -384,38 +416,6 @@ Goldman still treats a recession as a minority scenario.</description>
       <pubDate>Tue, 15 Dec 2026 13:30:22 +0000</pubDate>
       <category>other</category>
       <description>US producer prices (PPI) slow to 5.7%, coming in below expectations.</description>
-    </item>
-    <item>
-      <title>EU Official: No EU member voted against approval of tesla&#x27;s assisted driving system, 22 voted in favour, 1 abstained and others did not attend.</title>
-      <link>https://n.instantnews24.net/n/4035</link>
-      <guid isPermaLink="false">instantnews-4035</guid>
-      <pubDate>Tue, 15 Dec 2026 13:29:39 +0000</pubDate>
-      <category>other</category>
-      <description>EU Official: No EU member voted against approval of tesla&#x27;s assisted driving system, 22 voted in favour, 1 abstained and others did not attend.</description>
-    </item>
-    <item>
-      <title>EU Official: There will be monthly reporting on safety performance of the Tesla driving system and quarterly reporting on the driver behaviour. $TSLA</title>
-      <link>https://n.instantnews24.net/n/4034</link>
-      <guid isPermaLink="false">instantnews-4034</guid>
-      <pubDate>Tue, 15 Dec 2026 13:27:37 +0000</pubDate>
-      <category>markets</category>
-      <description>EU Official: There will be monthly reporting on safety performance of the Tesla driving system and quarterly reporting on the driver behaviour. $TSLA</description>
-    </item>
-    <item>
-      <title>Iraq, Chevron to sign pact on oilfields developments - Cabinet. $CVX</title>
-      <link>https://n.instantnews24.net/n/4033</link>
-      <guid isPermaLink="false">instantnews-4033</guid>
-      <pubDate>Tue, 15 Dec 2026 13:25:35 +0000</pubDate>
-      <category>energy</category>
-      <description>Iraq, Chevron to sign pact on oilfields developments - Cabinet. $CVX</description>
-    </item>
-    <item>
-      <title>US Trade Representative Greer says trade negotiations between the United States and Canada are close to being finalized.</title>
-      <link>https://n.instantnews24.net/n/4032</link>
-      <guid isPermaLink="false">instantnews-4032</guid>
-      <pubDate>Tue, 15 Dec 2026 13:25:33 +0000</pubDate>
-      <category>other</category>
-      <description>US Trade Representative Greer says trade negotiations between the United States and Canada are close to being finalized.</description>
     </item>
   </channel>
 </rss>
