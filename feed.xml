@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 15:59:06 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 16:18:25 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Trump on refinery shortage: We will work to make deal with Xi.</title>
+      <link>https://n.instantnews24.net/n/4070</link>
+      <guid isPermaLink="false">instantnews-4070</guid>
+      <pubDate>Tue, 15 Dec 2026 16:18:25 +0000</pubDate>
+      <category>energy</category>
+      <description>Trump on refinery shortage: We will work to make deal with Xi.</description>
+    </item>
     <item>
       <title>China&#x27;s President Xi and Japan&#x27;s PM Takaichi talk briefly at G20.</title>
       <link>https://n.instantnews24.net/n/4069</link>
@@ -412,14 +420,6 @@ Whales are withdrawing ETH to sell on exchanges at prices of $1400, then $1000, 
       <pubDate>Tue, 15 Dec 2026 12:28:39 +0000</pubDate>
       <category>markets</category>
       <description>The company announced positive interim clinical trial results for its experimental baldness drug ABS-201.</description>
-    </item>
-    <item>
-      <title>UKMTO gets report of incident 17NM northeast of Khasab, Oman.</title>
-      <link>https://n.instantnews24.net/n/4020</link>
-      <guid isPermaLink="false">instantnews-4020</guid>
-      <pubDate>Tue, 15 Dec 2026 12:23:34 +0000</pubDate>
-      <category>other</category>
-      <description>UKMTO gets report of incident 17NM northeast of Khasab, Oman.</description>
     </item>
   </channel>
 </rss>
