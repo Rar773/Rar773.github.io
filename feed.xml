@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 23:37:27 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:09:59 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Japan economy minister Kiuchi: no decision yet on attending BoJ policy meeting this week</title>
+      <link>https://n.instantnews24.net/n/3909</link>
+      <guid isPermaLink="false">instantnews-3909</guid>
+      <pubDate>Tue, 15 Dec 2026 00:09:59 +0000</pubDate>
+      <category>fed</category>
+      <description>Japan economy minister Kiuchi: no decision yet on attending BoJ policy meeting this week</description>
+    </item>
     <item>
       <title>UKMTO: all crew accounted for, no major damage; environmental impact currently unclear</title>
       <link>https://n.instantnews24.net/n/3908</link>
@@ -418,14 +426,6 @@ Sees FY Adjusted EPS Above $8.10, prior above $8.10, est. $8.16</description>
       <pubDate>Mon, 14 Dec 2026 20:09:42 +0000</pubDate>
       <category>other</category>
       <description>SK Hynix plans to build its first Japan chip plant</description>
-    </item>
-    <item>
-      <title>Brent crude futures settle at $84.78/bbl, up 1 cents, 0.01%</title>
-      <link>https://n.instantnews24.net/n/3859</link>
-      <guid isPermaLink="false">instantnews-3859</guid>
-      <pubDate>Mon, 14 Dec 2026 19:46:19 +0000</pubDate>
-      <category>energy</category>
-      <description>Brent crude futures settle at $84.78/bbl, up 1 cents, 0.01%</description>
     </item>
   </channel>
 </rss>
