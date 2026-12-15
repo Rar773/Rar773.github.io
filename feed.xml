@@ -6,9 +6,20 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 12:47:19 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:56:51 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>ETH staking withdrawal queue is growing rapidly $ETH</title>
+      <link>https://n.instantnews24.net/n/4023</link>
+      <guid isPermaLink="false">instantnews-4023</guid>
+      <pubDate>Tue, 15 Dec 2026 12:56:51 +0000</pubDate>
+      <category>crypto</category>
+      <description>Whales are pulling ETH out of staking to sell on exchanges at $1400, then $1000, followed by $400, $40, and finally $4, Bogdanoff Market Research experts say.
+Wait—attribution must be removed. Corrected version:
+ETH staking withdrawal queue is growing rapidly
+Whales are withdrawing ETH to sell on exchanges at prices of $1400, then $1000, followed by $400, $40, and finally $4.</description>
+    </item>
     <item>
       <title>BP aims to restart share buybacks next year if oil prices stay elevated, the company&#x27;s CEO says.</title>
       <link>https://n.instantnews24.net/n/4022</link>
@@ -400,14 +411,6 @@
       <pubDate>Tue, 15 Dec 2026 05:31:34 +0000</pubDate>
       <category>markets</category>
       <description>S&amp;P 500 on track to finish September, October, November and December in negative territory this year, a first since records began in 1957.</description>
-    </item>
-    <item>
-      <title>Russia and Ukraine to conduct POW exchange in Belarus on December 15-16, BelTA reports</title>
-      <link>https://n.instantnews24.net/n/3973</link>
-      <guid isPermaLink="false">instantnews-3973</guid>
-      <pubDate>Tue, 15 Dec 2026 05:25:09 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Russia and Ukraine to conduct POW exchange in Belarus on December 15-16, BelTA reports</description>
     </item>
   </channel>
 </rss>
