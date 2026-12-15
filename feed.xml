@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:35:44 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:38:07 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Pfizer shares ($PFE) slid 3% after the company updated its 2027 forecast.</title>
+      <link>https://n.instantnews24.net/n/4053</link>
+      <guid isPermaLink="false">instantnews-4053</guid>
+      <pubDate>Tue, 15 Dec 2026 14:38:07 +0000</pubDate>
+      <category>markets</category>
+      <description>Pfizer shares ($PFE) slid 3% after the company updated its 2027 forecast.</description>
+    </item>
     <item>
       <title>BofA Global Research adds Disney to its US1 list, raises price objective to $195 from $135 $DIS</title>
       <link>https://n.instantnews24.net/n/4052</link>
@@ -410,14 +418,6 @@ Whales are withdrawing ETH to sell on exchanges at prices of $1400, then $1000, 
       <pubDate>Tue, 15 Dec 2026 09:30:44 +0000</pubDate>
       <category>other</category>
       <description>Italy&#x27;s general government debt grew to €3.253 trillion in October</description>
-    </item>
-    <item>
-      <title>Metaplanet sells more BTC into the market $BTC</title>
-      <link>https://n.instantnews24.net/n/4003</link>
-      <guid isPermaLink="false">instantnews-4003</guid>
-      <pubDate>Tue, 15 Dec 2026 09:29:48 +0000</pubDate>
-      <category>crypto</category>
-      <description>Metaplanet, the world&#x27;s second-largest publicly traded BTC holder (Asian Strategy), has sold BTC again. The company has offloaded nearly 16,000 BTC from its balance since the start of December.</description>
     </item>
   </channel>
 </rss>
