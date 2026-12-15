@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 19:31:29 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 19:42:40 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Iran&#x27;s Top Security Official Rezaei: Concrete steps are now being taken to break the US blockade - X</title>
+      <link>https://n.instantnews24.net/n/4130</link>
+      <guid isPermaLink="false">instantnews-4130</guid>
+      <pubDate>Tue, 15 Dec 2026 19:42:40 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Iran&#x27;s Top Security Official Rezaei: Concrete steps are now being taken to break the US blockade - X</description>
+    </item>
+    <item>
+      <title>Nvidia provided Oracle&#x27;s $15.7b vendor financing $NVDA $ORCL</title>
+      <link>https://n.instantnews24.net/n/4129</link>
+      <guid isPermaLink="false">instantnews-4129</guid>
+      <pubDate>Tue, 15 Dec 2026 19:35:33 +0000</pubDate>
+      <category>markets</category>
+      <description>Nvidia provided Oracle&#x27;s $15.7b vendor financing $NVDA $ORCL</description>
+    </item>
+    <item>
+      <title>Israel&#x27;s Eisenkot holds first security cabinet meeting</title>
+      <link>https://n.instantnews24.net/n/4128</link>
+      <guid isPermaLink="false">instantnews-4128</guid>
+      <pubDate>Tue, 15 Dec 2026 19:33:31 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Israel&#x27;s Eisenkot holds first security cabinet meeting</description>
+    </item>
     <item>
       <title>NYMEX WTI crude January futures settle at $76.08 a barrel, down $1.44, 1.86%</title>
       <link>https://n.instantnews24.net/n/4127</link>
@@ -393,30 +417,6 @@ With 16 days left in 2026, prediction markets are treating $3,700 as a coin flip
       <pubDate>Tue, 15 Dec 2026 17:25:05 +0000</pubDate>
       <category>other</category>
       <description>Donald Trump has strongly opposed excessive regulation of artificial intelligence in the United States. He stressed the need for innovation and cautioned against stifling technological progress with heavy-handed rules. His comments come as global discussions on AI regulation gain momentum, particularly at events like the G20 summit.</description>
-    </item>
-    <item>
-      <title>Mexico&#x27;s President Sheinbaum: Agreed with Trump to hold trade talks soon</title>
-      <link>https://n.instantnews24.net/n/4080</link>
-      <guid isPermaLink="false">instantnews-4080</guid>
-      <pubDate>Tue, 15 Dec 2026 17:24:30 +0000</pubDate>
-      <category>other</category>
-      <description>Mexico&#x27;s President Sheinbaum: Agreed with Trump to hold trade talks soon</description>
-    </item>
-    <item>
-      <title>Anthropic: Claude was used for technical &amp; administrative tasks including recruit tracking software in deceptive recruitment operation in incident.</title>
-      <link>https://n.instantnews24.net/n/4079</link>
-      <guid isPermaLink="false">instantnews-4079</guid>
-      <pubDate>Tue, 15 Dec 2026 17:22:28 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Anthropic: Claude was used for technical &amp; administrative tasks including recruit tracking software in deceptive recruitment operation in incident.</description>
-    </item>
-    <item>
-      <title>Anthropic, OpenAI and Meta each disrupted Russia-linked operations. $META</title>
-      <link>https://n.instantnews24.net/n/4078</link>
-      <guid isPermaLink="false">instantnews-4078</guid>
-      <pubDate>Tue, 15 Dec 2026 17:17:23 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Anthropic, OpenAI and Meta each disrupted Russia-linked operations. $META</description>
     </item>
   </channel>
 </rss>
