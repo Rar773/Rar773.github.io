@@ -6,9 +6,41 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 16:18:25 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 16:27:53 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>TRUMP ON AI: GUARDRAILS COULD BE SET SEPARATELY OR JOINTLY WITH CHINA</title>
+      <link>https://n.instantnews24.net/n/4074</link>
+      <guid isPermaLink="false">instantnews-4074</guid>
+      <pubDate>Tue, 15 Dec 2026 16:27:53 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>TRUMP ON AI: GUARDRAILS COULD BE SET SEPARATELY OR JOINTLY WITH CHINA</description>
+    </item>
+    <item>
+      <title>Trump on AI: We will see if guardrails will be necessary.</title>
+      <link>https://n.instantnews24.net/n/4073</link>
+      <guid isPermaLink="false">instantnews-4073</guid>
+      <pubDate>Tue, 15 Dec 2026 16:25:32 +0000</pubDate>
+      <category>other</category>
+      <description>Trump on AI: We will see if guardrails will be necessary.</description>
+    </item>
+    <item>
+      <title>TRUMP SAYS HE WILL DISCUSS POSSIBLE AI GUARDRAILS WITH CHINA AND OTHERS</title>
+      <link>https://n.instantnews24.net/n/4072</link>
+      <guid isPermaLink="false">instantnews-4072</guid>
+      <pubDate>Tue, 15 Dec 2026 16:24:59 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>TRUMP SAYS HE WILL DISCUSS POSSIBLE AI GUARDRAILS WITH CHINA AND OTHERS</description>
+    </item>
+    <item>
+      <title>Trump: The US is short on refineries, China has great refineries. We&#x27;re going to be selling them a lot of oil.</title>
+      <link>https://n.instantnews24.net/n/4071</link>
+      <guid isPermaLink="false">instantnews-4071</guid>
+      <pubDate>Tue, 15 Dec 2026 16:22:29 +0000</pubDate>
+      <category>energy</category>
+      <description>Trump: The US is short on refineries, China has great refineries. We&#x27;re going to be selling them a lot of oil.</description>
+    </item>
     <item>
       <title>Trump on refinery shortage: We will work to make deal with Xi.</title>
       <link>https://n.instantnews24.net/n/4070</link>
@@ -385,41 +417,6 @@ India is reluctant to shift its position on taxation and international arbitrati
       <pubDate>Tue, 15 Dec 2026 13:15:25 +0000</pubDate>
       <category>other</category>
       <description>Leaders seek to counterbalance Trump&#x27;s influence in Americas.</description>
-    </item>
-    <item>
-      <title>Lula, Carney, Sheinbaum set to unveil group at Trump&#x27;s g20.</title>
-      <link>https://n.instantnews24.net/n/4024</link>
-      <guid isPermaLink="false">instantnews-4024</guid>
-      <pubDate>Tue, 15 Dec 2026 13:15:25 +0000</pubDate>
-      <category>other</category>
-      <description>Lula, Carney, Sheinbaum set to unveil group at Trump&#x27;s g20.</description>
-    </item>
-    <item>
-      <title>ETH staking withdrawal queue is growing rapidly $ETH</title>
-      <link>https://n.instantnews24.net/n/4023</link>
-      <guid isPermaLink="false">instantnews-4023</guid>
-      <pubDate>Tue, 15 Dec 2026 12:56:51 +0000</pubDate>
-      <category>crypto</category>
-      <description>Whales are pulling ETH out of staking to sell on exchanges at $1400, then $1000, followed by $400, $40, and finally $4, Bogdanoff Market Research experts say.
-Wait—attribution must be removed. Corrected version:
-ETH staking withdrawal queue is growing rapidly
-Whales are withdrawing ETH to sell on exchanges at prices of $1400, then $1000, followed by $400, $40, and finally $4.</description>
-    </item>
-    <item>
-      <title>BP aims to restart share buybacks next year if oil prices stay elevated, the company&#x27;s CEO says.</title>
-      <link>https://n.instantnews24.net/n/4022</link>
-      <guid isPermaLink="false">instantnews-4022</guid>
-      <pubDate>Tue, 15 Dec 2026 12:47:19 +0000</pubDate>
-      <category>energy</category>
-      <description>BP aims to restart share buybacks next year if oil prices stay elevated, the company&#x27;s CEO says.</description>
-    </item>
-    <item>
-      <title>ABSI shares plunge 40% after surging 50% moments earlier</title>
-      <link>https://n.instantnews24.net/n/4021</link>
-      <guid isPermaLink="false">instantnews-4021</guid>
-      <pubDate>Tue, 15 Dec 2026 12:28:39 +0000</pubDate>
-      <category>markets</category>
-      <description>The company announced positive interim clinical trial results for its experimental baldness drug ABS-201.</description>
     </item>
   </channel>
 </rss>
