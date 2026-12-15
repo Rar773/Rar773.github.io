@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 05:44:28 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 05:56:40 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>India to issue 140 billion rupees of 7.71% GS 2066 bonds: DEA</title>
+      <link>https://n.instantnews24.net/n/3980</link>
+      <guid isPermaLink="false">instantnews-3980</guid>
+      <pubDate>Tue, 15 Dec 2026 05:56:40 +0000</pubDate>
+      <category>markets</category>
+      <description>India to issue 140 billion rupees of 7.71% GS 2066 bonds: DEA</description>
+    </item>
+    <item>
+      <title>India to issue 190 billion rupees of 6.53% government securities maturing in 2031: DEA</title>
+      <link>https://n.instantnews24.net/n/3979</link>
+      <guid isPermaLink="false">instantnews-3979</guid>
+      <pubDate>Tue, 15 Dec 2026 05:55:39 +0000</pubDate>
+      <category>other</category>
+      <description>India to issue 190 billion rupees of 6.53% government securities maturing in 2031: DEA</description>
+    </item>
     <item>
       <title>Saudi November CPI rises 1.7% year on year: government data</title>
       <link>https://n.instantnews24.net/n/3978</link>
@@ -392,22 +408,6 @@
       <pubDate>Tue, 15 Dec 2026 02:00:48 +0000</pubDate>
       <category>geopolitics</category>
       <description>China jan-nov fixed-asset investment down 8.9% y/y versus poll -8.3%</description>
-    </item>
-    <item>
-      <title>China Nov Guangzhou new home prices up 0.1% y/y (Oct -0.4%) : stats bureau</title>
-      <link>https://n.instantnews24.net/n/3930</link>
-      <guid isPermaLink="false">instantnews-3930</guid>
-      <pubDate>Tue, 15 Dec 2026 02:00:48 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China Nov Guangzhou new home prices up 0.1% y/y (Oct -0.4%) : stats bureau</description>
-    </item>
-    <item>
-      <title>China Jan-Nov fundraising by Chinese real estate developers declines 22.5% y/y</title>
-      <link>https://n.instantnews24.net/n/3929</link>
-      <guid isPermaLink="false">instantnews-3929</guid>
-      <pubDate>Tue, 15 Dec 2026 02:00:48 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China Jan-Nov fundraising by Chinese real estate developers declines 22.5% y/y</description>
     </item>
   </channel>
 </rss>
