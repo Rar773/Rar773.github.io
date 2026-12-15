@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 11:50:54 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:04:24 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Apple plans to invest more than $60 billion in Texas from 2025 through 2028. $AAPL</title>
+      <link>https://n.instantnews24.net/n/4017</link>
+      <guid isPermaLink="false">instantnews-4017</guid>
+      <pubDate>Tue, 15 Dec 2026 12:04:24 +0000</pubDate>
+      <category>markets</category>
+      <description>Apple plans to invest more than $60 billion in Texas from 2025 through 2028. $AAPL</description>
+    </item>
+    <item>
+      <title>Apple begins Mac mini final assembly in Houston. $AAPL</title>
+      <link>https://n.instantnews24.net/n/4016</link>
+      <guid isPermaLink="false">instantnews-4016</guid>
+      <pubDate>Tue, 15 Dec 2026 12:02:13 +0000</pubDate>
+      <category>markets</category>
+      <description>Apple begins Mac mini final assembly in Houston. $AAPL</description>
+    </item>
+    <item>
+      <title>Spot market demand for BTC has risen significantly $BTC</title>
+      <link>https://n.instantnews24.net/n/4015</link>
+      <guid isPermaLink="false">instantnews-4015</guid>
+      <pubDate>Tue, 15 Dec 2026 11:56:08 +0000</pubDate>
+      <category>crypto</category>
+      <description>Spot market demand for BTC has risen significantly $BTC</description>
+    </item>
     <item>
       <title>💼 Pfizer has updated its forecasts for 2027, projecting an adjusted earnings per share (EPS) of $2.70 to $2.90, lower than the estimated $2.96. The company anticipates revenues between $58.0 billion and $61.0 billion, compared to the estimated $60.79 billion. Additionally, Pfizer expects a $5 billion negative impact from the loss of exclusivity in 2027 while reaffirming its guidance for fiscal year 2026.</title>
       <link>https://n.instantnews24.net/n/4014</link>
@@ -384,30 +408,6 @@
       <pubDate>Tue, 15 Dec 2026 04:59:05 +0000</pubDate>
       <category>crypto</category>
       <description>Crypto hack losses hit a record $9 billion by 2026, with North Korean hackers responsible for 83% of the total, TRM Labs says.</description>
-    </item>
-    <item>
-      <title>Russia strikes power substations in Vinnytsia and Sumy regions: Ifax quotes defense ministry</title>
-      <link>https://n.instantnews24.net/n/3967</link>
-      <guid isPermaLink="false">instantnews-3967</guid>
-      <pubDate>Tue, 15 Dec 2026 04:55:40 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Russia strikes power substations in Vinnytsia and Sumy regions: Ifax quotes defense ministry</description>
-    </item>
-    <item>
-      <title>Russia hits Dnipro river bridge in Ukraine’s Zaporizhzhia: Ifax cites defense ministry</title>
-      <link>https://n.instantnews24.net/n/3966</link>
-      <guid isPermaLink="false">instantnews-3966</guid>
-      <pubDate>Tue, 15 Dec 2026 04:54:39 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Russia hits Dnipro river bridge in Ukraine’s Zaporizhzhia: Ifax cites defense ministry</description>
-    </item>
-    <item>
-      <title>also offered no concessions to US for certain animal feed, groundnut, honey, tobacco</title>
-      <link>https://n.instantnews24.net/n/3965</link>
-      <guid isPermaLink="false">instantnews-3965</guid>
-      <pubDate>Tue, 15 Dec 2026 04:53:38 +0000</pubDate>
-      <category>other</category>
-      <description>also offered no concessions to US for certain animal feed, groundnut, honey, tobacco</description>
     </item>
   </channel>
 </rss>
