@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 04:04:30 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 04:12:28 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Iran sharply escalates attacks on oil tankers in and around the Strait of Hormuz</title>
+      <link>https://n.instantnews24.net/n/3958</link>
+      <guid isPermaLink="false">instantnews-3958</guid>
+      <pubDate>Tue, 15 Dec 2026 04:12:28 +0000</pubDate>
+      <category>energy</category>
+      <description>Gulf oil exports dropped to 14.9 million barrels per day over the past week, 71% of pre-conflict levels with Iran.</description>
+    </item>
     <item>
       <title>Bitcoin tumbles back below $45,000 $BTC</title>
       <link>https://n.instantnews24.net/n/3957</link>
@@ -400,14 +408,6 @@
       <pubDate>Tue, 15 Dec 2026 00:09:59 +0000</pubDate>
       <category>fed</category>
       <description>Japan economy minister Kiuchi: no decision yet on attending BoJ policy meeting this week</description>
-    </item>
-    <item>
-      <title>UKMTO: all crew accounted for, no major damage; environmental impact currently unclear</title>
-      <link>https://n.instantnews24.net/n/3908</link>
-      <guid isPermaLink="false">instantnews-3908</guid>
-      <pubDate>Mon, 14 Dec 2026 23:37:27 +0000</pubDate>
-      <category>other</category>
-      <description>UKMTO: all crew accounted for, no major damage; environmental impact currently unclear</description>
     </item>
   </channel>
 </rss>
