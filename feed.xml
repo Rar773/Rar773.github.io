@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 03:15:01 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 03:45:31 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Korea&#x27;s won drops 1% against dollar</title>
+      <link>https://n.instantnews24.net/n/3956</link>
+      <guid isPermaLink="false">instantnews-3956</guid>
+      <pubDate>Tue, 15 Dec 2026 03:45:31 +0000</pubDate>
+      <category>other</category>
+      <description>Korea&#x27;s won drops 1% against dollar</description>
+    </item>
     <item>
       <title>India foreign secy: trade pact with US to have a highly beneficial effect on India-US ties</title>
       <link>https://n.instantnews24.net/n/3955</link>
@@ -400,14 +408,6 @@
       <pubDate>Mon, 14 Dec 2026 23:37:27 +0000</pubDate>
       <category>other</category>
       <description>UKMTO: transiting tanker reports being hit by unidentified projectile</description>
-    </item>
-    <item>
-      <title>UKMTO receives confirmed report of incident in Strait of Hormuz</title>
-      <link>https://n.instantnews24.net/n/3906</link>
-      <guid isPermaLink="false">instantnews-3906</guid>
-      <pubDate>Mon, 14 Dec 2026 23:36:26 +0000</pubDate>
-      <category>other</category>
-      <description>UKMTO receives confirmed report of incident in Strait of Hormuz</description>
     </item>
   </channel>
 </rss>
