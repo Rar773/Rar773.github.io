@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 02:40:27 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 03:02:49 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>India trade minister: safeguards included in deal to keep India&#x27;s tariff below peer economies</title>
+      <link>https://n.instantnews24.net/n/3952</link>
+      <guid isPermaLink="false">instantnews-3952</guid>
+      <pubDate>Tue, 15 Dec 2026 03:02:49 +0000</pubDate>
+      <category>other</category>
+      <description>India trade minister: safeguards included in deal to keep India&#x27;s tariff below peer economies</description>
+    </item>
+    <item>
+      <title>Minister: unconcerned about reduced US tariff rates on developed countries like Europe and Japan</title>
+      <link>https://n.instantnews24.net/n/3951</link>
+      <guid isPermaLink="false">instantnews-3951</guid>
+      <pubDate>Tue, 15 Dec 2026 02:57:44 +0000</pubDate>
+      <category>other</category>
+      <description>Minister: unconcerned about reduced US tariff rates on developed countries like Europe and Japan</description>
+    </item>
     <item>
       <title>China&#x27;s statistics bureau: China&#x27;s economic activity stays steady in Q4</title>
       <link>https://n.instantnews24.net/n/3950</link>
@@ -392,22 +408,6 @@
       <pubDate>Mon, 14 Dec 2026 23:34:44 +0000</pubDate>
       <category>crypto</category>
       <description>Australia&#x27;s Austrac cancels Cryptolink registration as crackdown on crypto ATMs continues</description>
-    </item>
-    <item>
-      <title>UK’s PM Burnham: next step in building ties is premier Li’s visit to UK in January next year</title>
-      <link>https://n.instantnews24.net/n/3902</link>
-      <guid isPermaLink="false">instantnews-3902</guid>
-      <pubDate>Mon, 14 Dec 2026 23:34:44 +0000</pubDate>
-      <category>other</category>
-      <description>UK’s PM Burnham: next step in building ties is premier Li’s visit to UK in January next year</description>
-    </item>
-    <item>
-      <title>Venezuela&#x27;s interim president Delcy Rodriguez declares amnesty for 1,000 prisoners</title>
-      <link>https://n.instantnews24.net/n/3901</link>
-      <guid isPermaLink="false">instantnews-3901</guid>
-      <pubDate>Mon, 14 Dec 2026 23:09:19 +0000</pubDate>
-      <category>other</category>
-      <description>Venezuela&#x27;s interim president Delcy Rodriguez declares amnesty for 1,000 prisoners</description>
     </item>
   </channel>
 </rss>
