@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 03:02:49 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 03:15:01 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>India foreign secy: trade pact with US to have a highly beneficial effect on India-US ties</title>
+      <link>https://n.instantnews24.net/n/3955</link>
+      <guid isPermaLink="false">instantnews-3955</guid>
+      <pubDate>Tue, 15 Dec 2026 03:15:01 +0000</pubDate>
+      <category>other</category>
+      <description>India foreign secy: trade pact with US to have a highly beneficial effect on India-US ties</description>
+    </item>
+    <item>
+      <title>India foreign secy: anticipate much quicker progress on key aspects of India-US relations after this deal</title>
+      <link>https://n.instantnews24.net/n/3954</link>
+      <guid isPermaLink="false">instantnews-3954</guid>
+      <pubDate>Tue, 15 Dec 2026 03:15:01 +0000</pubDate>
+      <category>other</category>
+      <description>India foreign secy: anticipate much quicker progress on key aspects of India-US relations after this deal</description>
+    </item>
+    <item>
+      <title>India trade minister: no easing of ethanol imports from US under deal</title>
+      <link>https://n.instantnews24.net/n/3953</link>
+      <guid isPermaLink="false">instantnews-3953</guid>
+      <pubDate>Tue, 15 Dec 2026 03:08:55 +0000</pubDate>
+      <category>other</category>
+      <description>India trade minister: no easing of ethanol imports from US under deal</description>
+    </item>
     <item>
       <title>India trade minister: safeguards included in deal to keep India&#x27;s tariff below peer economies</title>
       <link>https://n.instantnews24.net/n/3952</link>
@@ -384,30 +408,6 @@
       <pubDate>Mon, 14 Dec 2026 23:36:26 +0000</pubDate>
       <category>other</category>
       <description>UKMTO receives confirmed report of incident in Strait of Hormuz</description>
-    </item>
-    <item>
-      <title>Austrac: cancellation after regulatory action against Cryptolink over concerns about ability to meet anti-money laundering and other obligations</title>
-      <link>https://n.instantnews24.net/n/3905</link>
-      <guid isPermaLink="false">instantnews-3905</guid>
-      <pubDate>Mon, 14 Dec 2026 23:35:45 +0000</pubDate>
-      <category>crypto</category>
-      <description>Austrac: cancellation after regulatory action against Cryptolink over concerns about ability to meet anti-money laundering and other obligations</description>
-    </item>
-    <item>
-      <title>UK’s PM Burnham: King to invite Premier Li to Balmoral in Scotland</title>
-      <link>https://n.instantnews24.net/n/3904</link>
-      <guid isPermaLink="false">instantnews-3904</guid>
-      <pubDate>Mon, 14 Dec 2026 23:34:44 +0000</pubDate>
-      <category>other</category>
-      <description>UK’s PM Burnham: King to invite Premier Li to Balmoral in Scotland</description>
-    </item>
-    <item>
-      <title>Australia&#x27;s Austrac cancels Cryptolink registration as crackdown on crypto ATMs continues</title>
-      <link>https://n.instantnews24.net/n/3903</link>
-      <guid isPermaLink="false">instantnews-3903</guid>
-      <pubDate>Mon, 14 Dec 2026 23:34:44 +0000</pubDate>
-      <category>crypto</category>
-      <description>Australia&#x27;s Austrac cancels Cryptolink registration as crackdown on crypto ATMs continues</description>
     </item>
   </channel>
 </rss>
