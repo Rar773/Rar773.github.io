@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 12:04:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:10:05 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>China cut its oil refining in November while sharply boosting crude imports, a sign the country is looking to refill its oil reserves, analysts say.</title>
+      <link>https://n.instantnews24.net/n/4018</link>
+      <guid isPermaLink="false">instantnews-4018</guid>
+      <pubDate>Tue, 15 Dec 2026 12:10:05 +0000</pubDate>
+      <category>energy</category>
+      <description>China cut its oil refining in November while sharply boosting crude imports, a sign the country is looking to refill its oil reserves, analysts say.</description>
+    </item>
     <item>
       <title>Apple plans to invest more than $60 billion in Texas from 2025 through 2028. $AAPL</title>
       <link>https://n.instantnews24.net/n/4017</link>
@@ -400,14 +408,6 @@
       <pubDate>Tue, 15 Dec 2026 05:02:47 +0000</pubDate>
       <category>markets</category>
       <description>Nvidia tells Amazon it can postpone chip payments for up to a year $NVDA $AMZN</description>
-    </item>
-    <item>
-      <title>Crypto hack losses hit a record $9 billion by 2026, with North Korean hackers responsible for 83% of the total, TRM Labs says.</title>
-      <link>https://n.instantnews24.net/n/3968</link>
-      <guid isPermaLink="false">instantnews-3968</guid>
-      <pubDate>Tue, 15 Dec 2026 04:59:05 +0000</pubDate>
-      <category>crypto</category>
-      <description>Crypto hack losses hit a record $9 billion by 2026, with North Korean hackers responsible for 83% of the total, TRM Labs says.</description>
     </item>
   </channel>
 </rss>
