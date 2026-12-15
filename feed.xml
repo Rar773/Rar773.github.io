@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 23:38:32 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 23:48:42 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>IMF staff report: cuts Argentina 2026 GDP forecast to 1.0% from 2.1% in October WEO</title>
+      <link>https://n.instantnews24.net/n/4191</link>
+      <guid isPermaLink="false">instantnews-4191</guid>
+      <pubDate>Tue, 15 Dec 2026 23:48:42 +0000</pubDate>
+      <category>other</category>
+      <description>IMF staff report: cuts Argentina 2026 GDP forecast to 1.0% from 2.1% in October WEO</description>
+    </item>
+    <item>
+      <title>Peter Schiff forecasts Bitcoin will plunge to $25,000 by the end of this year. $BTC</title>
+      <link>https://n.instantnews24.net/n/4190</link>
+      <guid isPermaLink="false">instantnews-4190</guid>
+      <pubDate>Tue, 15 Dec 2026 23:45:08 +0000</pubDate>
+      <category>crypto</category>
+      <description>Peter Schiff forecasts Bitcoin will plunge to $25,000 by the end of this year. $BTC</description>
+    </item>
     <item>
       <title>IMF staff report: argentina financing baseline excludes foreign-law bond sales in 2027, $10 billion in 2028</title>
       <link>https://n.instantnews24.net/n/4189</link>
@@ -392,22 +408,6 @@
       <pubDate>Tue, 15 Dec 2026 20:15:12 +0000</pubDate>
       <category>geopolitics</category>
       <description>Lutnick urged by Republican to curb China&#x27;s remote chip access.</description>
-    </item>
-    <item>
-      <title>Microsoft&#x27;s Copilot passes 80 million weekly active users; metric includes some free users $MSFT</title>
-      <link>https://n.instantnews24.net/n/4141</link>
-      <guid isPermaLink="false">instantnews-4141</guid>
-      <pubDate>Tue, 15 Dec 2026 20:13:10 +0000</pubDate>
-      <category>markets</category>
-      <description>Microsoft&#x27;s Copilot passes 80 million weekly active users; metric includes some free users $MSFT</description>
-    </item>
-    <item>
-      <title>Google, Zoom, and Intel take part in Melania Trump&#x27;s G20 event $GOOGL $INTC</title>
-      <link>https://n.instantnews24.net/n/4140</link>
-      <guid isPermaLink="false">instantnews-4140</guid>
-      <pubDate>Tue, 15 Dec 2026 20:10:07 +0000</pubDate>
-      <category>markets</category>
-      <description>Google, Zoom, and Intel take part in Melania Trump&#x27;s G20 event $GOOGL $INTC</description>
     </item>
   </channel>
 </rss>
