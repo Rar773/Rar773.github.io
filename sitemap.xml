@@ -14,6 +14,7 @@
   <url><loc>https://instantnews24.net/discord.html</loc><priority>0.6</priority></url>
   <!-- ARTICLES:START -->
   <url><loc>https://instantnews24.net/articles.html</loc><changefreq>hourly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://instantnews24.net/articles/feds-williams-says-further-tightening-likely-appropriate-in-2027-to-23.html</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
   <url><loc>https://instantnews24.net/articles/trump-rejects-global-ai-restrictions-at-g20-summit-in-miami-22.html</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
   <url><loc>https://instantnews24.net/articles/irans-irgc-says-two-more-tankers-hit-mines-east-of-the-strait-of-21.html</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
   <url><loc>https://instantnews24.net/articles/oil-holds-near-four-month-lows-despite-new-iranian-tanker-attack-20.html</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>

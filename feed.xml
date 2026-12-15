@@ -6,9 +6,28 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 19:08:06 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 19:31:29 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>NYMEX WTI crude January futures settle at $76.08 a barrel, down $1.44, 1.86%</title>
+      <link>https://n.instantnews24.net/n/4127</link>
+      <guid isPermaLink="false">instantnews-4127</guid>
+      <pubDate>Tue, 15 Dec 2026 19:31:29 +0000</pubDate>
+      <category>energy</category>
+      <description>NYMEX WTI crude January futures settle at $76.08 a barrel, down $1.44, 1.86%</description>
+    </item>
+    <item>
+      <title>U.S.-CHINA TRADE TRUCE MAY BE EXTENDED AS TRUMP TO PRESS XI ON RARE EARTHS</title>
+      <link>https://n.instantnews24.net/n/4126</link>
+      <guid isPermaLink="false">instantnews-4126</guid>
+      <pubDate>Tue, 15 Dec 2026 19:28:07 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>U.S. Trade Representative Jamieson Greer says Trump intends to raise concerns with Xi Jinping about China&#x27;s exports of rare earths and critical minerals.
+Greer says Chinese mineral shipments have improved, but volumes and delivery speeds still fall short of U.S. expectations.
+With the current trade truce due to expire on January 10, 2027, Greer says relations are on the &quot;right trajectory&quot; and an extension remains possible.
+Greer favors shorter extensions to keep pressure on China to carry out its existing commitments.</description>
+    </item>
     <item>
       <title>Fed&#x27;s Williams: Inflation-targeting central banks have had better experiences with inflation expectations</title>
       <link>https://n.instantnews24.net/n/4125</link>
@@ -398,22 +417,6 @@ With 16 days left in 2026, prediction markets are treating $3,700 as a coin flip
       <pubDate>Tue, 15 Dec 2026 17:17:23 +0000</pubDate>
       <category>geopolitics</category>
       <description>Anthropic, OpenAI and Meta each disrupted Russia-linked operations. $META</description>
-    </item>
-    <item>
-      <title>Bessent and Macron held a meeting at the US Treasury&#x27;s request - Elysee.</title>
-      <link>https://n.instantnews24.net/n/4077</link>
-      <guid isPermaLink="false">instantnews-4077</guid>
-      <pubDate>Tue, 15 Dec 2026 16:57:03 +0000</pubDate>
-      <category>markets</category>
-      <description>Bessent and Macron held a meeting at the US Treasury&#x27;s request - Elysee.</description>
-    </item>
-    <item>
-      <title>Foreign oil tanker hit in drone attack off Iraq&#x27;s Basrah - INA.</title>
-      <link>https://n.instantnews24.net/n/4076</link>
-      <guid isPermaLink="false">instantnews-4076</guid>
-      <pubDate>Tue, 15 Dec 2026 16:51:58 +0000</pubDate>
-      <category>energy</category>
-      <description>Foreign oil tanker hit in drone attack off Iraq&#x27;s Basrah - INA.</description>
     </item>
   </channel>
 </rss>
