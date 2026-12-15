@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 22:09:19 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 22:21:16 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Amazon to face labor grievance over Chicago-area delivery drivers, NLRB emails reveal $AMZN</title>
+      <link>https://n.instantnews24.net/n/4171</link>
+      <guid isPermaLink="false">instantnews-4171</guid>
+      <pubDate>Tue, 15 Dec 2026 22:21:16 +0000</pubDate>
+      <category>markets</category>
+      <description>Amazon to face labor grievance over Chicago-area delivery drivers, NLRB emails reveal $AMZN</description>
+    </item>
     <item>
       <title>Bybit CEO Ben Zhou says the AI sector could keep drawing capital away from crypto for another six months.</title>
       <link>https://n.instantnews24.net/n/4170</link>
@@ -403,14 +411,6 @@ Greer favors shorter extensions to keep pressure on China to carry out its exist
       <pubDate>Tue, 15 Dec 2026 18:59:58 +0000</pubDate>
       <category>fed</category>
       <description>Fed&#x27;s Williams: Fed is providing a &#x27;pretty clear view&#x27; on its thinking on the economy and policy</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Williams: Fed has a suite of communications tools to share views on policy and outlook</title>
-      <link>https://n.instantnews24.net/n/4121</link>
-      <guid isPermaLink="false">instantnews-4121</guid>
-      <pubDate>Tue, 15 Dec 2026 18:58:57 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Williams: Fed has a suite of communications tools to share views on policy and outlook</description>
     </item>
   </channel>
 </rss>
