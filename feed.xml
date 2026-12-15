@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 22:37:32 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 22:42:37 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Trump on Zelenskiy: If he wants to resign, let him</title>
+      <link>https://n.instantnews24.net/n/4175</link>
+      <guid isPermaLink="false">instantnews-4175</guid>
+      <pubDate>Tue, 15 Dec 2026 22:42:37 +0000</pubDate>
+      <category>other</category>
+      <description>Trump on Zelenskiy: If he wants to resign, let him</description>
+    </item>
     <item>
       <title>Trump: Nvidia situation has definitely damaged the economy $NVDA</title>
       <link>https://n.instantnews24.net/n/4174</link>
@@ -403,14 +411,6 @@
 Greer says Chinese mineral shipments have improved, but volumes and delivery speeds still fall short of U.S. expectations.
 With the current trade truce due to expire on January 10, 2027, Greer says relations are on the &quot;right trajectory&quot; and an extension remains possible.
 Greer favors shorter extensions to keep pressure on China to carry out its existing commitments.</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Williams: Inflation-targeting central banks have had better experiences with inflation expectations</title>
-      <link>https://n.instantnews24.net/n/4125</link>
-      <guid isPermaLink="false">instantnews-4125</guid>
-      <pubDate>Tue, 15 Dec 2026 19:08:06 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Williams: Inflation-targeting central banks have had better experiences with inflation expectations</description>
     </item>
   </channel>
 </rss>
