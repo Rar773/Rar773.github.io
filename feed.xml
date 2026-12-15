@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 23:04:59 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 23:27:21 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Australian court directs two Cofco subsidiaries to pay A$15 million for manipulating wheat futures prices</title>
+      <link>https://n.instantnews24.net/n/4181</link>
+      <guid isPermaLink="false">instantnews-4181</guid>
+      <pubDate>Tue, 15 Dec 2026 23:27:21 +0000</pubDate>
+      <category>other</category>
+      <description>Australian court directs two Cofco subsidiaries to pay A$15 million for manipulating wheat futures prices</description>
+    </item>
+    <item>
+      <title>Japan PM Takaichi: called on G20 for unified response to critical mineral supply limits</title>
+      <link>https://n.instantnews24.net/n/4180</link>
+      <guid isPermaLink="false">instantnews-4180</guid>
+      <pubDate>Tue, 15 Dec 2026 23:26:20 +0000</pubDate>
+      <category>other</category>
+      <description>Japan PM Takaichi: called on G20 for unified response to critical mineral supply limits</description>
+    </item>
+    <item>
+      <title>Japan PM Takaichi flagged concerns over arbitrary export limits on critical minerals, urged coordinated action at G20 meeting</title>
+      <link>https://n.instantnews24.net/n/4179</link>
+      <guid isPermaLink="false">instantnews-4179</guid>
+      <pubDate>Tue, 15 Dec 2026 23:22:16 +0000</pubDate>
+      <category>other</category>
+      <description>Japan PM Takaichi flagged concerns over arbitrary export limits on critical minerals, urged coordinated action at G20 meeting</description>
+    </item>
     <item>
       <title>alkami technology: product, engineering, and support to operate as single unit under Benjamin Conant, chief product and technology officer</title>
       <link>https://n.instantnews24.net/n/4178</link>
@@ -384,30 +408,6 @@
       <pubDate>Tue, 15 Dec 2026 19:48:46 +0000</pubDate>
       <category>markets</category>
       <description>Jensen Huang set to appear at CES in January $NVDA</description>
-    </item>
-    <item>
-      <title>Iran&#x27;s Rezaei: requisite orders have been issued to the armed forces, and the operation will begin as scheduled, with each step following in due course</title>
-      <link>https://n.instantnews24.net/n/4131</link>
-      <guid isPermaLink="false">instantnews-4131</guid>
-      <pubDate>Tue, 15 Dec 2026 19:43:41 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Iran&#x27;s Rezaei: requisite orders have been issued to the armed forces, and the operation will begin as scheduled, with each step following in due course</description>
-    </item>
-    <item>
-      <title>Iran&#x27;s Top Security Official Rezaei: Concrete steps are now being taken to break the US blockade - X</title>
-      <link>https://n.instantnews24.net/n/4130</link>
-      <guid isPermaLink="false">instantnews-4130</guid>
-      <pubDate>Tue, 15 Dec 2026 19:42:40 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Iran&#x27;s Top Security Official Rezaei: Concrete steps are now being taken to break the US blockade - X</description>
-    </item>
-    <item>
-      <title>Nvidia provided Oracle&#x27;s $15.7b vendor financing $NVDA $ORCL</title>
-      <link>https://n.instantnews24.net/n/4129</link>
-      <guid isPermaLink="false">instantnews-4129</guid>
-      <pubDate>Tue, 15 Dec 2026 19:35:33 +0000</pubDate>
-      <category>markets</category>
-      <description>Nvidia provided Oracle&#x27;s $15.7b vendor financing $NVDA $ORCL</description>
     </item>
   </channel>
 </rss>
