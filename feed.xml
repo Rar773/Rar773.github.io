@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 08:55:09 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 09:07:40 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Morgan expects the Central Bank of Turkey to start cutting interest rates in March 2027.</title>
+      <link>https://n.instantnews24.net/n/3997</link>
+      <guid isPermaLink="false">instantnews-3997</guid>
+      <pubDate>Tue, 15 Dec 2026 09:07:40 +0000</pubDate>
+      <category>fed</category>
+      <description>Morgan expects the Central Bank of Turkey to start cutting interest rates in March 2027.</description>
+    </item>
     <item>
       <title>BoFA survey: 43% say companies should use cash to improve the balance sheet, just 14% say they should lift capex, the lowest since April 2020</title>
       <link>https://n.instantnews24.net/n/3996</link>
@@ -400,14 +408,6 @@
       <pubDate>Tue, 15 Dec 2026 02:38:25 +0000</pubDate>
       <category>other</category>
       <description>Minister: nearly 50% of Indian exports to face no tariffs in US market</description>
-    </item>
-    <item>
-      <title>Ister: deal includes safeguards to address future tariffs and maintain competitive edge</title>
-      <link>https://n.instantnews24.net/n/3947</link>
-      <guid isPermaLink="false">instantnews-3947</guid>
-      <pubDate>Tue, 15 Dec 2026 02:38:25 +0000</pubDate>
-      <category>other</category>
-      <description>Ister: deal includes safeguards to address future tariffs and maintain competitive edge</description>
     </item>
   </channel>
 </rss>
