@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 05:07:57 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 05:25:09 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Russia and Ukraine to conduct POW exchange in Belarus on December 15-16, BelTA reports</title>
+      <link>https://n.instantnews24.net/n/3973</link>
+      <guid isPermaLink="false">instantnews-3973</guid>
+      <pubDate>Tue, 15 Dec 2026 05:25:09 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Russia and Ukraine to conduct POW exchange in Belarus on December 15-16, BelTA reports</description>
+    </item>
+    <item>
+      <title>Saudi civil defense issues warning of possible risk in Jazan province</title>
+      <link>https://n.instantnews24.net/n/3972</link>
+      <guid isPermaLink="false">instantnews-3972</guid>
+      <pubDate>Tue, 15 Dec 2026 05:24:08 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Saudi civil defense issues warning of possible risk in Jazan province</description>
+    </item>
     <item>
       <title>🚨 Oil keeps consolidating below its August lows</title>
       <link>https://n.instantnews24.net/n/3971</link>
@@ -392,22 +408,6 @@
       <pubDate>Tue, 15 Dec 2026 01:21:09 +0000</pubDate>
       <category>fed</category>
       <description>Shares of Tanboer Group 2437.hk to start trading at HK$11 versus offer price of HK$11 apiece</description>
-    </item>
-    <item>
-      <title>China&#x27;s trade-weighted CFETS renminbi index climbs to 106.07, highest since March 15, 2022 - estimates</title>
-      <link>https://n.instantnews24.net/n/3923</link>
-      <guid isPermaLink="false">instantnews-3923</guid>
-      <pubDate>Tue, 15 Dec 2026 01:19:07 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China&#x27;s trade-weighted CFETS renminbi index climbs to 106.07, highest since March 15, 2022 - estimates</description>
-    </item>
-    <item>
-      <title>Colombia&#x27;s president: signed new decree to cut public spending by 3.2 trillion</title>
-      <link>https://n.instantnews24.net/n/3922</link>
-      <guid isPermaLink="false">instantnews-3922</guid>
-      <pubDate>Tue, 15 Dec 2026 01:15:03 +0000</pubDate>
-      <category>other</category>
-      <description>Colombia&#x27;s president: signed new decree to cut public spending by 3.2 trillion</description>
     </item>
   </channel>
 </rss>
