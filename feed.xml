@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 20:00:58 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 20:13:10 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Microsoft&#x27;s Copilot passes 80 million weekly active users; metric includes some free users $MSFT</title>
+      <link>https://n.instantnews24.net/n/4141</link>
+      <guid isPermaLink="false">instantnews-4141</guid>
+      <pubDate>Tue, 15 Dec 2026 20:13:10 +0000</pubDate>
+      <category>markets</category>
+      <description>Microsoft&#x27;s Copilot passes 80 million weekly active users; metric includes some free users $MSFT</description>
+    </item>
+    <item>
+      <title>Google, Zoom, and Intel take part in Melania Trump&#x27;s G20 event $GOOGL $INTC</title>
+      <link>https://n.instantnews24.net/n/4140</link>
+      <guid isPermaLink="false">instantnews-4140</guid>
+      <pubDate>Tue, 15 Dec 2026 20:10:07 +0000</pubDate>
+      <category>markets</category>
+      <description>Google, Zoom, and Intel take part in Melania Trump&#x27;s G20 event $GOOGL $INTC</description>
+    </item>
+    <item>
+      <title>USTR Greer: US trade negotiators will keep working with Canada, Mexico; no trade deals expected during G20 summit</title>
+      <link>https://n.instantnews24.net/n/4139</link>
+      <guid isPermaLink="false">instantnews-4139</guid>
+      <pubDate>Tue, 15 Dec 2026 20:04:01 +0000</pubDate>
+      <category>other</category>
+      <description>USTR Greer: US trade negotiators will keep working with Canada, Mexico; no trade deals expected during G20 summit</description>
+    </item>
     <item>
       <title>Fed&#x27;s Williams: Don&#x27;t think Fed is behind the curve in cooling inflation to target</title>
       <link>https://n.instantnews24.net/n/4138</link>
@@ -387,30 +411,6 @@ Greer favors shorter extensions to keep pressure on China to carry out its exist
       <pubDate>Tue, 15 Dec 2026 18:16:21 +0000</pubDate>
       <category>fed</category>
       <description>Fed&#x27;s Williams: US growth this year likely to be 2.75%-3%.</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Williams: Disinflation in core services has stalled</title>
-      <link>https://n.instantnews24.net/n/4091</link>
-      <guid isPermaLink="false">instantnews-4091</guid>
-      <pubDate>Tue, 15 Dec 2026 18:16:21 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Williams: Disinflation in core services has stalled</description>
-    </item>
-    <item>
-      <title>🚨 Fed&#x27;s Williams: The Fed must get inflation to 2%, rate hikes will help that happen.</title>
-      <link>https://n.instantnews24.net/n/4090</link>
-      <guid isPermaLink="false">instantnews-4090</guid>
-      <pubDate>Tue, 15 Dec 2026 18:16:21 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Williams: The Fed must get inflation to 2%, rate hikes will help that happen.</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Williams: Some further tightening&#x27; of monetary policy likely in 2027</title>
-      <link>https://n.instantnews24.net/n/4089</link>
-      <guid isPermaLink="false">instantnews-4089</guid>
-      <pubDate>Tue, 15 Dec 2026 18:16:21 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Williams: Some further tightening&#x27; of monetary policy likely in 2027</description>
     </item>
   </channel>
 </rss>

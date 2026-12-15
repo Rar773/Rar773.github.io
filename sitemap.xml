@@ -77,7 +77,7 @@
   <url><loc>https://instantnews24.net/ticker/</loc><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://instantnews24.net/ticker/NVDA.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://instantnews24.net/ticker/ANT.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://instantnews24.net/ticker/MSFT.html</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://instantnews24.net/ticker/MSFT.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://instantnews24.net/ticker/GOOGL.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://instantnews24.net/ticker/BTC.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://instantnews24.net/ticker/META.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -93,7 +93,7 @@
   <url><loc>https://instantnews24.net/ticker/IBM.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://instantnews24.net/ticker/GS.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://instantnews24.net/ticker/WLFI.html</loc><lastmod>2026-12-02</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://instantnews24.net/ticker/INTC.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://instantnews24.net/ticker/INTC.html</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://instantnews24.net/ticker/XOM.html</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <!-- TICKERS:END -->
 </urlset>
