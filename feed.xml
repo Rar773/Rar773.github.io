@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 13:56:08 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:20:54 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>BP CEO forecasts oil and gas demand to rise 5% to 10% over the next ten years</title>
+      <link>https://n.instantnews24.net/n/4049</link>
+      <guid isPermaLink="false">instantnews-4049</guid>
+      <pubDate>Tue, 15 Dec 2026 14:20:54 +0000</pubDate>
+      <category>energy</category>
+      <description>BP CEO forecasts oil and gas demand to rise 5% to 10% over the next ten years</description>
+    </item>
     <item>
       <title>Goldman Sachs lifts its US recession probability and cautions the Federal Reserve could tip the economy into a downturn. $GS</title>
       <link>https://n.instantnews24.net/n/4048</link>
@@ -404,14 +412,6 @@ Whales are withdrawing ETH to sell on exchanges at prices of $1400, then $1000, 
       <pubDate>Tue, 15 Dec 2026 09:21:35 +0000</pubDate>
       <category>geopolitics</category>
       <description>EU&#x27;s Foreign Minister Kallas: Recent Israel policies in the West Bank must be addressed</description>
-    </item>
-    <item>
-      <title>Oracle Corporation shares rise 3% after latest earnings report $ORCL</title>
-      <link>https://n.instantnews24.net/n/3999</link>
-      <guid isPermaLink="false">instantnews-3999</guid>
-      <pubDate>Tue, 15 Dec 2026 09:18:43 +0000</pubDate>
-      <category>markets</category>
-      <description>The company&#x27;s performance has drawn investor attention, reflecting positive market sentiment.</description>
     </item>
   </channel>
 </rss>
