@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 22:03:35 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 22:09:19 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Bybit CEO Ben Zhou says the AI sector could keep drawing capital away from crypto for another six months.</title>
+      <link>https://n.instantnews24.net/n/4170</link>
+      <guid isPermaLink="false">instantnews-4170</guid>
+      <pubDate>Tue, 15 Dec 2026 22:09:19 +0000</pubDate>
+      <category>crypto</category>
+      <description>Bybit CEO Ben Zhou says the AI sector could keep drawing capital away from crypto for another six months.</description>
+    </item>
+    <item>
+      <title>China keeps trimming its U.S. government bond holdings</title>
+      <link>https://n.instantnews24.net/n/4169</link>
+      <guid isPermaLink="false">instantnews-4169</guid>
+      <pubDate>Tue, 15 Dec 2026 22:09:19 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Holdings fell to $559 billion in October from $564 billion in September, according to the U.S. Treasury Department.</description>
+    </item>
+    <item>
+      <title>PNUT, once a popular meme coin, is down 35% as it joins a growing list of fading meme coins.</title>
+      <link>https://n.instantnews24.net/n/4168</link>
+      <guid isPermaLink="false">instantnews-4168</guid>
+      <pubDate>Tue, 15 Dec 2026 22:09:19 +0000</pubDate>
+      <category>markets</category>
+      <description>Binance plans to delist it on December 16.</description>
+    </item>
     <item>
       <title>OpenAI&#x27;s GPT-6.3 Astra can piece together shredded documents from just one overhead scan of the fragments.</title>
       <link>https://n.instantnews24.net/n/4167</link>
@@ -387,30 +411,6 @@ Greer favors shorter extensions to keep pressure on China to carry out its exist
       <pubDate>Tue, 15 Dec 2026 18:58:57 +0000</pubDate>
       <category>fed</category>
       <description>Fed&#x27;s Williams: Fed has a suite of communications tools to share views on policy and outlook</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Williams: This is not the time for forward guidance on rates, policy will need to respond to data</title>
-      <link>https://n.instantnews24.net/n/4120</link>
-      <guid isPermaLink="false">instantnews-4120</guid>
-      <pubDate>Tue, 15 Dec 2026 18:56:55 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Williams: This is not the time for forward guidance on rates, policy will need to respond to data</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Williams: Now facing a classic demand shock from AI</title>
-      <link>https://n.instantnews24.net/n/4119</link>
-      <guid isPermaLink="false">instantnews-4119</guid>
-      <pubDate>Tue, 15 Dec 2026 18:53:52 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Williams: Now facing a classic demand shock from AI</description>
-    </item>
-    <item>
-      <title>China&#x27;s President Xi: International energy landscape undergoing profound shifts</title>
-      <link>https://n.instantnews24.net/n/4118</link>
-      <guid isPermaLink="false">instantnews-4118</guid>
-      <pubDate>Tue, 15 Dec 2026 18:53:52 +0000</pubDate>
-      <category>energy</category>
-      <description>China&#x27;s President Xi: International energy landscape undergoing profound shifts</description>
     </item>
   </channel>
 </rss>
