@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 20:28:15 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 20:38:35 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>South Korea&#x27;s President Lee: Discussed restoring bilateral ties with China&#x27;s Xi.</title>
+      <link>https://n.instantnews24.net/n/4145</link>
+      <guid isPermaLink="false">instantnews-4145</guid>
+      <pubDate>Tue, 15 Dec 2026 20:38:35 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>South Korea&#x27;s President Lee: Discussed restoring bilateral ties with China&#x27;s Xi.</description>
+    </item>
+    <item>
+      <title>Ukraine&#x27;s Zelenskiy: I would never go to Moscow, ready for talks in any neutral place.</title>
+      <link>https://n.instantnews24.net/n/4144</link>
+      <guid isPermaLink="false">instantnews-4144</guid>
+      <pubDate>Tue, 15 Dec 2026 20:37:34 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Ukraine&#x27;s Zelenskiy: I would never go to Moscow, ready for talks in any neutral place.</description>
+    </item>
     <item>
       <title>Japan&#x27;s Superplanet, a Metaplanet subsidiary, plans to raise $210 million via a new share issuance to fund future BTC purchases $BTC</title>
       <link>https://n.instantnews24.net/n/4143</link>
@@ -395,22 +411,6 @@ Greer favors shorter extensions to keep pressure on China to carry out its exist
       <pubDate>Tue, 15 Dec 2026 18:16:21 +0000</pubDate>
       <category>fed</category>
       <description>Fed&#x27;s Williams: I expects inflation to ease in future, ebb to 2% in 2029.</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Williams sees jobless rate ebbing to 3.75% over next couple of years</title>
-      <link>https://n.instantnews24.net/n/4095</link>
-      <guid isPermaLink="false">instantnews-4095</guid>
-      <pubDate>Tue, 15 Dec 2026 18:16:21 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Williams sees jobless rate ebbing to 3.75% over next couple of years</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Williams: US economy likely to grow 2.5% in 2027</title>
-      <link>https://n.instantnews24.net/n/4094</link>
-      <guid isPermaLink="false">instantnews-4094</guid>
-      <pubDate>Tue, 15 Dec 2026 18:16:21 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Williams: US economy likely to grow 2.5% in 2027</description>
     </item>
   </channel>
 </rss>
