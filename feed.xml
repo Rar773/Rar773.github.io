@@ -6,9 +6,41 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 15:45:25 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 15:59:06 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>China&#x27;s President Xi and Japan&#x27;s PM Takaichi talk briefly at G20.</title>
+      <link>https://n.instantnews24.net/n/4069</link>
+      <guid isPermaLink="false">instantnews-4069</guid>
+      <pubDate>Tue, 15 Dec 2026 15:59:06 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China&#x27;s President Xi and Japan&#x27;s PM Takaichi talk briefly at G20.</description>
+    </item>
+    <item>
+      <title>The DOW has slipped into negative territory for the year.</title>
+      <link>https://n.instantnews24.net/n/4068</link>
+      <guid isPermaLink="false">instantnews-4068</guid>
+      <pubDate>Tue, 15 Dec 2026 15:53:04 +0000</pubDate>
+      <category>markets</category>
+      <description>The DOW has slipped into negative territory for the year.</description>
+    </item>
+    <item>
+      <title>The S&amp;P 500 index slipped into negative territory after opening higher.</title>
+      <link>https://n.instantnews24.net/n/4067</link>
+      <guid isPermaLink="false">instantnews-4067</guid>
+      <pubDate>Tue, 15 Dec 2026 15:52:30 +0000</pubDate>
+      <category>markets</category>
+      <description>The S&amp;P 500 index slipped into negative territory after opening higher.</description>
+    </item>
+    <item>
+      <title>Odds stand at 80% that the Fed raises interest rates by another 25 basis points at next month&#x27;s FOMC meeting.</title>
+      <link>https://n.instantnews24.net/n/4066</link>
+      <guid isPermaLink="false">instantnews-4066</guid>
+      <pubDate>Tue, 15 Dec 2026 15:49:15 +0000</pubDate>
+      <category>fed</category>
+      <description>Odds stand at 80% that the Fed raises interest rates by another 25 basis points at next month&#x27;s FOMC meeting.</description>
+    </item>
     <item>
       <title>📉 JPMorgan has lowered its forecast for the S&amp;P 500 index by the end of 2027 to 7,700, down from the previous estimate of 8,200.</title>
       <link>https://n.instantnews24.net/n/4065</link>
@@ -388,38 +420,6 @@ Whales are withdrawing ETH to sell on exchanges at prices of $1400, then $1000, 
       <pubDate>Tue, 15 Dec 2026 12:23:34 +0000</pubDate>
       <category>other</category>
       <description>UKMTO gets report of incident 17NM northeast of Khasab, Oman.</description>
-    </item>
-    <item>
-      <title>MGKL stock jumps 4%</title>
-      <link>https://n.instantnews24.net/n/4019</link>
-      <guid isPermaLink="false">instantnews-4019</guid>
-      <pubDate>Tue, 15 Dec 2026 12:22:41 +0000</pubDate>
-      <category>markets</category>
-      <description>The gain comes as concerns grow over the issuer&#x27;s failure to meet obligations to holders of its equity securities.</description>
-    </item>
-    <item>
-      <title>China cut its oil refining in November while sharply boosting crude imports, a sign the country is looking to refill its oil reserves, analysts say.</title>
-      <link>https://n.instantnews24.net/n/4018</link>
-      <guid isPermaLink="false">instantnews-4018</guid>
-      <pubDate>Tue, 15 Dec 2026 12:10:05 +0000</pubDate>
-      <category>energy</category>
-      <description>China cut its oil refining in November while sharply boosting crude imports, a sign the country is looking to refill its oil reserves, analysts say.</description>
-    </item>
-    <item>
-      <title>Apple plans to invest more than $60 billion in Texas from 2025 through 2028. $AAPL</title>
-      <link>https://n.instantnews24.net/n/4017</link>
-      <guid isPermaLink="false">instantnews-4017</guid>
-      <pubDate>Tue, 15 Dec 2026 12:04:24 +0000</pubDate>
-      <category>markets</category>
-      <description>Apple plans to invest more than $60 billion in Texas from 2025 through 2028. $AAPL</description>
-    </item>
-    <item>
-      <title>Apple begins Mac mini final assembly in Houston. $AAPL</title>
-      <link>https://n.instantnews24.net/n/4016</link>
-      <guid isPermaLink="false">instantnews-4016</guid>
-      <pubDate>Tue, 15 Dec 2026 12:02:13 +0000</pubDate>
-      <category>markets</category>
-      <description>Apple begins Mac mini final assembly in Houston. $AAPL</description>
     </item>
   </channel>
 </rss>
