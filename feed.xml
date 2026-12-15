@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 09:32:46 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 09:40:43 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Goldman Sachs projects gold will climb to $4,650 by the end of 2027 and hit $5,600 by the end of 2028. $GS</title>
+      <link>https://n.instantnews24.net/n/4006</link>
+      <guid isPermaLink="false">instantnews-4006</guid>
+      <pubDate>Tue, 15 Dec 2026 09:40:43 +0000</pubDate>
+      <category>markets</category>
+      <description>Goldman Sachs projects gold will climb to $4,650 by the end of 2027 and hit $5,600 by the end of 2028. $GS</description>
+    </item>
     <item>
       <title>🚨 Iran IRGC claims 2 tankers hit mines in Hormuz overnight</title>
       <link>https://n.instantnews24.net/n/4005</link>
@@ -400,14 +408,6 @@
       <pubDate>Tue, 15 Dec 2026 04:04:30 +0000</pubDate>
       <category>crypto</category>
       <description>Bitcoin tumbles back below $45,000 $BTC</description>
-    </item>
-    <item>
-      <title>Korea&#x27;s won drops 1% against dollar</title>
-      <link>https://n.instantnews24.net/n/3956</link>
-      <guid isPermaLink="false">instantnews-3956</guid>
-      <pubDate>Tue, 15 Dec 2026 03:45:31 +0000</pubDate>
-      <category>other</category>
-      <description>Korea&#x27;s won drops 1% against dollar</description>
     </item>
   </channel>
 </rss>
