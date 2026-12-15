@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 10:38:51 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 10:44:57 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Iran&#x27;s Acting Oil Minister Bovard: We have oil, we sell it and we have no problems</title>
+      <link>https://n.instantnews24.net/n/4013</link>
+      <guid isPermaLink="false">instantnews-4013</guid>
+      <pubDate>Tue, 15 Dec 2026 10:44:57 +0000</pubDate>
+      <category>energy</category>
+      <description>Iran&#x27;s Acting Oil Minister Bovard: We have oil, we sell it and we have no problems</description>
+    </item>
     <item>
       <title>JP Morgan cuts 2027 year-end target for s&amp;p 500 index to 7,700 from 8,200 $JPM</title>
       <link>https://n.instantnews24.net/n/4012</link>
@@ -400,14 +408,6 @@
       <pubDate>Tue, 15 Dec 2026 04:53:38 +0000</pubDate>
       <category>geopolitics</category>
       <description>Russia hits cargo ship in Black Sea used for Ukraine military, Russian newswires quote defense ministry</description>
-    </item>
-    <item>
-      <title>offered no compromises to US on cereals, rice, maize, millets, soya, meat, poultry, dairy, oilseeds</title>
-      <link>https://n.instantnews24.net/n/3963</link>
-      <guid isPermaLink="false">instantnews-3963</guid>
-      <pubDate>Tue, 15 Dec 2026 04:53:38 +0000</pubDate>
-      <category>energy</category>
-      <description>offered no compromises to US on cereals, rice, maize, millets, soya, meat, poultry, dairy, oilseeds</description>
     </item>
   </channel>
 </rss>
