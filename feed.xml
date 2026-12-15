@@ -6,9 +6,41 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 00:27:16 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:43:32 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>China&#x27;s President Xi: China and Britain, both permanent UN Security Council members, responsible to meet obligations as major powers</title>
+      <link>https://n.instantnews24.net/n/3916</link>
+      <guid isPermaLink="false">instantnews-3916</guid>
+      <pubDate>Tue, 15 Dec 2026 00:43:32 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China&#x27;s President Xi: China and Britain, both permanent UN Security Council members, responsible to meet obligations as major powers</description>
+    </item>
+    <item>
+      <title>China’s President Xi urges China, Britain to deepen cooperation in finance, biomedicine, new energy, AI</title>
+      <link>https://n.instantnews24.net/n/3915</link>
+      <guid isPermaLink="false">instantnews-3915</guid>
+      <pubDate>Tue, 15 Dec 2026 00:42:31 +0000</pubDate>
+      <category>energy</category>
+      <description>China’s President Xi urges China, Britain to deepen cooperation in finance, biomedicine, new energy, AI</description>
+    </item>
+    <item>
+      <title>China&#x27;s President Xi: promoting mutually beneficial cooperation between China, Britain based on mutual respect serves common interests of both sides</title>
+      <link>https://n.instantnews24.net/n/3914</link>
+      <guid isPermaLink="false">instantnews-3914</guid>
+      <pubDate>Tue, 15 Dec 2026 00:41:30 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China&#x27;s President Xi: promoting mutually beneficial cooperation between China, Britain based on mutual respect serves common interests of both sides</description>
+    </item>
+    <item>
+      <title>Japan finmin katayama: next year’s new debt issuance likely to be limited amid rise in corporate and non-tax revenue</title>
+      <link>https://n.instantnews24.net/n/3913</link>
+      <guid isPermaLink="false">instantnews-3913</guid>
+      <pubDate>Tue, 15 Dec 2026 00:36:25 +0000</pubDate>
+      <category>other</category>
+      <description>Japan finmin katayama: next year’s new debt issuance likely to be limited amid rise in corporate and non-tax revenue</description>
+    </item>
     <item>
       <title>Saudi-led coalition: intercepts and destroys missile launched by Yemen&#x27;s Houthis toward Riyadh</title>
       <link>https://n.instantnews24.net/n/3912</link>
@@ -394,38 +426,6 @@ Sees FY Adjusted EPS Above $8.10, prior above $8.10, est. $8.16</description>
       <pubDate>Mon, 14 Dec 2026 20:43:29 +0000</pubDate>
       <category>geopolitics</category>
       <description>Trump: Spoke to Putin yesterday about holiday ceasefire</description>
-    </item>
-    <item>
-      <title>Trump: Think they&#x27;re getting close on Russia-Ukraine</title>
-      <link>https://n.instantnews24.net/n/3866</link>
-      <guid isPermaLink="false">instantnews-3866</guid>
-      <pubDate>Mon, 14 Dec 2026 20:42:32 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Trump: Think they&#x27;re getting close on Russia-Ukraine</description>
-    </item>
-    <item>
-      <title>Trump: Zelenskyy and Putin can both end that war, I think we&#x27;re close</title>
-      <link>https://n.instantnews24.net/n/3865</link>
-      <guid isPermaLink="false">instantnews-3865</guid>
-      <pubDate>Mon, 14 Dec 2026 20:42:32 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Trump: Zelenskyy and Putin can both end that war, I think we&#x27;re close</description>
-    </item>
-    <item>
-      <title>US AG Blanche on whether Alice Huang is a spy: Certainly I&#x27;m not saying that $NVDA</title>
-      <link>https://n.instantnews24.net/n/3864</link>
-      <guid isPermaLink="false">instantnews-3864</guid>
-      <pubDate>Mon, 14 Dec 2026 20:39:29 +0000</pubDate>
-      <category>markets</category>
-      <description>US AG Blanche on whether Alice Huang is a spy: Certainly I&#x27;m not saying that $NVDA</description>
-    </item>
-    <item>
-      <title>US AG Blanche on Nvidia scandal: Multiple investigations underway $NVDA</title>
-      <link>https://n.instantnews24.net/n/3863</link>
-      <guid isPermaLink="false">instantnews-3863</guid>
-      <pubDate>Mon, 14 Dec 2026 20:39:29 +0000</pubDate>
-      <category>markets</category>
-      <description>US AG Blanche on Nvidia scandal: Multiple investigations underway $NVDA</description>
     </item>
   </channel>
 </rss>
