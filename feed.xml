@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 00:14:03 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:27:16 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Saudi-led coalition: intercepts and destroys missile launched by Yemen&#x27;s Houthis toward Riyadh</title>
+      <link>https://n.instantnews24.net/n/3912</link>
+      <guid isPermaLink="false">instantnews-3912</guid>
+      <pubDate>Tue, 15 Dec 2026 00:27:16 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Saudi-led coalition: intercepts and destroys missile launched by Yemen&#x27;s Houthis toward Riyadh</description>
+    </item>
+    <item>
+      <title>China PBOC likely to set yuan mid-point at 6.6933 per dollar: estimate</title>
+      <link>https://n.instantnews24.net/n/3911</link>
+      <guid isPermaLink="false">instantnews-3911</guid>
+      <pubDate>Tue, 15 Dec 2026 00:24:13 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China PBOC likely to set yuan mid-point at 6.6933 per dollar: estimate</description>
+    </item>
     <item>
       <title>Saudi civil defense issues warning of possible threat in Riyadh province</title>
       <link>https://n.instantnews24.net/n/3910</link>
@@ -410,22 +426,6 @@ Sees FY Adjusted EPS Above $8.10, prior above $8.10, est. $8.16</description>
       <pubDate>Mon, 14 Dec 2026 20:39:29 +0000</pubDate>
       <category>markets</category>
       <description>US AG Blanche on Nvidia scandal: Multiple investigations underway $NVDA</description>
-    </item>
-    <item>
-      <title>President Trump Participates in a Bilateral Signing Ceremony with the General Secretary of Vietnam</title>
-      <link>https://n.instantnews24.net/n/3862</link>
-      <guid isPermaLink="false">instantnews-3862</guid>
-      <pubDate>Mon, 14 Dec 2026 20:37:27 +0000</pubDate>
-      <category>other</category>
-      <description>President Trump Participates in a Bilateral Signing Ceremony with the General Secretary of Vietnam</description>
-    </item>
-    <item>
-      <title>🚨 US Dollar Index (DXY) keeps climbing as markets price in a 0.25% Federal Reserve rate hike in January</title>
-      <link>https://n.instantnews24.net/n/3861</link>
-      <guid isPermaLink="false">instantnews-3861</guid>
-      <pubDate>Mon, 14 Dec 2026 20:29:05 +0000</pubDate>
-      <category>fed</category>
-      <description>Traders see a likelihood of over 82% for the move, based on CME FedWatch data. A rising DXY has historically been bearish for risk assets, including stocks and cryptocurrencies.</description>
     </item>
   </channel>
 </rss>
