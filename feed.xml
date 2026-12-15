@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 16:27:53 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 16:34:41 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Trump praises fusion technology at G20.</title>
+      <link>https://n.instantnews24.net/n/4075</link>
+      <guid isPermaLink="false">instantnews-4075</guid>
+      <pubDate>Tue, 15 Dec 2026 16:34:41 +0000</pubDate>
+      <category>other</category>
+      <description>Trump praises fusion technology at G20.</description>
+    </item>
     <item>
       <title>TRUMP ON AI: GUARDRAILS COULD BE SET SEPARATELY OR JOINTLY WITH CHINA</title>
       <link>https://n.instantnews24.net/n/4074</link>
@@ -409,14 +417,6 @@ India is reluctant to shift its position on taxation and international arbitrati
       <pubDate>Tue, 15 Dec 2026 13:15:36 +0000</pubDate>
       <category>other</category>
       <description>US ADP employment rose by just 1,250 jobs, missing expectations. The previous reading was a gain of 9,000 jobs.</description>
-    </item>
-    <item>
-      <title>Leaders seek to counterbalance Trump&#x27;s influence in Americas.</title>
-      <link>https://n.instantnews24.net/n/4025</link>
-      <guid isPermaLink="false">instantnews-4025</guid>
-      <pubDate>Tue, 15 Dec 2026 13:15:25 +0000</pubDate>
-      <category>other</category>
-      <description>Leaders seek to counterbalance Trump&#x27;s influence in Americas.</description>
     </item>
   </channel>
 </rss>
