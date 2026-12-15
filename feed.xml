@@ -6,9 +6,43 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 15:00:09 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 15:18:26 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Fear and Greed Index: 24/100 = Extreme Fear</title>
+      <link>https://n.instantnews24.net/n/4060</link>
+      <guid isPermaLink="false">instantnews-4060</guid>
+      <pubDate>Tue, 15 Dec 2026 15:18:26 +0000</pubDate>
+      <category>other</category>
+      <description>Fear and Greed Index: 24/100 = Extreme Fear</description>
+    </item>
+    <item>
+      <title>TRUMP: F-35S TO BE SENT TO TURKEY</title>
+      <link>https://n.instantnews24.net/n/4059</link>
+      <guid isPermaLink="false">instantnews-4059</guid>
+      <pubDate>Tue, 15 Dec 2026 15:14:27 +0000</pubDate>
+      <category>other</category>
+      <description>TRUMP: F-35S TO BE SENT TO TURKEY</description>
+    </item>
+    <item>
+      <title>📉 S&amp;P 500 −0.41% in 6 min</title>
+      <link>https://n.instantnews24.net/n/4058</link>
+      <guid isPermaLink="false">instantnews-4058</guid>
+      <pubDate>Tue, 15 Dec 2026 15:13:56 +0000</pubDate>
+      <category>markets</category>
+      <description>SPY 694.64
+Likely driver (3 min ago):
+JPMorgan cuts S&amp;P 500 2027 year-end target to 7,700 from 8,200 $JPM</description>
+    </item>
+    <item>
+      <title>JPMorgan cuts S&amp;P 500 2027 year-end target to 7,700 from 8,200 $JPM</title>
+      <link>https://n.instantnews24.net/n/4057</link>
+      <guid isPermaLink="false">instantnews-4057</guid>
+      <pubDate>Tue, 15 Dec 2026 15:11:19 +0000</pubDate>
+      <category>markets</category>
+      <description>JPMorgan cuts S&amp;P 500 2027 year-end target to 7,700 from 8,200 $JPM</description>
+    </item>
     <item>
       <title>Tesla ($TSLA) shares climb 4% after EU approves its Full Self-Driving (FSD) autopilot system</title>
       <link>https://n.instantnews24.net/n/4056</link>
@@ -386,38 +420,6 @@ Whales are withdrawing ETH to sell on exchanges at prices of $1400, then $1000, 
       <pubDate>Tue, 15 Dec 2026 10:29:42 +0000</pubDate>
       <category>markets</category>
       <description>Tesla: EU countries have voted to approve assisted driving across the continent $TSLA</description>
-    </item>
-    <item>
-      <title>French Regulator: Probe into Nvidia making good progress. $NVDA</title>
-      <link>https://n.instantnews24.net/n/4010</link>
-      <guid isPermaLink="false">instantnews-4010</guid>
-      <pubDate>Tue, 15 Dec 2026 10:24:37 +0000</pubDate>
-      <category>markets</category>
-      <description>French Regulator: Probe into Nvidia making good progress. $NVDA</description>
-    </item>
-    <item>
-      <title>U.S. home prices keep falling as demand weakens</title>
-      <link>https://n.instantnews24.net/n/4009</link>
-      <guid isPermaLink="false">instantnews-4009</guid>
-      <pubDate>Tue, 15 Dec 2026 10:13:10 +0000</pubDate>
-      <category>other</category>
-      <description>U.S. home prices keep falling as demand weakens</description>
-    </item>
-    <item>
-      <title>UKMTO: Received a report of an incident 98 nm south of Nishtun, Yemen</title>
-      <link>https://n.instantnews24.net/n/4008</link>
-      <guid isPermaLink="false">instantnews-4008</guid>
-      <pubDate>Tue, 15 Dec 2026 09:53:06 +0000</pubDate>
-      <category>other</category>
-      <description>UKMTO: Received a report of an incident 98 nm south of Nishtun, Yemen</description>
-    </item>
-    <item>
-      <title>Saudi-led coalition: Intercepted 3 drones launched by Yemen&#x27;s Houthis towards the west of the kingdom</title>
-      <link>https://n.instantnews24.net/n/4007</link>
-      <guid isPermaLink="false">instantnews-4007</guid>
-      <pubDate>Tue, 15 Dec 2026 09:53:06 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Saudi-led coalition: Intercepted 3 drones launched by Yemen&#x27;s Houthis towards the west of the kingdom</description>
     </item>
   </channel>
 </rss>
