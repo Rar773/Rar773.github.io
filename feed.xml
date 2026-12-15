@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 07:39:21 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 08:00:42 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Libya Hamada field output loss: 634k barrels as of December 14th - NOC</title>
+      <link>https://n.instantnews24.net/n/3990</link>
+      <guid isPermaLink="false">instantnews-3990</guid>
+      <pubDate>Tue, 15 Dec 2026 08:00:42 +0000</pubDate>
+      <category>other</category>
+      <description>Libya Hamada field output loss: 634k barrels as of December 14th - NOC</description>
+    </item>
     <item>
       <title>Qatar appears to restart nearly all undamaged LNG trains</title>
       <link>https://n.instantnews24.net/n/3989</link>
@@ -400,14 +408,6 @@
       <pubDate>Tue, 15 Dec 2026 02:33:20 +0000</pubDate>
       <category>geopolitics</category>
       <description>China property investment declines 22.1% y/y Jan-Nov</description>
-    </item>
-    <item>
-      <title>Minister: deal offers protections to manage any future tariffs and maintain competitive edge</title>
-      <link>https://n.instantnews24.net/n/3940</link>
-      <guid isPermaLink="false">instantnews-3940</guid>
-      <pubDate>Tue, 15 Dec 2026 02:33:20 +0000</pubDate>
-      <category>other</category>
-      <description>Minister: deal offers protections to manage any future tariffs and maintain competitive edge</description>
     </item>
   </channel>
 </rss>
