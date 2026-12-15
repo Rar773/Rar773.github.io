@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 21:50:46 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 22:03:35 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>OpenAI&#x27;s GPT-6.3 Astra can piece together shredded documents from just one overhead scan of the fragments.</title>
+      <link>https://n.instantnews24.net/n/4167</link>
+      <guid isPermaLink="false">instantnews-4167</guid>
+      <pubDate>Tue, 15 Dec 2026 22:03:35 +0000</pubDate>
+      <category>other</category>
+      <description>OpenAI&#x27;s GPT-6.3 Astra can piece together shredded documents from just one overhead scan of the fragments.</description>
+    </item>
+    <item>
+      <title>Trump: Will talk about AI with China’s President Xi.</title>
+      <link>https://n.instantnews24.net/n/4166</link>
+      <guid isPermaLink="false">instantnews-4166</guid>
+      <pubDate>Tue, 15 Dec 2026 21:59:55 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Trump: Will talk about AI with China’s President Xi.</description>
+    </item>
     <item>
       <title>Google: Releasing Gemini Decision 2, our latest Decision model - Blog $GOOGL</title>
       <link>https://n.instantnews24.net/n/4165</link>
@@ -395,22 +411,6 @@ Greer favors shorter extensions to keep pressure on China to carry out its exist
       <pubDate>Tue, 15 Dec 2026 18:53:52 +0000</pubDate>
       <category>energy</category>
       <description>China&#x27;s President Xi: International energy landscape undergoing profound shifts</description>
-    </item>
-    <item>
-      <title>China’s President Xi: It is important to vigorously enhance energy accessibility.</title>
-      <link>https://n.instantnews24.net/n/4117</link>
-      <guid isPermaLink="false">instantnews-4117</guid>
-      <pubDate>Tue, 15 Dec 2026 18:53:52 +0000</pubDate>
-      <category>energy</category>
-      <description>China’s President Xi: It is important to vigorously enhance energy accessibility.</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Williams: Tariffs drove up US inflation, not inflation in other countries</title>
-      <link>https://n.instantnews24.net/n/4116</link>
-      <guid isPermaLink="false">instantnews-4116</guid>
-      <pubDate>Tue, 15 Dec 2026 18:53:52 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Williams: Tariffs drove up US inflation, not inflation in other countries</description>
     </item>
   </channel>
 </rss>
