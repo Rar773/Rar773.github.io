@@ -6,9 +6,65 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 01:34:22 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 02:00:48 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>China jan-nov new construction starts drop 24.8% y/y</title>
+      <link>https://n.instantnews24.net/n/3934</link>
+      <guid isPermaLink="false">instantnews-3934</guid>
+      <pubDate>Tue, 15 Dec 2026 02:00:48 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China jan-nov new construction starts drop 24.8% y/y</description>
+    </item>
+    <item>
+      <title>China Jan-Nov private sector fixed-asset investment declines 12.1% y/y</title>
+      <link>https://n.instantnews24.net/n/3933</link>
+      <guid isPermaLink="false">instantnews-3933</guid>
+      <pubDate>Tue, 15 Dec 2026 02:00:48 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China Jan-Nov private sector fixed-asset investment declines 12.1% y/y</description>
+    </item>
+    <item>
+      <title>China&#x27;s infrastructure investment fell 6% year on year in January-November</title>
+      <link>https://n.instantnews24.net/n/3932</link>
+      <guid isPermaLink="false">instantnews-3932</guid>
+      <pubDate>Tue, 15 Dec 2026 02:00:48 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China&#x27;s infrastructure investment fell 6% year on year in January-November</description>
+    </item>
+    <item>
+      <title>China jan-nov fixed-asset investment down 8.9% y/y versus poll -8.3%</title>
+      <link>https://n.instantnews24.net/n/3931</link>
+      <guid isPermaLink="false">instantnews-3931</guid>
+      <pubDate>Tue, 15 Dec 2026 02:00:48 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China jan-nov fixed-asset investment down 8.9% y/y versus poll -8.3%</description>
+    </item>
+    <item>
+      <title>China Nov Guangzhou new home prices up 0.1% y/y (Oct -0.4%) : stats bureau</title>
+      <link>https://n.instantnews24.net/n/3930</link>
+      <guid isPermaLink="false">instantnews-3930</guid>
+      <pubDate>Tue, 15 Dec 2026 02:00:48 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China Nov Guangzhou new home prices up 0.1% y/y (Oct -0.4%) : stats bureau</description>
+    </item>
+    <item>
+      <title>China Jan-Nov fundraising by Chinese real estate developers declines 22.5% y/y</title>
+      <link>https://n.instantnews24.net/n/3929</link>
+      <guid isPermaLink="false">instantnews-3929</guid>
+      <pubDate>Tue, 15 Dec 2026 02:00:48 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China Jan-Nov fundraising by Chinese real estate developers declines 22.5% y/y</description>
+    </item>
+    <item>
+      <title>Yield on China 10-year government bonds drops to 1.4989%, lowest on record</title>
+      <link>https://n.instantnews24.net/n/3928</link>
+      <guid isPermaLink="false">instantnews-3928</guid>
+      <pubDate>Tue, 15 Dec 2026 02:00:48 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Yield on China 10-year government bonds drops to 1.4989%, lowest on record</description>
+    </item>
     <item>
       <title>China Nov Beijing new home prices fall 0.2% m/m (Oct -0.1%): stats bureau</title>
       <link>https://n.instantnews24.net/n/3927</link>
@@ -352,80 +408,6 @@
       <pubDate>Mon, 14 Dec 2026 21:18:47 +0000</pubDate>
       <category>other</category>
       <description>Cloudflare&#x27;s $8.6B+ AI deal includes $7.9B CPU infrastructure contract, over $1.2B average annual value across seven years estimates $2.30B CAPEX through Q3 FY2027</description>
-    </item>
-    <item>
-      <title>Cloudflare announces Cloudflare Everywhere, bringing its platform to customers&#x27; own data centers and private clouds</title>
-      <link>https://n.instantnews24.net/n/3884</link>
-      <guid isPermaLink="false">instantnews-3884</guid>
-      <pubDate>Mon, 14 Dec 2026 21:18:47 +0000</pubDate>
-      <category>other</category>
-      <description>Cloudflare announces Cloudflare Everywhere, bringing its platform to customers&#x27; own data centers and private clouds</description>
-    </item>
-    <item>
-      <title>Cloudflare signs $8.6 billion computing deal with major AI company</title>
-      <link>https://n.instantnews24.net/n/3883</link>
-      <guid isPermaLink="false">instantnews-3883</guid>
-      <pubDate>Mon, 14 Dec 2026 21:17:30 +0000</pubDate>
-      <category>other</category>
-      <description>The partnership is expected to enhance Cloudflare&#x27;s capabilities and drive growth in the rapidly evolving technology landscape.</description>
-    </item>
-    <item>
-      <title>AI sector dominates 2026 capital flows, absorbing nearly all venture and speculative money, DropsTab report shows</title>
-      <link>https://n.instantnews24.net/n/3882</link>
-      <guid isPermaLink="false">instantnews-3882</guid>
-      <pubDate>Mon, 14 Dec 2026 21:13:57 +0000</pubDate>
-      <category>other</category>
-      <description>DropsTab&#x27;s report on the largest companies and sectors attracting capital in 2026 finds AI has captured nearly all venture and speculative financial flows. Leaders in the cryptocurrency industry and various investment firms say a significant factor behind this year&#x27;s crypto market decline is the shift of funds into AI. More experts believe a &quot;cybersecurity panic&quot; may mark the peak of the downturn and a symbol of the crypto market&#x27;s bottom.</description>
-    </item>
-    <item>
-      <title>Oracle CFO removed some bookings due to new China rules $ORCL</title>
-      <link>https://n.instantnews24.net/n/3881</link>
-      <guid isPermaLink="false">instantnews-3881</guid>
-      <pubDate>Mon, 14 Dec 2026 21:11:40 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Oracle CFO removed some bookings due to new China rules $ORCL</description>
-    </item>
-    <item>
-      <title>North Korea: US-South Korea nuclear talks spurred acceleration of its nuclear activities and will revise, supplement some nuclear buildup plans</title>
-      <link>https://n.instantnews24.net/n/3880</link>
-      <guid isPermaLink="false">instantnews-3880</guid>
-      <pubDate>Mon, 14 Dec 2026 21:10:39 +0000</pubDate>
-      <category>other</category>
-      <description>North Korea: US-South Korea nuclear talks spurred acceleration of its nuclear activities and will revise, supplement some nuclear buildup plans</description>
-    </item>
-    <item>
-      <title>$ORCL Oracle Q2 Earnings &amp; Q3/FY Guidance</title>
-      <link>https://n.instantnews24.net/n/3879</link>
-      <guid isPermaLink="false">instantnews-3879</guid>
-      <pubDate>Mon, 14 Dec 2026 21:07:37 +0000</pubDate>
-      <category>markets</category>
-      <description>Adjusted Revenue $22.09B, est. $21.31B
-Adjusted EPS $2.04, est. $1.89
-Adjusted Operating Income $9.34B, est. $8.58B
-Adjusted Operating Margin 42%, est. 40.3%
-Cloud Revenue (IaaS + SaaS) $14.33B, est. $13.39B
-Cloud Infrastructure Revenue (IaaS) $10.04B, est. $9.06B
-Cloud Applications Revenue (SaaS) $4.29B, est. $4.30B
-Software Revenue $5.64B, est. $5.69B
-Software Support Revenue $4.84B, est. $4.86B
-Software License Revenue $793M, est. $883.8M
-Remaining Performance Obligations $638B, est. $680.88B
-Reaffirms Medium-Term Outlook
-Sees Q3 Revenue Growth +36% to +40%
-Sees Q3 Revenue Growth of +38% to +42% at Constant FX
-Sees Q3 Adjusted EPS $2.03–$2.11, est. $2.03
-Sees Q3 Adjusted EPS at Constant FX $2.07–$2.15
-Sees Q3 Cloud Revenue Growth (IaaS + SaaS) +77% to +83% at Constant FX, est. +70%
-Sees FY Revenue Above $90B, prior at least $90B
-Sees FY Adjusted EPS Above $8.10, prior above $8.10, est. $8.16</description>
-    </item>
-    <item>
-      <title>Oracle reported its second-quarter adjusted revenue at $22.09 billion, surpassing estimates of $21.31 billion. The company&#x27;s cloud infrastructure revenue reached $10.04 billion, significantly exceeding the expected $9.06 billion. $ORCL</title>
-      <link>https://n.instantnews24.net/n/3878</link>
-      <guid isPermaLink="false">instantnews-3878</guid>
-      <pubDate>Mon, 14 Dec 2026 21:05:58 +0000</pubDate>
-      <category>markets</category>
-      <description>Oracle reported its second-quarter adjusted revenue at $22.09 billion, surpassing estimates of $21.31 billion. The company&#x27;s cloud infrastructure revenue reached $10.04 billion, significantly exceeding the expected $9.06 billion. $ORCL</description>
     </item>
   </channel>
 </rss>
