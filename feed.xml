@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 18:01:06 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 18:03:08 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Canada&#x27;s Leblanc: Agreed to stay in close contact, continue working</title>
+      <link>https://n.instantnews24.net/n/4087</link>
+      <guid isPermaLink="false">instantnews-4087</guid>
+      <pubDate>Tue, 15 Dec 2026 18:03:08 +0000</pubDate>
+      <category>other</category>
+      <description>Canada&#x27;s Leblanc: Agreed to stay in close contact, continue working</description>
+    </item>
+    <item>
+      <title>Canada&#x27;s LeBlanc: Had a constructive meeting with US Trade Rep. Greer</title>
+      <link>https://n.instantnews24.net/n/4086</link>
+      <guid isPermaLink="false">instantnews-4086</guid>
+      <pubDate>Tue, 15 Dec 2026 18:02:07 +0000</pubDate>
+      <category>other</category>
+      <description>Canada&#x27;s LeBlanc: Had a constructive meeting with US Trade Rep. Greer</description>
+    </item>
     <item>
       <title>Google: Introducing Lyria 4 in Google Flow Music - Blog $GOOGL</title>
       <link>https://n.instantnews24.net/n/4085</link>
@@ -400,22 +416,6 @@ Goldman still treats a recession as a minority scenario.</description>
       <pubDate>Tue, 15 Dec 2026 13:30:40 +0000</pubDate>
       <category>markets</category>
       <description>NY Fed Manufacturing Actual 15.9 (Forecast 10.8, Previous 7.80)</description>
-    </item>
-    <item>
-      <title>US Core PPI MoM Actual 0.4% (Forecast 0.2%, Previous 0.3%)</title>
-      <link>https://n.instantnews24.net/n/4037</link>
-      <guid isPermaLink="false">instantnews-4037</guid>
-      <pubDate>Tue, 15 Dec 2026 13:30:40 +0000</pubDate>
-      <category>markets</category>
-      <description>US Core PPI MoM Actual 0.4% (Forecast 0.2%, Previous 0.3%)</description>
-    </item>
-    <item>
-      <title>US producer prices (PPI) slow to 5.7%, coming in below expectations.</title>
-      <link>https://n.instantnews24.net/n/4036</link>
-      <guid isPermaLink="false">instantnews-4036</guid>
-      <pubDate>Tue, 15 Dec 2026 13:30:22 +0000</pubDate>
-      <category>other</category>
-      <description>US producer prices (PPI) slow to 5.7%, coming in below expectations.</description>
     </item>
   </channel>
 </rss>
