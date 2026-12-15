@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 21:25:44 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 21:40:27 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 API crude oil inventories fall by 1.432 million barrels</title>
+      <link>https://n.instantnews24.net/n/4160</link>
+      <guid isPermaLink="false">instantnews-4160</guid>
+      <pubDate>Tue, 15 Dec 2026 21:40:27 +0000</pubDate>
+      <category>energy</category>
+      <description>Stocks dropped 1.432 million barrels, against expectations of a 0.5 million barrel increase. The previous reading showed a rise of 2.231 million barrels.</description>
+    </item>
+    <item>
+      <title>Nasdaq erases all of its 2026 gains and slips into negative territory for the year.</title>
+      <link>https://n.instantnews24.net/n/4159</link>
+      <guid isPermaLink="false">instantnews-4159</guid>
+      <pubDate>Tue, 15 Dec 2026 21:38:58 +0000</pubDate>
+      <category>markets</category>
+      <description>Nasdaq erases all of its 2026 gains and slips into negative territory for the year.</description>
+    </item>
+    <item>
+      <title>Anthropic: Believe embedded evaluation should be required across the industry, urge policymakers to pass such laws in 2027. $ANT</title>
+      <link>https://n.instantnews24.net/n/4158</link>
+      <guid isPermaLink="false">instantnews-4158</guid>
+      <pubDate>Tue, 15 Dec 2026 21:38:34 +0000</pubDate>
+      <category>markets</category>
+      <description>Anthropic: Believe embedded evaluation should be required across the industry, urge policymakers to pass such laws in 2027. $ANT</description>
+    </item>
     <item>
       <title>Mexican President Sheinbaum: Pact with Canada and Brazil not meant to oppose the US, trade negotiations with Washington continue</title>
       <link>https://n.instantnews24.net/n/4157</link>
@@ -387,30 +411,6 @@ Greer favors shorter extensions to keep pressure on China to carry out its exist
       <pubDate>Tue, 15 Dec 2026 18:43:42 +0000</pubDate>
       <category>fed</category>
       <description>Fed&#x27;s Williams: The natural rate of unemployment is a little bit under 4%</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Williams: Expects to see lower payroll growth numbers in a stable, solid sector</title>
-      <link>https://n.instantnews24.net/n/4110</link>
-      <guid isPermaLink="false">instantnews-4110</guid>
-      <pubDate>Tue, 15 Dec 2026 18:41:40 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Williams: Expects to see lower payroll growth numbers in a stable, solid sector</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Williams: Labor market is solid but not growing at all</title>
-      <link>https://n.instantnews24.net/n/4109</link>
-      <guid isPermaLink="false">instantnews-4109</guid>
-      <pubDate>Tue, 15 Dec 2026 18:41:40 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Williams: Labor market is solid but not growing at all</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Williams: No labor force growth is a big change for the job market, unclear what breakeven is now.</title>
-      <link>https://n.instantnews24.net/n/4108</link>
-      <guid isPermaLink="false">instantnews-4108</guid>
-      <pubDate>Tue, 15 Dec 2026 18:40:39 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Williams: No labor force growth is a big change for the job market, unclear what breakeven is now.</description>
     </item>
   </channel>
 </rss>
