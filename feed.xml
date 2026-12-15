@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 06:48:31 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 07:06:49 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>UK ONS: HMRC data issues since January 2026 have led to an issue that may be causing a 0.2 percentage point understatement of average weekly earnings growth</title>
+      <link>https://n.instantnews24.net/n/3986</link>
+      <guid isPermaLink="false">instantnews-3986</guid>
+      <pubDate>Tue, 15 Dec 2026 07:06:49 +0000</pubDate>
+      <category>other</category>
+      <description>UK ONS: HMRC data issues since January 2026 have led to an issue that may be causing a 0.2 percentage point understatement of average weekly earnings growth</description>
+    </item>
+    <item>
+      <title>UK ONS: Vacancies survey suggests smaller firms may not be recruiting due to cost issues</title>
+      <link>https://n.instantnews24.net/n/3985</link>
+      <guid isPermaLink="false">instantnews-3985</guid>
+      <pubDate>Tue, 15 Dec 2026 07:03:46 +0000</pubDate>
+      <category>other</category>
+      <description>UK ONS: Vacancies survey suggests smaller firms may not be recruiting due to cost issues</description>
+    </item>
     <item>
       <title>Nvidia gives Amazon &#x27;buy now, pay later&#x27; deal on chips $NVDA $AMZN</title>
       <link>https://n.instantnews24.net/n/3984</link>
@@ -392,22 +408,6 @@
       <pubDate>Tue, 15 Dec 2026 02:26:13 +0000</pubDate>
       <category>other</category>
       <description>India trade minister: India guaranteed crucial US supplies for data centres</description>
-    </item>
-    <item>
-      <title>India trade minister: smartphone, generic drug exports will keep zero US duty</title>
-      <link>https://n.instantnews24.net/n/3936</link>
-      <guid isPermaLink="false">instantnews-3936</guid>
-      <pubDate>Tue, 15 Dec 2026 02:25:12 +0000</pubDate>
-      <category>other</category>
-      <description>India trade minister: smartphone, generic drug exports will keep zero US duty</description>
-    </item>
-    <item>
-      <title>OpenAI to help Australia counter surge of cyberattacks</title>
-      <link>https://n.instantnews24.net/n/3935</link>
-      <guid isPermaLink="false">instantnews-3935</guid>
-      <pubDate>Tue, 15 Dec 2026 02:14:08 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Its most advanced AI models are now being used to protect critical government infrastructure from hackers.</description>
     </item>
   </channel>
 </rss>
