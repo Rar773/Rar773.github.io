@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 20:13:10 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 20:15:12 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Lutnick urged by Republican to curb China&#x27;s remote chip access.</title>
+      <link>https://n.instantnews24.net/n/4142</link>
+      <guid isPermaLink="false">instantnews-4142</guid>
+      <pubDate>Tue, 15 Dec 2026 20:15:12 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Lutnick urged by Republican to curb China&#x27;s remote chip access.</description>
+    </item>
     <item>
       <title>Microsoft&#x27;s Copilot passes 80 million weekly active users; metric includes some free users $MSFT</title>
       <link>https://n.instantnews24.net/n/4141</link>
@@ -403,14 +411,6 @@ Greer favors shorter extensions to keep pressure on China to carry out its exist
       <pubDate>Tue, 15 Dec 2026 18:16:21 +0000</pubDate>
       <category>fed</category>
       <description>Fed’s Williams: Inflation expectations are well anchored.</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Williams: US growth this year likely to be 2.75%-3%.</title>
-      <link>https://n.instantnews24.net/n/4092</link>
-      <guid isPermaLink="false">instantnews-4092</guid>
-      <pubDate>Tue, 15 Dec 2026 18:16:21 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Williams: US growth this year likely to be 2.75%-3%.</description>
     </item>
   </channel>
 </rss>
