@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 15:26:20 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 15:36:01 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Trump says Xi Jinping has boosted China&#x27;s soybean purchases $BA</title>
+      <link>https://n.instantnews24.net/n/4063</link>
+      <guid isPermaLink="false">instantnews-4063</guid>
+      <pubDate>Tue, 15 Dec 2026 15:36:01 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Trump said Chinese President Xi Jinping ordered 250 new Boeing aircraft, and that he intends to persuade Xi to buy an additional 250 Boeing planes.</description>
+    </item>
+    <item>
+      <title>Trump says he will try to persuade China&#x27;s Xi to order another 250 Boeing planes when they meet $BA</title>
+      <link>https://n.instantnews24.net/n/4062</link>
+      <guid isPermaLink="false">instantnews-4062</guid>
+      <pubDate>Tue, 15 Dec 2026 15:35:35 +0000</pubDate>
+      <category>fed</category>
+      <description>Trump says he will try to persuade China&#x27;s Xi to order another 250 Boeing planes when they meet $BA</description>
+    </item>
     <item>
       <title>Long-dormant Bitcoin wallet transfers 1,000 $BTC, valued at $45.8 million, in its first activity since 2011.</title>
       <link>https://n.instantnews24.net/n/4061</link>
@@ -404,22 +420,6 @@ Whales are withdrawing ETH to sell on exchanges at prices of $1400, then $1000, 
       <pubDate>Tue, 15 Dec 2026 11:50:54 +0000</pubDate>
       <category>markets</category>
       <description>💼 Pfizer has updated its forecasts for 2027, projecting an adjusted earnings per share (EPS) of $2.70 to $2.90, lower than the estimated $2.96. The company anticipates revenues between $58.0 billion and $61.0 billion, compared to the estimated $60.79 billion. Additionally, Pfizer expects a $5 billion negative impact from the loss of exclusivity in 2027 while reaffirming its guidance for fiscal year 2026.</description>
-    </item>
-    <item>
-      <title>Iran&#x27;s Acting Oil Minister Bovard: We have oil, we sell it and we have no problems</title>
-      <link>https://n.instantnews24.net/n/4013</link>
-      <guid isPermaLink="false">instantnews-4013</guid>
-      <pubDate>Tue, 15 Dec 2026 10:44:57 +0000</pubDate>
-      <category>energy</category>
-      <description>Iran&#x27;s Acting Oil Minister Bovard: We have oil, we sell it and we have no problems</description>
-    </item>
-    <item>
-      <title>JP Morgan cuts 2027 year-end target for s&amp;p 500 index to 7,700 from 8,200 $JPM</title>
-      <link>https://n.instantnews24.net/n/4012</link>
-      <guid isPermaLink="false">instantnews-4012</guid>
-      <pubDate>Tue, 15 Dec 2026 10:38:51 +0000</pubDate>
-      <category>markets</category>
-      <description>JP Morgan cuts 2027 year-end target for s&amp;p 500 index to 7,700 from 8,200 $JPM</description>
     </item>
   </channel>
 </rss>
