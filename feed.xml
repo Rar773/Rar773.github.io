@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 12:10:05 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:23:34 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>UKMTO gets report of incident 17NM northeast of Khasab, Oman.</title>
+      <link>https://n.instantnews24.net/n/4020</link>
+      <guid isPermaLink="false">instantnews-4020</guid>
+      <pubDate>Tue, 15 Dec 2026 12:23:34 +0000</pubDate>
+      <category>other</category>
+      <description>UKMTO gets report of incident 17NM northeast of Khasab, Oman.</description>
+    </item>
+    <item>
+      <title>MGKL stock jumps 4%</title>
+      <link>https://n.instantnews24.net/n/4019</link>
+      <guid isPermaLink="false">instantnews-4019</guid>
+      <pubDate>Tue, 15 Dec 2026 12:22:41 +0000</pubDate>
+      <category>markets</category>
+      <description>The gain comes as concerns grow over the issuer&#x27;s failure to meet obligations to holders of its equity securities.</description>
+    </item>
     <item>
       <title>China cut its oil refining in November while sharply boosting crude imports, a sign the country is looking to refill its oil reserves, analysts say.</title>
       <link>https://n.instantnews24.net/n/4018</link>
@@ -392,22 +408,6 @@
       <pubDate>Tue, 15 Dec 2026 05:07:57 +0000</pubDate>
       <category>energy</category>
       <description>Iran has sharply stepped up attacks on oil tankers in and around the Strait of Hormuz and ordered a breach of the maritime blockade, yet the market has not responded so far. The formation of a new Israeli government led by PM Eizenkot, who has begun opposing further strikes, may be the main reason for the recent decline in prices, experts note.</description>
-    </item>
-    <item>
-      <title>In separate deal, Meta given 90 days to settle payment for Nvidia GPUs $NVDA $META</title>
-      <link>https://n.instantnews24.net/n/3970</link>
-      <guid isPermaLink="false">instantnews-3970</guid>
-      <pubDate>Tue, 15 Dec 2026 05:03:48 +0000</pubDate>
-      <category>markets</category>
-      <description>In separate deal, Meta given 90 days to settle payment for Nvidia GPUs $NVDA $META</description>
-    </item>
-    <item>
-      <title>Nvidia tells Amazon it can postpone chip payments for up to a year $NVDA $AMZN</title>
-      <link>https://n.instantnews24.net/n/3969</link>
-      <guid isPermaLink="false">instantnews-3969</guid>
-      <pubDate>Tue, 15 Dec 2026 05:02:47 +0000</pubDate>
-      <category>markets</category>
-      <description>Nvidia tells Amazon it can postpone chip payments for up to a year $NVDA $AMZN</description>
     </item>
   </channel>
 </rss>
