@@ -6,9 +6,41 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 00:43:32 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 01:09:58 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Macquarie Technology Group Ltd forecasts FY27 ebitda materially in line with FY26 actuals</title>
+      <link>https://n.instantnews24.net/n/3920</link>
+      <guid isPermaLink="false">instantnews-3920</guid>
+      <pubDate>Tue, 15 Dec 2026 01:09:58 +0000</pubDate>
+      <category>other</category>
+      <description>Macquarie Technology Group Ltd forecasts FY27 ebitda materially in line with FY26 actuals</description>
+    </item>
+    <item>
+      <title>Macquarie Technology Group: total group capital expenditure forecast to range between A$737 million and A$798 million for FY27</title>
+      <link>https://n.instantnews24.net/n/3919</link>
+      <guid isPermaLink="false">instantnews-3919</guid>
+      <pubDate>Tue, 15 Dec 2026 01:09:58 +0000</pubDate>
+      <category>other</category>
+      <description>Macquarie Technology Group: total group capital expenditure forecast to range between A$737 million and A$798 million for FY27</description>
+    </item>
+    <item>
+      <title>Macquarie Technology Group expects fy27 capex for ic3sw to reach A$420 million to A$470 million</title>
+      <link>https://n.instantnews24.net/n/3918</link>
+      <guid isPermaLink="false">instantnews-3918</guid>
+      <pubDate>Tue, 15 Dec 2026 01:09:58 +0000</pubDate>
+      <category>other</category>
+      <description>Macquarie Technology Group expects fy27 capex for ic3sw to reach A$420 million to A$470 million</description>
+    </item>
+    <item>
+      <title>Macquarie Technology Group: contract to add A$230 million annual accounting EBITDA when fully operational</title>
+      <link>https://n.instantnews24.net/n/3917</link>
+      <guid isPermaLink="false">instantnews-3917</guid>
+      <pubDate>Tue, 15 Dec 2026 01:08:57 +0000</pubDate>
+      <category>other</category>
+      <description>Macquarie Technology Group: contract to add A$230 million annual accounting EBITDA when fully operational</description>
+    </item>
     <item>
       <title>China&#x27;s President Xi: China and Britain, both permanent UN Security Council members, responsible to meet obligations as major powers</title>
       <link>https://n.instantnews24.net/n/3916</link>
@@ -394,38 +426,6 @@ Sees FY Adjusted EPS Above $8.10, prior above $8.10, est. $8.16</description>
       <pubDate>Mon, 14 Dec 2026 20:49:18 +0000</pubDate>
       <category>markets</category>
       <description>US AG Blanche on Nvidia issue: Working with commerce, will keep probing $NVDA</description>
-    </item>
-    <item>
-      <title>Trump, asked how many F-35s for Turkey: A large number</title>
-      <link>https://n.instantnews24.net/n/3870</link>
-      <guid isPermaLink="false">instantnews-3870</guid>
-      <pubDate>Mon, 14 Dec 2026 20:47:16 +0000</pubDate>
-      <category>other</category>
-      <description>Trump, asked how many F-35s for Turkey: A large number</description>
-    </item>
-    <item>
-      <title>Trump, asked about dinner guests: I have to check if Huang coming $NVDA</title>
-      <link>https://n.instantnews24.net/n/3869</link>
-      <guid isPermaLink="false">instantnews-3869</guid>
-      <pubDate>Mon, 14 Dec 2026 20:44:30 +0000</pubDate>
-      <category>markets</category>
-      <description>Trump, asked about dinner guests: I have to check if Huang coming $NVDA</description>
-    </item>
-    <item>
-      <title>Trump: We&#x27;d like to see if holiday ceasefire could be permanent</title>
-      <link>https://n.instantnews24.net/n/3868</link>
-      <guid isPermaLink="false">instantnews-3868</guid>
-      <pubDate>Mon, 14 Dec 2026 20:43:29 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Trump: We&#x27;d like to see if holiday ceasefire could be permanent</description>
-    </item>
-    <item>
-      <title>Trump: Spoke to Putin yesterday about holiday ceasefire</title>
-      <link>https://n.instantnews24.net/n/3867</link>
-      <guid isPermaLink="false">instantnews-3867</guid>
-      <pubDate>Mon, 14 Dec 2026 20:43:29 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Trump: Spoke to Putin yesterday about holiday ceasefire</description>
     </item>
   </channel>
 </rss>
