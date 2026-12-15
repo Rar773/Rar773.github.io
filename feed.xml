@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 12:23:34 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:28:39 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>ABSI shares plunge 40% after surging 50% moments earlier</title>
+      <link>https://n.instantnews24.net/n/4021</link>
+      <guid isPermaLink="false">instantnews-4021</guid>
+      <pubDate>Tue, 15 Dec 2026 12:28:39 +0000</pubDate>
+      <category>markets</category>
+      <description>The company announced positive interim clinical trial results for its experimental baldness drug ABS-201.</description>
+    </item>
     <item>
       <title>UKMTO gets report of incident 17NM northeast of Khasab, Oman.</title>
       <link>https://n.instantnews24.net/n/4020</link>
@@ -400,14 +408,6 @@
       <pubDate>Tue, 15 Dec 2026 05:24:08 +0000</pubDate>
       <category>geopolitics</category>
       <description>Saudi civil defense issues warning of possible risk in Jazan province</description>
-    </item>
-    <item>
-      <title>🚨 Oil keeps consolidating below its August lows</title>
-      <link>https://n.instantnews24.net/n/3971</link>
-      <guid isPermaLink="false">instantnews-3971</guid>
-      <pubDate>Tue, 15 Dec 2026 05:07:57 +0000</pubDate>
-      <category>energy</category>
-      <description>Iran has sharply stepped up attacks on oil tankers in and around the Strait of Hormuz and ordered a breach of the maritime blockade, yet the market has not responded so far. The formation of a new Israeli government led by PM Eizenkot, who has begun opposing further strikes, may be the main reason for the recent decline in prices, experts note.</description>
     </item>
   </channel>
 </rss>
