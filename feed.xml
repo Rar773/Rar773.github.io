@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 10:13:10 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 10:29:42 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Tesla: EU countries have voted to approve assisted driving across the continent $TSLA</title>
+      <link>https://n.instantnews24.net/n/4011</link>
+      <guid isPermaLink="false">instantnews-4011</guid>
+      <pubDate>Tue, 15 Dec 2026 10:29:42 +0000</pubDate>
+      <category>markets</category>
+      <description>Tesla: EU countries have voted to approve assisted driving across the continent $TSLA</description>
+    </item>
+    <item>
+      <title>French Regulator: Probe into Nvidia making good progress. $NVDA</title>
+      <link>https://n.instantnews24.net/n/4010</link>
+      <guid isPermaLink="false">instantnews-4010</guid>
+      <pubDate>Tue, 15 Dec 2026 10:24:37 +0000</pubDate>
+      <category>markets</category>
+      <description>French Regulator: Probe into Nvidia making good progress. $NVDA</description>
+    </item>
     <item>
       <title>U.S. home prices keep falling as demand weakens</title>
       <link>https://n.instantnews24.net/n/4009</link>
@@ -392,22 +408,6 @@
       <pubDate>Tue, 15 Dec 2026 04:53:38 +0000</pubDate>
       <category>other</category>
       <description>No opening up of ethanol imports from US under deal</description>
-    </item>
-    <item>
-      <title>The MIOEX index is down 0.3%.</title>
-      <link>https://n.instantnews24.net/n/3961</link>
-      <guid isPermaLink="false">instantnews-3961</guid>
-      <pubDate>Tue, 15 Dec 2026 04:37:44 +0000</pubDate>
-      <category>markets</category>
-      <description>The MIOEX index is down 0.3%.</description>
-    </item>
-    <item>
-      <title>US and India formally sign trade agreement at G20 summit</title>
-      <link>https://n.instantnews24.net/n/3960</link>
-      <guid isPermaLink="false">instantnews-3960</guid>
-      <pubDate>Tue, 15 Dec 2026 04:35:41 +0000</pubDate>
-      <category>other</category>
-      <description>US and India formally sign trade agreement at G20 summit</description>
     </item>
   </channel>
 </rss>
