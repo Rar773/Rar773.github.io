@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 08:52:06 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 08:55:09 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>BoFA survey: 43% say companies should use cash to improve the balance sheet, just 14% say they should lift capex, the lowest since April 2020</title>
+      <link>https://n.instantnews24.net/n/3996</link>
+      <guid isPermaLink="false">instantnews-3996</guid>
+      <pubDate>Tue, 15 Dec 2026 08:55:09 +0000</pubDate>
+      <category>other</category>
+      <description>BoFA survey: 43% say companies should use cash to improve the balance sheet, just 14% say they should lift capex, the lowest since April 2020</description>
+    </item>
+    <item>
+      <title>BofA Survey: 59% say Fed hiking cycle to end in Q1 2027, 85% before July</title>
+      <link>https://n.instantnews24.net/n/3995</link>
+      <guid isPermaLink="false">instantnews-3995</guid>
+      <pubDate>Tue, 15 Dec 2026 08:54:08 +0000</pubDate>
+      <category>fed</category>
+      <description>BofA Survey: 59% say Fed hiking cycle to end in Q1 2027, 85% before July</description>
+    </item>
+    <item>
+      <title>BofA Survey: Investor expectations of &#x27;soft landing&#x27; rise to 59% from 50%; 4% see &#x27;hard landing&#x27;</title>
+      <link>https://n.instantnews24.net/n/3994</link>
+      <guid isPermaLink="false">instantnews-3994</guid>
+      <pubDate>Tue, 15 Dec 2026 08:53:07 +0000</pubDate>
+      <category>other</category>
+      <description>BofA Survey: Investor expectations of &#x27;soft landing&#x27; rise to 59% from 50%; 4% see &#x27;hard landing&#x27;</description>
+    </item>
     <item>
       <title>Iran&#x27;s Revolutionary Guards&#x27; Navy: Two tankers caught fire last night after striking naval mines in the Strait of Hormuz - State Media</title>
       <link>https://n.instantnews24.net/n/3993</link>
@@ -384,30 +408,6 @@
       <pubDate>Tue, 15 Dec 2026 02:38:25 +0000</pubDate>
       <category>other</category>
       <description>Ister: deal includes safeguards to address future tariffs and maintain competitive edge</description>
-    </item>
-    <item>
-      <title>China&#x27;s onshore yuan weakens beyond 6.7 per dollar level for first time since October 14</title>
-      <link>https://n.instantnews24.net/n/3946</link>
-      <guid isPermaLink="false">instantnews-3946</guid>
-      <pubDate>Tue, 15 Dec 2026 02:38:25 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China&#x27;s onshore yuan weakens beyond 6.7 per dollar level for first time since October 14</description>
-    </item>
-    <item>
-      <title>IISER says India-U.S. agreement gives Indian marine exporters a competitive edge over rivals</title>
-      <link>https://n.instantnews24.net/n/3945</link>
-      <guid isPermaLink="false">instantnews-3945</guid>
-      <pubDate>Tue, 15 Dec 2026 02:38:25 +0000</pubDate>
-      <category>other</category>
-      <description>IISER says India-U.S. agreement gives Indian marine exporters a competitive edge over rivals</description>
-    </item>
-    <item>
-      <title>China&#x27;s statistics bureau: china has solid basis and conditions for reaching 2026 economic growth goal</title>
-      <link>https://n.instantnews24.net/n/3944</link>
-      <guid isPermaLink="false">instantnews-3944</guid>
-      <pubDate>Tue, 15 Dec 2026 02:38:25 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China&#x27;s statistics bureau: china has solid basis and conditions for reaching 2026 economic growth goal</description>
     </item>
   </channel>
 </rss>
