@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 16:57:03 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 17:17:23 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Anthropic, OpenAI and Meta each disrupted Russia-linked operations. $META</title>
+      <link>https://n.instantnews24.net/n/4078</link>
+      <guid isPermaLink="false">instantnews-4078</guid>
+      <pubDate>Tue, 15 Dec 2026 17:17:23 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Anthropic, OpenAI and Meta each disrupted Russia-linked operations. $META</description>
+    </item>
     <item>
       <title>Bessent and Macron held a meeting at the US Treasury&#x27;s request - Elysee.</title>
       <link>https://n.instantnews24.net/n/4077</link>
@@ -408,14 +416,6 @@ Goldman still treats a recession as a minority scenario.</description>
       <pubDate>Tue, 15 Dec 2026 13:19:29 +0000</pubDate>
       <category>other</category>
       <description>USTR Greer speaking on Bloomberg TV</description>
-    </item>
-    <item>
-      <title>Spot silver jumps nearly 3% to $43.20/oz</title>
-      <link>https://n.instantnews24.net/n/4028</link>
-      <guid isPermaLink="false">instantnews-4028</guid>
-      <pubDate>Tue, 15 Dec 2026 13:19:23 +0000</pubDate>
-      <category>other</category>
-      <description>Spot silver jumps nearly 3% to $43.20/oz</description>
     </item>
   </channel>
 </rss>
