@@ -6,9 +6,49 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 21:40:27 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 21:50:46 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Google: Releasing Gemini Decision 2, our latest Decision model - Blog $GOOGL</title>
+      <link>https://n.instantnews24.net/n/4165</link>
+      <guid isPermaLink="false">instantnews-4165</guid>
+      <pubDate>Tue, 15 Dec 2026 21:50:46 +0000</pubDate>
+      <category>markets</category>
+      <description>Google: Releasing Gemini Decision 2, our latest Decision model - Blog $GOOGL</description>
+    </item>
+    <item>
+      <title>US API Distillate Stock Change Actual 0.255M (Forecast -, Previous 5.3M)</title>
+      <link>https://n.instantnews24.net/n/4164</link>
+      <guid isPermaLink="false">instantnews-4164</guid>
+      <pubDate>Tue, 15 Dec 2026 21:47:43 +0000</pubDate>
+      <category>markets</category>
+      <description>US API Distillate Stock Change Actual 0.255M (Forecast -, Previous 5.3M)</description>
+    </item>
+    <item>
+      <title>US API Gasoline Stock Change Actual 0.495M (Forecast -, Previous 5.1M)</title>
+      <link>https://n.instantnews24.net/n/4163</link>
+      <guid isPermaLink="false">instantnews-4163</guid>
+      <pubDate>Tue, 15 Dec 2026 21:46:42 +0000</pubDate>
+      <category>markets</category>
+      <description>US API Gasoline Stock Change Actual 0.495M (Forecast -, Previous 5.1M)</description>
+    </item>
+    <item>
+      <title>US API Cushing Stock Change Actual -0.695M (Forecast -, Previous -0.4M)</title>
+      <link>https://n.instantnews24.net/n/4162</link>
+      <guid isPermaLink="false">instantnews-4162</guid>
+      <pubDate>Tue, 15 Dec 2026 21:46:42 +0000</pubDate>
+      <category>markets</category>
+      <description>US API Cushing Stock Change Actual -0.695M (Forecast -, Previous -0.4M)</description>
+    </item>
+    <item>
+      <title>US API Crude Stock Change Actual -1.432M (Forecast 0.5M, Previous 2.2M)</title>
+      <link>https://n.instantnews24.net/n/4161</link>
+      <guid isPermaLink="false">instantnews-4161</guid>
+      <pubDate>Tue, 15 Dec 2026 21:46:42 +0000</pubDate>
+      <category>markets</category>
+      <description>US API Crude Stock Change Actual -1.432M (Forecast 0.5M, Previous 2.2M)</description>
+    </item>
     <item>
       <title>🚨 API crude oil inventories fall by 1.432 million barrels</title>
       <link>https://n.instantnews24.net/n/4160</link>
@@ -371,46 +411,6 @@ Greer favors shorter extensions to keep pressure on China to carry out its exist
       <pubDate>Tue, 15 Dec 2026 18:53:52 +0000</pubDate>
       <category>fed</category>
       <description>Fed&#x27;s Williams: Tariffs drove up US inflation, not inflation in other countries</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Williams: Critical for monetary policy to limit pass-through of supply shocks</title>
-      <link>https://n.instantnews24.net/n/4115</link>
-      <guid isPermaLink="false">instantnews-4115</guid>
-      <pubDate>Tue, 15 Dec 2026 18:50:49 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Williams: Critical for monetary policy to limit pass-through of supply shocks</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Williams: Pass-through of supply shocks takes longer to move through the system than once thought</title>
-      <link>https://n.instantnews24.net/n/4114</link>
-      <guid isPermaLink="false">instantnews-4114</guid>
-      <pubDate>Tue, 15 Dec 2026 18:49:48 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Williams: Pass-through of supply shocks takes longer to move through the system than once thought</description>
-    </item>
-    <item>
-      <title>Fitch Ratings: Uncertainty persists about timing &amp; nature of de-escalation of tensions between US &amp; Iran</title>
-      <link>https://n.instantnews24.net/n/4113</link>
-      <guid isPermaLink="false">instantnews-4113</guid>
-      <pubDate>Tue, 15 Dec 2026 18:46:45 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Fitch Ratings: Uncertainty persists about timing &amp; nature of de-escalation of tensions between US &amp; Iran</description>
-    </item>
-    <item>
-      <title>Fitch Ratings: Geopolitical disruption to global credit eases under 2027 base case; expects de-escalating US-Iran tensions to ease strains on global credit conditions</title>
-      <link>https://n.instantnews24.net/n/4112</link>
-      <guid isPermaLink="false">instantnews-4112</guid>
-      <pubDate>Tue, 15 Dec 2026 18:45:44 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Fitch Ratings: Geopolitical disruption to global credit eases under 2027 base case; expects de-escalating US-Iran tensions to ease strains on global credit conditions</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Williams: The natural rate of unemployment is a little bit under 4%</title>
-      <link>https://n.instantnews24.net/n/4111</link>
-      <guid isPermaLink="false">instantnews-4111</guid>
-      <pubDate>Tue, 15 Dec 2026 18:43:42 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Williams: The natural rate of unemployment is a little bit under 4%</description>
     </item>
   </channel>
 </rss>
