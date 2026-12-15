@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 21:20:51 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 21:25:44 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Mexican President Sheinbaum: Pact with Canada and Brazil not meant to oppose the US, trade negotiations with Washington continue</title>
+      <link>https://n.instantnews24.net/n/4157</link>
+      <guid isPermaLink="false">instantnews-4157</guid>
+      <pubDate>Tue, 15 Dec 2026 21:25:44 +0000</pubDate>
+      <category>other</category>
+      <description>Mexican President Sheinbaum: Pact with Canada and Brazil not meant to oppose the US, trade negotiations with Washington continue</description>
+    </item>
     <item>
       <title>⚠️ AHEAD</title>
       <link>https://n.instantnews24.net/n/4156</link>
@@ -403,14 +411,6 @@ Greer favors shorter extensions to keep pressure on China to carry out its exist
       <pubDate>Tue, 15 Dec 2026 18:40:39 +0000</pubDate>
       <category>fed</category>
       <description>Fed&#x27;s Williams: No labor force growth is a big change for the job market, unclear what breakeven is now.</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Williams: Stock market moves are reflecting uncertainty around AI</title>
-      <link>https://n.instantnews24.net/n/4107</link>
-      <guid isPermaLink="false">instantnews-4107</guid>
-      <pubDate>Tue, 15 Dec 2026 18:39:38 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Williams: Stock market moves are reflecting uncertainty around AI</description>
     </item>
   </channel>
 </rss>
