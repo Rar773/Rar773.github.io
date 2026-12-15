@@ -6,9 +6,41 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 01:09:58 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 01:21:09 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Shares of Tanboer Group 2437.hk to start trading at HK$11 versus offer price of HK$11 apiece</title>
+      <link>https://n.instantnews24.net/n/3924</link>
+      <guid isPermaLink="false">instantnews-3924</guid>
+      <pubDate>Tue, 15 Dec 2026 01:21:09 +0000</pubDate>
+      <category>fed</category>
+      <description>Shares of Tanboer Group 2437.hk to start trading at HK$11 versus offer price of HK$11 apiece</description>
+    </item>
+    <item>
+      <title>China&#x27;s trade-weighted CFETS renminbi index climbs to 106.07, highest since March 15, 2022 - estimates</title>
+      <link>https://n.instantnews24.net/n/3923</link>
+      <guid isPermaLink="false">instantnews-3923</guid>
+      <pubDate>Tue, 15 Dec 2026 01:19:07 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China&#x27;s trade-weighted CFETS renminbi index climbs to 106.07, highest since March 15, 2022 - estimates</description>
+    </item>
+    <item>
+      <title>Colombia&#x27;s president: signed new decree to cut public spending by 3.2 trillion</title>
+      <link>https://n.instantnews24.net/n/3922</link>
+      <guid isPermaLink="false">instantnews-3922</guid>
+      <pubDate>Tue, 15 Dec 2026 01:15:03 +0000</pubDate>
+      <category>other</category>
+      <description>Colombia&#x27;s president: signed new decree to cut public spending by 3.2 trillion</description>
+    </item>
+    <item>
+      <title>Saudi civil defense issues warning of possible threat in eastern province</title>
+      <link>https://n.instantnews24.net/n/3921</link>
+      <guid isPermaLink="false">instantnews-3921</guid>
+      <pubDate>Tue, 15 Dec 2026 01:15:03 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Saudi civil defense issues warning of possible threat in eastern province</description>
+    </item>
     <item>
       <title>Macquarie Technology Group Ltd forecasts FY27 ebitda materially in line with FY26 actuals</title>
       <link>https://n.instantnews24.net/n/3920</link>
@@ -394,38 +426,6 @@ Sees FY Adjusted EPS Above $8.10, prior above $8.10, est. $8.16</description>
       <pubDate>Mon, 14 Dec 2026 21:01:30 +0000</pubDate>
       <category>fed</category>
       <description>Fed Vice Chair for Supervision Bowman in testimony: Supervisors are engaging with firms and service providers on AI systems, frontier models and agentic tools, and related cyber threats</description>
-    </item>
-    <item>
-      <title>Trump, on chips and export controls: It&#x27;s difficult to legislate</title>
-      <link>https://n.instantnews24.net/n/3874</link>
-      <guid isPermaLink="false">instantnews-3874</guid>
-      <pubDate>Mon, 14 Dec 2026 20:53:22 +0000</pubDate>
-      <category>other</category>
-      <description>Trump, on chips and export controls: It&#x27;s difficult to legislate</description>
-    </item>
-    <item>
-      <title>Trump: Lots of people on both sides of the China chip sale issue</title>
-      <link>https://n.instantnews24.net/n/3873</link>
-      <guid isPermaLink="false">instantnews-3873</guid>
-      <pubDate>Mon, 14 Dec 2026 20:50:19 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Trump: Lots of people on both sides of the China chip sale issue</description>
-    </item>
-    <item>
-      <title>Trump: I think I would waive executive privilege for Lutnick</title>
-      <link>https://n.instantnews24.net/n/3872</link>
-      <guid isPermaLink="false">instantnews-3872</guid>
-      <pubDate>Mon, 14 Dec 2026 20:50:19 +0000</pubDate>
-      <category>other</category>
-      <description>Trump: I think I would waive executive privilege for Lutnick</description>
-    </item>
-    <item>
-      <title>US AG Blanche on Nvidia issue: Working with commerce, will keep probing $NVDA</title>
-      <link>https://n.instantnews24.net/n/3871</link>
-      <guid isPermaLink="false">instantnews-3871</guid>
-      <pubDate>Mon, 14 Dec 2026 20:49:18 +0000</pubDate>
-      <category>markets</category>
-      <description>US AG Blanche on Nvidia issue: Working with commerce, will keep probing $NVDA</description>
     </item>
   </channel>
 </rss>
