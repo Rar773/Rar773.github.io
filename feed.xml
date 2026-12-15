@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 20:38:35 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 20:53:50 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Nvidia extends favorable payment terms to Amazon $NVDA $AMZN</title>
+      <link>https://n.instantnews24.net/n/4146</link>
+      <guid isPermaLink="false">instantnews-4146</guid>
+      <pubDate>Tue, 15 Dec 2026 20:53:50 +0000</pubDate>
+      <category>markets</category>
+      <description>Nvidia extends favorable payment terms to Amazon $NVDA $AMZN</description>
+    </item>
     <item>
       <title>South Korea&#x27;s President Lee: Discussed restoring bilateral ties with China&#x27;s Xi.</title>
       <link>https://n.instantnews24.net/n/4145</link>
@@ -403,14 +411,6 @@ Greer favors shorter extensions to keep pressure on China to carry out its exist
       <pubDate>Tue, 15 Dec 2026 18:16:21 +0000</pubDate>
       <category>fed</category>
       <description>Fed&#x27;s Williams: Economy is strong, labor market is solid</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Williams: I expects inflation to ease in future, ebb to 2% in 2029.</title>
-      <link>https://n.instantnews24.net/n/4096</link>
-      <guid isPermaLink="false">instantnews-4096</guid>
-      <pubDate>Tue, 15 Dec 2026 18:16:21 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Williams: I expects inflation to ease in future, ebb to 2% in 2029.</description>
     </item>
   </channel>
 </rss>
