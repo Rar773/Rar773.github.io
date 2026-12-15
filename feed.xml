@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 21:04:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 21:10:00 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Anthropic&#x27;s market capitalization now exceeds the combined market capitalization of the whole cryptocurrency market.</title>
+      <link>https://n.instantnews24.net/n/4155</link>
+      <guid isPermaLink="false">instantnews-4155</guid>
+      <pubDate>Tue, 15 Dec 2026 21:10:00 +0000</pubDate>
+      <category>crypto</category>
+      <description>Anthropic&#x27;s market capitalization now exceeds the combined market capitalization of the whole cryptocurrency market.</description>
+    </item>
+    <item>
+      <title>China keeps trimming its US government bond holdings</title>
+      <link>https://n.instantnews24.net/n/4154</link>
+      <guid isPermaLink="false">instantnews-4154</guid>
+      <pubDate>Tue, 15 Dec 2026 21:05:43 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Holdings fell to $559 billion in October from $564 billion in September, US Treasury data shows.</description>
+    </item>
     <item>
       <title>Nvidia drops 50% from record, erasing $2.9 trillion in value $NVDA</title>
       <link>https://n.instantnews24.net/n/4153</link>
@@ -395,22 +411,6 @@ Greer favors shorter extensions to keep pressure on China to carry out its exist
       <pubDate>Tue, 15 Dec 2026 18:36:35 +0000</pubDate>
       <category>fed</category>
       <description>Fed&#x27;s Williams: Timing of big productivity gains from AI uncertain</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Williams: AI is also a source of risks next year.</title>
-      <link>https://n.instantnews24.net/n/4105</link>
-      <guid isPermaLink="false">instantnews-4105</guid>
-      <pubDate>Tue, 15 Dec 2026 18:36:35 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Williams: AI is also a source of risks next year.</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Williams: Cybersecurity is always on mind and relevant to think about</title>
-      <link>https://n.instantnews24.net/n/4104</link>
-      <guid isPermaLink="false">instantnews-4104</guid>
-      <pubDate>Tue, 15 Dec 2026 18:35:34 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Williams: Cybersecurity is always on mind and relevant to think about</description>
     </item>
   </channel>
 </rss>
