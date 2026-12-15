@@ -6,9 +6,49 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 09:07:40 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 09:22:52 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>AstraZeneca agrees to buy Rhythm Pharmaceuticals in an $11.2 billion deal.</title>
+      <link>https://n.instantnews24.net/n/4002</link>
+      <guid isPermaLink="false">instantnews-4002</guid>
+      <pubDate>Tue, 15 Dec 2026 09:22:52 +0000</pubDate>
+      <category>other</category>
+      <description>AstraZeneca agrees to buy Rhythm Pharmaceuticals in an $11.2 billion deal.</description>
+    </item>
+    <item>
+      <title>EU&#x27;s Foreign Minister Kallas: There is an opportunity to put EU/Israel relations on a new footing</title>
+      <link>https://n.instantnews24.net/n/4001</link>
+      <guid isPermaLink="false">instantnews-4001</guid>
+      <pubDate>Tue, 15 Dec 2026 09:22:36 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>EU&#x27;s Foreign Minister Kallas: There is an opportunity to put EU/Israel relations on a new footing</description>
+    </item>
+    <item>
+      <title>EU&#x27;s Foreign Minister Kallas: Recent Israel policies in the West Bank must be addressed</title>
+      <link>https://n.instantnews24.net/n/4000</link>
+      <guid isPermaLink="false">instantnews-4000</guid>
+      <pubDate>Tue, 15 Dec 2026 09:21:35 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>EU&#x27;s Foreign Minister Kallas: Recent Israel policies in the West Bank must be addressed</description>
+    </item>
+    <item>
+      <title>Oracle Corporation shares rise 3% after latest earnings report $ORCL</title>
+      <link>https://n.instantnews24.net/n/3999</link>
+      <guid isPermaLink="false">instantnews-3999</guid>
+      <pubDate>Tue, 15 Dec 2026 09:18:43 +0000</pubDate>
+      <category>markets</category>
+      <description>The company&#x27;s performance has drawn investor attention, reflecting positive market sentiment.</description>
+    </item>
+    <item>
+      <title>EU&#x27;s Von der Leyen to visit Serbia on Thursday after factory blast</title>
+      <link>https://n.instantnews24.net/n/3998</link>
+      <guid isPermaLink="false">instantnews-3998</guid>
+      <pubDate>Tue, 15 Dec 2026 09:16:30 +0000</pubDate>
+      <category>other</category>
+      <description>EU&#x27;s Von der Leyen to visit Serbia on Thursday after factory blast</description>
+    </item>
     <item>
       <title>Morgan expects the Central Bank of Turkey to start cutting interest rates in March 2027.</title>
       <link>https://n.instantnews24.net/n/3997</link>
@@ -368,46 +408,6 @@
       <pubDate>Tue, 15 Dec 2026 03:08:55 +0000</pubDate>
       <category>other</category>
       <description>India trade minister: no easing of ethanol imports from US under deal</description>
-    </item>
-    <item>
-      <title>India trade minister: safeguards included in deal to keep India&#x27;s tariff below peer economies</title>
-      <link>https://n.instantnews24.net/n/3952</link>
-      <guid isPermaLink="false">instantnews-3952</guid>
-      <pubDate>Tue, 15 Dec 2026 03:02:49 +0000</pubDate>
-      <category>other</category>
-      <description>India trade minister: safeguards included in deal to keep India&#x27;s tariff below peer economies</description>
-    </item>
-    <item>
-      <title>Minister: unconcerned about reduced US tariff rates on developed countries like Europe and Japan</title>
-      <link>https://n.instantnews24.net/n/3951</link>
-      <guid isPermaLink="false">instantnews-3951</guid>
-      <pubDate>Tue, 15 Dec 2026 02:57:44 +0000</pubDate>
-      <category>other</category>
-      <description>Minister: unconcerned about reduced US tariff rates on developed countries like Europe and Japan</description>
-    </item>
-    <item>
-      <title>China&#x27;s statistics bureau: China&#x27;s economic activity stays steady in Q4</title>
-      <link>https://n.instantnews24.net/n/3950</link>
-      <guid isPermaLink="false">instantnews-3950</guid>
-      <pubDate>Tue, 15 Dec 2026 02:40:27 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China&#x27;s statistics bureau: China&#x27;s economic activity stays steady in Q4</description>
-    </item>
-    <item>
-      <title>China&#x27;s offshore yuan slides to 6.7066 per dollar, weakest since Oct. 7</title>
-      <link>https://n.instantnews24.net/n/3949</link>
-      <guid isPermaLink="false">instantnews-3949</guid>
-      <pubDate>Tue, 15 Dec 2026 02:40:27 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China&#x27;s offshore yuan slides to 6.7066 per dollar, weakest since Oct. 7</description>
-    </item>
-    <item>
-      <title>Minister: nearly 50% of Indian exports to face no tariffs in US market</title>
-      <link>https://n.instantnews24.net/n/3948</link>
-      <guid isPermaLink="false">instantnews-3948</guid>
-      <pubDate>Tue, 15 Dec 2026 02:38:25 +0000</pubDate>
-      <category>other</category>
-      <description>Minister: nearly 50% of Indian exports to face no tariffs in US market</description>
     </item>
   </channel>
 </rss>
