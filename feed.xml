@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 12:33:12 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 12:42:23 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Iraq: Two vessels got attacked by drones in its water - INA</title>
+      <link>https://n.instantnews24.net/n/4258</link>
+      <guid isPermaLink="false">instantnews-4258</guid>
+      <pubDate>Wed, 16 Dec 2026 12:42:23 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Iraq: Two vessels got attacked by drones in its water - INA</description>
+    </item>
+    <item>
+      <title>Kushner, US envoy, says he aims to arrange an &quot;all for all&quot; prisoner of war swap between Russia and Ukraine</title>
+      <link>https://n.instantnews24.net/n/4257</link>
+      <guid isPermaLink="false">instantnews-4257</guid>
+      <pubDate>Wed, 16 Dec 2026 12:41:17 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Kushner, US envoy, says he aims to arrange an &quot;all for all&quot; prisoner of war swap between Russia and Ukraine</description>
+    </item>
+    <item>
+      <title>Billionaire Ray Dalio says the US will devalue the dollar rather than default on its debt.</title>
+      <link>https://n.instantnews24.net/n/4256</link>
+      <guid isPermaLink="false">instantnews-4256</guid>
+      <pubDate>Wed, 16 Dec 2026 12:40:29 +0000</pubDate>
+      <category>other</category>
+      <description>Billionaire Ray Dalio says the US will devalue the dollar rather than default on its debt.</description>
+    </item>
     <item>
       <title>JENSEN HUANG EXIT ODDS HIT 55% AMID FRESH CONGRESSIONAL SCRUTINY $NVDA</title>
       <link>https://n.instantnews24.net/n/4255</link>
@@ -395,30 +419,6 @@ Head of Iran&#x27;s Army Strategic Studies Centre: Tehran might carry out preemp
       <pubDate>Wed, 16 Dec 2026 04:05:55 +0000</pubDate>
       <category>geopolitics</category>
       <description>Trump has in-depth exchange on China-U.S. relations, common concerns, and reaches key consensus</description>
-    </item>
-    <item>
-      <title>New York attorney general investigates Nvidia over Huang’s interests, Megaspeed transactions $NVDA</title>
-      <link>https://n.instantnews24.net/n/4208</link>
-      <guid isPermaLink="false">instantnews-4208</guid>
-      <pubDate>Wed, 16 Dec 2026 03:58:48 +0000</pubDate>
-      <category>markets</category>
-      <description>New York attorney general investigates Nvidia over Huang’s interests, Megaspeed transactions $NVDA</description>
-    </item>
-    <item>
-      <title>Nvidia CEO Jensen Huang admits to relations with more foreign women, sparking concerns $NVDA</title>
-      <link>https://n.instantnews24.net/n/4207</link>
-      <guid isPermaLink="false">instantnews-4207</guid>
-      <pubDate>Wed, 16 Dec 2026 03:58:48 +0000</pubDate>
-      <category>markets</category>
-      <description>Nvidia CEO Jensen Huang admits to relations with more foreign women, sparking concerns $NVDA</description>
-    </item>
-    <item>
-      <title>🚨 Missile strike on industrial site in Russia&#x27;s Perm injures five, governor says</title>
-      <link>https://n.instantnews24.net/n/4206</link>
-      <guid isPermaLink="false">instantnews-4206</guid>
-      <pubDate>Wed, 16 Dec 2026 03:43:33 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Missile strike on industrial site in Russia&#x27;s Perm injures five, governor says</description>
     </item>
   </channel>
 </rss>
