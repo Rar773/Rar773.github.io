@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 11:53:35 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 12:03:45 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>US MBA 30-Yr Mortgage Rate Actual 7.32% (Forecast -, Previous 7.35%)</title>
+      <link>https://n.instantnews24.net/n/4251</link>
+      <guid isPermaLink="false">instantnews-4251</guid>
+      <pubDate>Wed, 16 Dec 2026 12:03:45 +0000</pubDate>
+      <category>markets</category>
+      <description>US MBA 30-Yr Mortgage Rate Actual 7.32% (Forecast -, Previous 7.35%)</description>
+    </item>
+    <item>
+      <title>4 state sue OpenAI, Anthropic, Google to halt AI training $GOOGL</title>
+      <link>https://n.instantnews24.net/n/4250</link>
+      <guid isPermaLink="false">instantnews-4250</guid>
+      <pubDate>Wed, 16 Dec 2026 12:03:45 +0000</pubDate>
+      <category>markets</category>
+      <description>4 state sue OpenAI, Anthropic, Google to halt AI training $GOOGL</description>
+    </item>
+    <item>
+      <title>US MBA Mortgage Applications Actual -0.9% (Forecast -, Previous -0.8%)</title>
+      <link>https://n.instantnews24.net/n/4249</link>
+      <guid isPermaLink="false">instantnews-4249</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:42 +0000</pubDate>
+      <category>markets</category>
+      <description>US MBA Mortgage Applications Actual -0.9% (Forecast -, Previous -0.8%)</description>
+    </item>
     <item>
       <title>Russia to expand port capacity for fuel imports by early 2027.</title>
       <link>https://n.instantnews24.net/n/4248</link>
@@ -386,30 +410,6 @@ Head of Iran&#x27;s Army Strategic Studies Centre: Tehran might carry out preemp
       <pubDate>Wed, 16 Dec 2026 03:10:00 +0000</pubDate>
       <category>geopolitics</category>
       <description>Taiwan stocks rebound to trade 1% higher</description>
-    </item>
-    <item>
-      <title>China&#x27;s offshore yuan CNH dips to 6.716 per dollar, weakest since Oct. 2</title>
-      <link>https://n.instantnews24.net/n/4201</link>
-      <guid isPermaLink="false">instantnews-4201</guid>
-      <pubDate>Wed, 16 Dec 2026 02:21:12 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China&#x27;s offshore yuan CNH dips to 6.716 per dollar, weakest since Oct. 2</description>
-    </item>
-    <item>
-      <title>China&#x27;s onshore yuan slides to 6.7072 per dollar, weakest since Sept. 30</title>
-      <link>https://n.instantnews24.net/n/4200</link>
-      <guid isPermaLink="false">instantnews-4200</guid>
-      <pubDate>Wed, 16 Dec 2026 01:43:35 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China&#x27;s onshore yuan slides to 6.7072 per dollar, weakest since Sept. 30</description>
-    </item>
-    <item>
-      <title>China cbank pumps 53.5 billion yuan via overnight reverse repos at 1.25%: statement</title>
-      <link>https://n.instantnews24.net/n/4199</link>
-      <guid isPermaLink="false">instantnews-4199</guid>
-      <pubDate>Wed, 16 Dec 2026 01:22:14 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China cbank pumps 53.5 billion yuan via overnight reverse repos at 1.25%: statement</description>
     </item>
   </channel>
 </rss>
