@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 06:31:50 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 07:00:24 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>UK November CPI falls 0.3% month-on-month, a bigger drop than the 0.1% decline expected and a reversal from the previous 0.5% increase</title>
+      <link>https://n.instantnews24.net/n/4228</link>
+      <guid isPermaLink="false">instantnews-4228</guid>
+      <pubDate>Wed, 16 Dec 2026 07:00:24 +0000</pubDate>
+      <category>other</category>
+      <description>Year-on-year inflation is 3.6%, just under the forecast 3.7% and unchanged from the prior reading. Core CPI is up 2.8% year-on-year, below the expected 2.9% and also unchanged from before.</description>
+    </item>
     <item>
       <title>Putin won&#x27;t deliver Federal Assembly address before year-end</title>
       <link>https://n.instantnews24.net/n/4227</link>
@@ -400,14 +408,6 @@
       <pubDate>Tue, 15 Dec 2026 23:22:16 +0000</pubDate>
       <category>other</category>
       <description>Japan PM Takaichi flagged concerns over arbitrary export limits on critical minerals, urged coordinated action at G20 meeting</description>
-    </item>
-    <item>
-      <title>alkami technology: product, engineering, and support to operate as single unit under Benjamin Conant, chief product and technology officer</title>
-      <link>https://n.instantnews24.net/n/4178</link>
-      <guid isPermaLink="false">instantnews-4178</guid>
-      <pubDate>Tue, 15 Dec 2026 23:04:59 +0000</pubDate>
-      <category>other</category>
-      <description>alkami technology: product, engineering, and support to operate as single unit under Benjamin Conant, chief product and technology officer</description>
     </item>
   </channel>
 </rss>
