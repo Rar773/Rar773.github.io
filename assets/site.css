@@ -71,7 +71,7 @@ button.hamburger { background: none; border: none; }
 /* 9 Dec: with "Articles" in the menu the nav got tight on mid-size screens ("Follow on X" broke into two lines) */
 .nav-cta { white-space: nowrap; }
 @media (min-width: 1181px) and (max-width: 1440px) { nav { padding-left: 28px !important; padding-right: 28px !important; } .nav-links { gap: 18px !important; } }
-@media (min-width: 901px) and (max-width: 1180px) { .nav-links { gap: 12px !important; } .nav-links a { font-size: 13px !important; } }
+@media (min-width: 901px) and (max-width: 1180px) { nav { padding-left: 20px !important; padding-right: 20px !important; } .nav-links { gap: 12px !important; } .nav-links a { font-size: 13px !important; } }
 @media (min-width: 901px) and (max-width: 1080px) { nav { padding-left: 14px !important; padding-right: 14px !important; } .nav-links { gap: 10px !important; } .nav-links a { font-size: 12.5px !important; } .nav-cta { padding: 6px 10px !important; } }
 @media (min-width: 901px) and (max-width: 1040px) { .nav-right .live-status { display: none; } }
 
