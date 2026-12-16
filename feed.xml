@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 20:11:01 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 20:45:35 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Rep. Meeks Releases Transcribed Huang Testimony</title>
+      <link>https://n.instantnews24.net/n/4418</link>
+      <guid isPermaLink="false">instantnews-4418</guid>
+      <pubDate>Wed, 16 Dec 2026 20:45:35 +0000</pubDate>
+      <category>other</category>
+      <description>Rep. Meeks Releases Transcribed Huang Testimony</description>
+    </item>
     <item>
       <title>US Treasury Secretary Bessent ends event in Miami.</title>
       <link>https://n.instantnews24.net/n/4417</link>
@@ -406,14 +414,6 @@ In the latest session, gold fell 2.5% and Bitcoin dropped 4.9%.</description>
       <pubDate>Wed, 16 Dec 2026 16:55:48 +0000</pubDate>
       <category>other</category>
       <description>Both companies to part in lending for 2 semiconductor plants in New York State under $550 bln in US investments that Japan pledged under tariff deal- Nikkei</description>
-    </item>
-    <item>
-      <title>JPMorgan and BofA to finance $21bn Japan-backed chip fabs in New York $BAC $JPM</title>
-      <link>https://n.instantnews24.net/n/4368</link>
-      <guid isPermaLink="false">instantnews-4368</guid>
-      <pubDate>Wed, 16 Dec 2026 16:55:48 +0000</pubDate>
-      <category>markets</category>
-      <description>JPMorgan and BofA to finance $21bn Japan-backed chip fabs in New York $BAC $JPM</description>
     </item>
   </channel>
 </rss>
