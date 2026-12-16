@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 11:06:40 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:39:28 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Iran&#x27;s IRGC escalates attacks on ports, threatens to bomb oil terminals</title>
+      <link>https://n.instantnews24.net/n/4279</link>
+      <guid isPermaLink="false">instantnews-4279</guid>
+      <pubDate>Wed, 16 Dec 2026 13:39:28 +0000</pubDate>
+      <category>energy</category>
+      <description>The Islamic Revolutionary Guard Corps (IRGC) warned it will strike oil terminals if oil exports through the Strait of Hormuz proceed without its permission. The escalation heightens concerns over geopolitical stability and regional oil supply. Developments are being monitored.</description>
+    </item>
     <item>
       <title>🚨 Robert Kiyosaki says the biggest stock market crash in U.S. history has already started</title>
       <link>https://n.instantnews24.net/n/4246</link>
@@ -240,14 +248,6 @@
       <pubDate>Fri, 11 Dec 2026 09:49:48 +0000</pubDate>
       <category>energy</category>
       <description>Iran&#x27;s Revolutionary Guards Navy: Two oil tankers hit naval mines in Strait of Hormuz, causing explosions and fires - State TV</description>
-    </item>
-    <item>
-      <title>🚨 Lukoil seeks OFAC approval to sell its international operations to the Boeli consortium, with proceeds from other asset sales earmarked for blocked accounts; the U.S. Treasury has not yet approved the transaction, though talks on separate projects continue.</title>
-      <link>https://n.instantnews24.net/n/3454</link>
-      <guid isPermaLink="false">instantnews-3454</guid>
-      <pubDate>Fri, 11 Dec 2026 09:31:09 +0000</pubDate>
-      <category>fed</category>
-      <description>Lukoil seeks OFAC approval to sell its international operations to the Boeli consortium, with proceeds from other asset sales earmarked for blocked accounts; the U.S. Treasury has not yet approved the transaction, though talks on separate projects continue.</description>
     </item>
   </channel>
 </rss>

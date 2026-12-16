@@ -6,9 +6,49 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 13:37:17 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:48:28 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Iraqi Government: Unidentified drones targeted tankers contracted by state oil marketer SOMO, including one carrying Iraqi crude</title>
+      <link>https://n.instantnews24.net/n/4283</link>
+      <guid isPermaLink="false">instantnews-4283</guid>
+      <pubDate>Wed, 16 Dec 2026 13:48:28 +0000</pubDate>
+      <category>energy</category>
+      <description>Iraqi Government: Unidentified drones targeted tankers contracted by state oil marketer SOMO, including one carrying Iraqi crude</description>
+    </item>
+    <item>
+      <title>US Treasury Secretary Bessent and UK&#x27;s Chancellor Healey talk market implications of UK&#x27;s 10-year vision</title>
+      <link>https://n.instantnews24.net/n/4282</link>
+      <guid isPermaLink="false">instantnews-4282</guid>
+      <pubDate>Wed, 16 Dec 2026 13:45:25 +0000</pubDate>
+      <category>markets</category>
+      <description>US Treasury Secretary Bessent and UK&#x27;s Chancellor Healey talk market implications of UK&#x27;s 10-year vision</description>
+    </item>
+    <item>
+      <title>Tech stocks are starting to outperform the broader market</title>
+      <link>https://n.instantnews24.net/n/4281</link>
+      <guid isPermaLink="false">instantnews-4281</guid>
+      <pubDate>Wed, 16 Dec 2026 13:44:35 +0000</pubDate>
+      <category>markets</category>
+      <description>Talk of a &quot;Santa Rally&quot; is growing as investors closely watch market trends.</description>
+    </item>
+    <item>
+      <title>US Treasury Secretary Bessent met UK&#x27;s Healey on shared economic priorities</title>
+      <link>https://n.instantnews24.net/n/4280</link>
+      <guid isPermaLink="false">instantnews-4280</guid>
+      <pubDate>Wed, 16 Dec 2026 13:41:21 +0000</pubDate>
+      <category>markets</category>
+      <description>US Treasury Secretary Bessent met UK&#x27;s Healey on shared economic priorities</description>
+    </item>
+    <item>
+      <title>🚨 Iran&#x27;s IRGC escalates attacks on ports, threatens to bomb oil terminals</title>
+      <link>https://n.instantnews24.net/n/4279</link>
+      <guid isPermaLink="false">instantnews-4279</guid>
+      <pubDate>Wed, 16 Dec 2026 13:39:28 +0000</pubDate>
+      <category>energy</category>
+      <description>The Islamic Revolutionary Guard Corps (IRGC) warned it will strike oil terminals if oil exports through the Strait of Hormuz proceed without its permission. The escalation heightens concerns over geopolitical stability and regional oil supply. Developments are being monitored.</description>
+    </item>
     <item>
       <title>Meta&#x27;s Andy Stone on data centers: Before the end of the year we&#x27;ve now met &#x27;26 capacity and are already building &#x27;27 capacity $META</title>
       <link>https://n.instantnews24.net/n/4278</link>
@@ -387,46 +427,6 @@ Head of Iran&#x27;s Army Strategic Studies Centre: Tehran might carry out preemp
       <pubDate>Wed, 16 Dec 2026 08:03:49 +0000</pubDate>
       <category>markets</category>
       <description>BofA, JPMorgan to give loans for Japan chip plant in US $JPM</description>
-    </item>
-    <item>
-      <title>Global stock index poised to finish the year in the red</title>
-      <link>https://n.instantnews24.net/n/4233</link>
-      <guid isPermaLink="false">instantnews-4233</guid>
-      <pubDate>Wed, 16 Dec 2026 07:41:52 +0000</pubDate>
-      <category>markets</category>
-      <description>Investors are watching market trends closely as economic uncertainties continue to weigh on stock performance.</description>
-    </item>
-    <item>
-      <title>AUDUSD falls to its lowest level since June 2025, with hedge funds betting on further declines</title>
-      <link>https://n.instantnews24.net/n/4232</link>
-      <guid isPermaLink="false">instantnews-4232</guid>
-      <pubDate>Wed, 16 Dec 2026 07:39:21 +0000</pubDate>
-      <category>other</category>
-      <description>Experts suggest it may be time to close short positions.</description>
-    </item>
-    <item>
-      <title>Russian benchmark IMOEX rises 0.7%</title>
-      <link>https://n.instantnews24.net/n/4231</link>
-      <guid isPermaLink="false">instantnews-4231</guid>
-      <pubDate>Wed, 16 Dec 2026 07:30:51 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Russian benchmark IMOEX rises 0.7%</description>
-    </item>
-    <item>
-      <title>UK Government: PM Burnham to set out major change in housing policy in his ten year plan.</title>
-      <link>https://n.instantnews24.net/n/4230</link>
-      <guid isPermaLink="false">instantnews-4230</guid>
-      <pubDate>Wed, 16 Dec 2026 07:23:09 +0000</pubDate>
-      <category>other</category>
-      <description>UK Government: PM Burnham to set out major change in housing policy in his ten year plan.</description>
-    </item>
-    <item>
-      <title>Bitcoin has dropped 50% this year, ranking among the worst performers of the major assets. $BTC</title>
-      <link>https://n.instantnews24.net/n/4229</link>
-      <guid isPermaLink="false">instantnews-4229</guid>
-      <pubDate>Wed, 16 Dec 2026 07:21:55 +0000</pubDate>
-      <category>crypto</category>
-      <description>The slump has raised concerns about its effectiveness as a hedge.</description>
     </item>
   </channel>
 </rss>
