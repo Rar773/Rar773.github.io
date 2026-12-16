@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 21:47:36 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 22:07:56 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Service restored to most subscribers; efforts underway to gradually restore power to remaining, Saudi state news agency citing energy ministry source</title>
+      <link>https://n.instantnews24.net/n/4429</link>
+      <guid isPermaLink="false">instantnews-4429</guid>
+      <pubDate>Wed, 16 Dec 2026 22:07:56 +0000</pubDate>
+      <category>energy</category>
+      <description>Service restored to most subscribers; efforts underway to gradually restore power to remaining, Saudi state news agency citing energy ministry source</description>
+    </item>
+    <item>
+      <title>Attack triggers power outage for limited subscribers in area: Saudi state news agency citing energy ministry source</title>
+      <link>https://n.instantnews24.net/n/4428</link>
+      <guid isPermaLink="false">instantnews-4428</guid>
+      <pubDate>Wed, 16 Dec 2026 22:05:54 +0000</pubDate>
+      <category>energy</category>
+      <description>Attack triggers power outage for limited subscribers in area: Saudi state news agency citing energy ministry source</description>
+    </item>
+    <item>
+      <title>Attack on power generation plant in Saudi Arabia&#x27;s Jazan causes no casualties: Saudi state news agency citing energy ministry source</title>
+      <link>https://n.instantnews24.net/n/4427</link>
+      <guid isPermaLink="false">instantnews-4427</guid>
+      <pubDate>Wed, 16 Dec 2026 22:04:53 +0000</pubDate>
+      <category>energy</category>
+      <description>Attack on power generation plant in Saudi Arabia&#x27;s Jazan causes no casualties: Saudi state news agency citing energy ministry source</description>
+    </item>
     <item>
       <title>US money-market fund assets down $57.63b for week ended Dec. 15 - iMoneyNet</title>
       <link>https://n.instantnews24.net/n/4426</link>
@@ -390,30 +414,6 @@ In the latest session, gold fell 2.5% and Bitcoin dropped 4.9%.</description>
       <pubDate>Wed, 16 Dec 2026 17:44:52 +0000</pubDate>
       <category>markets</category>
       <description>Nvidia&#x27;s stock has fallen 50% from its peak.</description>
-    </item>
-    <item>
-      <title>The US probes unauthorized drone near Doral after the G20 summit</title>
-      <link>https://n.instantnews24.net/n/4379</link>
-      <guid isPermaLink="false">instantnews-4379</guid>
-      <pubDate>Wed, 16 Dec 2026 17:41:33 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>The US probes unauthorized drone near Doral after the G20 summit</description>
-    </item>
-    <item>
-      <title>Mexico and Arizona sign a pact to boost the semiconductor industry.</title>
-      <link>https://n.instantnews24.net/n/4378</link>
-      <guid isPermaLink="false">instantnews-4378</guid>
-      <pubDate>Wed, 16 Dec 2026 17:40:32 +0000</pubDate>
-      <category>other</category>
-      <description>Mexico and Arizona sign a pact to boost the semiconductor industry.</description>
-    </item>
-    <item>
-      <title>Jeffries proposes no tax breaks for data centers</title>
-      <link>https://n.instantnews24.net/n/4377</link>
-      <guid isPermaLink="false">instantnews-4377</guid>
-      <pubDate>Wed, 16 Dec 2026 17:32:24 +0000</pubDate>
-      <category>other</category>
-      <description>Jeffries proposes no tax breaks for data centers</description>
     </item>
   </channel>
 </rss>
