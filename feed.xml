@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 05:09:58 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 05:26:09 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Canadian authorities are urging citizens to brace for major disruptions to essential digital services, cautioning that artificial intelligence will make cyber threats more frequent and widespread.</title>
+      <link>https://n.instantnews24.net/n/4221</link>
+      <guid isPermaLink="false">instantnews-4221</guid>
+      <pubDate>Wed, 16 Dec 2026 05:26:09 +0000</pubDate>
+      <category>other</category>
+      <description>Canadian authorities are urging citizens to brace for major disruptions to essential digital services, cautioning that artificial intelligence will make cyber threats more frequent and widespread.</description>
+    </item>
     <item>
       <title>Russian defence ministry: conducted extensive strike on Ukraine’s military targets</title>
       <link>https://n.instantnews24.net/n/4220</link>
@@ -400,14 +408,6 @@
       <pubDate>Tue, 15 Dec 2026 22:36:31 +0000</pubDate>
       <category>other</category>
       <description>Japan PM Takaichi talks with US President Trump for about 35 minutes on sidelines of G20, NHK reports citing Japan government</description>
-    </item>
-    <item>
-      <title>Amazon to face labor grievance over Chicago-area delivery drivers, NLRB emails reveal $AMZN</title>
-      <link>https://n.instantnews24.net/n/4171</link>
-      <guid isPermaLink="false">instantnews-4171</guid>
-      <pubDate>Tue, 15 Dec 2026 22:21:16 +0000</pubDate>
-      <category>markets</category>
-      <description>Amazon to face labor grievance over Chicago-area delivery drivers, NLRB emails reveal $AMZN</description>
     </item>
   </channel>
 </rss>
