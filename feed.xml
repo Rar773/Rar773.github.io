@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 01:43:35 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 02:21:12 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>China&#x27;s offshore yuan CNH dips to 6.716 per dollar, weakest since Oct. 2</title>
+      <link>https://n.instantnews24.net/n/4201</link>
+      <guid isPermaLink="false">instantnews-4201</guid>
+      <pubDate>Wed, 16 Dec 2026 02:21:12 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China&#x27;s offshore yuan CNH dips to 6.716 per dollar, weakest since Oct. 2</description>
+    </item>
     <item>
       <title>China&#x27;s onshore yuan slides to 6.7072 per dollar, weakest since Sept. 30</title>
       <link>https://n.instantnews24.net/n/4200</link>
@@ -400,14 +408,6 @@
       <pubDate>Tue, 15 Dec 2026 21:01:58 +0000</pubDate>
       <category>geopolitics</category>
       <description>China&#x27;s US Treasury securities holdings $559 bln in Oct vs 564 bln in Sept.</description>
-    </item>
-    <item>
-      <title>Japan&#x27;s US Treasury holdings 1.094 trln dlrs in Oct vs 1.063 trln in Sept.</title>
-      <link>https://n.instantnews24.net/n/4151</link>
-      <guid isPermaLink="false">instantnews-4151</guid>
-      <pubDate>Tue, 15 Dec 2026 21:01:58 +0000</pubDate>
-      <category>markets</category>
-      <description>Japan&#x27;s US Treasury holdings 1.094 trln dlrs in Oct vs 1.063 trln in Sept.</description>
     </item>
   </channel>
 </rss>
