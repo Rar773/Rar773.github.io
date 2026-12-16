@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 05:26:09 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 05:54:52 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>International managers still see the &quot;AI bubble&quot; as the top risk to global markets, a December BofA survey shows.</title>
+      <link>https://n.instantnews24.net/n/4222</link>
+      <guid isPermaLink="false">instantnews-4222</guid>
+      <pubDate>Wed, 16 Dec 2026 05:54:52 +0000</pubDate>
+      <category>other</category>
+      <description>Worries stem from fast-growing AI investments funded by debt, which is getting costlier as the Federal Reserve raises interest rates.</description>
+    </item>
     <item>
       <title>Canadian authorities are urging citizens to brace for major disruptions to essential digital services, cautioning that artificial intelligence will make cyber threats more frequent and widespread.</title>
       <link>https://n.instantnews24.net/n/4221</link>
@@ -400,14 +408,6 @@
       <pubDate>Tue, 15 Dec 2026 22:36:31 +0000</pubDate>
       <category>markets</category>
       <description>Trump: spoke with Xi about Nvidia&#x27;s Huang $NVDA</description>
-    </item>
-    <item>
-      <title>Japan PM Takaichi talks with US President Trump for about 35 minutes on sidelines of G20, NHK reports citing Japan government</title>
-      <link>https://n.instantnews24.net/n/4172</link>
-      <guid isPermaLink="false">instantnews-4172</guid>
-      <pubDate>Tue, 15 Dec 2026 22:36:31 +0000</pubDate>
-      <category>other</category>
-      <description>Japan PM Takaichi talks with US President Trump for about 35 minutes on sidelines of G20, NHK reports citing Japan government</description>
     </item>
   </channel>
 </rss>
