@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 23:55:49 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:30:23 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>US Treasury&#x27;s Bessent confirms extension of swap line with Argentina</title>
+      <link>https://n.instantnews24.net/n/4195</link>
+      <guid isPermaLink="false">instantnews-4195</guid>
+      <pubDate>Wed, 16 Dec 2026 00:30:23 +0000</pubDate>
+      <category>markets</category>
+      <description>US Treasury&#x27;s Bessent confirms extension of swap line with Argentina</description>
+    </item>
+    <item>
+      <title>China PBOC to set yuan midpoint at 6.6960 per dollar: Estimate</title>
+      <link>https://n.instantnews24.net/n/4194</link>
+      <guid isPermaLink="false">instantnews-4194</guid>
+      <pubDate>Wed, 16 Dec 2026 00:22:15 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China PBOC to set yuan midpoint at 6.6960 per dollar: Estimate</description>
+    </item>
     <item>
       <title>OpenAI privately urged Congress to scrutinize US data sales to Chinese AI firms: Business Insider</title>
       <link>https://n.instantnews24.net/n/4193</link>
@@ -392,22 +408,6 @@
       <pubDate>Tue, 15 Dec 2026 20:53:50 +0000</pubDate>
       <category>markets</category>
       <description>Nvidia extends favorable payment terms to Amazon $NVDA $AMZN</description>
-    </item>
-    <item>
-      <title>South Korea&#x27;s President Lee: Discussed restoring bilateral ties with China&#x27;s Xi.</title>
-      <link>https://n.instantnews24.net/n/4145</link>
-      <guid isPermaLink="false">instantnews-4145</guid>
-      <pubDate>Tue, 15 Dec 2026 20:38:35 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>South Korea&#x27;s President Lee: Discussed restoring bilateral ties with China&#x27;s Xi.</description>
-    </item>
-    <item>
-      <title>Ukraine&#x27;s Zelenskiy: I would never go to Moscow, ready for talks in any neutral place.</title>
-      <link>https://n.instantnews24.net/n/4144</link>
-      <guid isPermaLink="false">instantnews-4144</guid>
-      <pubDate>Tue, 15 Dec 2026 20:37:34 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Ukraine&#x27;s Zelenskiy: I would never go to Moscow, ready for talks in any neutral place.</description>
     </item>
   </channel>
 </rss>
