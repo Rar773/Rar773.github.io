@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 22:14:02 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 22:36:24 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Apollo, Goldman devise innovative structure to back $500 billion Nvidia chip project $NVDA</title>
+      <link>https://n.instantnews24.net/n/4432</link>
+      <guid isPermaLink="false">instantnews-4432</guid>
+      <pubDate>Wed, 16 Dec 2026 22:36:24 +0000</pubDate>
+      <category>markets</category>
+      <description>Apollo, Goldman devise innovative structure to back $500 billion Nvidia chip project $NVDA</description>
+    </item>
     <item>
       <title>IMF: enables immediate release of about $76.9 mln, total disbursements reach about $231.8 mln under both agreements</title>
       <link>https://n.instantnews24.net/n/4431</link>
@@ -406,14 +414,6 @@ In the latest session, gold fell 2.5% and Bitcoin dropped 4.9%.</description>
       <pubDate>Wed, 16 Dec 2026 18:01:28 +0000</pubDate>
       <category>other</category>
       <description>Le Pen would beat Lisnard 51%-49% in the French vote runoff -IFOP Poll</description>
-    </item>
-    <item>
-      <title>Russia&#x27;s Novak and Kuwait Oil Minister discuss energy cooperation</title>
-      <link>https://n.instantnews24.net/n/4382</link>
-      <guid isPermaLink="false">instantnews-4382</guid>
-      <pubDate>Wed, 16 Dec 2026 17:58:06 +0000</pubDate>
-      <category>energy</category>
-      <description>Russia&#x27;s Novak and Kuwait Oil Minister discuss energy cooperation</description>
     </item>
   </channel>
 </rss>
