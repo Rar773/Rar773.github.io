@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 08:43:55 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:05:50 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Head of Iran&#x27;s Army Strategic Studies Centre: Tehran might carry out preemptive operations against US ships enforcing maritime blockade - SNN</title>
+      <link>https://n.instantnews24.net/n/4237</link>
+      <guid isPermaLink="false">instantnews-4237</guid>
+      <pubDate>Wed, 16 Dec 2026 09:05:50 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Head of Iran&#x27;s Army Strategic Studies Centre: Tehran might carry out preemptive operations against US ships enforcing maritime blockade - SNN</description>
+    </item>
     <item>
       <title>Witkoff and Kushner have arrived in Gomel in a significant regional development</title>
       <link>https://n.instantnews24.net/n/4236</link>
@@ -400,14 +408,6 @@
       <pubDate>Tue, 15 Dec 2026 23:37:31 +0000</pubDate>
       <category>geopolitics</category>
       <description>Japan PM Takaichi: told China&#x27;s Xi Japan ready to assist in earthquake relief efforts</description>
-    </item>
-    <item>
-      <title>IMF: structural and institutional reform agenda in Argentina has intensified with approval of enhanced central bank charter</title>
-      <link>https://n.instantnews24.net/n/4187</link>
-      <guid isPermaLink="false">instantnews-4187</guid>
-      <pubDate>Tue, 15 Dec 2026 23:33:27 +0000</pubDate>
-      <category>fed</category>
-      <description>IMF: structural and institutional reform agenda in Argentina has intensified with approval of enhanced central bank charter</description>
     </item>
   </channel>
 </rss>
