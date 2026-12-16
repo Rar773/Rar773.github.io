@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 09:24:51 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:33:17 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>UK average private rents increased by 3.6% in the year to November (3.8% in the 12 months to October) - ONS</title>
+      <link>https://n.instantnews24.net/n/4243</link>
+      <guid isPermaLink="false">instantnews-4243</guid>
+      <pubDate>Wed, 16 Dec 2026 09:33:17 +0000</pubDate>
+      <category>other</category>
+      <description>UK average private rents increased by 3.6% in the year to November (3.8% in the 12 months to October) - ONS</description>
+    </item>
+    <item>
+      <title>UK economic activity slows as Composite PMI falls to 50.5 from 53.4</title>
+      <link>https://n.instantnews24.net/n/4242</link>
+      <guid isPermaLink="false">instantnews-4242</guid>
+      <pubDate>Wed, 16 Dec 2026 09:30:23 +0000</pubDate>
+      <category>other</category>
+      <description>Manufacturing PMI eased to 51.5 from 53, while Services PMI slid to 50.5 from 53.3.</description>
+    </item>
     <item>
       <title>Chip supply is projected to exceed demand by 2028, according to a forecast from Omdia.</title>
       <link>https://n.instantnews24.net/n/4241</link>
@@ -394,22 +410,6 @@ Head of Iran&#x27;s Army Strategic Studies Centre: Tehran might carry out preemp
       <pubDate>Wed, 16 Dec 2026 00:22:15 +0000</pubDate>
       <category>geopolitics</category>
       <description>China PBOC to set yuan midpoint at 6.6960 per dollar: Estimate</description>
-    </item>
-    <item>
-      <title>OpenAI privately urged Congress to scrutinize US data sales to Chinese AI firms: Business Insider</title>
-      <link>https://n.instantnews24.net/n/4193</link>
-      <guid isPermaLink="false">instantnews-4193</guid>
-      <pubDate>Tue, 15 Dec 2026 23:55:49 +0000</pubDate>
-      <category>other</category>
-      <description>OpenAI privately urged Congress to scrutinize US data sales to Chinese AI firms: Business Insider</description>
-    </item>
-    <item>
-      <title>Japan November exports to US rise 6.6% year on year: MOF</title>
-      <link>https://n.instantnews24.net/n/4192</link>
-      <guid isPermaLink="false">instantnews-4192</guid>
-      <pubDate>Tue, 15 Dec 2026 23:50:44 +0000</pubDate>
-      <category>other</category>
-      <description>Japan November exports to US rise 6.6% year on year: MOF</description>
     </item>
   </channel>
 </rss>
