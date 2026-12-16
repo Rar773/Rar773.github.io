@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 15:57:35 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 16:09:47 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>The labor department to work with firms including Anthropic and NVIDIA $NVDA $ANT</title>
+      <link>https://n.instantnews24.net/n/4360</link>
+      <guid isPermaLink="false">instantnews-4360</guid>
+      <pubDate>Wed, 16 Dec 2026 16:09:47 +0000</pubDate>
+      <category>markets</category>
+      <description>The labor department to work with firms including Anthropic and NVIDIA $NVDA $ANT</description>
+    </item>
+    <item>
+      <title>Google: Gemini Titan priced at $6 per mln input tokens, $30 per mln output tokens - Blog $GOOGL</title>
+      <link>https://n.instantnews24.net/n/4359</link>
+      <guid isPermaLink="false">instantnews-4359</guid>
+      <pubDate>Wed, 16 Dec 2026 16:03:41 +0000</pubDate>
+      <category>markets</category>
+      <description>Google: Gemini Titan priced at $6 per mln input tokens, $30 per mln output tokens - Blog $GOOGL</description>
+    </item>
+    <item>
+      <title>Google: Introducing Gemini Titanium, our frontier cybersecurity model with state-of-the-art performance for cyber defense. $GOOGL</title>
+      <link>https://n.instantnews24.net/n/4358</link>
+      <guid isPermaLink="false">instantnews-4358</guid>
+      <pubDate>Wed, 16 Dec 2026 16:02:40 +0000</pubDate>
+      <category>markets</category>
+      <description>Titanium available to approved partners through the new Fairwind Beacon tier - Blog.</description>
+    </item>
     <item>
       <title>Texas approves Chevron power plant permit for data center; plant would power Microsoft data center. $CVX $MSFT</title>
       <link>https://n.instantnews24.net/n/4357</link>
@@ -409,30 +433,6 @@ S&amp;P Global cautions that sluggish growth paired with persistent inflation co
       <pubDate>Wed, 16 Dec 2026 14:26:05 +0000</pubDate>
       <category>fed</category>
       <description>Fed&#x27;s Bowman: I won&#x27;t reveal if the outlier 2027 rate projection was hers.</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Bowman: It&#x27;s important to see how financial conditions react to past hikes before making the next move.</title>
-      <link>https://n.instantnews24.net/n/4310</link>
-      <guid isPermaLink="false">instantnews-4310</guid>
-      <pubDate>Wed, 16 Dec 2026 14:26:05 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Bowman: It&#x27;s important to see how financial conditions react to past hikes before making the next move.</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Bowman: Conditions could change to the upside or downside in 2027</title>
-      <link>https://n.instantnews24.net/n/4309</link>
-      <guid isPermaLink="false">instantnews-4309</guid>
-      <pubDate>Wed, 16 Dec 2026 14:26:05 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Bowman: Conditions could change to the upside or downside in 2027</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Bowman: Important to give energy markets time to adjust.</title>
-      <link>https://n.instantnews24.net/n/4308</link>
-      <guid isPermaLink="false">instantnews-4308</guid>
-      <pubDate>Wed, 16 Dec 2026 14:24:03 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Bowman: Important to give energy markets time to adjust.</description>
     </item>
   </channel>
 </rss>
