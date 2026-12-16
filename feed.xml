@@ -6,9 +6,57 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 04:06:56 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 04:11:18 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Trump again presses Zelensky to hold elections in Ukraine</title>
+      <link>https://n.instantnews24.net/n/4217</link>
+      <guid isPermaLink="false">instantnews-4217</guid>
+      <pubDate>Wed, 16 Dec 2026 04:11:18 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Former U.S. President Donald Trump accused Ukrainian President Volodymyr Zelensky of seeking to drag out the war indefinitely and of refusing to pursue peace because of financial backing from Europe. He claimed Zelensky&#x27;s leadership has cost nearly one million Ukrainian lives and 25% of the country&#x27;s territory.</description>
+    </item>
+    <item>
+      <title>Both sides agreed to proceed with chip collaboration</title>
+      <link>https://n.instantnews24.net/n/4216</link>
+      <guid isPermaLink="false">instantnews-4216</guid>
+      <pubDate>Wed, 16 Dec 2026 04:08:58 +0000</pubDate>
+      <category>other</category>
+      <description>Both sides agreed to proceed with chip collaboration</description>
+    </item>
+    <item>
+      <title>Trump exchanged views on Japan, Korean Peninsula</title>
+      <link>https://n.instantnews24.net/n/4215</link>
+      <guid isPermaLink="false">instantnews-4215</guid>
+      <pubDate>Wed, 16 Dec 2026 04:08:58 +0000</pubDate>
+      <category>other</category>
+      <description>Trump exchanged views on Japan, Korean Peninsula</description>
+    </item>
+    <item>
+      <title>China finance ministry offers 6-month bills at 1.0159% yield: traders</title>
+      <link>https://n.instantnews24.net/n/4214</link>
+      <guid isPermaLink="false">instantnews-4214</guid>
+      <pubDate>Wed, 16 Dec 2026 04:07:57 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China finance ministry offers 6-month bills at 1.0159% yield: traders</description>
+    </item>
+    <item>
+      <title>Xi outlines China&#x27;s stance on Taiwan</title>
+      <link>https://n.instantnews24.net/n/4213</link>
+      <guid isPermaLink="false">instantnews-4213</guid>
+      <pubDate>Wed, 16 Dec 2026 04:07:57 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Xi outlines China&#x27;s stance on Taiwan</description>
+    </item>
+    <item>
+      <title>Should respect each other&#x27;s essential interests, key concerns</title>
+      <link>https://n.instantnews24.net/n/4212</link>
+      <guid isPermaLink="false">instantnews-4212</guid>
+      <pubDate>Wed, 16 Dec 2026 04:07:57 +0000</pubDate>
+      <category>other</category>
+      <description>Should respect each other&#x27;s essential interests, key concerns</description>
+    </item>
     <item>
       <title>China, U.S. should stay dedicated to constructive strategic stability relationship</title>
       <link>https://n.instantnews24.net/n/4211</link>
@@ -360,54 +408,6 @@
       <pubDate>Tue, 15 Dec 2026 22:09:19 +0000</pubDate>
       <category>markets</category>
       <description>Binance plans to delist it on December 16.</description>
-    </item>
-    <item>
-      <title>OpenAI&#x27;s GPT-6.3 Astra can piece together shredded documents from just one overhead scan of the fragments.</title>
-      <link>https://n.instantnews24.net/n/4167</link>
-      <guid isPermaLink="false">instantnews-4167</guid>
-      <pubDate>Tue, 15 Dec 2026 22:03:35 +0000</pubDate>
-      <category>other</category>
-      <description>OpenAI&#x27;s GPT-6.3 Astra can piece together shredded documents from just one overhead scan of the fragments.</description>
-    </item>
-    <item>
-      <title>Trump: Will talk about AI with China’s President Xi.</title>
-      <link>https://n.instantnews24.net/n/4166</link>
-      <guid isPermaLink="false">instantnews-4166</guid>
-      <pubDate>Tue, 15 Dec 2026 21:59:55 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Trump: Will talk about AI with China’s President Xi.</description>
-    </item>
-    <item>
-      <title>Google: Releasing Gemini Decision 2, our latest Decision model - Blog $GOOGL</title>
-      <link>https://n.instantnews24.net/n/4165</link>
-      <guid isPermaLink="false">instantnews-4165</guid>
-      <pubDate>Tue, 15 Dec 2026 21:50:46 +0000</pubDate>
-      <category>markets</category>
-      <description>Google: Releasing Gemini Decision 2, our latest Decision model - Blog $GOOGL</description>
-    </item>
-    <item>
-      <title>US API Distillate Stock Change Actual 0.255M (Forecast -, Previous 5.3M)</title>
-      <link>https://n.instantnews24.net/n/4164</link>
-      <guid isPermaLink="false">instantnews-4164</guid>
-      <pubDate>Tue, 15 Dec 2026 21:47:43 +0000</pubDate>
-      <category>markets</category>
-      <description>US API Distillate Stock Change Actual 0.255M (Forecast -, Previous 5.3M)</description>
-    </item>
-    <item>
-      <title>US API Gasoline Stock Change Actual 0.495M (Forecast -, Previous 5.1M)</title>
-      <link>https://n.instantnews24.net/n/4163</link>
-      <guid isPermaLink="false">instantnews-4163</guid>
-      <pubDate>Tue, 15 Dec 2026 21:46:42 +0000</pubDate>
-      <category>markets</category>
-      <description>US API Gasoline Stock Change Actual 0.495M (Forecast -, Previous 5.1M)</description>
-    </item>
-    <item>
-      <title>US API Cushing Stock Change Actual -0.695M (Forecast -, Previous -0.4M)</title>
-      <link>https://n.instantnews24.net/n/4162</link>
-      <guid isPermaLink="false">instantnews-4162</guid>
-      <pubDate>Tue, 15 Dec 2026 21:46:42 +0000</pubDate>
-      <category>markets</category>
-      <description>US API Cushing Stock Change Actual -0.695M (Forecast -, Previous -0.4M)</description>
     </item>
   </channel>
 </rss>
