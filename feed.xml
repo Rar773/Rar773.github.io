@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 13:48:28 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:50:30 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Iraqi government says attacks on tankers are an attempt to disrupt oil exports</title>
+      <link>https://n.instantnews24.net/n/4284</link>
+      <guid isPermaLink="false">instantnews-4284</guid>
+      <pubDate>Wed, 16 Dec 2026 13:50:30 +0000</pubDate>
+      <category>energy</category>
+      <description>Iraqi government says attacks on tankers are an attempt to disrupt oil exports</description>
+    </item>
     <item>
       <title>Iraqi Government: Unidentified drones targeted tankers contracted by state oil marketer SOMO, including one carrying Iraqi crude</title>
       <link>https://n.instantnews24.net/n/4283</link>
@@ -419,14 +427,6 @@ Head of Iran&#x27;s Army Strategic Studies Centre: Tehran might carry out preemp
       <pubDate>Wed, 16 Dec 2026 08:34:19 +0000</pubDate>
       <category>markets</category>
       <description>NVIDIA wins court fight against EU antitrust scrutiny of Run:AI deal. $NVDA</description>
-    </item>
-    <item>
-      <title>BofA, JPMorgan to give loans for Japan chip plant in US $JPM</title>
-      <link>https://n.instantnews24.net/n/4234</link>
-      <guid isPermaLink="false">instantnews-4234</guid>
-      <pubDate>Wed, 16 Dec 2026 08:03:49 +0000</pubDate>
-      <category>markets</category>
-      <description>BofA, JPMorgan to give loans for Japan chip plant in US $JPM</description>
     </item>
   </channel>
 </rss>
