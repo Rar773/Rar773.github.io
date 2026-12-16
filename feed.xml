@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 04:11:18 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 04:17:56 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Democrats Step Up Scrutiny of Trump-Linked World Liberty Financial ($WLFI)</title>
+      <link>https://n.instantnews24.net/n/4218</link>
+      <guid isPermaLink="false">instantnews-4218</guid>
+      <pubDate>Wed, 16 Dec 2026 04:17:56 +0000</pubDate>
+      <category>markets</category>
+      <description>They are weighing ways to revoke the crypto firm&#x27;s banking license after the WLFI token&#x27;s decline and the USD1 stablecoin&#x27;s decoupling. The inquiry raises questions about the company&#x27;s regulatory future.</description>
+    </item>
     <item>
       <title>Trump again presses Zelensky to hold elections in Ukraine</title>
       <link>https://n.instantnews24.net/n/4217</link>
@@ -400,14 +408,6 @@
       <pubDate>Tue, 15 Dec 2026 22:09:19 +0000</pubDate>
       <category>geopolitics</category>
       <description>Holdings fell to $559 billion in October from $564 billion in September, according to the U.S. Treasury Department.</description>
-    </item>
-    <item>
-      <title>PNUT, once a popular meme coin, is down 35% as it joins a growing list of fading meme coins.</title>
-      <link>https://n.instantnews24.net/n/4168</link>
-      <guid isPermaLink="false">instantnews-4168</guid>
-      <pubDate>Tue, 15 Dec 2026 22:09:19 +0000</pubDate>
-      <category>markets</category>
-      <description>Binance plans to delist it on December 16.</description>
     </item>
   </channel>
 </rss>
