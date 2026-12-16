@@ -6,9 +6,41 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 16:09:47 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 16:21:59 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Google to let parents limit AI in search via Family Link $GOOGL</title>
+      <link>https://n.instantnews24.net/n/4364</link>
+      <guid isPermaLink="false">instantnews-4364</guid>
+      <pubDate>Wed, 16 Dec 2026 16:21:59 +0000</pubDate>
+      <category>markets</category>
+      <description>Google to let parents limit AI in search via Family Link $GOOGL</description>
+    </item>
+    <item>
+      <title>Goldman, Apollo weigh $17 billion chip debt deal for Anthropic. $GS $ANT</title>
+      <link>https://n.instantnews24.net/n/4363</link>
+      <guid isPermaLink="false">instantnews-4363</guid>
+      <pubDate>Wed, 16 Dec 2026 16:20:58 +0000</pubDate>
+      <category>markets</category>
+      <description>Goldman, Apollo weigh $17 billion chip debt deal for Anthropic. $GS $ANT</description>
+    </item>
+    <item>
+      <title>Iran&#x27;s President: We are at economic war with the US and EU</title>
+      <link>https://n.instantnews24.net/n/4362</link>
+      <guid isPermaLink="false">instantnews-4362</guid>
+      <pubDate>Wed, 16 Dec 2026 16:19:57 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Iran&#x27;s President: We are at economic war with the US and EU</description>
+    </item>
+    <item>
+      <title>Iran&#x27;s President: Working to open trade routes via neighbors; 75%-80% of the country&#x27;s trade was by sea</title>
+      <link>https://n.instantnews24.net/n/4361</link>
+      <guid isPermaLink="false">instantnews-4361</guid>
+      <pubDate>Wed, 16 Dec 2026 16:16:54 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Iran&#x27;s President: Working to open trade routes via neighbors; 75%-80% of the country&#x27;s trade was by sea</description>
+    </item>
     <item>
       <title>The labor department to work with firms including Anthropic and NVIDIA $NVDA $ANT</title>
       <link>https://n.instantnews24.net/n/4360</link>
@@ -401,38 +433,6 @@ S&amp;P Global cautions that sluggish growth paired with persistent inflation co
       <pubDate>Wed, 16 Dec 2026 14:36:15 +0000</pubDate>
       <category>fed</category>
       <description>Fed&#x27;s Bowman: Impact of rates on AI build-out an open question</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Bowman: I wouldn&#x27;t object to altering or getting rid of dots.</title>
-      <link>https://n.instantnews24.net/n/4314</link>
-      <guid isPermaLink="false">instantnews-4314</guid>
-      <pubDate>Wed, 16 Dec 2026 14:34:13 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Bowman: I wouldn&#x27;t object to altering or getting rid of dots.</description>
-    </item>
-    <item>
-      <title>The NASDAQ opened up 1.5%.</title>
-      <link>https://n.instantnews24.net/n/4313</link>
-      <guid isPermaLink="false">instantnews-4313</guid>
-      <pubDate>Wed, 16 Dec 2026 14:32:58 +0000</pubDate>
-      <category>markets</category>
-      <description>The NASDAQ opened up 1.5%.</description>
-    </item>
-    <item>
-      <title>Anthropic shares climb 2.6% for a fourth consecutive session of gains</title>
-      <link>https://n.instantnews24.net/n/4312</link>
-      <guid isPermaLink="false">instantnews-4312</guid>
-      <pubDate>Wed, 16 Dec 2026 14:32:28 +0000</pubDate>
-      <category>markets</category>
-      <description>Anthropic shares climb 2.6% for a fourth consecutive session of gains</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Bowman: I won&#x27;t reveal if the outlier 2027 rate projection was hers.</title>
-      <link>https://n.instantnews24.net/n/4311</link>
-      <guid isPermaLink="false">instantnews-4311</guid>
-      <pubDate>Wed, 16 Dec 2026 14:26:05 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Bowman: I won&#x27;t reveal if the outlier 2027 rate projection was hers.</description>
     </item>
   </channel>
 </rss>
