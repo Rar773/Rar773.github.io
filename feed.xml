@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 17:00:53 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 17:32:24 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Jeffries proposes no tax breaks for data centers</title>
+      <link>https://n.instantnews24.net/n/4377</link>
+      <guid isPermaLink="false">instantnews-4377</guid>
+      <pubDate>Wed, 16 Dec 2026 17:32:24 +0000</pubDate>
+      <category>other</category>
+      <description>Jeffries proposes no tax breaks for data centers</description>
+    </item>
+    <item>
+      <title>Jeffries releases &#x27;AI Bill of Rights&#x27;</title>
+      <link>https://n.instantnews24.net/n/4376</link>
+      <guid isPermaLink="false">instantnews-4376</guid>
+      <pubDate>Wed, 16 Dec 2026 17:30:22 +0000</pubDate>
+      <category>other</category>
+      <description>Jeffries releases &#x27;AI Bill of Rights&#x27;</description>
+    </item>
+    <item>
+      <title>OpenAI executives are weighing an initial public offering (IPO) as soon as this spring</title>
+      <link>https://n.instantnews24.net/n/4375</link>
+      <guid isPermaLink="false">instantnews-4375</guid>
+      <pubDate>Wed, 16 Dec 2026 17:27:03 +0000</pubDate>
+      <category>markets</category>
+      <description>Meanwhile, the WLD token has risen 2%.</description>
+    </item>
     <item>
       <title>🚨 Iran&#x27;s IRGC claims 4 oil tankers hit mines in Hormuz on Wednesday</title>
       <link>https://n.instantnews24.net/n/4374</link>
@@ -396,40 +420,6 @@ The company is working to win broader acceptance of ChatGPT agents for shopping,
 Major platforms including Amazon, eBay and United Airlines still restrict third-party AI agents.
 OpenAI is also working with Shopify on user-consent verification for AI-powered checkouts.
 McKinsey estimates AI shopping agents could generate $1 trillion in U.S. economic activity by 2030.</description>
-    </item>
-    <item>
-      <title>BITCOIN DROPS AS ODDS OF A FALL BELOW $40K JUMP $BTC</title>
-      <link>https://n.instantnews24.net/n/4327</link>
-      <guid isPermaLink="false">instantnews-4327</guid>
-      <pubDate>Wed, 16 Dec 2026 14:52:44 +0000</pubDate>
-      <category>crypto</category>
-      <description>Bitcoin lost 3.9% to $43,455 as expectations build for more Fed rate hikes and ETF outflows continue.
-Prediction market odds of Bitcoin dropping below $40,000:
-By December 20 — 34%
-By December 27 — 48%
-By January 3, 2027 — 56%
-US spot Bitcoin ETFs have seen $777.8 million in outflows over four straight days, while Ethereum fell 4% to $1,342.
-Stubborn inflation and hawkish Fed comments keep weighing on risk assets.</description>
-    </item>
-    <item>
-      <title>U.S. BUSINESS ACTIVITY WEAKENS AS FACTORY OUTPUT SHRINKS AND INPUT COSTS CLIMB</title>
-      <link>https://n.instantnews24.net/n/4326</link>
-      <guid isPermaLink="false">instantnews-4326</guid>
-      <pubDate>Wed, 16 Dec 2026 14:50:09 +0000</pubDate>
-      <category>other</category>
-      <description>U.S. economic growth cooled sharply in December, with S&amp;P Global&#x27;s Composite PMI dropping to 51.3 from 53.7, the lowest level since March.
-Manufacturing output shrank for the first time since May 2025, as the index sank to 49.2 from 53.1.
-The services PMI slipped to 51.7 from 53.8, and the manufacturing PMI eased to 52.2 from 53.8.
-Input price inflation rose to 62.1 from 61.2, even as selling-price pressures softened.
-S&amp;P Global cautions that sluggish growth paired with persistent inflation complicates the Fed&#x27;s policy outlook heading into 2027.</description>
-    </item>
-    <item>
-      <title>US S&amp;P Composite PMI Flash Actual 51.3 (Forecast 54.2, Previous 53.7)</title>
-      <link>https://n.instantnews24.net/n/4325</link>
-      <guid isPermaLink="false">instantnews-4325</guid>
-      <pubDate>Wed, 16 Dec 2026 14:45:24 +0000</pubDate>
-      <category>markets</category>
-      <description>US S&amp;P Composite PMI Flash Actual 51.3 (Forecast 54.2, Previous 53.7)</description>
     </item>
   </channel>
 </rss>
