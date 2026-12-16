@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 23:37:31 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 03:43:33 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Missile strike on industrial site in Russia&#x27;s Perm injures five, governor says</title>
+      <link>https://n.instantnews24.net/n/4206</link>
+      <guid isPermaLink="false">instantnews-4206</guid>
+      <pubDate>Wed, 16 Dec 2026 03:43:33 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Missile strike on industrial site in Russia&#x27;s Perm injures five, governor says</description>
+    </item>
     <item>
       <title>🚨 Japan PM Takaichi: told China&#x27;s Xi Japan ready to assist in earthquake relief efforts</title>
       <link>https://n.instantnews24.net/n/4188</link>
@@ -240,14 +248,6 @@
       <pubDate>Fri, 11 Dec 2026 08:54:30 +0000</pubDate>
       <category>energy</category>
       <description>Oil values are falling sharply, indicating a possible market downturn and sparking concern among investors and analysts.</description>
-    </item>
-    <item>
-      <title>🚨 UBS Global Wealth Management expects the US Fed to deliver two 25 bps rate hikes each in January and March 2027 vs. the prior forecast of a single rate hike in March</title>
-      <link>https://n.instantnews24.net/n/3444</link>
-      <guid isPermaLink="false">instantnews-3444</guid>
-      <pubDate>Fri, 11 Dec 2026 08:20:20 +0000</pubDate>
-      <category>fed</category>
-      <description>UBS Global Wealth Management expects the US Fed to deliver two 25 bps rate hikes each in January and March 2027 vs. the prior forecast of a single rate hike in March</description>
     </item>
   </channel>
 </rss>
