@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 16:21:59 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 16:52:45 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>UKMTO gets report confirming attack on tanker off Djibouti</title>
+      <link>https://n.instantnews24.net/n/4366</link>
+      <guid isPermaLink="false">instantnews-4366</guid>
+      <pubDate>Wed, 16 Dec 2026 16:52:45 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>UKMTO gets report confirming attack on tanker off Djibouti</description>
+    </item>
+    <item>
+      <title>OpenAI executives discussed springtime IPO</title>
+      <link>https://n.instantnews24.net/n/4365</link>
+      <guid isPermaLink="false">instantnews-4365</guid>
+      <pubDate>Wed, 16 Dec 2026 16:48:41 +0000</pubDate>
+      <category>markets</category>
+      <description>OpenAI executives discussed springtime IPO</description>
+    </item>
     <item>
       <title>Google to let parents limit AI in search via Family Link $GOOGL</title>
       <link>https://n.instantnews24.net/n/4364</link>
@@ -417,22 +433,6 @@ S&amp;P Global cautions that sluggish growth paired with persistent inflation co
 • New Mexico
 • Rhode Island
 • New Hampshire</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Bowman: Shouldn&#x27;t use rates to affect a particular sector</title>
-      <link>https://n.instantnews24.net/n/4316</link>
-      <guid isPermaLink="false">instantnews-4316</guid>
-      <pubDate>Wed, 16 Dec 2026 14:36:15 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Bowman: Shouldn&#x27;t use rates to affect a particular sector</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Bowman: Impact of rates on AI build-out an open question</title>
-      <link>https://n.instantnews24.net/n/4315</link>
-      <guid isPermaLink="false">instantnews-4315</guid>
-      <pubDate>Wed, 16 Dec 2026 14:36:15 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Bowman: Impact of rates on AI build-out an open question</description>
     </item>
   </channel>
 </rss>
