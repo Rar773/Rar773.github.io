@@ -130,9 +130,9 @@
       </div>
       <div class="er-day">Reported in the last days</div>
       <div class="er-list">
-        <div class="er"><span class="er-sym">HEI</span><div class="er-name">Heico Corporation<span class="er-tag tbd">Time not confirmed</span><small>Market cap $50B</small></div><div class="er-est"><b>$1.62</b>EPS estimate</div></div>
-        <div class="er"><span class="er-sym">NDSN</span><div class="er-name">Nordson Corporation<span class="er-tag tbd">Time not confirmed</span><small>Market cap $18B</small></div><div class="er-est"><b>$3.46</b>EPS estimate</div></div>
-        <div class="er done"><a class="er-sym" href="/ticker/ORCL.html">ORCL</a><div class="er-name">Oracle Corporation<span class="er-tag tbd">Time not confirmed</span><small>Market cap $328B</small></div><div class="er-est"><b>$1.56</b>EPS estimate</div><div class="er-res"><span class="er-chip beat">EPS $2.04 vs $1.89 · ▲ beat</span><span class="er-chip beat">Revenue $22.09B vs $21.31B · ▲ beat</span><a href="https://n.instantnews24.net/n/3879">Full results →</a></div></div>
+        <div class="er"><span class="er-sym">HEI</span><div class="er-name">Heico Corporation<small>Market cap $50B</small></div><div class="er-est"><b>$1.62</b>EPS estimate</div></div>
+        <div class="er"><span class="er-sym">NDSN</span><div class="er-name">Nordson Corporation<small>Market cap $18B</small></div><div class="er-est"><b>$3.46</b>EPS estimate</div></div>
+        <div class="er done"><a class="er-sym" href="/ticker/ORCL.html">ORCL</a><div class="er-name">Oracle Corporation<small>Market cap $328B</small></div><div class="er-est"><b>$2.04</b>EPS reported</div><div class="er-res"><span class="er-chip beat">EPS $2.04 vs $1.89 · ▲ beat</span><span class="er-chip beat">Revenue $22.09B vs $21.31B · ▲ beat</span><a href="https://n.instantnews24.net/n/3879">Full results →</a></div></div>
       </div>
       </div>
       <p class="dlinks">Also live: <a href="/calendar.html">US economic calendar</a> · <a href="/news.html">breaking news</a> · <a href="/ticker/">news by ticker</a> · Ask our Telegram bot <a href="https://t.me/InstantNewsLiveBot" target="_blank" rel="noopener">/why NVDA</a> to see why a stock is moving.</p>
@@ -195,10 +195,10 @@
         return (ymd === today ? 'Today · ' : (d - t === 864e5 ? 'Tomorrow · ' : '')) + base; };
       const chip = (k, r) => r ? '<span class="er-chip ' + r.beat + '">' + k + ' ' + esc(r.actual) + ' vs ' + esc(r.est) + ' · ' + ({ beat: '▲ beat', miss: '▼ miss', inline: '= in line' })[r.beat] + '</span>' : '';
       function row(e) {
-        const s = e.symbol, [lab, cls] = TIME[e.time] || TIME.tbd, r = e.result;
+        const s = e.symbol, [lab, cls] = TIME[e.time] || TIME.tbd, r = e.result, eps = r && r.eps, up = e.date >= etToday();
         return '<div class="er' + (r ? ' done' : '') + '">' + (PAGES.has(s) ? '<a class="er-sym" href="/ticker/' + s + '.html">' + s + '</a>' : '<span class="er-sym">' + s + '</span>') +
-          '<div class="er-name">' + esc(e.name) + '<span class="er-tag ' + cls + '">' + lab + '</span><small>Market cap ' + cap(e.marketCap || 0) + '</small></div>' +
-          '<div class="er-est"><b>' + esc(e.epsForecast || '—') + '</b>EPS estimate</div>' +
+          '<div class="er-name">' + esc(e.name) + (up ? '<span class="er-tag ' + cls + '">' + lab + '</span>' : '') + '<small>Market cap ' + cap(e.marketCap || 0) + '</small></div>' +
+          '<div class="er-est"><b>' + esc(eps ? eps.actual : (e.epsForecast || '—')) + '</b>' + (eps ? 'EPS reported' : 'EPS estimate') + '</div>' +
           (r ? '<div class="er-res">' + chip('EPS', r.eps) + chip('Revenue', r.rev) + '<a href="' + SHARE + '/n/' + r.id + '">Full results →</a></div>' : '') + '</div>';
       }
       function render(rows) {
