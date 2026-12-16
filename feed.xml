@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 15:47:25 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 15:57:35 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Texas approves Chevron power plant permit for data center; plant would power Microsoft data center. $CVX $MSFT</title>
+      <link>https://n.instantnews24.net/n/4357</link>
+      <guid isPermaLink="false">instantnews-4357</guid>
+      <pubDate>Wed, 16 Dec 2026 15:57:35 +0000</pubDate>
+      <category>markets</category>
+      <description>Texas approves Chevron power plant permit for data center; plant would power Microsoft data center. $CVX $MSFT</description>
+    </item>
+    <item>
+      <title>Arm Holdings: Arm and Anthropic join forces to connect AI agents to the physical world $ANT</title>
+      <link>https://n.instantnews24.net/n/4356</link>
+      <guid isPermaLink="false">instantnews-4356</guid>
+      <pubDate>Wed, 16 Dec 2026 15:52:30 +0000</pubDate>
+      <category>markets</category>
+      <description>Arm Holdings: Arm and Anthropic join forces to connect AI agents to the physical world $ANT</description>
+    </item>
     <item>
       <title>Oil and natural gas production rose at faster pace in Q4; oil and gas activity in Texas, Louisiana and New Mexico grew at slower pace - Dallas Fed Survey.</title>
       <link>https://n.instantnews24.net/n/4355</link>
@@ -417,22 +433,6 @@ S&amp;P Global cautions that sluggish growth paired with persistent inflation co
       <pubDate>Wed, 16 Dec 2026 14:24:03 +0000</pubDate>
       <category>fed</category>
       <description>Fed&#x27;s Bowman: Important to give energy markets time to adjust.</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Bowman: Important to watch conditions before hiking again</title>
-      <link>https://n.instantnews24.net/n/4307</link>
-      <guid isPermaLink="false">instantnews-4307</guid>
-      <pubDate>Wed, 16 Dec 2026 14:23:02 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Bowman: Important to watch conditions before hiking again</description>
-    </item>
-    <item>
-      <title>Micron (MU) shares jumped 6% as investors responded positively to recent developments, adding to the market&#x27;s upward momentum.</title>
-      <link>https://n.instantnews24.net/n/4306</link>
-      <guid isPermaLink="false">instantnews-4306</guid>
-      <pubDate>Wed, 16 Dec 2026 14:19:53 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Micron (MU) shares jumped 6% as investors responded positively to recent developments, adding to the market&#x27;s upward momentum.</description>
     </item>
   </channel>
 </rss>
