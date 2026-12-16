@@ -6,9 +6,59 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 15:00:39 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 15:10:01 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>📈 Nasdaq 100 +0.53% in 6 min</title>
+      <link>https://n.instantnews24.net/n/4339</link>
+      <guid isPermaLink="false">instantnews-4339</guid>
+      <pubDate>Wed, 16 Dec 2026 15:10:01 +0000</pubDate>
+      <category>markets</category>
+      <description>QQQ 635.66
+Likely driver (2 min ago):
+Xi Jinping and Donald Trump agree to continue trade talks and broaden cooperation</description>
+    </item>
+    <item>
+      <title>Xi Jinping and Donald Trump agree to continue trade talks and broaden cooperation</title>
+      <link>https://n.instantnews24.net/n/4338</link>
+      <guid isPermaLink="false">instantnews-4338</guid>
+      <pubDate>Wed, 16 Dec 2026 15:07:38 +0000</pubDate>
+      <category>other</category>
+      <description>Chinese President Xi Jinping and former U.S. President Donald Trump have agreed to keep discussing trade and expand areas of cooperation. Both leaders are looking to strengthen bilateral relations amid ongoing economic challenges. The dialogue aims to tackle key trade issues and foster a more collaborative environment between the two nations.</description>
+    </item>
+    <item>
+      <title>China&#x27;s Wang Yi: Xi and Trump agree to expand list of cooperation.</title>
+      <link>https://n.instantnews24.net/n/4337</link>
+      <guid isPermaLink="false">instantnews-4337</guid>
+      <pubDate>Wed, 16 Dec 2026 15:06:45 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China&#x27;s Wang Yi: Xi and Trump agree to expand list of cooperation.</description>
+    </item>
+    <item>
+      <title>China&#x27;s Wang Yi: Xi and Trump agree to keep dialogue on trade</title>
+      <link>https://n.instantnews24.net/n/4336</link>
+      <guid isPermaLink="false">instantnews-4336</guid>
+      <pubDate>Wed, 16 Dec 2026 15:06:45 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China&#x27;s Wang Yi: Xi and Trump agree to keep dialogue on trade</description>
+    </item>
+    <item>
+      <title>China&#x27;s President Xi concludes G20 trip, leaves Miami for Beijing</title>
+      <link>https://n.instantnews24.net/n/4335</link>
+      <guid isPermaLink="false">instantnews-4335</guid>
+      <pubDate>Wed, 16 Dec 2026 15:02:41 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China&#x27;s President Xi concludes G20 trip, leaves Miami for Beijing</description>
+    </item>
+    <item>
+      <title>Bechtel to complete Intel&#x27;s Arizona chipmaking facility. $INTC</title>
+      <link>https://n.instantnews24.net/n/4334</link>
+      <guid isPermaLink="false">instantnews-4334</guid>
+      <pubDate>Wed, 16 Dec 2026 15:01:40 +0000</pubDate>
+      <category>markets</category>
+      <description>Bechtel to complete Intel&#x27;s Arizona chipmaking facility. $INTC</description>
+    </item>
     <item>
       <title>US Business Inventories MoM Actual 0.7% (Forecast 0.7%, Previous 0.5%)</title>
       <link>https://n.instantnews24.net/n/4333</link>
@@ -377,54 +427,6 @@ S&amp;P Global cautions that sluggish growth paired with persistent inflation co
       <pubDate>Wed, 16 Dec 2026 14:02:42 +0000</pubDate>
       <category>fed</category>
       <description>Fed&#x27;s Bowman: Complex and circular financing of data-center buildout makes it harder to assess risk</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Bowman: See conditions in energy markets, durability of the buildout momentum as particularly important</title>
-      <link>https://n.instantnews24.net/n/4289</link>
-      <guid isPermaLink="false">instantnews-4289</guid>
-      <pubDate>Wed, 16 Dec 2026 14:02:42 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Bowman: See conditions in energy markets, durability of the buildout momentum as particularly important</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Bowman: Data-center buildout likely affected by increased regulation, delays from public concern and local opposition</title>
-      <link>https://n.instantnews24.net/n/4288</link>
-      <guid isPermaLink="false">instantnews-4288</guid>
-      <pubDate>Wed, 16 Dec 2026 14:01:41 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Bowman: Data-center buildout likely affected by increased regulation, delays from public concern and local opposition</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Bowman: Data-center investment returns seem centered on a few large firms, some of which have governance questions that will pose additional risk</title>
-      <link>https://n.instantnews24.net/n/4287</link>
-      <guid isPermaLink="false">instantnews-4287</guid>
-      <pubDate>Wed, 16 Dec 2026 14:01:41 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Bowman: Data-center investment returns seem centered on a few large firms, some of which have governance questions that will pose additional risk</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Bowman: Prepared to adjust views on appropriate policy path as conditions require</title>
-      <link>https://n.instantnews24.net/n/4286</link>
-      <guid isPermaLink="false">instantnews-4286</guid>
-      <pubDate>Wed, 16 Dec 2026 14:01:41 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Bowman: Prepared to adjust views on appropriate policy path as conditions require</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Bowman: Inflation pressures from tech buildout seem to persist despite early signs of slowing</title>
-      <link>https://n.instantnews24.net/n/4285</link>
-      <guid isPermaLink="false">instantnews-4285</guid>
-      <pubDate>Wed, 16 Dec 2026 14:01:41 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Bowman: Inflation pressures from tech buildout seem to persist despite early signs of slowing</description>
-    </item>
-    <item>
-      <title>Iraqi government says attacks on tankers are an attempt to disrupt oil exports</title>
-      <link>https://n.instantnews24.net/n/4284</link>
-      <guid isPermaLink="false">instantnews-4284</guid>
-      <pubDate>Wed, 16 Dec 2026 13:50:30 +0000</pubDate>
-      <category>energy</category>
-      <description>Iraqi government says attacks on tankers are an attempt to disrupt oil exports</description>
     </item>
   </channel>
 </rss>
