@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 03:43:33 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 11:06:40 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Robert Kiyosaki says the biggest stock market crash in U.S. history has already started</title>
+      <link>https://n.instantnews24.net/n/4246</link>
+      <guid isPermaLink="false">instantnews-4246</guid>
+      <pubDate>Wed, 16 Dec 2026 11:06:40 +0000</pubDate>
+      <category>markets</category>
+      <description>He warns that people who are unprepared will suffer severe consequences, while those who are ready could become incredibly wealthy.</description>
+    </item>
     <item>
       <title>🚨 Missile strike on industrial site in Russia&#x27;s Perm injures five, governor says</title>
       <link>https://n.instantnews24.net/n/4206</link>
@@ -240,14 +248,6 @@
       <pubDate>Fri, 11 Dec 2026 09:31:09 +0000</pubDate>
       <category>fed</category>
       <description>Lukoil seeks OFAC approval to sell its international operations to the Boeli consortium, with proceeds from other asset sales earmarked for blocked accounts; the U.S. Treasury has not yet approved the transaction, though talks on separate projects continue.</description>
-    </item>
-    <item>
-      <title>🚨 Oil prices plunge sharply</title>
-      <link>https://n.instantnews24.net/n/3445</link>
-      <guid isPermaLink="false">instantnews-3445</guid>
-      <pubDate>Fri, 11 Dec 2026 08:54:30 +0000</pubDate>
-      <category>energy</category>
-      <description>Oil values are falling sharply, indicating a possible market downturn and sparking concern among investors and analysts.</description>
     </item>
   </channel>
 </rss>
