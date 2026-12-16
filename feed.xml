@@ -6,9 +6,41 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 20:59:49 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 21:06:56 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Trump: China&#x27;s Xi and I discussed AI guardrails during Tuesday night dinner - Interview</title>
+      <link>https://n.instantnews24.net/n/4424</link>
+      <guid isPermaLink="false">instantnews-4424</guid>
+      <pubDate>Wed, 16 Dec 2026 21:06:56 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Trump: China&#x27;s Xi and I discussed AI guardrails during Tuesday night dinner - Interview</description>
+    </item>
+    <item>
+      <title>Trump: Xi is &#x27;inclined to do something&#x27; on AI guardrails, we&#x27;ll make a decision to do them together or separately</title>
+      <link>https://n.instantnews24.net/n/4423</link>
+      <guid isPermaLink="false">instantnews-4423</guid>
+      <pubDate>Wed, 16 Dec 2026 21:06:56 +0000</pubDate>
+      <category>other</category>
+      <description>Trump: Xi is &#x27;inclined to do something&#x27; on AI guardrails, we&#x27;ll make a decision to do them together or separately</description>
+    </item>
+    <item>
+      <title>Meta to roll out AI token budgets in January $META</title>
+      <link>https://n.instantnews24.net/n/4422</link>
+      <guid isPermaLink="false">instantnews-4422</guid>
+      <pubDate>Wed, 16 Dec 2026 21:01:51 +0000</pubDate>
+      <category>markets</category>
+      <description>Meta to roll out AI token budgets in January $META</description>
+    </item>
+    <item>
+      <title>Industrial Accelerator Act would require EVs to be assembled within the EU to qualify for public support</title>
+      <link>https://n.instantnews24.net/n/4421</link>
+      <guid isPermaLink="false">instantnews-4421</guid>
+      <pubDate>Wed, 16 Dec 2026 21:00:50 +0000</pubDate>
+      <category>other</category>
+      <description>Industrial Accelerator Act would require EVs to be assembled within the EU to qualify for public support</description>
+    </item>
     <item>
       <title>EU weighs excluding Japan, South Korea auto parts from EV incentives</title>
       <link>https://n.instantnews24.net/n/4420</link>
@@ -382,38 +414,6 @@ In the latest session, gold fell 2.5% and Bitcoin dropped 4.9%.</description>
       <pubDate>Wed, 16 Dec 2026 17:27:03 +0000</pubDate>
       <category>markets</category>
       <description>Meanwhile, the WLD token has risen 2%.</description>
-    </item>
-    <item>
-      <title>🚨 Iran&#x27;s IRGC claims 4 oil tankers hit mines in Hormuz on Wednesday</title>
-      <link>https://n.instantnews24.net/n/4374</link>
-      <guid isPermaLink="false">instantnews-4374</guid>
-      <pubDate>Wed, 16 Dec 2026 17:00:53 +0000</pubDate>
-      <category>energy</category>
-      <description>Iran&#x27;s IRGC claims 4 oil tankers hit mines in Hormuz on Wednesday</description>
-    </item>
-    <item>
-      <title>The DOJ is investigating a possible breach - Forbes</title>
-      <link>https://n.instantnews24.net/n/4373</link>
-      <guid isPermaLink="false">instantnews-4373</guid>
-      <pubDate>Wed, 16 Dec 2026 16:59:52 +0000</pubDate>
-      <category>other</category>
-      <description>The DOJ is investigating a possible breach - Forbes</description>
-    </item>
-    <item>
-      <title>The DOJ hit in AI-powered cyberattack wave - Forbes</title>
-      <link>https://n.instantnews24.net/n/4372</link>
-      <guid isPermaLink="false">instantnews-4372</guid>
-      <pubDate>Wed, 16 Dec 2026 16:58:51 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>The DOJ hit in AI-powered cyberattack wave - Forbes</description>
-    </item>
-    <item>
-      <title>JPMorgan and BofA&#x27;s portion of the funding will be guaranteed by Nippon Export and Investment Insurance to minimize risk of losses $BAC $JPM</title>
-      <link>https://n.instantnews24.net/n/4371</link>
-      <guid isPermaLink="false">instantnews-4371</guid>
-      <pubDate>Wed, 16 Dec 2026 16:56:49 +0000</pubDate>
-      <category>markets</category>
-      <description>JPMorgan and BofA&#x27;s portion of the funding will be guaranteed by Nippon Export and Investment Insurance to minimize risk of losses $BAC $JPM</description>
     </item>
   </channel>
 </rss>
