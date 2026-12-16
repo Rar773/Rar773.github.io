@@ -147,6 +147,7 @@ button.hamburger { background: none; border: none; }
 .tool-card .tool-go { font: 600 13px 'DM Sans', sans-serif; color: var(--red2); }
 .tool-card .tool-tag { font: 700 9.5px 'DM Mono', monospace; letter-spacing: .1em; color: #229ed9; text-transform: uppercase; }
 .nav-new { display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: var(--red); margin-left: 5px; vertical-align: super; }
+.nav-links a { white-space: nowrap; }
 @media (max-width: 900px) { .tools-grid { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 560px) { .tools-grid { grid-template-columns: 1fr; } .tools-box { padding: 20px 16px; } }
 
