@@ -6,9 +6,52 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 15:10:01 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 15:20:59 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Senator Warren: Lutnick to be asked about China getting Nvidia chips $NVDA</title>
+      <link>https://n.instantnews24.net/n/4344</link>
+      <guid isPermaLink="false">instantnews-4344</guid>
+      <pubDate>Wed, 16 Dec 2026 15:20:59 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Senator Warren: Lutnick to be asked about China getting Nvidia chips $NVDA</description>
+    </item>
+    <item>
+      <title>Samsung ups Texas investment to $133b; to build three more chip fabs in Texas</title>
+      <link>https://n.instantnews24.net/n/4343</link>
+      <guid isPermaLink="false">instantnews-4343</guid>
+      <pubDate>Wed, 16 Dec 2026 15:20:59 +0000</pubDate>
+      <category>other</category>
+      <description>Samsung ups Texas investment to $133b; to build three more chip fabs in Texas</description>
+    </item>
+    <item>
+      <title>OPENAI MEETS BANK PUSHBACK AS IT SEEKS TO EXPAND CREDIT AHEAD OF IPO $ORCL</title>
+      <link>https://n.instantnews24.net/n/4342</link>
+      <guid isPermaLink="false">instantnews-4342</guid>
+      <pubDate>Wed, 16 Dec 2026 15:20:12 +0000</pubDate>
+      <category>markets</category>
+      <description>Some major banks are resisting OpenAI&#x27;s effort to enlarge its $5.2 billion revolving credit facility.
+Lenders are increasingly worried about AI companies&#x27; heavy spending, growing debt exposure and long paths to profitability.
+OpenAI reportedly faces $45 billion in cash burn in 2026 and another $40 billion in 2027, even after raising approximately $11 billion at a $1.25 trillion valuation in November.
+Financing stress is also reaching its partners: Oracle&#x27;s five-year credit default swap spreads have jumped 162% over the past year, while SoftBank&#x27;s have climbed 109%.</description>
+    </item>
+    <item>
+      <title>Crypto Fear and Greed Index: 6/100 = Extreme Fear</title>
+      <link>https://n.instantnews24.net/n/4341</link>
+      <guid isPermaLink="false">instantnews-4341</guid>
+      <pubDate>Wed, 16 Dec 2026 15:18:57 +0000</pubDate>
+      <category>crypto</category>
+      <description>Crypto Fear and Greed Index: 6/100 = Extreme Fear</description>
+    </item>
+    <item>
+      <title>Saudi oil loadings rise despite ship-attack surge, images show</title>
+      <link>https://n.instantnews24.net/n/4340</link>
+      <guid isPermaLink="false">instantnews-4340</guid>
+      <pubDate>Wed, 16 Dec 2026 15:14:53 +0000</pubDate>
+      <category>energy</category>
+      <description>Saudi oil loadings rise despite ship-attack surge, images show</description>
+    </item>
     <item>
       <title>📈 Nasdaq 100 +0.53% in 6 min</title>
       <link>https://n.instantnews24.net/n/4339</link>
@@ -387,46 +430,6 @@ S&amp;P Global cautions that sluggish growth paired with persistent inflation co
       <pubDate>Wed, 16 Dec 2026 14:04:44 +0000</pubDate>
       <category>fed</category>
       <description>Fed&#x27;s Bowman: Concerned about cyber risks from AI</description>
-    </item>
-    <item>
-      <title>Adobe launches AI agent tools for brands in CX Enterprise. $ADBE</title>
-      <link>https://n.instantnews24.net/n/4294</link>
-      <guid isPermaLink="false">instantnews-4294</guid>
-      <pubDate>Wed, 16 Dec 2026 14:04:44 +0000</pubDate>
-      <category>markets</category>
-      <description>Adobe launches AI agent tools for brands in CX Enterprise. $ADBE</description>
-    </item>
-    <item>
-      <title>Lutnick held up release of recent OpenAI models</title>
-      <link>https://n.instantnews24.net/n/4293</link>
-      <guid isPermaLink="false">instantnews-4293</guid>
-      <pubDate>Wed, 16 Dec 2026 14:03:43 +0000</pubDate>
-      <category>other</category>
-      <description>Lutnick held up release of recent OpenAI models</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Bowman: Expects SI adoption to raise productivity, lower inflation pressures</title>
-      <link>https://n.instantnews24.net/n/4292</link>
-      <guid isPermaLink="false">instantnews-4292</guid>
-      <pubDate>Wed, 16 Dec 2026 14:03:43 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Bowman: Expects SI adoption to raise productivity, lower inflation pressures</description>
-    </item>
-    <item>
-      <title>Apple rolls out its Apple Home collection, available starting today. $AAPL</title>
-      <link>https://n.instantnews24.net/n/4291</link>
-      <guid isPermaLink="false">instantnews-4291</guid>
-      <pubDate>Wed, 16 Dec 2026 14:02:56 +0000</pubDate>
-      <category>markets</category>
-      <description>Apple rolls out its Apple Home collection, available starting today. $AAPL</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Bowman: Complex and circular financing of data-center buildout makes it harder to assess risk</title>
-      <link>https://n.instantnews24.net/n/4290</link>
-      <guid isPermaLink="false">instantnews-4290</guid>
-      <pubDate>Wed, 16 Dec 2026 14:02:42 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Bowman: Complex and circular financing of data-center buildout makes it harder to assess risk</description>
     </item>
   </channel>
 </rss>
