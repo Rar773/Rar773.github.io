@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 04:17:56 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 05:03:52 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>EU and UK near steel tariff agreement: Brussels trade negotiator</title>
+      <link>https://n.instantnews24.net/n/4219</link>
+      <guid isPermaLink="false">instantnews-4219</guid>
+      <pubDate>Wed, 16 Dec 2026 05:03:52 +0000</pubDate>
+      <category>other</category>
+      <description>EU and UK near steel tariff agreement: Brussels trade negotiator</description>
+    </item>
     <item>
       <title>Democrats Step Up Scrutiny of Trump-Linked World Liberty Financial ($WLFI)</title>
       <link>https://n.instantnews24.net/n/4218</link>
@@ -400,14 +408,6 @@
       <pubDate>Tue, 15 Dec 2026 22:09:19 +0000</pubDate>
       <category>crypto</category>
       <description>Bybit CEO Ben Zhou says the AI sector could keep drawing capital away from crypto for another six months.</description>
-    </item>
-    <item>
-      <title>China keeps trimming its U.S. government bond holdings</title>
-      <link>https://n.instantnews24.net/n/4169</link>
-      <guid isPermaLink="false">instantnews-4169</guid>
-      <pubDate>Tue, 15 Dec 2026 22:09:19 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Holdings fell to $559 billion in October from $564 billion in September, according to the U.S. Treasury Department.</description>
     </item>
   </channel>
 </rss>
