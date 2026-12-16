@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 12:03:45 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 12:23:04 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Sen. Tillis: Lutnick has tried to implicate Bessent</title>
+      <link>https://n.instantnews24.net/n/4253</link>
+      <guid isPermaLink="false">instantnews-4253</guid>
+      <pubDate>Wed, 16 Dec 2026 12:23:04 +0000</pubDate>
+      <category>other</category>
+      <description>Sen. Tillis: Lutnick has tried to implicate Bessent</description>
+    </item>
+    <item>
+      <title>Sen. Tillis: The idea that Huang is irreplaceable is a problem for Nvidia $NVDA</title>
+      <link>https://n.instantnews24.net/n/4252</link>
+      <guid isPermaLink="false">instantnews-4252</guid>
+      <pubDate>Wed, 16 Dec 2026 12:21:02 +0000</pubDate>
+      <category>markets</category>
+      <description>Sen. Tillis: The idea that Huang is irreplaceable is a problem for Nvidia $NVDA</description>
+    </item>
     <item>
       <title>US MBA 30-Yr Mortgage Rate Actual 7.32% (Forecast -, Previous 7.35%)</title>
       <link>https://n.instantnews24.net/n/4251</link>
@@ -394,22 +410,6 @@ Head of Iran&#x27;s Army Strategic Studies Centre: Tehran might carry out preemp
       <pubDate>Wed, 16 Dec 2026 03:42:32 +0000</pubDate>
       <category>geopolitics</category>
       <description>China finance ministry offers 2-month bills at 0.9401% yield: traders</description>
-    </item>
-    <item>
-      <title>Taiwan stocks gain over 2%</title>
-      <link>https://n.instantnews24.net/n/4203</link>
-      <guid isPermaLink="false">instantnews-4203</guid>
-      <pubDate>Wed, 16 Dec 2026 03:41:31 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Taiwan stocks gain over 2%</description>
-    </item>
-    <item>
-      <title>Taiwan stocks rebound to trade 1% higher</title>
-      <link>https://n.instantnews24.net/n/4202</link>
-      <guid isPermaLink="false">instantnews-4202</guid>
-      <pubDate>Wed, 16 Dec 2026 03:10:00 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Taiwan stocks rebound to trade 1% higher</description>
     </item>
   </channel>
 </rss>
