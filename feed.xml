@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 02:21:12 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 03:10:00 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Taiwan stocks rebound to trade 1% higher</title>
+      <link>https://n.instantnews24.net/n/4202</link>
+      <guid isPermaLink="false">instantnews-4202</guid>
+      <pubDate>Wed, 16 Dec 2026 03:10:00 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Taiwan stocks rebound to trade 1% higher</description>
+    </item>
     <item>
       <title>China&#x27;s offshore yuan CNH dips to 6.716 per dollar, weakest since Oct. 2</title>
       <link>https://n.instantnews24.net/n/4201</link>
@@ -400,14 +408,6 @@
       <pubDate>Tue, 15 Dec 2026 21:04:00 +0000</pubDate>
       <category>markets</category>
       <description>Nvidia drops 50% from record, erasing $2.9 trillion in value $NVDA</description>
-    </item>
-    <item>
-      <title>China&#x27;s US Treasury securities holdings $559 bln in Oct vs 564 bln in Sept.</title>
-      <link>https://n.instantnews24.net/n/4152</link>
-      <guid isPermaLink="false">instantnews-4152</guid>
-      <pubDate>Tue, 15 Dec 2026 21:01:58 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China&#x27;s US Treasury securities holdings $559 bln in Oct vs 564 bln in Sept.</description>
     </item>
   </channel>
 </rss>
