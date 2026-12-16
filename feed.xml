@@ -6,9 +6,41 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 12:42:23 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 12:53:34 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Rep. Landsman will introduce AI oversight bill</title>
+      <link>https://n.instantnews24.net/n/4262</link>
+      <guid isPermaLink="false">instantnews-4262</guid>
+      <pubDate>Wed, 16 Dec 2026 12:53:34 +0000</pubDate>
+      <category>other</category>
+      <description>Rep. Landsman will introduce AI oversight bill</description>
+    </item>
+    <item>
+      <title>Proposed AI oversight legislation would create an FDA-style agency for the industry</title>
+      <link>https://n.instantnews24.net/n/4261</link>
+      <guid isPermaLink="false">instantnews-4261</guid>
+      <pubDate>Wed, 16 Dec 2026 12:52:46 +0000</pubDate>
+      <category>other</category>
+      <description>The new agency would regulate artificial intelligence, aiming to ensure safety and accountability within the sector.</description>
+    </item>
+    <item>
+      <title>AI oversight bill proposes an FDA-like agency for industry</title>
+      <link>https://n.instantnews24.net/n/4260</link>
+      <guid isPermaLink="false">instantnews-4260</guid>
+      <pubDate>Wed, 16 Dec 2026 12:52:33 +0000</pubDate>
+      <category>other</category>
+      <description>AI oversight bill proposes an FDA-like agency for industry</description>
+    </item>
+    <item>
+      <title>UKMTO: It has received a report of an incident 96 NM east of Saudi Arabia&#x27;s Ras Al Khafji.</title>
+      <link>https://n.instantnews24.net/n/4259</link>
+      <guid isPermaLink="false">instantnews-4259</guid>
+      <pubDate>Wed, 16 Dec 2026 12:49:30 +0000</pubDate>
+      <category>other</category>
+      <description>UKMTO: It has received a report of an incident 96 NM east of Saudi Arabia&#x27;s Ras Al Khafji.</description>
+    </item>
     <item>
       <title>Iraq: Two vessels got attacked by drones in its water - INA</title>
       <link>https://n.instantnews24.net/n/4258</link>
@@ -387,38 +419,6 @@ Head of Iran&#x27;s Army Strategic Studies Centre: Tehran might carry out preemp
       <pubDate>Wed, 16 Dec 2026 04:07:57 +0000</pubDate>
       <category>geopolitics</category>
       <description>Xi outlines China&#x27;s stance on Taiwan</description>
-    </item>
-    <item>
-      <title>Should respect each other&#x27;s essential interests, key concerns</title>
-      <link>https://n.instantnews24.net/n/4212</link>
-      <guid isPermaLink="false">instantnews-4212</guid>
-      <pubDate>Wed, 16 Dec 2026 04:07:57 +0000</pubDate>
-      <category>other</category>
-      <description>Should respect each other&#x27;s essential interests, key concerns</description>
-    </item>
-    <item>
-      <title>China, U.S. should stay dedicated to constructive strategic stability relationship</title>
-      <link>https://n.instantnews24.net/n/4211</link>
-      <guid isPermaLink="false">instantnews-4211</guid>
-      <pubDate>Wed, 16 Dec 2026 04:06:56 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China, U.S. should stay dedicated to constructive strategic stability relationship</description>
-    </item>
-    <item>
-      <title>Xi: this year marks a historic, landmark year in China-US relations</title>
-      <link>https://n.instantnews24.net/n/4210</link>
-      <guid isPermaLink="false">instantnews-4210</guid>
-      <pubDate>Wed, 16 Dec 2026 04:06:56 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Xi: this year marks a historic, landmark year in China-US relations</description>
-    </item>
-    <item>
-      <title>Trump has in-depth exchange on China-U.S. relations, common concerns, and reaches key consensus</title>
-      <link>https://n.instantnews24.net/n/4209</link>
-      <guid isPermaLink="false">instantnews-4209</guid>
-      <pubDate>Wed, 16 Dec 2026 04:05:55 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Trump has in-depth exchange on China-U.S. relations, common concerns, and reaches key consensus</description>
     </item>
   </channel>
 </rss>
