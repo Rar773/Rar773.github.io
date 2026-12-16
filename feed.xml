@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 07:21:55 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 07:30:51 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Russian benchmark IMOEX rises 0.7%</title>
+      <link>https://n.instantnews24.net/n/4231</link>
+      <guid isPermaLink="false">instantnews-4231</guid>
+      <pubDate>Wed, 16 Dec 2026 07:30:51 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Russian benchmark IMOEX rises 0.7%</description>
+    </item>
+    <item>
+      <title>UK Government: PM Burnham to set out major change in housing policy in his ten year plan.</title>
+      <link>https://n.instantnews24.net/n/4230</link>
+      <guid isPermaLink="false">instantnews-4230</guid>
+      <pubDate>Wed, 16 Dec 2026 07:23:09 +0000</pubDate>
+      <category>other</category>
+      <description>UK Government: PM Burnham to set out major change in housing policy in his ten year plan.</description>
+    </item>
     <item>
       <title>Bitcoin has dropped 50% this year, ranking among the worst performers of the major assets. $BTC</title>
       <link>https://n.instantnews24.net/n/4229</link>
@@ -392,22 +408,6 @@
       <pubDate>Tue, 15 Dec 2026 23:29:23 +0000</pubDate>
       <category>other</category>
       <description>Japan PM Takaichi: outlined Japan’s planned update to national security strategy to President Trump</description>
-    </item>
-    <item>
-      <title>Australian court directs two Cofco subsidiaries to pay A$15 million for manipulating wheat futures prices</title>
-      <link>https://n.instantnews24.net/n/4181</link>
-      <guid isPermaLink="false">instantnews-4181</guid>
-      <pubDate>Tue, 15 Dec 2026 23:27:21 +0000</pubDate>
-      <category>other</category>
-      <description>Australian court directs two Cofco subsidiaries to pay A$15 million for manipulating wheat futures prices</description>
-    </item>
-    <item>
-      <title>Japan PM Takaichi: called on G20 for unified response to critical mineral supply limits</title>
-      <link>https://n.instantnews24.net/n/4180</link>
-      <guid isPermaLink="false">instantnews-4180</guid>
-      <pubDate>Tue, 15 Dec 2026 23:26:20 +0000</pubDate>
-      <category>other</category>
-      <description>Japan PM Takaichi: called on G20 for unified response to critical mineral supply limits</description>
     </item>
   </channel>
 </rss>
