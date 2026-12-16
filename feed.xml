@@ -6,9 +6,75 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 14:50:09 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 15:00:39 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>US Business Inventories MoM Actual 0.7% (Forecast 0.7%, Previous 0.5%)</title>
+      <link>https://n.instantnews24.net/n/4333</link>
+      <guid isPermaLink="false">instantnews-4333</guid>
+      <pubDate>Wed, 16 Dec 2026 15:00:39 +0000</pubDate>
+      <category>markets</category>
+      <description>US Business Inventories MoM Actual 0.7% (Forecast 0.7%, Previous 0.5%)</description>
+    </item>
+    <item>
+      <title>US NAHB Housing Market Index Actual 24 (Forecast 25, Previous 25)</title>
+      <link>https://n.instantnews24.net/n/4332</link>
+      <guid isPermaLink="false">instantnews-4332</guid>
+      <pubDate>Wed, 16 Dec 2026 15:00:39 +0000</pubDate>
+      <category>markets</category>
+      <description>US NAHB Housing Market Index Actual 24 (Forecast 25, Previous 25)</description>
+    </item>
+    <item>
+      <title>Fed&#x27;s Bowman: Important to adjust policy gradually when we do</title>
+      <link>https://n.instantnews24.net/n/4331</link>
+      <guid isPermaLink="false">instantnews-4331</guid>
+      <pubDate>Wed, 16 Dec 2026 14:57:36 +0000</pubDate>
+      <category>fed</category>
+      <description>Fed&#x27;s Bowman: Important to adjust policy gradually when we do</description>
+    </item>
+    <item>
+      <title>Fed&#x27;s Bowman: We don&#x27;t have the ability to collect all data on AI debt</title>
+      <link>https://n.instantnews24.net/n/4330</link>
+      <guid isPermaLink="false">instantnews-4330</guid>
+      <pubDate>Wed, 16 Dec 2026 14:56:35 +0000</pubDate>
+      <category>fed</category>
+      <description>Fed&#x27;s Bowman: We don&#x27;t have the ability to collect all data on AI debt</description>
+    </item>
+    <item>
+      <title>S&amp;P 500 slips back into negative territory</title>
+      <link>https://n.instantnews24.net/n/4329</link>
+      <guid isPermaLink="false">instantnews-4329</guid>
+      <pubDate>Wed, 16 Dec 2026 14:56:31 +0000</pubDate>
+      <category>markets</category>
+      <description>The decline follows a period of market volatility, raising concerns among investors.</description>
+    </item>
+    <item>
+      <title>OPENAI CUTS WEBSITE BLOCKING OF CHATGPT AI AGENTS BY MORE THAN HALF $AMZN</title>
+      <link>https://n.instantnews24.net/n/4328</link>
+      <guid isPermaLink="false">instantnews-4328</guid>
+      <pubDate>Wed, 16 Dec 2026 14:54:56 +0000</pubDate>
+      <category>markets</category>
+      <description>OpenAI says it lowered AI agent blocking rates by more than 50% across the world&#x27;s top 1,000 websites in just a few weeks in November.
+The company is working to win broader acceptance of ChatGPT agents for shopping, booking reservations and completing online transactions.
+Major platforms including Amazon, eBay and United Airlines still restrict third-party AI agents.
+OpenAI is also working with Shopify on user-consent verification for AI-powered checkouts.
+McKinsey estimates AI shopping agents could generate $1 trillion in U.S. economic activity by 2030.</description>
+    </item>
+    <item>
+      <title>BITCOIN DROPS AS ODDS OF A FALL BELOW $40K JUMP $BTC</title>
+      <link>https://n.instantnews24.net/n/4327</link>
+      <guid isPermaLink="false">instantnews-4327</guid>
+      <pubDate>Wed, 16 Dec 2026 14:52:44 +0000</pubDate>
+      <category>crypto</category>
+      <description>Bitcoin lost 3.9% to $43,455 as expectations build for more Fed rate hikes and ETF outflows continue.
+Prediction market odds of Bitcoin dropping below $40,000:
+By December 20 — 34%
+By December 27 — 48%
+By January 3, 2027 — 56%
+US spot Bitcoin ETFs have seen $777.8 million in outflows over four straight days, while Ethereum fell 4% to $1,342.
+Stubborn inflation and hawkish Fed comments keep weighing on risk assets.</description>
+    </item>
     <item>
       <title>U.S. BUSINESS ACTIVITY WEAKENS AS FACTORY OUTPUT SHRINKS AND INPUT COSTS CLIMB</title>
       <link>https://n.instantnews24.net/n/4326</link>
@@ -359,63 +425,6 @@ S&amp;P Global cautions that sluggish growth paired with persistent inflation co
       <pubDate>Wed, 16 Dec 2026 13:50:30 +0000</pubDate>
       <category>energy</category>
       <description>Iraqi government says attacks on tankers are an attempt to disrupt oil exports</description>
-    </item>
-    <item>
-      <title>Iraqi Government: Unidentified drones targeted tankers contracted by state oil marketer SOMO, including one carrying Iraqi crude</title>
-      <link>https://n.instantnews24.net/n/4283</link>
-      <guid isPermaLink="false">instantnews-4283</guid>
-      <pubDate>Wed, 16 Dec 2026 13:48:28 +0000</pubDate>
-      <category>energy</category>
-      <description>Iraqi Government: Unidentified drones targeted tankers contracted by state oil marketer SOMO, including one carrying Iraqi crude</description>
-    </item>
-    <item>
-      <title>US Treasury Secretary Bessent and UK&#x27;s Chancellor Healey talk market implications of UK&#x27;s 10-year vision</title>
-      <link>https://n.instantnews24.net/n/4282</link>
-      <guid isPermaLink="false">instantnews-4282</guid>
-      <pubDate>Wed, 16 Dec 2026 13:45:25 +0000</pubDate>
-      <category>markets</category>
-      <description>US Treasury Secretary Bessent and UK&#x27;s Chancellor Healey talk market implications of UK&#x27;s 10-year vision</description>
-    </item>
-    <item>
-      <title>Tech stocks are starting to outperform the broader market</title>
-      <link>https://n.instantnews24.net/n/4281</link>
-      <guid isPermaLink="false">instantnews-4281</guid>
-      <pubDate>Wed, 16 Dec 2026 13:44:35 +0000</pubDate>
-      <category>markets</category>
-      <description>Talk of a &quot;Santa Rally&quot; is growing as investors closely watch market trends.</description>
-    </item>
-    <item>
-      <title>US Treasury Secretary Bessent met UK&#x27;s Healey on shared economic priorities</title>
-      <link>https://n.instantnews24.net/n/4280</link>
-      <guid isPermaLink="false">instantnews-4280</guid>
-      <pubDate>Wed, 16 Dec 2026 13:41:21 +0000</pubDate>
-      <category>markets</category>
-      <description>US Treasury Secretary Bessent met UK&#x27;s Healey on shared economic priorities</description>
-    </item>
-    <item>
-      <title>🚨 Iran&#x27;s IRGC escalates attacks on ports, threatens to bomb oil terminals</title>
-      <link>https://n.instantnews24.net/n/4279</link>
-      <guid isPermaLink="false">instantnews-4279</guid>
-      <pubDate>Wed, 16 Dec 2026 13:39:28 +0000</pubDate>
-      <category>energy</category>
-      <description>The Islamic Revolutionary Guard Corps (IRGC) warned it will strike oil terminals if oil exports through the Strait of Hormuz proceed without its permission. The escalation heightens concerns over geopolitical stability and regional oil supply. Developments are being monitored.</description>
-    </item>
-    <item>
-      <title>Meta&#x27;s Andy Stone on data centers: Before the end of the year we&#x27;ve now met &#x27;26 capacity and are already building &#x27;27 capacity $META</title>
-      <link>https://n.instantnews24.net/n/4278</link>
-      <guid isPermaLink="false">instantnews-4278</guid>
-      <pubDate>Wed, 16 Dec 2026 13:37:17 +0000</pubDate>
-      <category>markets</category>
-      <description>Meta&#x27;s Andy Stone on data centers: Before the end of the year we&#x27;ve now met &#x27;26 capacity and are already building &#x27;27 capacity $META</description>
-    </item>
-    <item>
-      <title>Meta has hit its 2026 AI data center capacity targets ahead of schedule $META</title>
-      <link>https://n.instantnews24.net/n/4277</link>
-      <guid isPermaLink="false">instantnews-4277</guid>
-      <pubDate>Wed, 16 Dec 2026 13:36:34 +0000</pubDate>
-      <category>markets</category>
-      <description>The company is already building capacity for 2027.
-*recognized as extremist and banned in Russia</description>
     </item>
   </channel>
 </rss>
