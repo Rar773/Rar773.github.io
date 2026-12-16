@@ -6,9 +6,45 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 13:02:44 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:18:06 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>$ORCL $NVDA - ORACLE&#x27;S AI BUILDOUT LEANS MORE AND MORE ON NVIDIA</title>
+      <link>https://n.instantnews24.net/n/4267</link>
+      <guid isPermaLink="false">instantnews-4267</guid>
+      <pubDate>Wed, 16 Dec 2026 13:18:06 +0000</pubDate>
+      <category>markets</category>
+      <description>Nvidia reportedly extended $15.7 billion in vendor financing to Oracle, close to 63% of Oracle&#x27;s planned $25 billion in supplier financing.
+Oracle&#x27;s AI infrastructure obligations keep piling up: $134.9 billion in debt, $53 billion in lease liabilities and a further $263 billion in future lease commitments.
+The company also posted a quarterly free cash flow burn of $24.4 billion while aiming for $90–95 billion in annual capital spending.
+Nvidia&#x27;s role goes beyond selling chips: it has invested in OpenAI, reportedly Oracle&#x27;s biggest AI customer, and may also be helping fund Oracle&#x27;s infrastructure.
+The $15.7 billion facility was still undrawn as of November 30, yet the deal underscores deepening financial interdependence across the AI ecosystem.</description>
+    </item>
+    <item>
+      <title>Brazil&#x27;s Lula considering restricting rare earth exports to US tech in retaliation to Trump&#x27;s tariffs</title>
+      <link>https://n.instantnews24.net/n/4266</link>
+      <guid isPermaLink="false">instantnews-4266</guid>
+      <pubDate>Wed, 16 Dec 2026 13:15:56 +0000</pubDate>
+      <category>other</category>
+      <description>Brazil&#x27;s Lula considering restricting rare earth exports to US tech in retaliation to Trump&#x27;s tariffs</description>
+    </item>
+    <item>
+      <title>Salesforce expands Marketing Cloud with AI agents $CRM</title>
+      <link>https://n.instantnews24.net/n/4265</link>
+      <guid isPermaLink="false">instantnews-4265</guid>
+      <pubDate>Wed, 16 Dec 2026 13:13:54 +0000</pubDate>
+      <category>markets</category>
+      <description>Salesforce expands Marketing Cloud with AI agents $CRM</description>
+    </item>
+    <item>
+      <title>Japan&#x27;s Remixpoint keeps buying BTC. $BTC</title>
+      <link>https://n.instantnews24.net/n/4264</link>
+      <guid isPermaLink="false">instantnews-4264</guid>
+      <pubDate>Wed, 16 Dec 2026 13:09:56 +0000</pubDate>
+      <category>crypto</category>
+      <description>Japan&#x27;s Remixpoint keeps buying BTC. $BTC</description>
+    </item>
     <item>
       <title>Deloitte announces strategic relationship with AMD to accelerate enterprise AI with core-optimized infrastructure for the hybrid era $AMD</title>
       <link>https://n.instantnews24.net/n/4263</link>
@@ -387,38 +423,6 @@ Head of Iran&#x27;s Army Strategic Studies Centre: Tehran might carry out preemp
       <pubDate>Wed, 16 Dec 2026 04:17:56 +0000</pubDate>
       <category>markets</category>
       <description>They are weighing ways to revoke the crypto firm&#x27;s banking license after the WLFI token&#x27;s decline and the USD1 stablecoin&#x27;s decoupling. The inquiry raises questions about the company&#x27;s regulatory future.</description>
-    </item>
-    <item>
-      <title>Trump again presses Zelensky to hold elections in Ukraine</title>
-      <link>https://n.instantnews24.net/n/4217</link>
-      <guid isPermaLink="false">instantnews-4217</guid>
-      <pubDate>Wed, 16 Dec 2026 04:11:18 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Former U.S. President Donald Trump accused Ukrainian President Volodymyr Zelensky of seeking to drag out the war indefinitely and of refusing to pursue peace because of financial backing from Europe. He claimed Zelensky&#x27;s leadership has cost nearly one million Ukrainian lives and 25% of the country&#x27;s territory.</description>
-    </item>
-    <item>
-      <title>Both sides agreed to proceed with chip collaboration</title>
-      <link>https://n.instantnews24.net/n/4216</link>
-      <guid isPermaLink="false">instantnews-4216</guid>
-      <pubDate>Wed, 16 Dec 2026 04:08:58 +0000</pubDate>
-      <category>other</category>
-      <description>Both sides agreed to proceed with chip collaboration</description>
-    </item>
-    <item>
-      <title>Trump exchanged views on Japan, Korean Peninsula</title>
-      <link>https://n.instantnews24.net/n/4215</link>
-      <guid isPermaLink="false">instantnews-4215</guid>
-      <pubDate>Wed, 16 Dec 2026 04:08:58 +0000</pubDate>
-      <category>other</category>
-      <description>Trump exchanged views on Japan, Korean Peninsula</description>
-    </item>
-    <item>
-      <title>China finance ministry offers 6-month bills at 1.0159% yield: traders</title>
-      <link>https://n.instantnews24.net/n/4214</link>
-      <guid isPermaLink="false">instantnews-4214</guid>
-      <pubDate>Wed, 16 Dec 2026 04:07:57 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China finance ministry offers 6-month bills at 1.0159% yield: traders</description>
     </item>
   </channel>
 </rss>
