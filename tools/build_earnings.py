@@ -174,6 +174,7 @@ def main():
                    "Earnings <span>Calendar</span>",
                    "Big US companies reporting in the next two weeks — the EPS estimate before, and the actual numbers with beat or miss the moment they are out.",
                    body, ld)
+    html = html.replace('<li><a href="/earnings.html">Earnings</a></li>', '<li><a href="/earnings.html" class="active" aria-current="page">Earnings</a></li>')
     changed = []
     bd.write("earnings.html", html, changed)
     print("earnings.html", "updated" if changed else "unchanged", len(rows), "rows")

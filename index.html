@@ -753,6 +753,7 @@
     <a href="/moo-moc.html">Markets</a>
     <a href="/crypto-options.html">Options</a>
     <a href="/calendar.html">Calendar</a>
+    <a href="/earnings.html">Earnings</a>
     <a href="/tools.html">Tools</a>
     <a href="/index.html#faq">About</a>
     <a href="https://x.com/InstantNews73" target="_blank" rel="noopener" class="mobile-cta">Follow on X</a>
@@ -770,6 +771,7 @@
       <li><a href="/moo-moc.html">Markets</a></li>
       <li><a href="/crypto-options.html">Options</a></li>
       <li><a href="/calendar.html">Calendar</a></li>
+      <li><a href="/earnings.html">Earnings</a></li>
       <li><a href="/tools.html">Tools<span class="nav-new" aria-hidden="true"></span></a></li>
       <li><a href="/index.html#faq">About</a></li>
         <li><a href="https://x.com/InstantNews73" target="_blank" rel="noopener" class="nav-cta">Follow on X</a></li>
@@ -821,7 +823,6 @@
         <a class="tool-card" href="/ticker/"><span class="tool-ico" aria-hidden="true">🏷️</span><span class="tool-tag">Web</span><h3>News by ticker</h3><p>Every stock and coin in the news on its own page — Nvidia, Tesla, Apple, Bitcoin and more.</p><span class="tool-go">Browse tickers →</span></a>
         <a class="tool-card" href="/embed.html"><span class="tool-ico" aria-hidden="true">🧩</span><span class="tool-tag">Your website</span><h3>Free news widget</h3><p>Live headlines, HIGH ALERTs or the US calendar on your own site or blog. Copy one line of code.</p><span class="tool-go">Get the widget →</span></a>
         <a class="tool-card" href="/alerts.html#browser"><span class="tool-ico" aria-hidden="true">🚨</span><span class="tool-tag">Browser · Phone · New</span><h3>Alerts without Telegram</h3><p>HIGH ALERTs as notifications on your computer or phone, straight from our website. One click, no account.</p><span class="tool-go">Turn on alerts →</span></a>
-        <a class="tool-card" href="/earnings.html" style="grid-column:1/-1"><span class="tool-ico" aria-hidden="true">💼</span><span class="tool-tag">Web · New</span><h3>Earnings calendar</h3><p>Big US companies reporting this week, EPS estimates, and the actual numbers with beat or miss the moment they are out.</p><span class="tool-go">See who reports →</span></a>
       </div>
     </div>
   </section>
@@ -847,6 +848,26 @@
         <div id="dash-brief"><div class="empty">Loading…</div></div>
       </div>
     </div>
+  </section>
+
+  <section class="section" aria-labelledby="earn-title" id="earnings">
+    <div class="section-label">// Earnings</div>
+    <h2 class="section-title" id="earn-title">Earnings This Week</h2>
+    <p class="earn-sub">Big US companies reporting next — EPS estimate before, beat or miss the moment results are out.</p>
+    <div class="earn-grid" id="home-earn"><div class="empty">Loading…</div></div>
+    <a class="card-link" href="/earnings.html" style="display:inline-block;margin-top:18px">Full earnings calendar →</a>
+    <style>
+      .earn-sub { color: var(--gray); font-size: 14px; margin: -6px 0 18px; }
+      .earn-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+      .earn-c { background: var(--bg2); border: 1px solid var(--border); border-radius: 12px; padding: 16px; text-decoration: none; color: inherit; display: flex; flex-direction: column; gap: 4px; transition: border-color .2s; }
+      .earn-c:hover { border-color: rgba(255,45,45,.4); }
+      .earn-c b { font: 600 18px 'DM Mono', monospace; color: var(--white); }
+      .earn-c .n { font-size: 13px; color: #ccc; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+      .earn-c .w { font: 11px 'DM Mono', monospace; color: var(--gray); letter-spacing: .04em; text-transform: uppercase; margin-top: 6px; }
+      .earn-c .e { font: 13px 'DM Mono', monospace; color: var(--gray); } .earn-c .e span { color: var(--white); }
+      .earn-c .r { font: 12px 'DM Mono', monospace; margin-top: 4px; } .earn-c .r.beat { color: var(--green2); } .earn-c .r.miss { color: var(--red2); }
+      @media (max-width: 900px) { .earn-grid { grid-template-columns: 1fr 1fr; } }
+    </style>
   </section>
 
   <section class="section" aria-labelledby="art-title" id="articles-sec" hidden>
@@ -989,6 +1010,26 @@
       } catch { el.innerHTML = '<div class="empty">Calendar unavailable.</div>'; }
     }
     function fmtM(v) { const a = Math.abs(v); return (v < 0 ? '−' : '+') + '$' + (a >= 1000 ? (a / 1000).toFixed(2) + 'B' : a + 'M'); }
+    async function loadEarn() {
+      const el = document.getElementById('home-earn');
+      try {
+        const rows = await api('/api/earnings?days=7');
+        const today = new Date().toLocaleDateString('en-CA', { timeZone: 'America/New_York' });
+        const day = d => { const x = new Date(d + 'T12:00:00Z'); return d === today ? 'Today' : x.toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', timeZone: 'UTC' }); };
+        const when = { bmo: 'before open', amc: 'after close', tbd: '' };
+        const done = rows.filter(e => e.result && e.result.eps).sort((a, b) => a.date < b.date ? 1 : -1).slice(0, 2);
+        const up = rows.filter(e => e.date >= today && !e.result).slice(0, 8 - done.length);
+        const card = e => {
+          const r = e.result && e.result.eps;
+          return '<a class="earn-c" href="' + (r ? 'https://n.instantnews24.net/n/' + e.result.id : '/earnings.html') + '"><b>$' + esc(e.symbol) + '</b><span class="n">' + esc(e.name) + '</span>' +
+            '<span class="w">' + esc(day(e.date)) + (when[e.time] ? ' · ' + when[e.time] : '') + '</span>' +
+            (r ? '<span class="r ' + r.beat + '">EPS ' + esc(r.actual) + ' vs ' + esc(r.est) + ' ' + ({ beat: '▲ beat', miss: '▼ miss', inline: '= in line' })[r.beat] + '</span>'
+               : '<span class="e">EPS est. <span>' + esc(e.epsForecast || '—') + '</span></span>') + '</a>';
+        };
+        const list = [...up, ...done];
+        el.innerHTML = list.length ? list.map(card).join('') : '<div class="empty">No big US companies report this week.</div>';
+      } catch { el.innerHTML = '<div class="empty">Earnings calendar unavailable.</div>'; }
+    }
     async function loadImb() {
       const el = document.getElementById('dash-imb');
       try {
@@ -1012,7 +1053,7 @@
       } catch { el.innerHTML = '<div class="empty">Brief unavailable.</div>'; }
     }
     document.addEventListener('DOMContentLoaded', () => {
-      loadFeed(); loadCal(); loadImb(); loadBrief();
+      loadFeed(); loadCal(); loadImb(); loadBrief(); loadEarn();
       setInterval(loadFeed, 30000); setInterval(loadImb, 120000); setInterval(loadCal, 600000); setInterval(loadBrief, 600000);
     });
   
