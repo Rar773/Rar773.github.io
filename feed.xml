@@ -6,9 +6,76 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 15:20:59 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 15:31:09 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>EIA Gasoline Inventories Actual 3.109M (Forecast 2.8M, Previous 4.420M)</title>
+      <link>https://n.instantnews24.net/n/4352</link>
+      <guid isPermaLink="false">instantnews-4352</guid>
+      <pubDate>Wed, 16 Dec 2026 15:31:09 +0000</pubDate>
+      <category>markets</category>
+      <description>EIA Gasoline Inventories Actual 3.109M (Forecast 2.8M, Previous 4.420M)</description>
+    </item>
+    <item>
+      <title>EIA Crude Oil Inventories Actual -2.074M (Forecast 2.17M, Previous 2.360M)</title>
+      <link>https://n.instantnews24.net/n/4351</link>
+      <guid isPermaLink="false">instantnews-4351</guid>
+      <pubDate>Wed, 16 Dec 2026 15:31:09 +0000</pubDate>
+      <category>markets</category>
+      <description>EIA Crude Oil Inventories Actual -2.074M (Forecast 2.17M, Previous 2.360M)</description>
+    </item>
+    <item>
+      <title>EIA Distillate Inventories Actual 0.637M (Forecast 1.8M, Previous 5.890M)</title>
+      <link>https://n.instantnews24.net/n/4350</link>
+      <guid isPermaLink="false">instantnews-4350</guid>
+      <pubDate>Wed, 16 Dec 2026 15:31:09 +0000</pubDate>
+      <category>markets</category>
+      <description>EIA Distillate Inventories Actual 0.637M (Forecast 1.8M, Previous 5.890M)</description>
+    </item>
+    <item>
+      <title>Crypto sell-off resumes</title>
+      <link>https://n.instantnews24.net/n/4349</link>
+      <guid isPermaLink="false">instantnews-4349</guid>
+      <pubDate>Wed, 16 Dec 2026 15:30:05 +0000</pubDate>
+      <category>crypto</category>
+      <description>$BTC slides under $43,000
+$ETH drops below $1,320
+$XRP sinks below $0.75
+$SOL dips below $55</description>
+    </item>
+    <item>
+      <title>Tesla applies for California permit to test driverless vehicles $TSLA</title>
+      <link>https://n.instantnews24.net/n/4348</link>
+      <guid isPermaLink="false">instantnews-4348</guid>
+      <pubDate>Wed, 16 Dec 2026 15:29:56 +0000</pubDate>
+      <category>markets</category>
+      <description>Tesla applies for California permit to test driverless vehicles $TSLA</description>
+    </item>
+    <item>
+      <title>🚨 Bitcoin Falls Below $43,000 $BTC</title>
+      <link>https://n.instantnews24.net/n/4347</link>
+      <guid isPermaLink="false">instantnews-4347</guid>
+      <pubDate>Wed, 16 Dec 2026 15:27:00 +0000</pubDate>
+      <category>crypto</category>
+      <description>Bitcoin&#x27;s value has slipped under $43,000, raising concerns among investors and analysts. The cryptocurrency market remains volatile, with many watching closely for signs of a potential recovery.</description>
+    </item>
+    <item>
+      <title>Samsung&#x27;s new Texas fabs will make advanced chips at the 2-nanometer node or better</title>
+      <link>https://n.instantnews24.net/n/4346</link>
+      <guid isPermaLink="false">instantnews-4346</guid>
+      <pubDate>Wed, 16 Dec 2026 15:25:03 +0000</pubDate>
+      <category>other</category>
+      <description>Samsung&#x27;s new Texas fabs will make advanced chips at the 2-nanometer node or better</description>
+    </item>
+    <item>
+      <title>Senator Warren: Nvidia chips potentially went to Chinese military $NVDA</title>
+      <link>https://n.instantnews24.net/n/4345</link>
+      <guid isPermaLink="false">instantnews-4345</guid>
+      <pubDate>Wed, 16 Dec 2026 15:23:01 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Senator Warren: Nvidia chips potentially went to Chinese military $NVDA</description>
+    </item>
     <item>
       <title>Senator Warren: Lutnick to be asked about China getting Nvidia chips $NVDA</title>
       <link>https://n.instantnews24.net/n/4344</link>
@@ -366,70 +433,6 @@ S&amp;P Global cautions that sluggish growth paired with persistent inflation co
       <pubDate>Wed, 16 Dec 2026 14:15:55 +0000</pubDate>
       <category>markets</category>
       <description>US Manufacturing Output MoM Actual -0.2% (Forecast 0.1%, Previous 0.3%)</description>
-    </item>
-    <item>
-      <title>US Capacity Utilization Actual 76.7% (Forecast 76.8%, Previous 76.4%)</title>
-      <link>https://n.instantnews24.net/n/4302</link>
-      <guid isPermaLink="false">instantnews-4302</guid>
-      <pubDate>Wed, 16 Dec 2026 14:15:55 +0000</pubDate>
-      <category>markets</category>
-      <description>US Capacity Utilization Actual 76.7% (Forecast 76.8%, Previous 76.4%)</description>
-    </item>
-    <item>
-      <title>US Industrial Production MoM Actual -0.1% (Forecast 0.1%, Previous -0.4%)</title>
-      <link>https://n.instantnews24.net/n/4301</link>
-      <guid isPermaLink="false">instantnews-4301</guid>
-      <pubDate>Wed, 16 Dec 2026 14:15:55 +0000</pubDate>
-      <category>markets</category>
-      <description>US Industrial Production MoM Actual -0.1% (Forecast 0.1%, Previous -0.4%)</description>
-    </item>
-    <item>
-      <title>APPLE AND MICRON BROADEN PARTNERSHIP TO INCLUDE U.S.-MANUFACTURED MEMORY</title>
-      <link>https://n.instantnews24.net/n/4300</link>
-      <guid isPermaLink="false">instantnews-4300</guid>
-      <pubDate>Wed, 16 Dec 2026 14:15:33 +0000</pubDate>
-      <category>other</category>
-      <description>APPLE AND MICRON BROADEN PARTNERSHIP TO INCLUDE U.S.-MANUFACTURED MEMORY</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Bowman: Lowering inflation remains my top priority</title>
-      <link>https://n.instantnews24.net/n/4299</link>
-      <guid isPermaLink="false">instantnews-4299</guid>
-      <pubDate>Wed, 16 Dec 2026 14:06:46 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Bowman: Lowering inflation remains my top priority</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Bowman: More restrictive policy could slow AI build-out</title>
-      <link>https://n.instantnews24.net/n/4298</link>
-      <guid isPermaLink="false">instantnews-4298</guid>
-      <pubDate>Wed, 16 Dec 2026 14:06:46 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Bowman: More restrictive policy could slow AI build-out</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Bowman: Unemployment rate overstates health of labor market</title>
-      <link>https://n.instantnews24.net/n/4297</link>
-      <guid isPermaLink="false">instantnews-4297</guid>
-      <pubDate>Wed, 16 Dec 2026 14:06:46 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Bowman: Unemployment rate overstates health of labor market</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Bowman: Possible inflation pressures unwind quickly in 2027</title>
-      <link>https://n.instantnews24.net/n/4296</link>
-      <guid isPermaLink="false">instantnews-4296</guid>
-      <pubDate>Wed, 16 Dec 2026 14:06:46 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Bowman: Possible inflation pressures unwind quickly in 2027</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Bowman: Concerned about cyber risks from AI</title>
-      <link>https://n.instantnews24.net/n/4295</link>
-      <guid isPermaLink="false">instantnews-4295</guid>
-      <pubDate>Wed, 16 Dec 2026 14:04:44 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Bowman: Concerned about cyber risks from AI</description>
     </item>
   </channel>
 </rss>
