@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 15:40:18 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 15:47:25 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Oil and natural gas production rose at faster pace in Q4; oil and gas activity in Texas, Louisiana and New Mexico grew at slower pace - Dallas Fed Survey.</title>
+      <link>https://n.instantnews24.net/n/4355</link>
+      <guid isPermaLink="false">instantnews-4355</guid>
+      <pubDate>Wed, 16 Dec 2026 15:47:25 +0000</pubDate>
+      <category>fed</category>
+      <description>Oil and natural gas production rose at faster pace in Q4; oil and gas activity in Texas, Louisiana and New Mexico grew at slower pace - Dallas Fed Survey.</description>
+    </item>
     <item>
       <title>Google to let schools opt out of AI Mode and pay $1 billion to settle FTC claims over AI and children&#x27;s data - FTC Official $GOOGL</title>
       <link>https://n.instantnews24.net/n/4354</link>
@@ -425,14 +433,6 @@ S&amp;P Global cautions that sluggish growth paired with persistent inflation co
       <pubDate>Wed, 16 Dec 2026 14:19:53 +0000</pubDate>
       <category>geopolitics</category>
       <description>Micron (MU) shares jumped 6% as investors responded positively to recent developments, adding to the market&#x27;s upward momentum.</description>
-    </item>
-    <item>
-      <title>US Industrial Production YoY Actual 1.8% (Forecast -, Previous 1.70%)</title>
-      <link>https://n.instantnews24.net/n/4305</link>
-      <guid isPermaLink="false">instantnews-4305</guid>
-      <pubDate>Wed, 16 Dec 2026 14:17:57 +0000</pubDate>
-      <category>markets</category>
-      <description>US Industrial Production YoY Actual 1.8% (Forecast -, Previous 1.70%)</description>
     </item>
   </channel>
 </rss>
