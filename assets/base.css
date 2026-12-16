@@ -11,6 +11,9 @@ nav { display: flex; align-items: center; justify-content: space-between; paddin
 .nav-links { display: flex; align-items: center; gap: 28px; list-style: none; }
 .nav-links a { color: var(--gray); text-decoration: none; font-size: 14px; font-weight: 500; transition: color 0.2s; }
 .nav-links a:hover, .nav-links a.active { color: var(--white); }
+.nav-links a { white-space: nowrap; }
+@media (max-width: 1360px) and (min-width: 901px) { nav { padding: 18px 28px; } .nav-links { gap: 20px; } }
+@media (max-width: 1100px) and (min-width: 901px) { nav { padding: 16px 18px; } .nav-links { gap: 13px; } .nav-links a { font-size: 13px; } .nav-cta { padding: 7px 12px; } }
 .nav-cta { background: var(--red); color: #fff !important; padding: 7px 18px; border-radius: 6px; }
 .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 4px; }
 .hamburger span { width: 24px; height: 2px; background: var(--white); border-radius: 2px; }
