@@ -6,9 +6,21 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 18:01:28 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 18:14:43 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>GOLD RISES AS BITCOIN CRASHES, BUT CITI DOUBTS ITS HEDGE VALUE $BTC</title>
+      <link>https://n.instantnews24.net/n/4384</link>
+      <guid isPermaLink="false">instantnews-4384</guid>
+      <pubDate>Wed, 16 Dec 2026 18:14:43 +0000</pubDate>
+      <category>crypto</category>
+      <description>Bitcoin plunged roughly 33% after warnings about quantum-computing risks to blockchain encryption, while gold gained 5%.
+Strategist Kenny Hu says gold can benefit from crypto-specific selloffs, but the historical correlation between the two markets remains weak.
+Both assets are also exposed to hawkish Fed policy, a stronger dollar and broader market selloffs.
+Citi suggests AI-related encryption concerns could lift demand for physical gold, but cautions that its reliability as a hedge against crypto losses remains uncertain.
+In the latest session, gold fell 2.5% and Bitcoin dropped 4.9%.</description>
+    </item>
     <item>
       <title>Le Pen would beat Lisnard 51%-49% in the French vote runoff -IFOP Poll</title>
       <link>https://n.instantnews24.net/n/4383</link>
@@ -408,14 +420,6 @@ Xi Jinping and Donald Trump agree to continue trade talks and broaden cooperatio
       <pubDate>Wed, 16 Dec 2026 15:02:41 +0000</pubDate>
       <category>geopolitics</category>
       <description>China&#x27;s President Xi concludes G20 trip, leaves Miami for Beijing</description>
-    </item>
-    <item>
-      <title>Bechtel to complete Intel&#x27;s Arizona chipmaking facility. $INTC</title>
-      <link>https://n.instantnews24.net/n/4334</link>
-      <guid isPermaLink="false">instantnews-4334</guid>
-      <pubDate>Wed, 16 Dec 2026 15:01:40 +0000</pubDate>
-      <category>markets</category>
-      <description>Bechtel to complete Intel&#x27;s Arizona chipmaking facility. $INTC</description>
     </item>
   </channel>
 </rss>
