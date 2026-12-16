@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 17:32:24 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 17:44:52 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Michael Burry has exited his final Nvidia puts and bought long-dated &quot;far out-of-the-money&quot; calls $NVDA</title>
+      <link>https://n.instantnews24.net/n/4380</link>
+      <guid isPermaLink="false">instantnews-4380</guid>
+      <pubDate>Wed, 16 Dec 2026 17:44:52 +0000</pubDate>
+      <category>markets</category>
+      <description>Nvidia&#x27;s stock has fallen 50% from its peak.</description>
+    </item>
+    <item>
+      <title>The US probes unauthorized drone near Doral after the G20 summit</title>
+      <link>https://n.instantnews24.net/n/4379</link>
+      <guid isPermaLink="false">instantnews-4379</guid>
+      <pubDate>Wed, 16 Dec 2026 17:41:33 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>The US probes unauthorized drone near Doral after the G20 summit</description>
+    </item>
+    <item>
+      <title>Mexico and Arizona sign a pact to boost the semiconductor industry.</title>
+      <link>https://n.instantnews24.net/n/4378</link>
+      <guid isPermaLink="false">instantnews-4378</guid>
+      <pubDate>Wed, 16 Dec 2026 17:40:32 +0000</pubDate>
+      <category>other</category>
+      <description>Mexico and Arizona sign a pact to boost the semiconductor industry.</description>
+    </item>
     <item>
       <title>Jeffries proposes no tax breaks for data centers</title>
       <link>https://n.instantnews24.net/n/4377</link>
@@ -392,34 +416,6 @@ Xi Jinping and Donald Trump agree to continue trade talks and broaden cooperatio
       <pubDate>Wed, 16 Dec 2026 14:57:36 +0000</pubDate>
       <category>fed</category>
       <description>Fed&#x27;s Bowman: Important to adjust policy gradually when we do</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Bowman: We don&#x27;t have the ability to collect all data on AI debt</title>
-      <link>https://n.instantnews24.net/n/4330</link>
-      <guid isPermaLink="false">instantnews-4330</guid>
-      <pubDate>Wed, 16 Dec 2026 14:56:35 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Bowman: We don&#x27;t have the ability to collect all data on AI debt</description>
-    </item>
-    <item>
-      <title>S&amp;P 500 slips back into negative territory</title>
-      <link>https://n.instantnews24.net/n/4329</link>
-      <guid isPermaLink="false">instantnews-4329</guid>
-      <pubDate>Wed, 16 Dec 2026 14:56:31 +0000</pubDate>
-      <category>markets</category>
-      <description>The decline follows a period of market volatility, raising concerns among investors.</description>
-    </item>
-    <item>
-      <title>OPENAI CUTS WEBSITE BLOCKING OF CHATGPT AI AGENTS BY MORE THAN HALF $AMZN</title>
-      <link>https://n.instantnews24.net/n/4328</link>
-      <guid isPermaLink="false">instantnews-4328</guid>
-      <pubDate>Wed, 16 Dec 2026 14:54:56 +0000</pubDate>
-      <category>markets</category>
-      <description>OpenAI says it lowered AI agent blocking rates by more than 50% across the world&#x27;s top 1,000 websites in just a few weeks in November.
-The company is working to win broader acceptance of ChatGPT agents for shopping, booking reservations and completing online transactions.
-Major platforms including Amazon, eBay and United Airlines still restrict third-party AI agents.
-OpenAI is also working with Shopify on user-consent verification for AI-powered checkouts.
-McKinsey estimates AI shopping agents could generate $1 trillion in U.S. economic activity by 2030.</description>
     </item>
   </channel>
 </rss>
