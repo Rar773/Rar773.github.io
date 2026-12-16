@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 00:42:35 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 01:09:01 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Taiwan shares fall over 2%</title>
+      <link>https://n.instantnews24.net/n/4198</link>
+      <guid isPermaLink="false">instantnews-4198</guid>
+      <pubDate>Wed, 16 Dec 2026 01:09:01 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Taiwan shares fall over 2%</description>
+    </item>
     <item>
       <title>South Korea&#x27;s Lee to meet Trump at Mar-a-Lago: Blue House official</title>
       <link>https://n.instantnews24.net/n/4197</link>
@@ -400,14 +408,6 @@
       <pubDate>Tue, 15 Dec 2026 21:00:57 +0000</pubDate>
       <category>markets</category>
       <description>US Overall Net Capital Flows Actual 19.1B (Forecast -, Previous 261.0B ,Revision 265.6B)</description>
-    </item>
-    <item>
-      <title>US TIC Long-Term Transactions Actual -13.7B (Forecast -, Previous 155.3B ,Revision 160.1B)</title>
-      <link>https://n.instantnews24.net/n/4148</link>
-      <guid isPermaLink="false">instantnews-4148</guid>
-      <pubDate>Tue, 15 Dec 2026 21:00:57 +0000</pubDate>
-      <category>markets</category>
-      <description>US TIC Long-Term Transactions Actual -13.7B (Forecast -, Previous 155.3B ,Revision 160.1B)</description>
     </item>
   </channel>
 </rss>
