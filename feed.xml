@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 07:30:51 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 07:41:52 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Global stock index poised to finish the year in the red</title>
+      <link>https://n.instantnews24.net/n/4233</link>
+      <guid isPermaLink="false">instantnews-4233</guid>
+      <pubDate>Wed, 16 Dec 2026 07:41:52 +0000</pubDate>
+      <category>markets</category>
+      <description>Investors are watching market trends closely as economic uncertainties continue to weigh on stock performance.</description>
+    </item>
+    <item>
+      <title>AUDUSD falls to its lowest level since June 2025, with hedge funds betting on further declines</title>
+      <link>https://n.instantnews24.net/n/4232</link>
+      <guid isPermaLink="false">instantnews-4232</guid>
+      <pubDate>Wed, 16 Dec 2026 07:39:21 +0000</pubDate>
+      <category>other</category>
+      <description>Experts suggest it may be time to close short positions.</description>
+    </item>
     <item>
       <title>Russian benchmark IMOEX rises 0.7%</title>
       <link>https://n.instantnews24.net/n/4231</link>
@@ -392,22 +408,6 @@
       <pubDate>Tue, 15 Dec 2026 23:32:26 +0000</pubDate>
       <category>other</category>
       <description>IMF: board finishes third evaluation of extended arrangement under extended fund facility with Argentina</description>
-    </item>
-    <item>
-      <title>Japan PM Takaichi tells Trump Japan to reveal new national security strategy soon</title>
-      <link>https://n.instantnews24.net/n/4183</link>
-      <guid isPermaLink="false">instantnews-4183</guid>
-      <pubDate>Tue, 15 Dec 2026 23:31:25 +0000</pubDate>
-      <category>other</category>
-      <description>Japan PM Takaichi tells Trump Japan to reveal new national security strategy soon</description>
-    </item>
-    <item>
-      <title>Japan PM Takaichi: outlined Japan’s planned update to national security strategy to President Trump</title>
-      <link>https://n.instantnews24.net/n/4182</link>
-      <guid isPermaLink="false">instantnews-4182</guid>
-      <pubDate>Tue, 15 Dec 2026 23:29:23 +0000</pubDate>
-      <category>other</category>
-      <description>Japan PM Takaichi: outlined Japan’s planned update to national security strategy to President Trump</description>
     </item>
   </channel>
 </rss>
