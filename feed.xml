@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 21:06:56 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 21:17:06 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>OpenAI&#x27;s latest funding round remains unfilled - Fortune</title>
+      <link>https://n.instantnews24.net/n/4425</link>
+      <guid isPermaLink="false">instantnews-4425</guid>
+      <pubDate>Wed, 16 Dec 2026 21:17:06 +0000</pubDate>
+      <category>other</category>
+      <description>OpenAI&#x27;s latest funding round remains unfilled - Fortune</description>
+    </item>
     <item>
       <title>Trump: China&#x27;s Xi and I discussed AI guardrails during Tuesday night dinner - Interview</title>
       <link>https://n.instantnews24.net/n/4424</link>
@@ -406,14 +414,6 @@ In the latest session, gold fell 2.5% and Bitcoin dropped 4.9%.</description>
       <pubDate>Wed, 16 Dec 2026 17:30:22 +0000</pubDate>
       <category>other</category>
       <description>Jeffries releases &#x27;AI Bill of Rights&#x27;</description>
-    </item>
-    <item>
-      <title>OpenAI executives are weighing an initial public offering (IPO) as soon as this spring</title>
-      <link>https://n.instantnews24.net/n/4375</link>
-      <guid isPermaLink="false">instantnews-4375</guid>
-      <pubDate>Wed, 16 Dec 2026 17:27:03 +0000</pubDate>
-      <category>markets</category>
-      <description>Meanwhile, the WLD token has risen 2%.</description>
     </item>
   </channel>
 </rss>
