@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 18:19:46 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 18:21:48 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>US Senate Majority Leader Thune on Iran war funding restrictions: We don&#x27;t have a path forward</title>
+      <link>https://n.instantnews24.net/n/4386</link>
+      <guid isPermaLink="false">instantnews-4386</guid>
+      <pubDate>Wed, 16 Dec 2026 18:21:48 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>US Senate Majority Leader Thune on Iran war funding restrictions: We don&#x27;t have a path forward</description>
+    </item>
     <item>
       <title>🚨 Fitch Ratings: US private credit default rate declined to 5.8% in November 2026</title>
       <link>https://n.instantnews24.net/n/4385</link>
@@ -412,14 +420,6 @@ Xi Jinping and Donald Trump agree to continue trade talks and broaden cooperatio
       <pubDate>Wed, 16 Dec 2026 15:06:45 +0000</pubDate>
       <category>geopolitics</category>
       <description>China&#x27;s Wang Yi: Xi and Trump agree to expand list of cooperation.</description>
-    </item>
-    <item>
-      <title>China&#x27;s Wang Yi: Xi and Trump agree to keep dialogue on trade</title>
-      <link>https://n.instantnews24.net/n/4336</link>
-      <guid isPermaLink="false">instantnews-4336</guid>
-      <pubDate>Wed, 16 Dec 2026 15:06:45 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China&#x27;s Wang Yi: Xi and Trump agree to keep dialogue on trade</description>
     </item>
   </channel>
 </rss>
