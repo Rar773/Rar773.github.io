@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 18:14:43 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 18:19:46 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Fitch Ratings: US private credit default rate declined to 5.8% in November 2026</title>
+      <link>https://n.instantnews24.net/n/4385</link>
+      <guid isPermaLink="false">instantnews-4385</guid>
+      <pubDate>Wed, 16 Dec 2026 18:19:46 +0000</pubDate>
+      <category>other</category>
+      <description>Fitch Ratings: US private credit default rate declined to 5.8% in November 2026</description>
+    </item>
     <item>
       <title>GOLD RISES AS BITCOIN CRASHES, BUT CITI DOUBTS ITS HEDGE VALUE $BTC</title>
       <link>https://n.instantnews24.net/n/4384</link>
@@ -412,14 +420,6 @@ Xi Jinping and Donald Trump agree to continue trade talks and broaden cooperatio
       <pubDate>Wed, 16 Dec 2026 15:06:45 +0000</pubDate>
       <category>geopolitics</category>
       <description>China&#x27;s Wang Yi: Xi and Trump agree to keep dialogue on trade</description>
-    </item>
-    <item>
-      <title>China&#x27;s President Xi concludes G20 trip, leaves Miami for Beijing</title>
-      <link>https://n.instantnews24.net/n/4335</link>
-      <guid isPermaLink="false">instantnews-4335</guid>
-      <pubDate>Wed, 16 Dec 2026 15:02:41 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China&#x27;s President Xi concludes G20 trip, leaves Miami for Beijing</description>
     </item>
   </channel>
 </rss>

@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 17:00:53 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 18:19:46 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Fitch Ratings: US private credit default rate declined to 5.8% in November 2026</title>
+      <link>https://n.instantnews24.net/n/4385</link>
+      <guid isPermaLink="false">instantnews-4385</guid>
+      <pubDate>Wed, 16 Dec 2026 18:19:46 +0000</pubDate>
+      <category>other</category>
+      <description>Fitch Ratings: US private credit default rate declined to 5.8% in November 2026</description>
+    </item>
     <item>
       <title>🚨 Iran&#x27;s IRGC claims 4 oil tankers hit mines in Hormuz on Wednesday</title>
       <link>https://n.instantnews24.net/n/4374</link>
@@ -240,14 +248,6 @@
       <pubDate>Fri, 11 Dec 2026 16:01:51 +0000</pubDate>
       <category>fed</category>
       <description>Fed official Thomas Barkin says businesses face widespread cost pressures and intend to pass them on to consumers, which could affect inflation in Q1 2027. He notes inflation expectations have not risen, while consumer spending and demand stay strong despite no sign of broad overheating. Further rate hikes remain a judgment call, based on inflation and demand. Barkin adds that recent stock market losses do not justify reversing Wednesday&#x27;s rate hike, emphasizing the Fed must evaluate impacts on consumer spending and investment rather than daily market moves.</description>
-    </item>
-    <item>
-      <title>🚨 Goolsbee of the Federal Reserve urges additional rate hikes, warning the Fed may already be “behind the curve.</title>
-      <link>https://n.instantnews24.net/n/3510</link>
-      <guid isPermaLink="false">instantnews-3510</guid>
-      <pubDate>Fri, 11 Dec 2026 15:11:44 +0000</pubDate>
-      <category>fed</category>
-      <description>Goolsbee of the Federal Reserve urges additional rate hikes, warning the Fed may already be “behind the curve.</description>
     </item>
   </channel>
 </rss>
