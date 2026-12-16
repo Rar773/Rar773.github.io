@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 23:48:42 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 23:55:49 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>OpenAI privately urged Congress to scrutinize US data sales to Chinese AI firms: Business Insider</title>
+      <link>https://n.instantnews24.net/n/4193</link>
+      <guid isPermaLink="false">instantnews-4193</guid>
+      <pubDate>Tue, 15 Dec 2026 23:55:49 +0000</pubDate>
+      <category>other</category>
+      <description>OpenAI privately urged Congress to scrutinize US data sales to Chinese AI firms: Business Insider</description>
+    </item>
+    <item>
+      <title>Japan November exports to US rise 6.6% year on year: MOF</title>
+      <link>https://n.instantnews24.net/n/4192</link>
+      <guid isPermaLink="false">instantnews-4192</guid>
+      <pubDate>Tue, 15 Dec 2026 23:50:44 +0000</pubDate>
+      <category>other</category>
+      <description>Japan November exports to US rise 6.6% year on year: MOF</description>
+    </item>
     <item>
       <title>IMF staff report: cuts Argentina 2026 GDP forecast to 1.0% from 2.1% in October WEO</title>
       <link>https://n.instantnews24.net/n/4191</link>
@@ -392,22 +408,6 @@
       <pubDate>Tue, 15 Dec 2026 20:37:34 +0000</pubDate>
       <category>geopolitics</category>
       <description>Ukraine&#x27;s Zelenskiy: I would never go to Moscow, ready for talks in any neutral place.</description>
-    </item>
-    <item>
-      <title>Japan&#x27;s Superplanet, a Metaplanet subsidiary, plans to raise $210 million via a new share issuance to fund future BTC purchases $BTC</title>
-      <link>https://n.instantnews24.net/n/4143</link>
-      <guid isPermaLink="false">instantnews-4143</guid>
-      <pubDate>Tue, 15 Dec 2026 20:28:15 +0000</pubDate>
-      <category>crypto</category>
-      <description>Superplanet launched in the U.S. just two weeks ago and has already started diluting shareholder value. Metaplanet, meanwhile, is actively selling its BTC into the market.</description>
-    </item>
-    <item>
-      <title>Lutnick urged by Republican to curb China&#x27;s remote chip access.</title>
-      <link>https://n.instantnews24.net/n/4142</link>
-      <guid isPermaLink="false">instantnews-4142</guid>
-      <pubDate>Tue, 15 Dec 2026 20:15:12 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Lutnick urged by Republican to curb China&#x27;s remote chip access.</description>
     </item>
   </channel>
 </rss>
