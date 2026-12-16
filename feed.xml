@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 20:45:35 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 20:59:49 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>EU weighs excluding Japan, South Korea auto parts from EV incentives</title>
+      <link>https://n.instantnews24.net/n/4420</link>
+      <guid isPermaLink="false">instantnews-4420</guid>
+      <pubDate>Wed, 16 Dec 2026 20:59:49 +0000</pubDate>
+      <category>other</category>
+      <description>EU weighs excluding Japan, South Korea auto parts from EV incentives</description>
+    </item>
+    <item>
+      <title>🚨 US Dollar Index (DXY) keeps surging as markets price in more Federal Reserve rate hikes</title>
+      <link>https://n.instantnews24.net/n/4419</link>
+      <guid isPermaLink="false">instantnews-4419</guid>
+      <pubDate>Wed, 16 Dec 2026 20:57:02 +0000</pubDate>
+      <category>fed</category>
+      <description>Historically, this trend is bearish for risk assets like stocks and cryptocurrencies. The DXY is nearing critical levels shown on the chart, and investors are watching closely.</description>
+    </item>
     <item>
       <title>Rep. Meeks Releases Transcribed Huang Testimony</title>
       <link>https://n.instantnews24.net/n/4418</link>
@@ -398,22 +414,6 @@ In the latest session, gold fell 2.5% and Bitcoin dropped 4.9%.</description>
       <pubDate>Wed, 16 Dec 2026 16:56:49 +0000</pubDate>
       <category>markets</category>
       <description>JPMorgan and BofA&#x27;s portion of the funding will be guaranteed by Nippon Export and Investment Insurance to minimize risk of losses $BAC $JPM</description>
-    </item>
-    <item>
-      <title>Financing is expected to be split evenly among the American lenders and the state-backed Japan bank for international cooperation</title>
-      <link>https://n.instantnews24.net/n/4370</link>
-      <guid isPermaLink="false">instantnews-4370</guid>
-      <pubDate>Wed, 16 Dec 2026 16:56:49 +0000</pubDate>
-      <category>other</category>
-      <description>Financing is expected to be split evenly among the American lenders and the state-backed Japan bank for international cooperation</description>
-    </item>
-    <item>
-      <title>Both companies to part in lending for 2 semiconductor plants in New York State under $550 bln in US investments that Japan pledged under tariff deal- Nikkei</title>
-      <link>https://n.instantnews24.net/n/4369</link>
-      <guid isPermaLink="false">instantnews-4369</guid>
-      <pubDate>Wed, 16 Dec 2026 16:55:48 +0000</pubDate>
-      <category>other</category>
-      <description>Both companies to part in lending for 2 semiconductor plants in New York State under $550 bln in US investments that Japan pledged under tariff deal- Nikkei</description>
     </item>
   </channel>
 </rss>
