@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 23:01:49 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 23:51:38 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Trump: approved two major U.S. tech firms, Amazon and Microsoft, to join White House accord $MSFT $AMZN</title>
+      <link>https://n.instantnews24.net/n/4443</link>
+      <guid isPermaLink="false">instantnews-4443</guid>
+      <pubDate>Wed, 16 Dec 2026 23:51:38 +0000</pubDate>
+      <category>markets</category>
+      <description>Trump: approved two major U.S. tech firms, Amazon and Microsoft, to join White House accord $MSFT $AMZN</description>
+    </item>
     <item>
       <title>US Senate approves prohibition on Chinese vehicles through at least 2042</title>
       <link>https://n.instantnews24.net/n/4442</link>
@@ -402,14 +410,6 @@
       <description>BTC 43,501
 Likely driver (3 min ago):
 NASDAQ Composite Index climbs 2%</description>
-    </item>
-    <item>
-      <title>DOJ: Investigating the incident, no service disruptions</title>
-      <link>https://n.instantnews24.net/n/4393</link>
-      <guid isPermaLink="false">instantnews-4393</guid>
-      <pubDate>Wed, 16 Dec 2026 18:53:45 +0000</pubDate>
-      <category>other</category>
-      <description>DOJ: Investigating the incident, no service disruptions</description>
     </item>
   </channel>
 </rss>
