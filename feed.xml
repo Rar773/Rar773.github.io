@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 09:57:10 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 11:03:46 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Senate panel seeks intel on tech diversion to China; panel seeks nearly 7 years&#x27; worth of info</title>
+      <link>https://n.instantnews24.net/n/4245</link>
+      <guid isPermaLink="false">instantnews-4245</guid>
+      <pubDate>Wed, 16 Dec 2026 11:03:46 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Senate panel seeks intel on tech diversion to China; panel seeks nearly 7 years&#x27; worth of info</description>
+    </item>
     <item>
       <title>Anthropic shares jump 4% to new record highs</title>
       <link>https://n.instantnews24.net/n/4244</link>
@@ -402,14 +410,6 @@ Head of Iran&#x27;s Army Strategic Studies Centre: Tehran might carry out preemp
       <pubDate>Wed, 16 Dec 2026 00:36:29 +0000</pubDate>
       <category>other</category>
       <description>South Korea&#x27;s won drops 1% against dollar</description>
-    </item>
-    <item>
-      <title>US Treasury&#x27;s Bessent confirms extension of swap line with Argentina</title>
-      <link>https://n.instantnews24.net/n/4195</link>
-      <guid isPermaLink="false">instantnews-4195</guid>
-      <pubDate>Wed, 16 Dec 2026 00:30:23 +0000</pubDate>
-      <category>markets</category>
-      <description>US Treasury&#x27;s Bessent confirms extension of swap line with Argentina</description>
     </item>
   </channel>
 </rss>
