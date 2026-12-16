@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 22:07:56 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 22:14:02 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>IMF: enables immediate release of about $76.9 mln, total disbursements reach about $231.8 mln under both agreements</title>
+      <link>https://n.instantnews24.net/n/4431</link>
+      <guid isPermaLink="false">instantnews-4431</guid>
+      <pubDate>Wed, 16 Dec 2026 22:14:02 +0000</pubDate>
+      <category>other</category>
+      <description>IMF: enables immediate release of about $76.9 mln, total disbursements reach about $231.8 mln under both agreements</description>
+    </item>
+    <item>
+      <title>IMF: Executive board finishes fourth review under extended credit facility and first review under resilience and sustainability facility</title>
+      <link>https://n.instantnews24.net/n/4430</link>
+      <guid isPermaLink="false">instantnews-4430</guid>
+      <pubDate>Wed, 16 Dec 2026 22:13:01 +0000</pubDate>
+      <category>other</category>
+      <description>IMF: Executive board finishes fourth review under extended credit facility and first review under resilience and sustainability facility</description>
+    </item>
     <item>
       <title>Service restored to most subscribers; efforts underway to gradually restore power to remaining, Saudi state news agency citing energy ministry source</title>
       <link>https://n.instantnews24.net/n/4429</link>
@@ -398,22 +414,6 @@ In the latest session, gold fell 2.5% and Bitcoin dropped 4.9%.</description>
       <pubDate>Wed, 16 Dec 2026 17:58:06 +0000</pubDate>
       <category>energy</category>
       <description>Russia&#x27;s Novak and Kuwait Oil Minister discuss energy cooperation</description>
-    </item>
-    <item>
-      <title>Apple Scales Back Vision Pro Sales as Demand Fades, Still Offers Headset. $AAPL</title>
-      <link>https://n.instantnews24.net/n/4381</link>
-      <guid isPermaLink="false">instantnews-4381</guid>
-      <pubDate>Wed, 16 Dec 2026 17:58:06 +0000</pubDate>
-      <category>markets</category>
-      <description>Pickup Unavailable at 99% of Stores Amid Dwindling Inventory</description>
-    </item>
-    <item>
-      <title>Michael Burry has exited his final Nvidia puts and bought long-dated &quot;far out-of-the-money&quot; calls $NVDA</title>
-      <link>https://n.instantnews24.net/n/4380</link>
-      <guid isPermaLink="false">instantnews-4380</guid>
-      <pubDate>Wed, 16 Dec 2026 17:44:52 +0000</pubDate>
-      <category>markets</category>
-      <description>Nvidia&#x27;s stock has fallen 50% from its peak.</description>
     </item>
   </channel>
 </rss>
