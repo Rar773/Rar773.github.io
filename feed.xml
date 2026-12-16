@@ -6,9 +6,44 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 13:18:06 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:28:30 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>$ANT - PIPER SANDLER INITIATES ANTHROPIC AT OVERWEIGHT, $170 PRICE TARGET</title>
+      <link>https://n.instantnews24.net/n/4271</link>
+      <guid isPermaLink="false">instantnews-4271</guid>
+      <pubDate>Wed, 16 Dec 2026 13:28:30 +0000</pubDate>
+      <category>markets</category>
+      <description>Piper Sandler initiated coverage of Anthropic with an Overweight rating and a $170 price target, citing substantial opportunities for further AI monetization.
+Anthropic&#x27;s revenue has surged approximately 45-fold in just six quarters, but analysts believe much of its growth potential remains untapped.
+Piper expects new AI models, improved cost-performance efficiency and agentic applications to accelerate adoption and deepen customer usage.
+The bank also sees potential for sustained margins as Anthropic scales, supported by broader enterprise AI demand.</description>
+    </item>
+    <item>
+      <title>Chevron and Iraq sign term sheets for West Qurna 2 and Nasiriyah; West Qurna term sheet seeks to boost output to 800k b/d $CVX</title>
+      <link>https://n.instantnews24.net/n/4270</link>
+      <guid isPermaLink="false">instantnews-4270</guid>
+      <pubDate>Wed, 16 Dec 2026 13:25:05 +0000</pubDate>
+      <category>markets</category>
+      <description>Chevron and Iraq sign term sheets for West Qurna 2 and Nasiriyah; West Qurna term sheet seeks to boost output to 800k b/d $CVX</description>
+    </item>
+    <item>
+      <title>Iraq term sheet with Exxon seeks to boost Majnoon to 970k b/d $XOM</title>
+      <link>https://n.instantnews24.net/n/4269</link>
+      <guid isPermaLink="false">instantnews-4269</guid>
+      <pubDate>Wed, 16 Dec 2026 13:24:04 +0000</pubDate>
+      <category>markets</category>
+      <description>Iraq term sheet with Exxon seeks to boost Majnoon to 970k b/d $XOM</description>
+    </item>
+    <item>
+      <title>US Treasury Secretary Bessent raised concerns over digital services tax with France’s President Macron</title>
+      <link>https://n.instantnews24.net/n/4268</link>
+      <guid isPermaLink="false">instantnews-4268</guid>
+      <pubDate>Wed, 16 Dec 2026 13:20:00 +0000</pubDate>
+      <category>markets</category>
+      <description>US Treasury Secretary Bessent raised concerns over digital services tax with France’s President Macron</description>
+    </item>
     <item>
       <title>$ORCL $NVDA - ORACLE&#x27;S AI BUILDOUT LEANS MORE AND MORE ON NVIDIA</title>
       <link>https://n.instantnews24.net/n/4267</link>
@@ -391,38 +426,6 @@ Head of Iran&#x27;s Army Strategic Studies Centre: Tehran might carry out preemp
       <pubDate>Wed, 16 Dec 2026 05:54:52 +0000</pubDate>
       <category>other</category>
       <description>Worries stem from fast-growing AI investments funded by debt, which is getting costlier as the Federal Reserve raises interest rates.</description>
-    </item>
-    <item>
-      <title>Canadian authorities are urging citizens to brace for major disruptions to essential digital services, cautioning that artificial intelligence will make cyber threats more frequent and widespread.</title>
-      <link>https://n.instantnews24.net/n/4221</link>
-      <guid isPermaLink="false">instantnews-4221</guid>
-      <pubDate>Wed, 16 Dec 2026 05:26:09 +0000</pubDate>
-      <category>other</category>
-      <description>Canadian authorities are urging citizens to brace for major disruptions to essential digital services, cautioning that artificial intelligence will make cyber threats more frequent and widespread.</description>
-    </item>
-    <item>
-      <title>Russian defence ministry: conducted extensive strike on Ukraine’s military targets</title>
-      <link>https://n.instantnews24.net/n/4220</link>
-      <guid isPermaLink="false">instantnews-4220</guid>
-      <pubDate>Wed, 16 Dec 2026 05:09:58 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Russian defence ministry: conducted extensive strike on Ukraine’s military targets</description>
-    </item>
-    <item>
-      <title>EU and UK near steel tariff agreement: Brussels trade negotiator</title>
-      <link>https://n.instantnews24.net/n/4219</link>
-      <guid isPermaLink="false">instantnews-4219</guid>
-      <pubDate>Wed, 16 Dec 2026 05:03:52 +0000</pubDate>
-      <category>other</category>
-      <description>EU and UK near steel tariff agreement: Brussels trade negotiator</description>
-    </item>
-    <item>
-      <title>Democrats Step Up Scrutiny of Trump-Linked World Liberty Financial ($WLFI)</title>
-      <link>https://n.instantnews24.net/n/4218</link>
-      <guid isPermaLink="false">instantnews-4218</guid>
-      <pubDate>Wed, 16 Dec 2026 04:17:56 +0000</pubDate>
-      <category>markets</category>
-      <description>They are weighing ways to revoke the crypto firm&#x27;s banking license after the WLFI token&#x27;s decline and the USD1 stablecoin&#x27;s decoupling. The inquiry raises questions about the company&#x27;s regulatory future.</description>
     </item>
   </channel>
 </rss>
