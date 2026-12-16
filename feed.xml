@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 07:41:52 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 08:03:49 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>BofA, JPMorgan to give loans for Japan chip plant in US $JPM</title>
+      <link>https://n.instantnews24.net/n/4234</link>
+      <guid isPermaLink="false">instantnews-4234</guid>
+      <pubDate>Wed, 16 Dec 2026 08:03:49 +0000</pubDate>
+      <category>markets</category>
+      <description>BofA, JPMorgan to give loans for Japan chip plant in US $JPM</description>
+    </item>
     <item>
       <title>Global stock index poised to finish the year in the red</title>
       <link>https://n.instantnews24.net/n/4233</link>
@@ -400,14 +408,6 @@
       <pubDate>Tue, 15 Dec 2026 23:32:26 +0000</pubDate>
       <category>other</category>
       <description>IMF on Argentina: board decision allows immediate payout of about $900 million</description>
-    </item>
-    <item>
-      <title>IMF: board finishes third evaluation of extended arrangement under extended fund facility with Argentina</title>
-      <link>https://n.instantnews24.net/n/4184</link>
-      <guid isPermaLink="false">instantnews-4184</guid>
-      <pubDate>Tue, 15 Dec 2026 23:32:26 +0000</pubDate>
-      <category>other</category>
-      <description>IMF: board finishes third evaluation of extended arrangement under extended fund facility with Argentina</description>
     </item>
   </channel>
 </rss>
