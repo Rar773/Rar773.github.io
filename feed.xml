@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 12:53:34 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:02:44 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Deloitte announces strategic relationship with AMD to accelerate enterprise AI with core-optimized infrastructure for the hybrid era $AMD</title>
+      <link>https://n.instantnews24.net/n/4263</link>
+      <guid isPermaLink="false">instantnews-4263</guid>
+      <pubDate>Wed, 16 Dec 2026 13:02:44 +0000</pubDate>
+      <category>markets</category>
+      <description>Deloitte announces strategic relationship with AMD to accelerate enterprise AI with core-optimized infrastructure for the hybrid era $AMD</description>
+    </item>
     <item>
       <title>Rep. Landsman will introduce AI oversight bill</title>
       <link>https://n.instantnews24.net/n/4262</link>
@@ -411,14 +419,6 @@ Head of Iran&#x27;s Army Strategic Studies Centre: Tehran might carry out preemp
       <pubDate>Wed, 16 Dec 2026 04:07:57 +0000</pubDate>
       <category>geopolitics</category>
       <description>China finance ministry offers 6-month bills at 1.0159% yield: traders</description>
-    </item>
-    <item>
-      <title>Xi outlines China&#x27;s stance on Taiwan</title>
-      <link>https://n.instantnews24.net/n/4213</link>
-      <guid isPermaLink="false">instantnews-4213</guid>
-      <pubDate>Wed, 16 Dec 2026 04:07:57 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Xi outlines China&#x27;s stance on Taiwan</description>
     </item>
   </channel>
 </rss>
