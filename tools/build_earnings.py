@@ -80,14 +80,16 @@ def chip(kind, r):
     return f'<span class="er-chip {r["beat"]}">{kind} {esc(r["actual"])} vs {esc(r["est"])} · {arrow}</span>'
 
 
-def row(e, pages):
+def row(e, pages, today):
     sym = e["symbol"]
     sym_html = f'<a class="er-sym" href="/ticker/{sym}.html">{sym}</a>' if sym in pages else f'<span class="er-sym">{sym}</span>'
     label, cls = TIME[e.get("time") or "tbd"]
-    est = e.get("epsForecast") or "—"
     res = e.get("result")
-    out = (f'        <div class="er{" done" if res else ""}">{sym_html}<div class="er-name">{esc(e["name"])}<span class="er-tag {cls}">{label}</span>'
-           f'<small>Market cap {fmt_cap(e.get("marketCap"))}</small></div><div class="er-est"><b>{esc(est)}</b>EPS estimate</div>')
+    eps = (res or {}).get("eps")
+    est, est_lab = (eps["actual"], "EPS reported") if eps else (e.get("epsForecast") or "—", "EPS estimate")
+    tag = f'<span class="er-tag {cls}">{label}</span>' if e["date"] >= today else ""
+    out = (f'        <div class="er{" done" if res else ""}">{sym_html}<div class="er-name">{esc(e["name"])}{tag}'
+           f'<small>Market cap {fmt_cap(e.get("marketCap"))}</small></div><div class="er-est"><b>{esc(est)}</b>{est_lab}</div>')
     if res:
         out += (f'<div class="er-res">{chip("EPS", res.get("eps"))}{chip("Revenue", res.get("rev"))}'
                 f'<a href="{SHARE}/n/{res["id"]}">Full results →</a></div>')
@@ -104,14 +106,14 @@ def render(rows, pages, today):
                 html.append("      </div>")
             day = e["date"]
             html.append(f'      <div class="er-day{" today" if day == today else ""}">{esc(day_label(day, today))}</div>\n      <div class="er-list">')
-        html.append(row(e, pages))
+        html.append(row(e, pages, today))
     if day is not None:
         html.append("      </div>")
     else:
         html.append('      <div class="er-empty">No big US companies are scheduled to report in the next two weeks.</div>')
     if past:
         html.append('      <div class="er-day">Reported in the last days</div>\n      <div class="er-list">')
-        html += [row(e, pages) for e in sorted(past, key=lambda x: (x["date"], x.get("marketCap", 0)), reverse=True)]
+        html += [row(e, pages, today) for e in sorted(past, key=lambda x: (x["date"], x.get("marketCap", 0)), reverse=True)]
         html.append("      </div>")
     return "\n".join(html)
 
@@ -128,10 +130,10 @@ JS = r"""  <script>
         return (ymd === today ? 'Today · ' : (d - t === 864e5 ? 'Tomorrow · ' : '')) + base; };
       const chip = (k, r) => r ? '<span class="er-chip ' + r.beat + '">' + k + ' ' + esc(r.actual) + ' vs ' + esc(r.est) + ' · ' + ({ beat: '▲ beat', miss: '▼ miss', inline: '= in line' })[r.beat] + '</span>' : '';
       function row(e) {
-        const s = e.symbol, [lab, cls] = TIME[e.time] || TIME.tbd, r = e.result;
+        const s = e.symbol, [lab, cls] = TIME[e.time] || TIME.tbd, r = e.result, eps = r && r.eps, up = e.date >= etToday();
         return '<div class="er' + (r ? ' done' : '') + '">' + (PAGES.has(s) ? '<a class="er-sym" href="/ticker/' + s + '.html">' + s + '</a>' : '<span class="er-sym">' + s + '</span>') +
-          '<div class="er-name">' + esc(e.name) + '<span class="er-tag ' + cls + '">' + lab + '</span><small>Market cap ' + cap(e.marketCap || 0) + '</small></div>' +
-          '<div class="er-est"><b>' + esc(e.epsForecast || '—') + '</b>EPS estimate</div>' +
+          '<div class="er-name">' + esc(e.name) + (up ? '<span class="er-tag ' + cls + '">' + lab + '</span>' : '') + '<small>Market cap ' + cap(e.marketCap || 0) + '</small></div>' +
+          '<div class="er-est"><b>' + esc(eps ? eps.actual : (e.epsForecast || '—')) + '</b>' + (eps ? 'EPS reported' : 'EPS estimate') + '</div>' +
           (r ? '<div class="er-res">' + chip('EPS', r.eps) + chip('Revenue', r.rev) + '<a href="' + SHARE + '/n/' + r.id + '">Full results →</a></div>' : '') + '</div>';
       }
       function render(rows) {
