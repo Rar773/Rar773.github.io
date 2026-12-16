@@ -6,9 +6,41 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 22:36:24 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 22:53:41 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Colombia president: exports worth nearly $2.1 billion to be exempt from 12.5% tariff</title>
+      <link>https://n.instantnews24.net/n/4436</link>
+      <guid isPermaLink="false">instantnews-4436</guid>
+      <pubDate>Wed, 16 Dec 2026 22:53:41 +0000</pubDate>
+      <category>other</category>
+      <description>Colombia president: exports worth nearly $2.1 billion to be exempt from 12.5% tariff</description>
+    </item>
+    <item>
+      <title>Colombia president: agreement includes zero reciprocal tariffs for flowers, apparel, palm oil, emeralds, and handicrafts among other products</title>
+      <link>https://n.instantnews24.net/n/4435</link>
+      <guid isPermaLink="false">instantnews-4435</guid>
+      <pubDate>Wed, 16 Dec 2026 22:51:39 +0000</pubDate>
+      <category>energy</category>
+      <description>Colombia president: agreement includes zero reciprocal tariffs for flowers, apparel, palm oil, emeralds, and handicrafts among other products</description>
+    </item>
+    <item>
+      <title>Taiwan Semiconductor Manufacturing Company Limited: TSMC unveils plan to build and operate advanced semiconductor fab in Texas $TSM</title>
+      <link>https://n.instantnews24.net/n/4434</link>
+      <guid isPermaLink="false">instantnews-4434</guid>
+      <pubDate>Wed, 16 Dec 2026 22:51:39 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Taiwan Semiconductor Manufacturing Company Limited: TSMC unveils plan to build and operate advanced semiconductor fab in Texas $TSM</description>
+    </item>
+    <item>
+      <title>Colombia president: concluded negotiations for reciprocal trade pact with US</title>
+      <link>https://n.instantnews24.net/n/4433</link>
+      <guid isPermaLink="false">instantnews-4433</guid>
+      <pubDate>Wed, 16 Dec 2026 22:50:38 +0000</pubDate>
+      <category>other</category>
+      <description>Colombia president: concluded negotiations for reciprocal trade pact with US</description>
+    </item>
     <item>
       <title>Apollo, Goldman devise innovative structure to back $500 billion Nvidia chip project $NVDA</title>
       <link>https://n.instantnews24.net/n/4432</link>
@@ -378,42 +410,6 @@ NASDAQ Composite Index climbs 2%</description>
       <pubDate>Wed, 16 Dec 2026 18:44:36 +0000</pubDate>
       <category>markets</category>
       <description>US Treasury Secretary Bessent to speak at Miami forum at 2 pm - Treasury</description>
-    </item>
-    <item>
-      <title>US Senate Majority Leader Thune on Iran war funding restrictions: We don&#x27;t have a path forward</title>
-      <link>https://n.instantnews24.net/n/4386</link>
-      <guid isPermaLink="false">instantnews-4386</guid>
-      <pubDate>Wed, 16 Dec 2026 18:21:48 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>US Senate Majority Leader Thune on Iran war funding restrictions: We don&#x27;t have a path forward</description>
-    </item>
-    <item>
-      <title>🚨 Fitch Ratings: US private credit default rate declined to 5.8% in November 2026</title>
-      <link>https://n.instantnews24.net/n/4385</link>
-      <guid isPermaLink="false">instantnews-4385</guid>
-      <pubDate>Wed, 16 Dec 2026 18:19:46 +0000</pubDate>
-      <category>other</category>
-      <description>Fitch Ratings: US private credit default rate declined to 5.8% in November 2026</description>
-    </item>
-    <item>
-      <title>GOLD RISES AS BITCOIN CRASHES, BUT CITI DOUBTS ITS HEDGE VALUE $BTC</title>
-      <link>https://n.instantnews24.net/n/4384</link>
-      <guid isPermaLink="false">instantnews-4384</guid>
-      <pubDate>Wed, 16 Dec 2026 18:14:43 +0000</pubDate>
-      <category>crypto</category>
-      <description>Bitcoin plunged roughly 33% after warnings about quantum-computing risks to blockchain encryption, while gold gained 5%.
-Strategist Kenny Hu says gold can benefit from crypto-specific selloffs, but the historical correlation between the two markets remains weak.
-Both assets are also exposed to hawkish Fed policy, a stronger dollar and broader market selloffs.
-Citi suggests AI-related encryption concerns could lift demand for physical gold, but cautions that its reliability as a hedge against crypto losses remains uncertain.
-In the latest session, gold fell 2.5% and Bitcoin dropped 4.9%.</description>
-    </item>
-    <item>
-      <title>Le Pen would beat Lisnard 51%-49% in the French vote runoff -IFOP Poll</title>
-      <link>https://n.instantnews24.net/n/4383</link>
-      <guid isPermaLink="false">instantnews-4383</guid>
-      <pubDate>Wed, 16 Dec 2026 18:01:28 +0000</pubDate>
-      <category>other</category>
-      <description>Le Pen would beat Lisnard 51%-49% in the French vote runoff -IFOP Poll</description>
     </item>
   </channel>
 </rss>
