@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 06:06:29 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 06:27:53 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Russia ranks fourth in the world by purchasing power parity and GDP size for the third consecutive year, International Monetary Fund data shows.</title>
+      <link>https://n.instantnews24.net/n/4226</link>
+      <guid isPermaLink="false">instantnews-4226</guid>
+      <pubDate>Wed, 16 Dec 2026 06:27:53 +0000</pubDate>
+      <category>fed</category>
+      <description>Prime Minister Mishustin reported the results to President Putin, pointing to positive dynamics in the Russian economy.</description>
+    </item>
+    <item>
+      <title>Nasdaq erases all of its year-to-date gains as Nvidia shares drop 50% from their peak $NVDA</title>
+      <link>https://n.instantnews24.net/n/4225</link>
+      <guid isPermaLink="false">instantnews-4225</guid>
+      <pubDate>Wed, 16 Dec 2026 06:23:07 +0000</pubDate>
+      <category>markets</category>
+      <description>Nasdaq erases all of its year-to-date gains as Nvidia shares drop 50% from their peak $NVDA</description>
+    </item>
+    <item>
+      <title>Peter Schiff forecasts that BTC will fall to $25,000 by the end of this year. $BTC</title>
+      <link>https://n.instantnews24.net/n/4224</link>
+      <guid isPermaLink="false">instantnews-4224</guid>
+      <pubDate>Wed, 16 Dec 2026 06:21:00 +0000</pubDate>
+      <category>crypto</category>
+      <description>Peter Schiff forecasts that BTC will fall to $25,000 by the end of this year. $BTC</description>
+    </item>
     <item>
       <title>Bank of America cautions that China could face a recession. $BAC</title>
       <link>https://n.instantnews24.net/n/4223</link>
@@ -384,30 +408,6 @@
       <pubDate>Tue, 15 Dec 2026 23:03:58 +0000</pubDate>
       <category>other</category>
       <description>Alkami Technology combines commercial, operations, and growth teams under Nathaniel Harley</description>
-    </item>
-    <item>
-      <title>S.Korea&#x27;s November employment rises 94,000 year on year vs 139,000 in October: data ministry</title>
-      <link>https://n.instantnews24.net/n/4176</link>
-      <guid isPermaLink="false">instantnews-4176</guid>
-      <pubDate>Tue, 15 Dec 2026 23:00:55 +0000</pubDate>
-      <category>other</category>
-      <description>S.Korea&#x27;s November employment rises 94,000 year on year vs 139,000 in October: data ministry</description>
-    </item>
-    <item>
-      <title>Trump on Zelenskiy: If he wants to resign, let him</title>
-      <link>https://n.instantnews24.net/n/4175</link>
-      <guid isPermaLink="false">instantnews-4175</guid>
-      <pubDate>Tue, 15 Dec 2026 22:42:37 +0000</pubDate>
-      <category>other</category>
-      <description>Trump on Zelenskiy: If he wants to resign, let him</description>
-    </item>
-    <item>
-      <title>Trump: Nvidia situation has definitely damaged the economy $NVDA</title>
-      <link>https://n.instantnews24.net/n/4174</link>
-      <guid isPermaLink="false">instantnews-4174</guid>
-      <pubDate>Tue, 15 Dec 2026 22:37:32 +0000</pubDate>
-      <category>markets</category>
-      <description>Trump: Nvidia situation has definitely damaged the economy $NVDA</description>
     </item>
   </channel>
 </rss>
