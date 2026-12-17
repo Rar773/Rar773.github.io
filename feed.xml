@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 15:30:51 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 15:44:04 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>US Commerce Secretary Lutnick: We&#x27;re able to check the location of licensed chips in China.</title>
+      <link>https://n.instantnews24.net/n/4597</link>
+      <guid isPermaLink="false">instantnews-4597</guid>
+      <pubDate>Thu, 17 Dec 2026 15:44:04 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>US Commerce Secretary Lutnick: We&#x27;re able to check the location of licensed chips in China.</description>
+    </item>
+    <item>
+      <title>US Commerce Secretary Lutnick blames Bessent and Greer on Entity List, China.</title>
+      <link>https://n.instantnews24.net/n/4596</link>
+      <guid isPermaLink="false">instantnews-4596</guid>
+      <pubDate>Thu, 17 Dec 2026 15:34:55 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>US Commerce Secretary Lutnick blames Bessent and Greer on Entity List, China.</description>
+    </item>
     <item>
       <title>BoE Gov. Bailey: Evidence did not justify a back-to-back hike.</title>
       <link>https://n.instantnews24.net/n/4595</link>
@@ -397,22 +413,6 @@ Nvidia $NVDA jumps 9% in the first 15 minutes of trading today, adding more than
       <pubDate>Thu, 17 Dec 2026 13:35:08 +0000</pubDate>
       <category>markets</category>
       <description>Microsoft: Determined service functionality is fully restored $MSFT</description>
-    </item>
-    <item>
-      <title>Temporary Russia-Ukraine truce to cover the Black Sea, as long as Kyiv refrains from strikes there</title>
-      <link>https://n.instantnews24.net/n/4547</link>
-      <guid isPermaLink="false">instantnews-4547</guid>
-      <pubDate>Thu, 17 Dec 2026 13:34:14 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Temporary Russia-Ukraine truce to cover the Black Sea, as long as Kyiv refrains from strikes there</description>
-    </item>
-    <item>
-      <title>US Continued Jobless Claims Actual 1.683M (Forecast 1.69M, Previous 1.661M)</title>
-      <link>https://n.instantnews24.net/n/4546</link>
-      <guid isPermaLink="false">instantnews-4546</guid>
-      <pubDate>Thu, 17 Dec 2026 13:34:07 +0000</pubDate>
-      <category>markets</category>
-      <description>US Continued Jobless Claims Actual 1.683M (Forecast 1.69M, Previous 1.661M)</description>
     </item>
   </channel>
 </rss>
