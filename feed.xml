@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 18:29:47 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 18:33:11 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Wall Street rallies further as NASDAQ &lt;.IXIC&gt; climbs 4.00%</title>
+      <link>https://n.instantnews24.net/n/4637</link>
+      <guid isPermaLink="false">instantnews-4637</guid>
+      <pubDate>Thu, 17 Dec 2026 18:33:11 +0000</pubDate>
+      <category>markets</category>
+      <description>Wall Street rallies further as NASDAQ &lt;.IXIC&gt; climbs 4.00%</description>
+    </item>
     <item>
       <title>Mistral AI launches Mistral 5 Nano and Flash with Nvidia $NVDA</title>
       <link>https://n.instantnews24.net/n/4636</link>
@@ -410,14 +418,6 @@ US to sell $24 bln of reopened 5-Year TIPS on December 23, to settle on December
 ARK estimates the global AI opportunity at nearly $60 trillion, with SpaceX potentially capturing 90% of AI compute supply as orbital infrastructure becomes cheaper than terrestrial facilities.
 The model assumes SpaceX could rent computing capacity costing $35 billion per gigawatt to build for $125 billion annually.
 Winton stresses this is a theoretical modeling exercise, not a conventional earnings forecast.</description>
-    </item>
-    <item>
-      <title>ECB President Lagarde cautions that a steep drop in stock markets could seriously threaten financial system stability.</title>
-      <link>https://n.instantnews24.net/n/4587</link>
-      <guid isPermaLink="false">instantnews-4587</guid>
-      <pubDate>Thu, 17 Dec 2026 15:04:46 +0000</pubDate>
-      <category>fed</category>
-      <description>ECB President Lagarde cautions that a steep drop in stock markets could seriously threaten financial system stability.</description>
     </item>
   </channel>
 </rss>
