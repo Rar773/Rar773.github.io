@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 21:16:37 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 21:52:11 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Micron has made advanced payments to ASML for litho tools $MU</title>
+      <link>https://n.instantnews24.net/n/4673</link>
+      <guid isPermaLink="false">instantnews-4673</guid>
+      <pubDate>Thu, 17 Dec 2026 21:52:11 +0000</pubDate>
+      <category>markets</category>
+      <description>Micron has made advanced payments to ASML for litho tools $MU</description>
+    </item>
+    <item>
+      <title>FTC and DOJ seek to clear uncertainty about reporting requirements for &#x27;significant technology and talent transfers&#x27;.</title>
+      <link>https://n.instantnews24.net/n/4672</link>
+      <guid isPermaLink="false">instantnews-4672</guid>
+      <pubDate>Thu, 17 Dec 2026 21:47:06 +0000</pubDate>
+      <category>other</category>
+      <description>FTC and DOJ seek to clear uncertainty about reporting requirements for &#x27;significant technology and talent transfers&#x27;.</description>
+    </item>
     <item>
       <title>$NKE Nike Q2 2027 Earnings</title>
       <link>https://n.instantnews24.net/n/4671</link>
@@ -406,22 +422,6 @@ Nvidia shares are climbing 12% on the day as concerns over leadership appear to 
       <description>BTC 46,303
 Likely driver (4 min ago):
 lawmakers write tech firms including Meta and SpaceXAI $SPCX $META</description>
-    </item>
-    <item>
-      <title>lawmakers write tech firms including Meta and SpaceXAI $SPCX $META</title>
-      <link>https://n.instantnews24.net/n/4623</link>
-      <guid isPermaLink="false">instantnews-4623</guid>
-      <pubDate>Thu, 17 Dec 2026 17:05:24 +0000</pubDate>
-      <category>markets</category>
-      <description>lawmakers write tech firms including Meta and SpaceXAI $SPCX $META</description>
-    </item>
-    <item>
-      <title>OpenAI, Google, and Meta queried over AI threat to privacy $GOOGL $META</title>
-      <link>https://n.instantnews24.net/n/4622</link>
-      <guid isPermaLink="false">instantnews-4622</guid>
-      <pubDate>Thu, 17 Dec 2026 17:05:24 +0000</pubDate>
-      <category>markets</category>
-      <description>OpenAI, Google, and Meta queried over AI threat to privacy $GOOGL $META</description>
     </item>
   </channel>
 </rss>
