@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 13:16:50 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 13:22:56 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Databricks CEO Ghodsi: Company will go public, and it might happen next year</title>
+      <link>https://n.instantnews24.net/n/4534</link>
+      <guid isPermaLink="false">instantnews-4534</guid>
+      <pubDate>Thu, 17 Dec 2026 13:22:56 +0000</pubDate>
+      <category>other</category>
+      <description>Databricks CEO Ghodsi: Company will go public, and it might happen next year</description>
+    </item>
     <item>
       <title>ECB: In particular, ECB’S interest rate decisions will be based on its assessment of inflation outlook and risks surrounding it, in light of incoming economic and financial data, as well as dynamics of underlying inflation.</title>
       <link>https://n.instantnews24.net/n/4533</link>
@@ -417,14 +425,6 @@ Goldman sees a clearer path to lower bond yields than to higher stock prices, an
       <pubDate>Thu, 17 Dec 2026 07:18:58 +0000</pubDate>
       <category>geopolitics</category>
       <description>China Foreign Ministry, on US Chinese car ban: Urges US to abide by market economy principles.</description>
-    </item>
-    <item>
-      <title>China MofCom&#x27;s Huang: China to launch subsidy probes on some EU firms.</title>
-      <link>https://n.instantnews24.net/n/4484</link>
-      <guid isPermaLink="false">instantnews-4484</guid>
-      <pubDate>Thu, 17 Dec 2026 07:15:55 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China MofCom&#x27;s Huang: China to launch subsidy probes on some EU firms.</description>
     </item>
   </channel>
 </rss>
