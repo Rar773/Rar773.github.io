@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 02:36:20 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 03:41:24 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Japan&#x27;s next fiscal year budget calls for about 40 trillion yen in new government bond issuance</title>
+      <link>https://n.instantnews24.net/n/4460</link>
+      <guid isPermaLink="false">instantnews-4460</guid>
+      <pubDate>Thu, 17 Dec 2026 03:41:24 +0000</pubDate>
+      <category>markets</category>
+      <description>Japan&#x27;s next fiscal year budget calls for about 40 trillion yen in new government bond issuance</description>
+    </item>
+    <item>
+      <title>Japan tax revenue for next fiscal year at record above 90 trillion yen: says</title>
+      <link>https://n.instantnews24.net/n/4459</link>
+      <guid isPermaLink="false">instantnews-4459</guid>
+      <pubDate>Thu, 17 Dec 2026 03:41:24 +0000</pubDate>
+      <category>other</category>
+      <description>Japan tax revenue for next fiscal year at record above 90 trillion yen: says</description>
+    </item>
     <item>
       <title>Japan mulls new levy on electric and hybrid vehicles from 27,000 yen to 87,000 yen annually</title>
       <link>https://n.instantnews24.net/n/4458</link>
@@ -396,22 +412,6 @@ Australia Nov participation rate rises 66.5%, s/adj (Poll: 66.7%)</description>
       <pubDate>Wed, 16 Dec 2026 19:42:33 +0000</pubDate>
       <category>geopolitics</category>
       <description>US Pacific Command: Aware of North Korea missile launches. Consulting with allies, partners on DPRK missile launches.</description>
-    </item>
-    <item>
-      <title>US Treasury Secretary Bessent on AI slowdown: Thought it could even be healthy.</title>
-      <link>https://n.instantnews24.net/n/4410</link>
-      <guid isPermaLink="false">instantnews-4410</guid>
-      <pubDate>Wed, 16 Dec 2026 19:42:33 +0000</pubDate>
-      <category>markets</category>
-      <description>US Treasury Secretary Bessent on AI slowdown: Thought it could even be healthy.</description>
-    </item>
-    <item>
-      <title>US Treasury Secretary Bessent suggests stocks also have dropped over Fed concerns</title>
-      <link>https://n.instantnews24.net/n/4409</link>
-      <guid isPermaLink="false">instantnews-4409</guid>
-      <pubDate>Wed, 16 Dec 2026 19:37:28 +0000</pubDate>
-      <category>fed</category>
-      <description>US Treasury Secretary Bessent suggests stocks also have dropped over Fed concerns</description>
     </item>
   </channel>
 </rss>
