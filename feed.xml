@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 10:49:25 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 11:07:43 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>UKMTO: Has received a report of an incident within the Strait of Hormuz.</title>
+      <link>https://n.instantnews24.net/n/4500</link>
+      <guid isPermaLink="false">instantnews-4500</guid>
+      <pubDate>Thu, 17 Dec 2026 11:07:43 +0000</pubDate>
+      <category>other</category>
+      <description>UKMTO: Has received a report of an incident within the Strait of Hormuz.</description>
+    </item>
     <item>
       <title>Ukraine General Staff: Forces attacked Russia&#x27;s Ryazan oil refinery, damaging two processing units.</title>
       <link>https://n.instantnews24.net/n/4499</link>
@@ -402,14 +410,6 @@ China’s official yuan midpoint set stronger than expected for first time since
       <pubDate>Thu, 17 Dec 2026 00:53:39 +0000</pubDate>
       <category>markets</category>
       <description>Entergy: Meta data center to deliver $4 billion in customer benefits, save Entergy Louisiana customers $100 annually $META</description>
-    </item>
-    <item>
-      <title>Entergy: Louisiana PSC approves infrastructure investment; Meta to cover full power costs $META</title>
-      <link>https://n.instantnews24.net/n/4450</link>
-      <guid isPermaLink="false">instantnews-4450</guid>
-      <pubDate>Thu, 17 Dec 2026 00:53:39 +0000</pubDate>
-      <category>markets</category>
-      <description>Entergy: Louisiana PSC approves infrastructure investment; Meta to cover full power costs $META</description>
     </item>
   </channel>
 </rss>
