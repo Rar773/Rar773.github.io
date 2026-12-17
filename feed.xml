@@ -6,9 +6,41 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 15:20:25 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 15:30:51 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>BoE Gov. Bailey: Evidence did not justify a back-to-back hike.</title>
+      <link>https://n.instantnews24.net/n/4595</link>
+      <guid isPermaLink="false">instantnews-4595</guid>
+      <pubDate>Thu, 17 Dec 2026 15:30:51 +0000</pubDate>
+      <category>fed</category>
+      <description>BoE Gov. Bailey: Evidence did not justify a back-to-back hike.</description>
+    </item>
+    <item>
+      <title>EIA Natural Gas Change BCF Actual -55B (Forecast -42B, Previous -23B)</title>
+      <link>https://n.instantnews24.net/n/4594</link>
+      <guid isPermaLink="false">instantnews-4594</guid>
+      <pubDate>Thu, 17 Dec 2026 15:30:51 +0000</pubDate>
+      <category>markets</category>
+      <description>EIA Natural Gas Change BCF Actual -55B (Forecast -42B, Previous -23B)</description>
+    </item>
+    <item>
+      <title>U.S. natural gas stocks fell by 55 billion cubic feet (BCF), beating expectations of a 43 BCF decline and the previous week&#x27;s 23 BCF drop.</title>
+      <link>https://n.instantnews24.net/n/4593</link>
+      <guid isPermaLink="false">instantnews-4593</guid>
+      <pubDate>Thu, 17 Dec 2026 15:30:17 +0000</pubDate>
+      <category>energy</category>
+      <description>U.S. natural gas stocks fell by 55 billion cubic feet (BCF), beating expectations of a 43 BCF decline and the previous week&#x27;s 23 BCF drop.</description>
+    </item>
+    <item>
+      <title>Most ECB policymakers see room for another rate hike if inflation develops as expected</title>
+      <link>https://n.instantnews24.net/n/4592</link>
+      <guid isPermaLink="false">instantnews-4592</guid>
+      <pubDate>Thu, 17 Dec 2026 15:28:25 +0000</pubDate>
+      <category>fed</category>
+      <description>A February hike is highly unlikely, with March the first opportunity for a move if data confirms the trends</description>
+    </item>
     <item>
       <title>🚨 KuCoin Global contests EU transaction ban tied to Russia sanctions</title>
       <link>https://n.instantnews24.net/n/4591</link>
@@ -381,38 +413,6 @@ Nvidia $NVDA jumps 9% in the first 15 minutes of trading today, adding more than
       <pubDate>Thu, 17 Dec 2026 13:34:07 +0000</pubDate>
       <category>markets</category>
       <description>US Continued Jobless Claims Actual 1.683M (Forecast 1.69M, Previous 1.661M)</description>
-    </item>
-    <item>
-      <title>US Philly Fed Business Index Actual 2.3 (Forecast 12, Previous 6.3)</title>
-      <link>https://n.instantnews24.net/n/4545</link>
-      <guid isPermaLink="false">instantnews-4545</guid>
-      <pubDate>Thu, 17 Dec 2026 13:34:07 +0000</pubDate>
-      <category>markets</category>
-      <description>US Philly Fed Business Index Actual 2.3 (Forecast 12, Previous 6.3)</description>
-    </item>
-    <item>
-      <title>US Housing Starts Actual 1.191M (Forecast 1.25M, Previous 1.309M)</title>
-      <link>https://n.instantnews24.net/n/4544</link>
-      <guid isPermaLink="false">instantnews-4544</guid>
-      <pubDate>Thu, 17 Dec 2026 13:34:07 +0000</pubDate>
-      <category>markets</category>
-      <description>US Housing Starts Actual 1.191M (Forecast 1.25M, Previous 1.309M)</description>
-    </item>
-    <item>
-      <title>Alibaba seeks to shrink memory chip deal with Samsung $BABA</title>
-      <link>https://n.instantnews24.net/n/4543</link>
-      <guid isPermaLink="false">instantnews-4543</guid>
-      <pubDate>Thu, 17 Dec 2026 13:34:07 +0000</pubDate>
-      <category>markets</category>
-      <description>Alibaba seeks to shrink memory chip deal with Samsung $BABA</description>
-    </item>
-    <item>
-      <title>US Initial Jobless Claims Actual 181k (Forecast 195k, Previous 193k, Revised 195K)</title>
-      <link>https://n.instantnews24.net/n/4542</link>
-      <guid isPermaLink="false">instantnews-4542</guid>
-      <pubDate>Thu, 17 Dec 2026 13:34:07 +0000</pubDate>
-      <category>markets</category>
-      <description>US Initial Jobless Claims Actual 181k (Forecast 195k, Previous 193k, Revised 195K)</description>
     </item>
   </channel>
 </rss>
