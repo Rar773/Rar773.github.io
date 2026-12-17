@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 05:03:45 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 05:10:25 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>India cuts oil imports from Russia to a seven-month low while boosting shipments from the Middle East</title>
+      <link>https://n.instantnews24.net/n/4473</link>
+      <guid isPermaLink="false">instantnews-4473</guid>
+      <pubDate>Thu, 17 Dec 2026 05:10:25 +0000</pubDate>
+      <category>energy</category>
+      <description>The shift marks a significant change in India&#x27;s energy sourcing strategy.</description>
+    </item>
+    <item>
+      <title>Russian Defence Ministry: strike vessel carrying military cargo in Black Sea</title>
+      <link>https://n.instantnews24.net/n/4472</link>
+      <guid isPermaLink="false">instantnews-4472</guid>
+      <pubDate>Thu, 17 Dec 2026 05:05:47 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Russian Defence Ministry: strike vessel carrying military cargo in Black Sea</description>
+    </item>
     <item>
       <title>Taiwan shares gain over 4%</title>
       <link>https://n.instantnews24.net/n/4471</link>
@@ -396,22 +412,6 @@ Australia Nov participation rate rises 66.5%, s/adj (Poll: 66.7%)</description>
       <pubDate>Wed, 16 Dec 2026 21:06:56 +0000</pubDate>
       <category>geopolitics</category>
       <description>Trump: China&#x27;s Xi and I discussed AI guardrails during Tuesday night dinner - Interview</description>
-    </item>
-    <item>
-      <title>Trump: Xi is &#x27;inclined to do something&#x27; on AI guardrails, we&#x27;ll make a decision to do them together or separately</title>
-      <link>https://n.instantnews24.net/n/4423</link>
-      <guid isPermaLink="false">instantnews-4423</guid>
-      <pubDate>Wed, 16 Dec 2026 21:06:56 +0000</pubDate>
-      <category>other</category>
-      <description>Trump: Xi is &#x27;inclined to do something&#x27; on AI guardrails, we&#x27;ll make a decision to do them together or separately</description>
-    </item>
-    <item>
-      <title>Meta to roll out AI token budgets in January $META</title>
-      <link>https://n.instantnews24.net/n/4422</link>
-      <guid isPermaLink="false">instantnews-4422</guid>
-      <pubDate>Wed, 16 Dec 2026 21:01:51 +0000</pubDate>
-      <category>markets</category>
-      <description>Meta to roll out AI token budgets in January $META</description>
     </item>
   </channel>
 </rss>
