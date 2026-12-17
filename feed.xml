@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 04:11:15 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 04:22:04 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Drone strike triggers fire at industrial site in Russia&#x27;s Ryazan region: governor</title>
+      <link>https://n.instantnews24.net/n/4465</link>
+      <guid isPermaLink="false">instantnews-4465</guid>
+      <pubDate>Thu, 17 Dec 2026 04:22:04 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Drone strike triggers fire at industrial site in Russia&#x27;s Ryazan region: governor</description>
+    </item>
+    <item>
+      <title>European Council President Charles Michel has again called for a ceasefire in Ukraine ahead of any discussion of other issues concerning the country.</title>
+      <link>https://n.instantnews24.net/n/4464</link>
+      <guid isPermaLink="false">instantnews-4464</guid>
+      <pubDate>Thu, 17 Dec 2026 04:19:24 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>European Council President Charles Michel has again called for a ceasefire in Ukraine ahead of any discussion of other issues concerning the country.</description>
+    </item>
+    <item>
+      <title>Zealand&#x27;s Q3 2026 GDP rises 0.3% quarter-on-quarter, missing the 0.5% forecast, versus 0% previously.</title>
+      <link>https://n.instantnews24.net/n/4463</link>
+      <guid isPermaLink="false">instantnews-4463</guid>
+      <pubDate>Thu, 17 Dec 2026 04:15:06 +0000</pubDate>
+      <category>other</category>
+      <description>Year-on-year growth came in at 1.7%, below the expected 2.1% and the prior 2.3%.</description>
+    </item>
     <item>
       <title>Global stocks are rebounding, with tech shares outperforming the broader market since the start of December.</title>
       <link>https://n.instantnews24.net/n/4462</link>
@@ -388,30 +412,6 @@ Australia Nov participation rate rises 66.5%, s/adj (Poll: 66.7%)</description>
       <pubDate>Wed, 16 Dec 2026 20:02:53 +0000</pubDate>
       <category>markets</category>
       <description>Google: Announcing Gemini Live 1 and Gemini Live Duplex 1. $GOOGL</description>
-    </item>
-    <item>
-      <title>UKMTO: Verified source reports a tanker was struck by an unknown projectile.</title>
-      <link>https://n.instantnews24.net/n/4415</link>
-      <guid isPermaLink="false">instantnews-4415</guid>
-      <pubDate>Wed, 16 Dec 2026 20:00:51 +0000</pubDate>
-      <category>other</category>
-      <description>UKMTO: Verified source reports a tanker was struck by an unknown projectile.</description>
-    </item>
-    <item>
-      <title>US Treasury Secretary Bessent repeats criticism of AI firms for poor public relations.</title>
-      <link>https://n.instantnews24.net/n/4414</link>
-      <guid isPermaLink="false">instantnews-4414</guid>
-      <pubDate>Wed, 16 Dec 2026 19:52:43 +0000</pubDate>
-      <category>markets</category>
-      <description>US Treasury Secretary Bessent repeats criticism of AI firms for poor public relations.</description>
-    </item>
-    <item>
-      <title>Brent crude futures settle at $86.18/bbl, up $3.01, 3.62%</title>
-      <link>https://n.instantnews24.net/n/4413</link>
-      <guid isPermaLink="false">instantnews-4413</guid>
-      <pubDate>Wed, 16 Dec 2026 19:44:35 +0000</pubDate>
-      <category>energy</category>
-      <description>Brent crude futures settle at $86.18/bbl, up $3.01, 3.62%</description>
     </item>
   </channel>
 </rss>
