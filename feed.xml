@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 18:33:11 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 18:41:59 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Nvidia to retain ownership of overseas chips under new approach $NVDA</title>
+      <link>https://n.instantnews24.net/n/4640</link>
+      <guid isPermaLink="false">instantnews-4640</guid>
+      <pubDate>Thu, 17 Dec 2026 18:41:59 +0000</pubDate>
+      <category>markets</category>
+      <description>Nvidia to retain ownership of overseas chips under new approach $NVDA</description>
+    </item>
+    <item>
+      <title>Nvidia offers details of business model shift announced December 10th $NVDA</title>
+      <link>https://n.instantnews24.net/n/4639</link>
+      <guid isPermaLink="false">instantnews-4639</guid>
+      <pubDate>Thu, 17 Dec 2026 18:41:59 +0000</pubDate>
+      <category>markets</category>
+      <description>Nvidia offers details of business model shift announced December 10th $NVDA</description>
+    </item>
+    <item>
+      <title>IRGC commander overseeing maritime movement in the Hormuz Strait says the waterway now holds as many mines as fish</title>
+      <link>https://n.instantnews24.net/n/4638</link>
+      <guid isPermaLink="false">instantnews-4638</guid>
+      <pubDate>Thu, 17 Dec 2026 18:37:33 +0000</pubDate>
+      <category>other</category>
+      <description>IRGC commander overseeing maritime movement in the Hormuz Strait says the waterway now holds as many mines as fish</description>
+    </item>
     <item>
       <title>Wall Street rallies further as NASDAQ &lt;.IXIC&gt; climbs 4.00%</title>
       <link>https://n.instantnews24.net/n/4637</link>
@@ -391,33 +415,6 @@ US to sell $24 bln of reopened 5-Year TIPS on December 23, to settle on December
       <pubDate>Thu, 17 Dec 2026 15:20:25 +0000</pubDate>
       <category>geopolitics</category>
       <description>The exchange is urging affected users to withdraw their funds.</description>
-    </item>
-    <item>
-      <title>Crude oil processing in Russia stays at post-Soviet lows in December, at half of nominal refining capacity - Two Industry Sources</title>
-      <link>https://n.instantnews24.net/n/4590</link>
-      <guid isPermaLink="false">instantnews-4590</guid>
-      <pubDate>Thu, 17 Dec 2026 15:15:47 +0000</pubDate>
-      <category>energy</category>
-      <description>Crude oil processing in Russia stays at post-Soviet lows in December, at half of nominal refining capacity - Two Industry Sources</description>
-    </item>
-    <item>
-      <title>Charles Schwab: Took thinkorswim desktop offline after identifying activity warranting review in routine security monitoring; expects to begin restoring access as early as today $SCHW</title>
-      <link>https://n.instantnews24.net/n/4589</link>
-      <guid isPermaLink="false">instantnews-4589</guid>
-      <pubDate>Thu, 17 Dec 2026 15:13:45 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Charles Schwab: Took thinkorswim desktop offline after identifying activity warranting review in routine security monitoring; expects to begin restoring access as early as today $SCHW</description>
-    </item>
-    <item>
-      <title>$SPCX - CATHIE WOOD&#x27;S ARK SEES $46 TRILLION IN SPACEX ANNUAL GROSS PROFIT BY 2036</title>
-      <link>https://n.instantnews24.net/n/4588</link>
-      <guid isPermaLink="false">instantnews-4588</guid>
-      <pubDate>Thu, 17 Dec 2026 15:09:13 +0000</pubDate>
-      <category>markets</category>
-      <description>ARK Invest&#x27;s Brett Winton outlines an extreme upside scenario in which SpaceX generates $46 trillion in annual gross profit by 2036, driven by AI and orbital data centers.
-ARK estimates the global AI opportunity at nearly $60 trillion, with SpaceX potentially capturing 90% of AI compute supply as orbital infrastructure becomes cheaper than terrestrial facilities.
-The model assumes SpaceX could rent computing capacity costing $35 billion per gigawatt to build for $125 billion annually.
-Winton stresses this is a theoretical modeling exercise, not a conventional earnings forecast.</description>
     </item>
   </channel>
 </rss>
