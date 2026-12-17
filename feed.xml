@@ -6,9 +6,43 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 00:14:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:34:58 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>📈 Bitcoin +1.45% in 11 min</title>
+      <link>https://n.instantnews24.net/n/4449</link>
+      <guid isPermaLink="false">instantnews-4449</guid>
+      <pubDate>Thu, 17 Dec 2026 00:34:58 +0000</pubDate>
+      <category>crypto</category>
+      <description>BTC 44,500
+Likely driver (4 min ago):
+Australia Nov participation rate rises 66.5%, s/adj (Poll: 66.7%)</description>
+    </item>
+    <item>
+      <title>Australia Nov participation rate rises 66.5%, s/adj (Poll: 66.7%)</title>
+      <link>https://n.instantnews24.net/n/4448</link>
+      <guid isPermaLink="false">instantnews-4448</guid>
+      <pubDate>Thu, 17 Dec 2026 00:31:17 +0000</pubDate>
+      <category>other</category>
+      <description>Australia Nov participation rate rises 66.5%, s/adj (Poll: 66.7%)</description>
+    </item>
+    <item>
+      <title>Australia November full-time employment drops 41.8k seasonally adjusted</title>
+      <link>https://n.instantnews24.net/n/4447</link>
+      <guid isPermaLink="false">instantnews-4447</guid>
+      <pubDate>Thu, 17 Dec 2026 00:30:16 +0000</pubDate>
+      <category>other</category>
+      <description>Australia November full-time employment drops 41.8k seasonally adjusted</description>
+    </item>
+    <item>
+      <title>Australia November jobs increase 17.9k seasonally adjusted vs poll 25k</title>
+      <link>https://n.instantnews24.net/n/4446</link>
+      <guid isPermaLink="false">instantnews-4446</guid>
+      <pubDate>Thu, 17 Dec 2026 00:30:16 +0000</pubDate>
+      <category>other</category>
+      <description>Australia November jobs increase 17.9k seasonally adjusted vs poll 25k</description>
+    </item>
     <item>
       <title>China PBOC expected to set yuan central rate at 6.7241 per dollar: estimate</title>
       <link>https://n.instantnews24.net/n/4445</link>
@@ -376,38 +410,6 @@
       <pubDate>Wed, 16 Dec 2026 19:28:19 +0000</pubDate>
       <category>markets</category>
       <description>US Treasury Secretary Bessent: G20 to be held in Edinburgh next year</description>
-    </item>
-    <item>
-      <title>US Treasury Secretary Bessent: G7 under US to keep focus on growing out of debt</title>
-      <link>https://n.instantnews24.net/n/4399</link>
-      <guid isPermaLink="false">instantnews-4399</guid>
-      <pubDate>Wed, 16 Dec 2026 19:26:17 +0000</pubDate>
-      <category>markets</category>
-      <description>US Treasury Secretary Bessent: G7 under US to keep focus on growing out of debt</description>
-    </item>
-    <item>
-      <title>Canada&#x27;s PM Carney: There are no zero-tariff US trade deals with other nations.</title>
-      <link>https://n.instantnews24.net/n/4398</link>
-      <guid isPermaLink="false">instantnews-4398</guid>
-      <pubDate>Wed, 16 Dec 2026 19:04:56 +0000</pubDate>
-      <category>other</category>
-      <description>Canada&#x27;s PM Carney: There are no zero-tariff US trade deals with other nations.</description>
-    </item>
-    <item>
-      <title>Lawmakers call for probe into Commerce Sec. Lutnick.</title>
-      <link>https://n.instantnews24.net/n/4397</link>
-      <guid isPermaLink="false">instantnews-4397</guid>
-      <pubDate>Wed, 16 Dec 2026 19:03:55 +0000</pubDate>
-      <category>other</category>
-      <description>Lawmakers call for probe into Commerce Sec. Lutnick.</description>
-    </item>
-    <item>
-      <title>Canada&#x27;s PM Carney: There will be more talks between the two sides.</title>
-      <link>https://n.instantnews24.net/n/4396</link>
-      <guid isPermaLink="false">instantnews-4396</guid>
-      <pubDate>Wed, 16 Dec 2026 19:03:55 +0000</pubDate>
-      <category>other</category>
-      <description>Canada&#x27;s PM Carney: There will be more talks between the two sides.</description>
     </item>
   </channel>
 </rss>
