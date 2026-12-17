@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 09:12:29 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 09:14:52 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Iran&#x27;s navy says a tanker struck a naval mine East of Strait of Hormuz this morning</title>
+      <link>https://n.instantnews24.net/n/4492</link>
+      <guid isPermaLink="false">instantnews-4492</guid>
+      <pubDate>Thu, 17 Dec 2026 09:14:52 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Iran&#x27;s navy says a tanker struck a naval mine East of Strait of Hormuz this morning</description>
+    </item>
     <item>
       <title>U.S. stock futures point higher ahead of the market open, with the S&amp;P 500 index up 1%.</title>
       <link>https://n.instantnews24.net/n/4491</link>
@@ -404,14 +412,6 @@ Australia Nov participation rate rises 66.5%, s/adj (Poll: 66.7%)</description>
       <pubDate>Wed, 16 Dec 2026 23:51:38 +0000</pubDate>
       <category>markets</category>
       <description>Trump: approved two major U.S. tech firms, Amazon and Microsoft, to join White House accord $MSFT $AMZN</description>
-    </item>
-    <item>
-      <title>US Senate approves prohibition on Chinese vehicles through at least 2042</title>
-      <link>https://n.instantnews24.net/n/4442</link>
-      <guid isPermaLink="false">instantnews-4442</guid>
-      <pubDate>Wed, 16 Dec 2026 23:01:49 +0000</pubDate>
-      <category>other</category>
-      <description>US Senate approves prohibition on Chinese vehicles through at least 2042</description>
     </item>
   </channel>
 </rss>
