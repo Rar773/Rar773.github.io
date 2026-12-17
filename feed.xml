@@ -6,9 +6,41 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 19:33:50 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 19:45:01 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Trump: Lutnick defended himself very well.</title>
+      <link>https://n.instantnews24.net/n/4651</link>
+      <guid isPermaLink="false">instantnews-4651</guid>
+      <pubDate>Thu, 17 Dec 2026 19:45:01 +0000</pubDate>
+      <category>other</category>
+      <description>Trump: Lutnick defended himself very well.</description>
+    </item>
+    <item>
+      <title>Brent crude futures settle at $89.66/bbl, up $3.48, 4.04%</title>
+      <link>https://n.instantnews24.net/n/4650</link>
+      <guid isPermaLink="false">instantnews-4650</guid>
+      <pubDate>Thu, 17 Dec 2026 19:42:59 +0000</pubDate>
+      <category>energy</category>
+      <description>Brent crude futures settle at $89.66/bbl, up $3.48, 4.04%</description>
+    </item>
+    <item>
+      <title>Claude: Launches enterprise frontier safeguards with zero data retention in beta.</title>
+      <link>https://n.instantnews24.net/n/4649</link>
+      <guid isPermaLink="false">instantnews-4649</guid>
+      <pubDate>Thu, 17 Dec 2026 19:39:56 +0000</pubDate>
+      <category>other</category>
+      <description>Claude: Launches enterprise frontier safeguards with zero data retention in beta.</description>
+    </item>
+    <item>
+      <title>Claude: Companies building products on Claude can now offer their eligible customers zero data retention</title>
+      <link>https://n.instantnews24.net/n/4648</link>
+      <guid isPermaLink="false">instantnews-4648</guid>
+      <pubDate>Thu, 17 Dec 2026 19:38:55 +0000</pubDate>
+      <category>other</category>
+      <description>Claude: Companies building products on Claude can now offer their eligible customers zero data retention</description>
+    </item>
     <item>
       <title>Meta plans to grow WhatsApp offerings $META</title>
       <link>https://n.instantnews24.net/n/4647</link>
@@ -383,38 +415,6 @@ US to sell $24 bln of reopened 5-Year TIPS on December 23, to settle on December
       <pubDate>Thu, 17 Dec 2026 15:57:17 +0000</pubDate>
       <category>markets</category>
       <description>FERC approves pipe for Oracle-OpenAI data center in New Mexico $ORCL</description>
-    </item>
-    <item>
-      <title>US Commerce Secretary Lutnick: I don&#x27;t think Huang knew Megaspeed was smuggling.</title>
-      <link>https://n.instantnews24.net/n/4601</link>
-      <guid isPermaLink="false">instantnews-4601</guid>
-      <pubDate>Thu, 17 Dec 2026 15:52:12 +0000</pubDate>
-      <category>other</category>
-      <description>US Commerce Secretary Lutnick: I don&#x27;t think Huang knew Megaspeed was smuggling.</description>
-    </item>
-    <item>
-      <title>Nasdaq index jumps 3%</title>
-      <link>https://n.instantnews24.net/n/4600</link>
-      <guid isPermaLink="false">instantnews-4600</guid>
-      <pubDate>Thu, 17 Dec 2026 15:50:22 +0000</pubDate>
-      <category>markets</category>
-      <description>The rise reflects positive market sentiment as investors stay optimistic about economic prospects.</description>
-    </item>
-    <item>
-      <title>US ban on Chinese cars is on track for final passage in the House</title>
-      <link>https://n.instantnews24.net/n/4599</link>
-      <guid isPermaLink="false">instantnews-4599</guid>
-      <pubDate>Thu, 17 Dec 2026 15:50:10 +0000</pubDate>
-      <category>other</category>
-      <description>US ban on Chinese cars is on track for final passage in the House</description>
-    </item>
-    <item>
-      <title>Senate Banking Committee requests Nvidia board testimony before January 29th. $NVDA</title>
-      <link>https://n.instantnews24.net/n/4598</link>
-      <guid isPermaLink="false">instantnews-4598</guid>
-      <pubDate>Thu, 17 Dec 2026 15:47:07 +0000</pubDate>
-      <category>markets</category>
-      <description>Senate Banking Committee requests Nvidia board testimony before January 29th. $NVDA</description>
     </item>
   </channel>
 </rss>
