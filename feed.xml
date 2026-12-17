@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 22:35:54 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 22:53:11 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>IMF: first review under Bolivia’s 36-month extended fund facility triggers immediate US$214 million disbursement</title>
+      <link>https://n.instantnews24.net/n/4684</link>
+      <guid isPermaLink="false">instantnews-4684</guid>
+      <pubDate>Thu, 17 Dec 2026 22:53:11 +0000</pubDate>
+      <category>other</category>
+      <description>IMF: first review under Bolivia’s 36-month extended fund facility triggers immediate US$214 million disbursement</description>
+    </item>
+    <item>
+      <title>IMF: executive board completes initial review of 36-month extended fund facility for Bolivia</title>
+      <link>https://n.instantnews24.net/n/4683</link>
+      <guid isPermaLink="false">instantnews-4683</guid>
+      <pubDate>Thu, 17 Dec 2026 22:52:10 +0000</pubDate>
+      <category>other</category>
+      <description>IMF: executive board completes initial review of 36-month extended fund facility for Bolivia</description>
+    </item>
     <item>
       <title>Alkaidsemi Shanghai Technologies plans 18.9 million h-shares in global offering</title>
       <link>https://n.instantnews24.net/n/4682</link>
@@ -404,22 +420,6 @@ Sees Q2 Adjusted Revenue $68B ± $1.5B</description>
       <category>markets</category>
       <description>After Howard Lutnick&#x27;s hearing, prediction market odds of Jensen Huang leaving his post as Nvidia CEO before 2028 have dropped from 55% yesterday to 41%.
 Nvidia shares are climbing 12% on the day as concerns over leadership appear to fade.</description>
-    </item>
-    <item>
-      <title>Bitcoin tops $46,000 as S&amp;P 500 climbs above 7,100 $BTC</title>
-      <link>https://n.instantnews24.net/n/4634</link>
-      <guid isPermaLink="false">instantnews-4634</guid>
-      <pubDate>Thu, 17 Dec 2026 18:19:01 +0000</pubDate>
-      <category>crypto</category>
-      <description>Gold has reached $3,700 and Brent crude has risen to $89. Meanwhile, Russia&#x27;s IMOEX index is declining, a move linked to BNY Mellon.</description>
-    </item>
-    <item>
-      <title>Senate starts voting on overriding Trump&#x27;s veto of Epstein documents bill</title>
-      <link>https://n.instantnews24.net/n/4633</link>
-      <guid isPermaLink="false">instantnews-4633</guid>
-      <pubDate>Thu, 17 Dec 2026 18:18:32 +0000</pubDate>
-      <category>other</category>
-      <description>Senate starts voting on overriding Trump&#x27;s veto of Epstein documents bill</description>
     </item>
   </channel>
 </rss>
