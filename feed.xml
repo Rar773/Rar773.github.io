@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 18:41:59 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 18:45:03 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Nvidia proposes new revenue-sharing terms to cloud providers $NVDA</title>
+      <link>https://n.instantnews24.net/n/4641</link>
+      <guid isPermaLink="false">instantnews-4641</guid>
+      <pubDate>Thu, 17 Dec 2026 18:45:03 +0000</pubDate>
+      <category>markets</category>
+      <description>Nvidia proposes new revenue-sharing terms to cloud providers $NVDA</description>
+    </item>
     <item>
       <title>Nvidia to retain ownership of overseas chips under new approach $NVDA</title>
       <link>https://n.instantnews24.net/n/4640</link>
@@ -407,14 +415,6 @@ US to sell $24 bln of reopened 5-Year TIPS on December 23, to settle on December
       <pubDate>Thu, 17 Dec 2026 15:28:25 +0000</pubDate>
       <category>fed</category>
       <description>A February hike is highly unlikely, with March the first opportunity for a move if data confirms the trends</description>
-    </item>
-    <item>
-      <title>🚨 KuCoin Global contests EU transaction ban tied to Russia sanctions</title>
-      <link>https://n.instantnews24.net/n/4591</link>
-      <guid isPermaLink="false">instantnews-4591</guid>
-      <pubDate>Thu, 17 Dec 2026 15:20:25 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>The exchange is urging affected users to withdraw their funds.</description>
     </item>
   </channel>
 </rss>
