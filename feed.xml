@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 17:28:26 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 18:08:26 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Iran claims vessel hit mine, caught fire in Eastern Hormuz</title>
+      <link>https://n.instantnews24.net/n/4632</link>
+      <guid isPermaLink="false">instantnews-4632</guid>
+      <pubDate>Thu, 17 Dec 2026 18:08:26 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Iran claims vessel hit mine, caught fire in Eastern Hormuz</description>
+    </item>
+    <item>
+      <title>Anthropic: Launching Quick Write in beta in the Claude desktop app; available on Free, Pro, Max &amp; Ultra plans, not yet on Team or Enterprise $ANT</title>
+      <link>https://n.instantnews24.net/n/4631</link>
+      <guid isPermaLink="false">instantnews-4631</guid>
+      <pubDate>Thu, 17 Dec 2026 18:01:19 +0000</pubDate>
+      <category>markets</category>
+      <description>Anthropic: Launching Quick Write in beta in the Claude desktop app; available on Free, Pro, Max &amp; Ultra plans, not yet on Team or Enterprise $ANT</description>
+    </item>
+    <item>
+      <title>Anthropic: Live translation available in beta on iPhone &amp; Android for Pro, Max, Ultra plans $ANT</title>
+      <link>https://n.instantnews24.net/n/4630</link>
+      <guid isPermaLink="false">instantnews-4630</guid>
+      <pubDate>Thu, 17 Dec 2026 18:01:19 +0000</pubDate>
+      <category>markets</category>
+      <description>Anthropic: Live translation available in beta on iPhone &amp; Android for Pro, Max, Ultra plans $ANT</description>
+    </item>
     <item>
       <title>PREDICTOR AND KALSHI TEAM UP TO LINK PREDICTION MARKETS WITH THE NEWS AND DIGITAL CONTENT SHAPING TODAY&#x27;S CONVERSATIONS</title>
       <link>https://n.instantnews24.net/n/4629</link>
@@ -395,30 +419,6 @@ Nvidia $NVDA jumps 9% in the first 15 minutes of trading today, adding more than
       <pubDate>Thu, 17 Dec 2026 14:50:40 +0000</pubDate>
       <category>markets</category>
       <description>$NVDA - Nvidia stock builds on its rally, now up 9%</description>
-    </item>
-    <item>
-      <title>ECB forecasts assume a 2026 oil price of $96/barrel</title>
-      <link>https://n.instantnews24.net/n/4582</link>
-      <guid isPermaLink="false">instantnews-4582</guid>
-      <pubDate>Thu, 17 Dec 2026 14:49:21 +0000</pubDate>
-      <category>fed</category>
-      <description>ECB forecasts assume a 2026 oil price of $96/barrel</description>
-    </item>
-    <item>
-      <title>Nvidia $NVDA jumps 9% in the first 15 minutes of trading today, adding more than $250,000,000,000 in market value.</title>
-      <link>https://n.instantnews24.net/n/4581</link>
-      <guid isPermaLink="false">instantnews-4581</guid>
-      <pubDate>Thu, 17 Dec 2026 14:48:40 +0000</pubDate>
-      <category>markets</category>
-      <description>Nvidia $NVDA jumps 9% in the first 15 minutes of trading today, adding more than $250,000,000,000 in market value.</description>
-    </item>
-    <item>
-      <title>US Commerce Secretary Lutnick gives Dell as an example of mid-stream packager of chips. $DELL</title>
-      <link>https://n.instantnews24.net/n/4580</link>
-      <guid isPermaLink="false">instantnews-4580</guid>
-      <pubDate>Thu, 17 Dec 2026 14:45:17 +0000</pubDate>
-      <category>markets</category>
-      <description>US Commerce Secretary Lutnick gives Dell as an example of mid-stream packager of chips. $DELL</description>
     </item>
   </channel>
 </rss>
