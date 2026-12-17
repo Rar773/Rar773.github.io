@@ -15,6 +15,7 @@
   <url><loc>https://instantnews24.net/discord.html</loc><priority>0.6</priority></url>
   <!-- ARTICLES:START -->
   <url><loc>https://instantnews24.net/articles.html</loc><changefreq>hourly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://instantnews24.net/articles/feds-goolsbee-inflation-will-determine-how-steep-the-rate-hike-path-is-32.html</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
   <url><loc>https://instantnews24.net/articles/eu-sanctions-mmk-and-its-turkish-unit-mmk-metalurji-in-22nd-russia-31.html</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
   <url><loc>https://instantnews24.net/articles/iran-says-two-tankers-hit-mines-during-oil-transfer-in-hormuz-30.html</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
   <url><loc>https://instantnews24.net/articles/dollar-index-hits-21-month-high-as-markets-price-in-more-fed-rate-29.html</loc><lastmod>2026-12-16</lastmod><priority>0.7</priority></url>
@@ -106,11 +107,12 @@
   <url><loc>https://instantnews24.net/ticker/BAC.html</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://instantnews24.net/ticker/C.html</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://instantnews24.net/ticker/SPY.html</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://instantnews24.net/ticker/INTC.html</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://instantnews24.net/ticker/XOM.html</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://instantnews24.net/ticker/INTC.html</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://instantnews24.net/ticker/CVX.html</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://instantnews24.net/ticker/CRM.html</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://instantnews24.net/ticker/AMD.html</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://instantnews24.net/ticker/CRM.html</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://instantnews24.net/ticker/SMCI.html</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://instantnews24.net/ticker/TSM.html</loc><lastmod>2026-12-16</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <!-- TICKERS:END -->
 </urlset>
