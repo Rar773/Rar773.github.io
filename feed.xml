@@ -6,9 +6,49 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 14:39:20 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 14:50:40 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>$NVDA - Nvidia stock builds on its rally, now up 9%</title>
+      <link>https://n.instantnews24.net/n/4583</link>
+      <guid isPermaLink="false">instantnews-4583</guid>
+      <pubDate>Thu, 17 Dec 2026 14:50:40 +0000</pubDate>
+      <category>markets</category>
+      <description>$NVDA - Nvidia stock builds on its rally, now up 9%</description>
+    </item>
+    <item>
+      <title>ECB forecasts assume a 2026 oil price of $96/barrel</title>
+      <link>https://n.instantnews24.net/n/4582</link>
+      <guid isPermaLink="false">instantnews-4582</guid>
+      <pubDate>Thu, 17 Dec 2026 14:49:21 +0000</pubDate>
+      <category>fed</category>
+      <description>ECB forecasts assume a 2026 oil price of $96/barrel</description>
+    </item>
+    <item>
+      <title>Nvidia $NVDA jumps 9% in the first 15 minutes of trading today, adding more than $250,000,000,000 in market value.</title>
+      <link>https://n.instantnews24.net/n/4581</link>
+      <guid isPermaLink="false">instantnews-4581</guid>
+      <pubDate>Thu, 17 Dec 2026 14:48:40 +0000</pubDate>
+      <category>markets</category>
+      <description>Nvidia $NVDA jumps 9% in the first 15 minutes of trading today, adding more than $250,000,000,000 in market value.</description>
+    </item>
+    <item>
+      <title>US Commerce Secretary Lutnick gives Dell as an example of mid-stream packager of chips. $DELL</title>
+      <link>https://n.instantnews24.net/n/4580</link>
+      <guid isPermaLink="false">instantnews-4580</guid>
+      <pubDate>Thu, 17 Dec 2026 14:45:17 +0000</pubDate>
+      <category>markets</category>
+      <description>US Commerce Secretary Lutnick gives Dell as an example of mid-stream packager of chips. $DELL</description>
+    </item>
+    <item>
+      <title>Nvidia shares jump 8% as Congress scrutinizes chip supplies to China $NVDA</title>
+      <link>https://n.instantnews24.net/n/4579</link>
+      <guid isPermaLink="false">instantnews-4579</guid>
+      <pubDate>Thu, 17 Dec 2026 14:44:14 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>The U.S. Secretary of Commerce defended the company, saying Nvidia should not be blamed and assuring that everything will be fine.</description>
+    </item>
     <item>
       <title>Bullish secures all required regulatory approvals to acquire credit agent Equiniti for $4.2 billion</title>
       <link>https://n.instantnews24.net/n/4578</link>
@@ -368,54 +408,6 @@
       <pubDate>Thu, 17 Dec 2026 13:22:56 +0000</pubDate>
       <category>other</category>
       <description>Databricks CEO Ghodsi: Company will go public, and it might happen next year</description>
-    </item>
-    <item>
-      <title>ECB: In particular, ECB’S interest rate decisions will be based on its assessment of inflation outlook and risks surrounding it, in light of incoming economic and financial data, as well as dynamics of underlying inflation.</title>
-      <link>https://n.instantnews24.net/n/4533</link>
-      <guid isPermaLink="false">instantnews-4533</guid>
-      <pubDate>Thu, 17 Dec 2026 13:16:50 +0000</pubDate>
-      <category>fed</category>
-      <description>ECB: In particular, ECB’S interest rate decisions will be based on its assessment of inflation outlook and risks surrounding it, in light of incoming economic and financial data, as well as dynamics of underlying inflation.</description>
-    </item>
-    <item>
-      <title>ECB not pre-committing to a particular rate path.</title>
-      <link>https://n.instantnews24.net/n/4532</link>
-      <guid isPermaLink="false">instantnews-4532</guid>
-      <pubDate>Thu, 17 Dec 2026 13:15:49 +0000</pubDate>
-      <category>fed</category>
-      <description>ECB not pre-committing to a particular rate path.</description>
-    </item>
-    <item>
-      <title>ECB: Risks to growth outlook are still to downside, particularly in near term.</title>
-      <link>https://n.instantnews24.net/n/4531</link>
-      <guid isPermaLink="false">instantnews-4531</guid>
-      <pubDate>Thu, 17 Dec 2026 13:15:49 +0000</pubDate>
-      <category>fed</category>
-      <description>ECB: Risks to growth outlook are still to downside, particularly in near term.</description>
-    </item>
-    <item>
-      <title>ECB LIFTS DEPOSIT FACILITY RATE TO 2.75% FROM 2.50%, MATCHING 2.75% FORECAST</title>
-      <link>https://n.instantnews24.net/n/4530</link>
-      <guid isPermaLink="false">instantnews-4530</guid>
-      <pubDate>Thu, 17 Dec 2026 13:15:18 +0000</pubDate>
-      <category>fed</category>
-      <description>ECB LIFTS DEPOSIT FACILITY RATE TO 2.75% FROM 2.50%, MATCHING 2.75% FORECAST</description>
-    </item>
-    <item>
-      <title>☀️ PRE-MARKET BRIEF — Thu, Dec 17</title>
-      <link>https://n.instantnews24.net/n/4529</link>
-      <guid isPermaLink="false">instantnews-4529</guid>
-      <pubDate>Thu, 17 Dec 2026 13:05:08 +0000</pubDate>
-      <category>markets</category>
-      <description>Futures: NQ +1.8% · S&amp;P +1.2%
-Oil $80.04 (+2.7%) · Gold $3,703 · 10Y 4.89% · BTC $45,534 (+3.5%)
-📅 US data today (ET):
-08:30 Philly Fed Manufacturing Index — fcst 12.3
-💼 Earnings: before the open $ACN $CTAS $GIS $FDS · after the close $MU $NKE $KEP
-📰 Overnight:
-1️⃣ Nvidia fallout: Senate panel seeks testimony, Wells Fargo cuts target to $200 from $250 - regulatory and export-control overhang likely pressures $NVDA and chip stocks
-2️⃣ Iran: tankers hit mines in Hormuz - supply disruption risk likely lifts oil prices and weighs on broader equities, helping energy shares
-3️⃣ Goldman flags AI spending, Fed and oil as lasting risks - suggests persistent volatility for tech and broader US equities</description>
     </item>
   </channel>
 </rss>
