@@ -6,9 +6,35 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 14:50:40 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 15:01:33 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>US Pending Homes Index Actual 62.7 (Forecast -, Previous 63.0 ,Revision 63.1)</title>
+      <link>https://n.instantnews24.net/n/4586</link>
+      <guid isPermaLink="false">instantnews-4586</guid>
+      <pubDate>Thu, 17 Dec 2026 15:01:33 +0000</pubDate>
+      <category>markets</category>
+      <description>US Pending Homes Index Actual 62.7 (Forecast -, Previous 63.0 ,Revision 63.1)</description>
+    </item>
+    <item>
+      <title>US Pending Home Sales Change MoM Actual -0.6% (Forecast 0%, Previous -4.7%)</title>
+      <link>https://n.instantnews24.net/n/4585</link>
+      <guid isPermaLink="false">instantnews-4585</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:32 +0000</pubDate>
+      <category>markets</category>
+      <description>US Pending Home Sales Change MoM Actual -0.6% (Forecast 0%, Previous -4.7%)</description>
+    </item>
+    <item>
+      <title>📈 Bitcoin +1.54% in 11 min</title>
+      <link>https://n.instantnews24.net/n/4584</link>
+      <guid isPermaLink="false">instantnews-4584</guid>
+      <pubDate>Thu, 17 Dec 2026 14:54:56 +0000</pubDate>
+      <category>crypto</category>
+      <description>BTC 45,969
+Likely driver (6 min ago):
+Nvidia $NVDA jumps 9% in the first 15 minutes of trading today, adding more than $250,000,000,000 in market value.</description>
+    </item>
     <item>
       <title>$NVDA - Nvidia stock builds on its rally, now up 9%</title>
       <link>https://n.instantnews24.net/n/4583</link>
@@ -384,30 +410,6 @@
       <pubDate>Thu, 17 Dec 2026 13:34:07 +0000</pubDate>
       <category>markets</category>
       <description>US Building Permits Change MoM Actual -8.2% (Forecast 1.7%, Previous -7.2%)</description>
-    </item>
-    <item>
-      <title>December Philadelphia Fed Manufacturing Index comes in at 2.3, well below the 12.3 forecast</title>
-      <link>https://n.instantnews24.net/n/4536</link>
-      <guid isPermaLink="false">instantnews-4536</guid>
-      <pubDate>Thu, 17 Dec 2026 13:30:37 +0000</pubDate>
-      <category>fed</category>
-      <description>The reading also drops from 6.3 the previous month.</description>
-    </item>
-    <item>
-      <title>China&#x27;s AI giants push to shrink memory chip deals with Samsung, SK Hynix</title>
-      <link>https://n.instantnews24.net/n/4535</link>
-      <guid isPermaLink="false">instantnews-4535</guid>
-      <pubDate>Thu, 17 Dec 2026 13:30:06 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China&#x27;s AI giants push to shrink memory chip deals with Samsung, SK Hynix</description>
-    </item>
-    <item>
-      <title>Databricks CEO Ghodsi: Company will go public, and it might happen next year</title>
-      <link>https://n.instantnews24.net/n/4534</link>
-      <guid isPermaLink="false">instantnews-4534</guid>
-      <pubDate>Thu, 17 Dec 2026 13:22:56 +0000</pubDate>
-      <category>other</category>
-      <description>Databricks CEO Ghodsi: Company will go public, and it might happen next year</description>
     </item>
   </channel>
 </rss>
