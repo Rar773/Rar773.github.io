@@ -1,0 +1,123 @@
+{
+ "updated": "2026-12-17T21:41:56.043223+00:00",
+ "items": [
+  {
+   "id": "20261206-1109-overview",
+   "format": "overview",
+   "hook": 0,
+   "voice": "af_heart",
+   "file": "",
+   "post_at": "2026-12-06T10:09:00+00:00",
+   "text": "(first promo, posted from the chat)",
+   "summary": "overview, first promo"
+  },
+  {
+   "id": "20261210-1521-breaking",
+   "format": "breaking",
+   "hook": 2,
+   "voice": "am_michael",
+   "file": "20261210-1521-breaking.mp4",
+   "post_at": "2026-12-07T21:40:00+00:00",
+   "text": "1,400+ market-moving headlines in the last 7 days. ⚡\n\nFed, data, geopolitics, crypto — seconds after they break. Free.\n\n👉 instantnews24.net\n📲 t.me/FastestNewsFeed",
+   "summary": "1438 headlines / 7 days (replaced: male voice)",
+   "data_at": "2026-12-07T21:37:58.841784+00:00",
+   "created_at": "2026-12-07T21:40:35.282528+00:00"
+  },
+  {
+   "id": "20261208-2030-breaking",
+   "format": "breaking",
+   "hook": 3,
+   "voice": "af_heart",
+   "file": "20261208-2030-breaking.mp4",
+   "post_at": "2026-12-08T18:02:00+00:00",
+   "text": "1,300+ market-moving headlines in the last 7 days. ⚡\n\nFed, data, geopolitics, crypto — seconds after they break. Free.\n\n👉 instantnews24.net\n📲 t.me/FastestNewsFeed",
+   "summary": "1373 headlines / 7 days",
+   "data_at": "2026-12-08T17:53:44.577055+00:00",
+   "created_at": "2026-12-08T17:56:27.279703+00:00"
+  },
+  {
+   "id": "20261211-1638-tools",
+   "format": "tools",
+   "hook": 1,
+   "voice": "af_heart",
+   "file": "20261211-1638-tools.mp4",
+   "post_at": "2026-12-11T15:38:00+00:00",
+   "text": "Free tools for traders 🔔\n\n• Personal Telegram alerts: follow $NVDA, the Fed, oil…\n• \"Why is it moving?\" alerts for Nasdaq, S&P 500 & BTC\n• Breaking news in your Discord server\n• News by ticker, RSS & calendar\n\n👉 instantnews24.net/tools.html",
+   "summary": "free tools: alerts, moves, tickers, Discord",
+   "data_at": "2026-12-10T18:14:32.145398+00:00",
+   "created_at": "2026-12-10T18:17:31.206631+00:00"
+  },
+  {
+   "id": "20261213-1659-imbalances",
+   "format": "imbalances",
+   "hook": 0,
+   "voice": "af_heart",
+   "file": "20261213-1659-imbalances.mp4",
+   "post_at": "2026-12-13T15:59:00+00:00",
+   "text": "Friday's closing auction: $2.08B to sell in the S&P 500, $1.09B to sell in the Nasdaq 100. 📊\n\nMOO & MOC imbalances every trading day, explained in plain English 👉 instantnews24.net/moo-moc.html",
+   "summary": "MOC 2026-12-11: S&P -2076.0m, NQ -1087.0m",
+   "data_at": "2026-12-12T22:20:21.701317+00:00",
+   "created_at": "2026-12-12T22:24:23.985333+00:00"
+  },
+  {
+   "id": "20261214-1735-outlook",
+   "format": "outlook",
+   "hook": 1,
+   "voice": "af_heart",
+   "file": "20261214-1735-outlook.mp4",
+   "post_at": "2026-12-14T16:35:00+00:00",
+   "text": "Your NQ week ahead, every Sunday 📅\n\nKey US data, CFTC positioning and auction flows in one plain-English read 👉 instantnews24.net/moo-moc.html?view=outlook",
+   "summary": "weekly 2026-12-13",
+   "data_at": "2026-12-13T21:38:04.364622+00:00",
+   "created_at": "2026-12-13T21:39:36.247792+00:00"
+  },
+  {
+   "id": "20261215-1647-pushalerts",
+   "format": "pushalerts",
+   "hook": 1,
+   "voice": "af_heart",
+   "file": "20261215-1647-pushalerts.mp4",
+   "post_at": "2026-12-15T16:47:00+01:00",
+   "text": "No Telegram? Get our 🚨 HIGH ALERTs as notifications on your computer or phone.\n\nOne click on our website — no account, no app. At most a few a day.\n\n👉 instantnews24.net/alerts.html#browser",
+   "summary": "browser / phone HIGH ALERT notifications",
+   "data_at": "2026-12-14T18:54:21.400934+00:00",
+   "created_at": "2026-12-14T19:21:44.365130+00:00"
+  },
+  {
+   "id": "20261216-1723-discord",
+   "format": "discord",
+   "hook": 2,
+   "voice": "af_heart",
+   "file": "20261216-1723-discord.mp4",
+   "post_at": "2026-12-16T17:23:00+01:00",
+   "text": "Run a trading Discord? 💬\n\nGet our breaking market news, US data and 🚨 HIGH ALERTs in your channel within seconds. Free — add it in two clicks.\n\n👉 instantnews24.net/discord.html",
+   "summary": "Discord: add in two clicks",
+   "data_at": "2026-12-14T18:54:21.400934+00:00",
+   "created_at": "2026-12-14T19:23:18.653976+00:00"
+  },
+  {
+   "id": "20261217-1653-extension",
+   "format": "extension",
+   "hook": 1,
+   "voice": "af_heart",
+   "file": "20261217-1653-extension.mp4",
+   "post_at": "2026-12-17T16:53:00+01:00",
+   "text": "Live market news right on your TradingView chart ⚡\n\nOur free browser extension: breaking headlines, US data and 🚨 HIGH ALERTs in a small panel you can drag anywhere. Also on TopstepX, Tradovate, Binance & Bybit.\n\nChrome, Edge & Firefox 👉 instantnews24.net/extension.html",
+   "summary": "browser extension for TradingView",
+   "data_at": "2026-12-16T17:36:29.992790+00:00",
+   "created_at": "2026-12-16T17:40:10.961091+00:00"
+  },
+  {
+   "id": "20261218-1534-options",
+   "format": "options",
+   "hook": 0,
+   "voice": "af_heart",
+   "file": "20261218-1534-options.mp4",
+   "post_at": "2026-12-18T14:34:00+00:00",
+   "text": "What are the odds $ETH tops $1,550 by Dec 25? 🎯\n\nAs of Thursday the options market says 31%, and 29% for a finish below $1,400.\n\nOdds for every price, max pain & walls 👉 instantnews24.net/crypto-options.html",
+   "summary": "ETH odds: 31% above 1550, 29% below 1400 (25DEC26)",
+   "data_at": "2026-12-17T21:37:50.396537+00:00",
+   "created_at": "2026-12-17T21:41:56.043196+00:00"
+  }
+ ]
+}
