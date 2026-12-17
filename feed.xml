@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 17:16:48 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 17:28:26 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>PREDICTOR AND KALSHI TEAM UP TO LINK PREDICTION MARKETS WITH THE NEWS AND DIGITAL CONTENT SHAPING TODAY&#x27;S CONVERSATIONS</title>
+      <link>https://n.instantnews24.net/n/4629</link>
+      <guid isPermaLink="false">instantnews-4629</guid>
+      <pubDate>Thu, 17 Dec 2026 17:28:26 +0000</pubDate>
+      <category>other</category>
+      <description>PREDICTOR AND KALSHI TEAM UP TO LINK PREDICTION MARKETS WITH THE NEWS AND DIGITAL CONTENT SHAPING TODAY&#x27;S CONVERSATIONS</description>
+    </item>
+    <item>
+      <title>$MSFT held back a Copilot figure after seat growth slowed sharply</title>
+      <link>https://n.instantnews24.net/n/4628</link>
+      <guid isPermaLink="false">instantnews-4628</guid>
+      <pubDate>Thu, 17 Dec 2026 17:21:36 +0000</pubDate>
+      <category>markets</category>
+      <description>$MSFT held back a Copilot figure after seat growth slowed sharply</description>
+    </item>
+    <item>
+      <title>US Commerce Secretary Lutnick hearing is over.</title>
+      <link>https://n.instantnews24.net/n/4627</link>
+      <guid isPermaLink="false">instantnews-4627</guid>
+      <pubDate>Thu, 17 Dec 2026 17:19:38 +0000</pubDate>
+      <category>other</category>
+      <description>US Commerce Secretary Lutnick hearing is over.</description>
+    </item>
     <item>
       <title>U.S. SENATOR SCOTT: BESSENT AND GREER MUST BE HEARD</title>
       <link>https://n.instantnews24.net/n/4626</link>
@@ -395,30 +419,6 @@ Nvidia $NVDA jumps 9% in the first 15 minutes of trading today, adding more than
       <pubDate>Thu, 17 Dec 2026 14:45:17 +0000</pubDate>
       <category>markets</category>
       <description>US Commerce Secretary Lutnick gives Dell as an example of mid-stream packager of chips. $DELL</description>
-    </item>
-    <item>
-      <title>Nvidia shares jump 8% as Congress scrutinizes chip supplies to China $NVDA</title>
-      <link>https://n.instantnews24.net/n/4579</link>
-      <guid isPermaLink="false">instantnews-4579</guid>
-      <pubDate>Thu, 17 Dec 2026 14:44:14 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>The U.S. Secretary of Commerce defended the company, saying Nvidia should not be blamed and assuring that everything will be fine.</description>
-    </item>
-    <item>
-      <title>Bullish secures all required regulatory approvals to acquire credit agent Equiniti for $4.2 billion</title>
-      <link>https://n.instantnews24.net/n/4578</link>
-      <guid isPermaLink="false">instantnews-4578</guid>
-      <pubDate>Thu, 17 Dec 2026 14:39:20 +0000</pubDate>
-      <category>other</category>
-      <description>The deal is expected to close on January 6.</description>
-    </item>
-    <item>
-      <title>US Commerce Secretary Lutnick takes credit for warning on chip diversion</title>
-      <link>https://n.instantnews24.net/n/4577</link>
-      <guid isPermaLink="false">instantnews-4577</guid>
-      <pubDate>Thu, 17 Dec 2026 14:38:10 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>US Commerce Secretary Lutnick takes credit for warning on chip diversion</description>
     </item>
   </channel>
 </rss>
