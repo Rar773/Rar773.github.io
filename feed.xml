@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 05:26:07 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 05:40:28 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>European intelligence agencies have set up a secret network called Legoland that passes intelligence to Ukraine and carries out sabotage operations against Russia.</title>
+      <link>https://n.instantnews24.net/n/4477</link>
+      <guid isPermaLink="false">instantnews-4477</guid>
+      <pubDate>Thu, 17 Dec 2026 05:40:28 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>The network&#x27;s existence points to ongoing geopolitical tensions and covert efforts in the region.</description>
+    </item>
     <item>
       <title>UKMTO: all crew safe and accounted for</title>
       <link>https://n.instantnews24.net/n/4476</link>
@@ -404,14 +412,6 @@ Australia Nov participation rate rises 66.5%, s/adj (Poll: 66.7%)</description>
       <pubDate>Wed, 16 Dec 2026 22:05:54 +0000</pubDate>
       <category>energy</category>
       <description>Attack triggers power outage for limited subscribers in area: Saudi state news agency citing energy ministry source</description>
-    </item>
-    <item>
-      <title>Attack on power generation plant in Saudi Arabia&#x27;s Jazan causes no casualties: Saudi state news agency citing energy ministry source</title>
-      <link>https://n.instantnews24.net/n/4427</link>
-      <guid isPermaLink="false">instantnews-4427</guid>
-      <pubDate>Wed, 16 Dec 2026 22:04:53 +0000</pubDate>
-      <category>energy</category>
-      <description>Attack on power generation plant in Saudi Arabia&#x27;s Jazan causes no casualties: Saudi state news agency citing energy ministry source</description>
     </item>
   </channel>
 </rss>
