@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 11:40:06 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 11:53:28 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>House of Lords to be abolished under Burnham’s 10-year plan - PA</title>
+      <link>https://n.instantnews24.net/n/4506</link>
+      <guid isPermaLink="false">instantnews-4506</guid>
+      <pubDate>Thu, 17 Dec 2026 11:53:28 +0000</pubDate>
+      <category>other</category>
+      <description>House of Lords to be abolished under Burnham’s 10-year plan - PA</description>
+    </item>
     <item>
       <title>$HMSTR climbs 5% as Hamster Kombat stays active</title>
       <link>https://n.instantnews24.net/n/4505</link>
@@ -400,16 +408,6 @@
       <pubDate>Thu, 17 Dec 2026 02:31:15 +0000</pubDate>
       <category>geopolitics</category>
       <description>Saudi-led coalition: destroyed two ballistic missiles launched by Yemen&#x27;s Houthis towards kingdom&#x27;s eastern region</description>
-    </item>
-    <item>
-      <title>📈 Bitcoin +1.20% in 11 min</title>
-      <link>https://n.instantnews24.net/n/4456</link>
-      <guid isPermaLink="false">instantnews-4456</guid>
-      <pubDate>Thu, 17 Dec 2026 01:43:55 +0000</pubDate>
-      <category>crypto</category>
-      <description>BTC 45,232
-Likely driver (25 min ago):
-China’s official yuan midpoint set stronger than expected for first time since March</description>
     </item>
   </channel>
 </rss>
