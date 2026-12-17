@@ -6,9 +6,35 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 21:12:31 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 21:16:37 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>$NKE Nike Q2 2027 Earnings</title>
+      <link>https://n.instantnews24.net/n/4671</link>
+      <guid isPermaLink="false">instantnews-4671</guid>
+      <pubDate>Thu, 17 Dec 2026 21:16:37 +0000</pubDate>
+      <category>markets</category>
+      <description>EPS $0.37, saw $0.53 y/y
+Inventory $7.5B, est. $7.43B
+Gross margin 40.8%, saw 40.6% y/y</description>
+    </item>
+    <item>
+      <title>Micron still sees tight supply-demand conditions in 2027, 2028 $MU</title>
+      <link>https://n.instantnews24.net/n/4670</link>
+      <guid isPermaLink="false">instantnews-4670</guid>
+      <pubDate>Thu, 17 Dec 2026 21:15:34 +0000</pubDate>
+      <category>markets</category>
+      <description>Micron still sees tight supply-demand conditions in 2027, 2028 $MU</description>
+    </item>
+    <item>
+      <title>Micron: Industry data center demand projection for DRAM has strengthened above prior estimates for both calendar 2027 and 2028 $MU</title>
+      <link>https://n.instantnews24.net/n/4669</link>
+      <guid isPermaLink="false">instantnews-4669</guid>
+      <pubDate>Thu, 17 Dec 2026 21:13:32 +0000</pubDate>
+      <category>markets</category>
+      <description>Micron: Industry data center demand projection for DRAM has strengthened above prior estimates for both calendar 2027 and 2028 $MU</description>
+    </item>
     <item>
       <title>Micron: Continuing to monitor export control licensing, data center regulations &amp; financing, consumer market weakness, which impacted demand outlook $MU</title>
       <link>https://n.instantnews24.net/n/4668</link>
@@ -396,30 +422,6 @@ lawmakers write tech firms including Meta and SpaceXAI $SPCX $META</description>
       <pubDate>Thu, 17 Dec 2026 17:05:24 +0000</pubDate>
       <category>markets</category>
       <description>OpenAI, Google, and Meta queried over AI threat to privacy $GOOGL $META</description>
-    </item>
-    <item>
-      <title>US Commerce Secretary Lutnick: You can&#x27;t let Nvidia and AMD off the hook. They must know where their chips are. $NVDA $AMD</title>
-      <link>https://n.instantnews24.net/n/4621</link>
-      <guid isPermaLink="false">instantnews-4621</guid>
-      <pubDate>Thu, 17 Dec 2026 17:04:23 +0000</pubDate>
-      <category>markets</category>
-      <description>US Commerce Secretary Lutnick: You can&#x27;t let Nvidia and AMD off the hook. They must know where their chips are. $NVDA $AMD</description>
-    </item>
-    <item>
-      <title>UK&#x27;s PM Burnham: Have developed good personal relations with Trump.</title>
-      <link>https://n.instantnews24.net/n/4620</link>
-      <guid isPermaLink="false">instantnews-4620</guid>
-      <pubDate>Thu, 17 Dec 2026 17:01:20 +0000</pubDate>
-      <category>other</category>
-      <description>UK&#x27;s PM Burnham: Have developed good personal relations with Trump.</description>
-    </item>
-    <item>
-      <title>US 30-yr fixed rate mortgage averages 7.15% in Dec 17 week vs 7.23% prior week - Freddie Mac.</title>
-      <link>https://n.instantnews24.net/n/4619</link>
-      <guid isPermaLink="false">instantnews-4619</guid>
-      <pubDate>Thu, 17 Dec 2026 17:01:20 +0000</pubDate>
-      <category>other</category>
-      <description>US 30-yr fixed rate mortgage averages 7.15% in Dec 17 week vs 7.23% prior week - Freddie Mac.</description>
     </item>
   </channel>
 </rss>
