@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 12:21:56 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:35:09 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Fed&#x27;s Hammack: Every day inflation stays elevated, risks to pricing mindset rises.</title>
+      <link>https://n.instantnews24.net/n/4521</link>
+      <guid isPermaLink="false">instantnews-4521</guid>
+      <pubDate>Thu, 17 Dec 2026 12:35:09 +0000</pubDate>
+      <category>fed</category>
+      <description>Fed&#x27;s Hammack: Every day inflation stays elevated, risks to pricing mindset rises.</description>
+    </item>
+    <item>
+      <title>Fed&#x27;s Hammack: Bringing down inflation is the Fed&#x27;s top priority.</title>
+      <link>https://n.instantnews24.net/n/4520</link>
+      <guid isPermaLink="false">instantnews-4520</guid>
+      <pubDate>Thu, 17 Dec 2026 12:34:08 +0000</pubDate>
+      <category>fed</category>
+      <description>Fed&#x27;s Hammack: Bringing down inflation is the Fed&#x27;s top priority.</description>
+    </item>
+    <item>
+      <title>Fed&#x27;s Hammack: Fed will need to raise rates ‘a few more times in 2027&#x27;.</title>
+      <link>https://n.instantnews24.net/n/4519</link>
+      <guid isPermaLink="false">instantnews-4519</guid>
+      <pubDate>Thu, 17 Dec 2026 12:34:08 +0000</pubDate>
+      <category>fed</category>
+      <description>Fed&#x27;s Hammack: Fed will need to raise rates ‘a few more times in 2027&#x27;.</description>
+    </item>
     <item>
       <title>Sen. Rounds: Seeking timeline of Commerce Department, NVIDIA notifications. $NVDA</title>
       <link>https://n.instantnews24.net/n/4518</link>
@@ -384,30 +408,6 @@
       <pubDate>Thu, 17 Dec 2026 05:05:47 +0000</pubDate>
       <category>geopolitics</category>
       <description>Russian Defence Ministry: strike vessel carrying military cargo in Black Sea</description>
-    </item>
-    <item>
-      <title>Taiwan shares gain over 4%</title>
-      <link>https://n.instantnews24.net/n/4471</link>
-      <guid isPermaLink="false">instantnews-4471</guid>
-      <pubDate>Thu, 17 Dec 2026 05:03:45 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Taiwan shares gain over 4%</description>
-    </item>
-    <item>
-      <title>Trump: H.R. 185 billion wouldn&#x27;t lead to more public transparency</title>
-      <link>https://n.instantnews24.net/n/4470</link>
-      <guid isPermaLink="false">instantnews-4470</guid>
-      <pubDate>Thu, 17 Dec 2026 05:02:44 +0000</pubDate>
-      <category>other</category>
-      <description>Trump: H.R. 185 billion wouldn&#x27;t lead to more public transparency</description>
-    </item>
-    <item>
-      <title>Trump: returning without my approval H.R. 185, the Epstein Files transparency act II</title>
-      <link>https://n.instantnews24.net/n/4469</link>
-      <guid isPermaLink="false">instantnews-4469</guid>
-      <pubDate>Thu, 17 Dec 2026 05:01:43 +0000</pubDate>
-      <category>other</category>
-      <description>Trump: returning without my approval H.R. 185, the Epstein Files transparency act II</description>
     </item>
   </channel>
 </rss>
