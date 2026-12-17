@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 19:03:20 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 19:25:23 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Optimism surges around Ethereum $ETH</title>
+      <link>https://n.instantnews24.net/n/4644</link>
+      <guid isPermaLink="false">instantnews-4644</guid>
+      <pubDate>Thu, 17 Dec 2026 19:25:23 +0000</pubDate>
+      <category>crypto</category>
+      <description>Vitalik Buterin announced that Ethereum will soon achieve quantum resistance. Afterward, S&amp;P Global gave Ethereum&#x27;s blockchain the highest security rating. The overall market then rebounded, all within a single day.</description>
+    </item>
+    <item>
+      <title>Iran&#x27;s foreign minister says no serious negotiation process with the US is under way at present</title>
+      <link>https://n.instantnews24.net/n/4643</link>
+      <guid isPermaLink="false">instantnews-4643</guid>
+      <pubDate>Thu, 17 Dec 2026 19:22:56 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Messages are being exchanged, but there is currently no serious negotiation process with the US, he says</description>
+    </item>
     <item>
       <title>Treasury debt buyback targets coupons maturing in 2031 - 2033; Treasury receives $4.893B of offers, accepts $897M; accepts 11 of 25 eligible issues</title>
       <link>https://n.instantnews24.net/n/4642</link>
@@ -399,22 +415,6 @@ US to sell $24 bln of reopened 5-Year TIPS on December 23, to settle on December
       <pubDate>Thu, 17 Dec 2026 15:30:51 +0000</pubDate>
       <category>fed</category>
       <description>BoE Gov. Bailey: Evidence did not justify a back-to-back hike.</description>
-    </item>
-    <item>
-      <title>EIA Natural Gas Change BCF Actual -55B (Forecast -42B, Previous -23B)</title>
-      <link>https://n.instantnews24.net/n/4594</link>
-      <guid isPermaLink="false">instantnews-4594</guid>
-      <pubDate>Thu, 17 Dec 2026 15:30:51 +0000</pubDate>
-      <category>markets</category>
-      <description>EIA Natural Gas Change BCF Actual -55B (Forecast -42B, Previous -23B)</description>
-    </item>
-    <item>
-      <title>U.S. natural gas stocks fell by 55 billion cubic feet (BCF), beating expectations of a 43 BCF decline and the previous week&#x27;s 23 BCF drop.</title>
-      <link>https://n.instantnews24.net/n/4593</link>
-      <guid isPermaLink="false">instantnews-4593</guid>
-      <pubDate>Thu, 17 Dec 2026 15:30:17 +0000</pubDate>
-      <category>energy</category>
-      <description>U.S. natural gas stocks fell by 55 billion cubic feet (BCF), beating expectations of a 43 BCF decline and the previous week&#x27;s 23 BCF drop.</description>
     </item>
   </channel>
 </rss>

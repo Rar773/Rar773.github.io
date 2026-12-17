@@ -185,7 +185,7 @@
   <script>
     // live: same render as tools/build_earnings.py, refreshed every 3 minutes (results appear seconds after our earnings post)
     (function () {
-      const PAGES = new Set(["AAPL", "AMD", "AMZN", "ANT", "BAC", "BTC", "C", "CRM", "CRWV", "CVX", "GOOGL", "GS", "IBM", "INTC", "JPM", "META", "MSFT", "MU", "NVDA", "ORCL", "SMCI", "SPCX", "SPY", "TSLA", "TSM", "WLFI", "XOM"]), SHARE = 'https://n.instantnews24.net';
+      const PAGES = new Set(["AAPL", "AMD", "AMZN", "ANT", "BAC", "BTC", "C", "CRM", "CRWV", "CVX", "ETH", "GOOGL", "GS", "IBM", "INTC", "JPM", "META", "MSFT", "MU", "NVDA", "ORCL", "SMCI", "SPCX", "SPY", "TSLA", "TSM", "WLFI", "XOM"]), SHARE = 'https://n.instantnews24.net';
       const TIME = { bmo: ['Before the open', 'bmo'], amc: ['After the close', 'amc'], tbd: ['Time not confirmed', 'tbd'] };
       const cap = v => v >= 1e12 ? '$' + (v / 1e12).toFixed(2) + 'T' : '$' + Math.round(v / 1e9) + 'B';
       const etToday = () => new Date().toLocaleDateString('en-CA', { timeZone: 'America/New_York' });
