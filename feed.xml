@@ -6,9 +6,49 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 19:45:01 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 19:57:13 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Trump on China: Pact will be extended if we make the right deal.</title>
+      <link>https://n.instantnews24.net/n/4656</link>
+      <guid isPermaLink="false">instantnews-4656</guid>
+      <pubDate>Thu, 17 Dec 2026 19:57:13 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Trump on China: Pact will be extended if we make the right deal.</description>
+    </item>
+    <item>
+      <title>Trump on meeting with China&#x27;s Xi: Guardrails would prevent violating rules and regulations.</title>
+      <link>https://n.instantnews24.net/n/4655</link>
+      <guid isPermaLink="false">instantnews-4655</guid>
+      <pubDate>Thu, 17 Dec 2026 19:56:12 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Trump on meeting with China&#x27;s Xi: Guardrails would prevent violating rules and regulations.</description>
+    </item>
+    <item>
+      <title>Trump: Have a good relationship with China’s President Xi.</title>
+      <link>https://n.instantnews24.net/n/4654</link>
+      <guid isPermaLink="false">instantnews-4654</guid>
+      <pubDate>Thu, 17 Dec 2026 19:54:10 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Trump: Have a good relationship with China’s President Xi.</description>
+    </item>
+    <item>
+      <title>Trump on chips: We have to strengthen up laws.</title>
+      <link>https://n.instantnews24.net/n/4653</link>
+      <guid isPermaLink="false">instantnews-4653</guid>
+      <pubDate>Thu, 17 Dec 2026 19:50:06 +0000</pubDate>
+      <category>other</category>
+      <description>Trump on chips: We have to strengthen up laws.</description>
+    </item>
+    <item>
+      <title>Trump on chips sent to China: We fight very hard for advanced chips to remain in our control. $NVDA</title>
+      <link>https://n.instantnews24.net/n/4652</link>
+      <guid isPermaLink="false">instantnews-4652</guid>
+      <pubDate>Thu, 17 Dec 2026 19:49:05 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Trump on chips sent to China: We fight very hard for advanced chips to remain in our control. $NVDA</description>
+    </item>
     <item>
       <title>Trump: Lutnick defended himself very well.</title>
       <link>https://n.instantnews24.net/n/4651</link>
@@ -375,46 +415,6 @@ US to sell $82 bln of 6-Month Bills on December 21, to settle on December 24
 US to sell $54 bln of 52-Week Bills on December 22, to settle on December 24
 US to sell $13 bln of reopened 20-Year Bonds on December 22, to settle on December 28
 US to sell $24 bln of reopened 5-Year TIPS on December 23, to settle on December 31</description>
-    </item>
-    <item>
-      <title>Kansas City Fed Manufacturing Actual 20 (Forecast -, Previous 23)</title>
-      <link>https://n.instantnews24.net/n/4606</link>
-      <guid isPermaLink="false">instantnews-4606</guid>
-      <pubDate>Thu, 17 Dec 2026 16:01:21 +0000</pubDate>
-      <category>markets</category>
-      <description>Kansas City Fed Manufacturing Actual 20 (Forecast -, Previous 23)</description>
-    </item>
-    <item>
-      <title>US Commerce Secretary Lutnick denies son sold Nvidia stock after smuggling briefing $NVDA</title>
-      <link>https://n.instantnews24.net/n/4605</link>
-      <guid isPermaLink="false">instantnews-4605</guid>
-      <pubDate>Thu, 17 Dec 2026 15:58:18 +0000</pubDate>
-      <category>markets</category>
-      <description>US Commerce Secretary Lutnick denies son sold Nvidia stock after smuggling briefing $NVDA</description>
-    </item>
-    <item>
-      <title>Kansas City Fed Composite Index Actual 14 (Forecast 14, Previous 18)</title>
-      <link>https://n.instantnews24.net/n/4604</link>
-      <guid isPermaLink="false">instantnews-4604</guid>
-      <pubDate>Thu, 17 Dec 2026 15:58:18 +0000</pubDate>
-      <category>markets</category>
-      <description>Kansas City Fed Composite Index Actual 14 (Forecast 14, Previous 18)</description>
-    </item>
-    <item>
-      <title>House passes bill to ban Chinese cars from the US market.</title>
-      <link>https://n.instantnews24.net/n/4603</link>
-      <guid isPermaLink="false">instantnews-4603</guid>
-      <pubDate>Thu, 17 Dec 2026 15:57:17 +0000</pubDate>
-      <category>other</category>
-      <description>House passes bill to ban Chinese cars from the US market.</description>
-    </item>
-    <item>
-      <title>FERC approves pipe for Oracle-OpenAI data center in New Mexico $ORCL</title>
-      <link>https://n.instantnews24.net/n/4602</link>
-      <guid isPermaLink="false">instantnews-4602</guid>
-      <pubDate>Thu, 17 Dec 2026 15:57:17 +0000</pubDate>
-      <category>markets</category>
-      <description>FERC approves pipe for Oracle-OpenAI data center in New Mexico $ORCL</description>
     </item>
   </channel>
 </rss>
