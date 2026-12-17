@@ -6,9 +6,41 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 15:44:04 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 15:52:12 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>US Commerce Secretary Lutnick: I don&#x27;t think Huang knew Megaspeed was smuggling.</title>
+      <link>https://n.instantnews24.net/n/4601</link>
+      <guid isPermaLink="false">instantnews-4601</guid>
+      <pubDate>Thu, 17 Dec 2026 15:52:12 +0000</pubDate>
+      <category>other</category>
+      <description>US Commerce Secretary Lutnick: I don&#x27;t think Huang knew Megaspeed was smuggling.</description>
+    </item>
+    <item>
+      <title>Nasdaq index jumps 3%</title>
+      <link>https://n.instantnews24.net/n/4600</link>
+      <guid isPermaLink="false">instantnews-4600</guid>
+      <pubDate>Thu, 17 Dec 2026 15:50:22 +0000</pubDate>
+      <category>markets</category>
+      <description>The rise reflects positive market sentiment as investors stay optimistic about economic prospects.</description>
+    </item>
+    <item>
+      <title>US ban on Chinese cars is on track for final passage in the House</title>
+      <link>https://n.instantnews24.net/n/4599</link>
+      <guid isPermaLink="false">instantnews-4599</guid>
+      <pubDate>Thu, 17 Dec 2026 15:50:10 +0000</pubDate>
+      <category>other</category>
+      <description>US ban on Chinese cars is on track for final passage in the House</description>
+    </item>
+    <item>
+      <title>Senate Banking Committee requests Nvidia board testimony before January 29th. $NVDA</title>
+      <link>https://n.instantnews24.net/n/4598</link>
+      <guid isPermaLink="false">instantnews-4598</guid>
+      <pubDate>Thu, 17 Dec 2026 15:47:07 +0000</pubDate>
+      <category>markets</category>
+      <description>Senate Banking Committee requests Nvidia board testimony before January 29th. $NVDA</description>
+    </item>
     <item>
       <title>US Commerce Secretary Lutnick: We&#x27;re able to check the location of licensed chips in China.</title>
       <link>https://n.instantnews24.net/n/4597</link>
@@ -381,38 +413,6 @@ Nvidia $NVDA jumps 9% in the first 15 minutes of trading today, adding more than
       <pubDate>Thu, 17 Dec 2026 13:43:16 +0000</pubDate>
       <category>fed</category>
       <description>Fed&#x27;s Goolsbee: Inflation situation is not great</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Goolsbee: Low hire, low fire started happening before AI investment surge</title>
-      <link>https://n.instantnews24.net/n/4551</link>
-      <guid isPermaLink="false">instantnews-4551</guid>
-      <pubDate>Thu, 17 Dec 2026 13:42:15 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Goolsbee: Low hire, low fire started happening before AI investment surge</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Goolsbee: It feels like the job market is pretty stable</title>
-      <link>https://n.instantnews24.net/n/4550</link>
-      <guid isPermaLink="false">instantnews-4550</guid>
-      <pubDate>Thu, 17 Dec 2026 13:41:14 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Goolsbee: It feels like the job market is pretty stable</description>
-    </item>
-    <item>
-      <title>Live - ECB Governing Council Press Conference - 17 December 2026</title>
-      <link>https://n.instantnews24.net/n/4549</link>
-      <guid isPermaLink="false">instantnews-4549</guid>
-      <pubDate>Thu, 17 Dec 2026 13:37:10 +0000</pubDate>
-      <category>fed</category>
-      <description>Live - ECB Governing Council Press Conference - 17 December 2026</description>
-    </item>
-    <item>
-      <title>Microsoft: Determined service functionality is fully restored $MSFT</title>
-      <link>https://n.instantnews24.net/n/4548</link>
-      <guid isPermaLink="false">instantnews-4548</guid>
-      <pubDate>Thu, 17 Dec 2026 13:35:08 +0000</pubDate>
-      <category>markets</category>
-      <description>Microsoft: Determined service functionality is fully restored $MSFT</description>
     </item>
   </channel>
 </rss>
