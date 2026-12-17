@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 22:05:24 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 22:35:54 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Alkaidsemi Shanghai Technologies plans 18.9 million h-shares in global offering</title>
+      <link>https://n.instantnews24.net/n/4682</link>
+      <guid isPermaLink="false">instantnews-4682</guid>
+      <pubDate>Thu, 17 Dec 2026 22:35:54 +0000</pubDate>
+      <category>markets</category>
+      <description>Alkaidsemi Shanghai Technologies plans 18.9 million h-shares in global offering</description>
+    </item>
+    <item>
+      <title>Claude: certified queries and live sharing in Claude data now broadly accessible - website</title>
+      <link>https://n.instantnews24.net/n/4681</link>
+      <guid isPermaLink="false">instantnews-4681</guid>
+      <pubDate>Thu, 17 Dec 2026 22:33:52 +0000</pubDate>
+      <category>other</category>
+      <description>Claude: certified queries and live sharing in Claude data now broadly accessible - website</description>
+    </item>
     <item>
       <title>Arca: Frontier&#x27;s members Stripe, Shopify, Workday, Anthropic and others to buy about 170,771 tonnes of permanent CO2 removal from Carbon for $84 million</title>
       <link>https://n.instantnews24.net/n/4680</link>
@@ -404,22 +420,6 @@ Nvidia shares are climbing 12% on the day as concerns over leadership appear to 
       <pubDate>Thu, 17 Dec 2026 18:18:32 +0000</pubDate>
       <category>other</category>
       <description>Senate starts voting on overriding Trump&#x27;s veto of Epstein documents bill</description>
-    </item>
-    <item>
-      <title>Iran claims vessel hit mine, caught fire in Eastern Hormuz</title>
-      <link>https://n.instantnews24.net/n/4632</link>
-      <guid isPermaLink="false">instantnews-4632</guid>
-      <pubDate>Thu, 17 Dec 2026 18:08:26 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Iran claims vessel hit mine, caught fire in Eastern Hormuz</description>
-    </item>
-    <item>
-      <title>Anthropic: Launching Quick Write in beta in the Claude desktop app; available on Free, Pro, Max &amp; Ultra plans, not yet on Team or Enterprise $ANT</title>
-      <link>https://n.instantnews24.net/n/4631</link>
-      <guid isPermaLink="false">instantnews-4631</guid>
-      <pubDate>Thu, 17 Dec 2026 18:01:19 +0000</pubDate>
-      <category>markets</category>
-      <description>Anthropic: Launching Quick Write in beta in the Claude desktop app; available on Free, Pro, Max &amp; Ultra plans, not yet on Team or Enterprise $ANT</description>
     </item>
   </channel>
 </rss>
