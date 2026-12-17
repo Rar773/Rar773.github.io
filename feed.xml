@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 15:09:13 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 15:20:25 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 KuCoin Global contests EU transaction ban tied to Russia sanctions</title>
+      <link>https://n.instantnews24.net/n/4591</link>
+      <guid isPermaLink="false">instantnews-4591</guid>
+      <pubDate>Thu, 17 Dec 2026 15:20:25 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>The exchange is urging affected users to withdraw their funds.</description>
+    </item>
+    <item>
+      <title>Crude oil processing in Russia stays at post-Soviet lows in December, at half of nominal refining capacity - Two Industry Sources</title>
+      <link>https://n.instantnews24.net/n/4590</link>
+      <guid isPermaLink="false">instantnews-4590</guid>
+      <pubDate>Thu, 17 Dec 2026 15:15:47 +0000</pubDate>
+      <category>energy</category>
+      <description>Crude oil processing in Russia stays at post-Soviet lows in December, at half of nominal refining capacity - Two Industry Sources</description>
+    </item>
+    <item>
+      <title>Charles Schwab: Took thinkorswim desktop offline after identifying activity warranting review in routine security monitoring; expects to begin restoring access as early as today $SCHW</title>
+      <link>https://n.instantnews24.net/n/4589</link>
+      <guid isPermaLink="false">instantnews-4589</guid>
+      <pubDate>Thu, 17 Dec 2026 15:13:45 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Charles Schwab: Took thinkorswim desktop offline after identifying activity warranting review in routine security monitoring; expects to begin restoring access as early as today $SCHW</description>
+    </item>
     <item>
       <title>$SPCX - CATHIE WOOD&#x27;S ARK SEES $46 TRILLION IN SPACEX ANNUAL GROSS PROFIT BY 2036</title>
       <link>https://n.instantnews24.net/n/4588</link>
@@ -389,30 +413,6 @@ Nvidia $NVDA jumps 9% in the first 15 minutes of trading today, adding more than
       <pubDate>Thu, 17 Dec 2026 13:34:07 +0000</pubDate>
       <category>markets</category>
       <description>US Initial Jobless Claims Actual 181k (Forecast 195k, Previous 193k, Revised 195K)</description>
-    </item>
-    <item>
-      <title>US Export Prices MoM Actual -0.7% (Forecast -0.8%, Previous 1.1%)</title>
-      <link>https://n.instantnews24.net/n/4541</link>
-      <guid isPermaLink="false">instantnews-4541</guid>
-      <pubDate>Thu, 17 Dec 2026 13:34:07 +0000</pubDate>
-      <category>markets</category>
-      <description>US Export Prices MoM Actual -0.7% (Forecast -0.8%, Previous 1.1%)</description>
-    </item>
-    <item>
-      <title>US Housing Starts Change MoM Actual -7.1% (Forecast -4%, Previous 9.9%)</title>
-      <link>https://n.instantnews24.net/n/4540</link>
-      <guid isPermaLink="false">instantnews-4540</guid>
-      <pubDate>Thu, 17 Dec 2026 13:34:07 +0000</pubDate>
-      <category>markets</category>
-      <description>US Housing Starts Change MoM Actual -7.1% (Forecast -4%, Previous 9.9%)</description>
-    </item>
-    <item>
-      <title>US Import Prices MoM Actual 0.8% (Forecast -0.4%, Previous 1.1%)</title>
-      <link>https://n.instantnews24.net/n/4539</link>
-      <guid isPermaLink="false">instantnews-4539</guid>
-      <pubDate>Thu, 17 Dec 2026 13:34:07 +0000</pubDate>
-      <category>markets</category>
-      <description>US Import Prices MoM Actual 0.8% (Forecast -0.4%, Previous 1.1%)</description>
     </item>
   </channel>
 </rss>
