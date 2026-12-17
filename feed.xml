@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 09:46:23 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 10:21:58 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Taiwan studies expand export control on high-end chips, servers.</title>
+      <link>https://n.instantnews24.net/n/4497</link>
+      <guid isPermaLink="false">instantnews-4497</guid>
+      <pubDate>Thu, 17 Dec 2026 10:21:58 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Taiwan studies expand export control on high-end chips, servers.</description>
+    </item>
+    <item>
+      <title>Kazakhstan Energy Ministry: Kazakhstan 2026 oil output seen at 95 million tons.</title>
+      <link>https://n.instantnews24.net/n/4496</link>
+      <guid isPermaLink="false">instantnews-4496</guid>
+      <pubDate>Thu, 17 Dec 2026 10:20:57 +0000</pubDate>
+      <category>energy</category>
+      <description>Kazakhstan Energy Ministry: Kazakhstan 2026 oil output seen at 95 million tons.</description>
+    </item>
+    <item>
+      <title>🚨 Iran: 2 tankers engaged in oil transfer hit mines in Hormuz</title>
+      <link>https://n.instantnews24.net/n/4495</link>
+      <guid isPermaLink="false">instantnews-4495</guid>
+      <pubDate>Thu, 17 Dec 2026 10:15:52 +0000</pubDate>
+      <category>energy</category>
+      <description>Iran: 2 tankers engaged in oil transfer hit mines in Hormuz</description>
+    </item>
     <item>
       <title>NVIDIA fallout prompts probe of FBI, DoJ by key House Democrat $NVDA</title>
       <link>https://n.instantnews24.net/n/4494</link>
@@ -388,30 +412,6 @@ Australia Nov participation rate rises 66.5%, s/adj (Poll: 66.7%)</description>
       <pubDate>Thu, 17 Dec 2026 00:31:17 +0000</pubDate>
       <category>other</category>
       <description>Australia Nov participation rate rises 66.5%, s/adj (Poll: 66.7%)</description>
-    </item>
-    <item>
-      <title>Australia November full-time employment drops 41.8k seasonally adjusted</title>
-      <link>https://n.instantnews24.net/n/4447</link>
-      <guid isPermaLink="false">instantnews-4447</guid>
-      <pubDate>Thu, 17 Dec 2026 00:30:16 +0000</pubDate>
-      <category>other</category>
-      <description>Australia November full-time employment drops 41.8k seasonally adjusted</description>
-    </item>
-    <item>
-      <title>Australia November jobs increase 17.9k seasonally adjusted vs poll 25k</title>
-      <link>https://n.instantnews24.net/n/4446</link>
-      <guid isPermaLink="false">instantnews-4446</guid>
-      <pubDate>Thu, 17 Dec 2026 00:30:16 +0000</pubDate>
-      <category>other</category>
-      <description>Australia November jobs increase 17.9k seasonally adjusted vs poll 25k</description>
-    </item>
-    <item>
-      <title>China PBOC expected to set yuan central rate at 6.7241 per dollar: estimate</title>
-      <link>https://n.instantnews24.net/n/4445</link>
-      <guid isPermaLink="false">instantnews-4445</guid>
-      <pubDate>Thu, 17 Dec 2026 00:14:00 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China PBOC expected to set yuan central rate at 6.7241 per dollar: estimate</description>
     </item>
   </channel>
 </rss>

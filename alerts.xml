@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 09:14:52 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 10:15:52 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Iran: 2 tankers engaged in oil transfer hit mines in Hormuz</title>
+      <link>https://n.instantnews24.net/n/4495</link>
+      <guid isPermaLink="false">instantnews-4495</guid>
+      <pubDate>Thu, 17 Dec 2026 10:15:52 +0000</pubDate>
+      <category>energy</category>
+      <description>Iran: 2 tankers engaged in oil transfer hit mines in Hormuz</description>
+    </item>
     <item>
       <title>🚨 Iran&#x27;s navy says a tanker struck a naval mine East of Strait of Hormuz this morning</title>
       <link>https://n.instantnews24.net/n/4492</link>
@@ -240,14 +248,6 @@
       <pubDate>Fri, 11 Dec 2026 20:02:49 +0000</pubDate>
       <category>fed</category>
       <description>Fed&#x27;s Cook: Fed rate hikes so far have not been &#x27;enough&#x27;.</description>
-    </item>
-    <item>
-      <title>🚨 Fed&#x27;s Waller: The Fed can &#x27;do a few&#x27; rate hikes and see if inflation falls; if it does not, the Fed may have to do more.</title>
-      <link>https://n.instantnews24.net/n/3568</link>
-      <guid isPermaLink="false">instantnews-3568</guid>
-      <pubDate>Fri, 11 Dec 2026 19:20:07 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Waller: The Fed can &#x27;do a few&#x27; rate hikes and see if inflation falls; if it does not, the Fed may have to do more.</description>
     </item>
   </channel>
 </rss>
