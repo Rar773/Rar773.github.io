@@ -6,9 +6,49 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 14:06:39 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 14:28:00 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>US Commerce Secretary Lutnick: Huang said lost $40b of sales due to licenses $NVDA</title>
+      <link>https://n.instantnews24.net/n/4573</link>
+      <guid isPermaLink="false">instantnews-4573</guid>
+      <pubDate>Thu, 17 Dec 2026 14:28:00 +0000</pubDate>
+      <category>markets</category>
+      <description>US Commerce Secretary Lutnick: Huang said lost $40b of sales due to licenses $NVDA</description>
+    </item>
+    <item>
+      <title>US Commerce Secretary Lutnick: Alice Huang indictment coming very very soon.</title>
+      <link>https://n.instantnews24.net/n/4572</link>
+      <guid isPermaLink="false">instantnews-4572</guid>
+      <pubDate>Thu, 17 Dec 2026 14:24:57 +0000</pubDate>
+      <category>other</category>
+      <description>US Commerce Secretary Lutnick: Alice Huang indictment coming very very soon.</description>
+    </item>
+    <item>
+      <title>Putin: Russia and Belarus to hold military drills in 2027 - IFX</title>
+      <link>https://n.instantnews24.net/n/4571</link>
+      <guid isPermaLink="false">instantnews-4571</guid>
+      <pubDate>Thu, 17 Dec 2026 14:22:55 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Putin: Russia and Belarus to hold military drills in 2027 - IFX</description>
+    </item>
+    <item>
+      <title>Micron: The Marcy site is expected to create about 18,000 jobs, including 3,000 Micron jobs $MU</title>
+      <link>https://n.instantnews24.net/n/4570</link>
+      <guid isPermaLink="false">instantnews-4570</guid>
+      <pubDate>Thu, 17 Dec 2026 14:22:55 +0000</pubDate>
+      <category>markets</category>
+      <description>Micron: The Marcy site is expected to create about 18,000 jobs, including 3,000 Micron jobs $MU</description>
+    </item>
+    <item>
+      <title>Micron to invest $25 billion in Marcy, New York, for first US HBM advanced packaging site, production from 2031; pilot line at Wolfspeed facility by 2028 $MU</title>
+      <link>https://n.instantnews24.net/n/4569</link>
+      <guid isPermaLink="false">instantnews-4569</guid>
+      <pubDate>Thu, 17 Dec 2026 14:21:54 +0000</pubDate>
+      <category>markets</category>
+      <description>Micron to invest $25 billion in Marcy, New York, for first US HBM advanced packaging site, production from 2031; pilot line at Wolfspeed facility by 2028 $MU</description>
+    </item>
     <item>
       <title>Wolfspeed: pact includes $200m equity investment $MU</title>
       <link>https://n.instantnews24.net/n/4568</link>
@@ -385,46 +425,6 @@ Watch for further yen appreciation and possible carry-trade unwinding ahead of t
 The bank expects AI capital spending to keep rising in 2027, though at a slower pace, which could pressure technology stocks.
 Financial conditions have tightened by roughly 100 basis points since September, and hawkish Fed expectations are likely to weigh on markets until inflation cools, potentially not before spring 2027.
 Goldman sees a clearer path to lower bond yields than to higher stock prices, and favors a more balanced portfolio through bonds and hedges.</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Hammack: Unemployment rate has remained relatively stable.</title>
-      <link>https://n.instantnews24.net/n/4523</link>
-      <guid isPermaLink="false">instantnews-4523</guid>
-      <pubDate>Thu, 17 Dec 2026 12:38:12 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Hammack: Unemployment rate has remained relatively stable.</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Hammack: Inflation has been broad-based, persistently elevated.</title>
-      <link>https://n.instantnews24.net/n/4522</link>
-      <guid isPermaLink="false">instantnews-4522</guid>
-      <pubDate>Thu, 17 Dec 2026 12:37:11 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Hammack: Inflation has been broad-based, persistently elevated.</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Hammack: Every day inflation stays elevated, risks to pricing mindset rises.</title>
-      <link>https://n.instantnews24.net/n/4521</link>
-      <guid isPermaLink="false">instantnews-4521</guid>
-      <pubDate>Thu, 17 Dec 2026 12:35:09 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Hammack: Every day inflation stays elevated, risks to pricing mindset rises.</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Hammack: Bringing down inflation is the Fed&#x27;s top priority.</title>
-      <link>https://n.instantnews24.net/n/4520</link>
-      <guid isPermaLink="false">instantnews-4520</guid>
-      <pubDate>Thu, 17 Dec 2026 12:34:08 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Hammack: Bringing down inflation is the Fed&#x27;s top priority.</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Hammack: Fed will need to raise rates ‘a few more times in 2027&#x27;.</title>
-      <link>https://n.instantnews24.net/n/4519</link>
-      <guid isPermaLink="false">instantnews-4519</guid>
-      <pubDate>Thu, 17 Dec 2026 12:34:08 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Hammack: Fed will need to raise rates ‘a few more times in 2027&#x27;.</description>
     </item>
   </channel>
 </rss>
