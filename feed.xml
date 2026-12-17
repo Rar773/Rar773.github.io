@@ -6,9 +6,35 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 17:05:24 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 17:16:48 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>U.S. SENATOR SCOTT: BESSENT AND GREER MUST BE HEARD</title>
+      <link>https://n.instantnews24.net/n/4626</link>
+      <guid isPermaLink="false">instantnews-4626</guid>
+      <pubDate>Thu, 17 Dec 2026 17:16:48 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>U.S. SENATOR SCOTT: BESSENT AND GREER MUST BE HEARD</description>
+    </item>
+    <item>
+      <title>Ethereum $ETH climbs back above $1,500, jumping more than 10% today.</title>
+      <link>https://n.instantnews24.net/n/4625</link>
+      <guid isPermaLink="false">instantnews-4625</guid>
+      <pubDate>Thu, 17 Dec 2026 17:11:57 +0000</pubDate>
+      <category>crypto</category>
+      <description>Ethereum $ETH climbs back above $1,500, jumping more than 10% today.</description>
+    </item>
+    <item>
+      <title>📈 Bitcoin +1.38% in 11 min</title>
+      <link>https://n.instantnews24.net/n/4624</link>
+      <guid isPermaLink="false">instantnews-4624</guid>
+      <pubDate>Thu, 17 Dec 2026 17:08:58 +0000</pubDate>
+      <category>crypto</category>
+      <description>BTC 46,303
+Likely driver (4 min ago):
+lawmakers write tech firms including Meta and SpaceXAI $SPCX $META</description>
+    </item>
     <item>
       <title>lawmakers write tech firms including Meta and SpaceXAI $SPCX $META</title>
       <link>https://n.instantnews24.net/n/4623</link>
@@ -393,30 +419,6 @@ Nvidia $NVDA jumps 9% in the first 15 minutes of trading today, adding more than
       <pubDate>Thu, 17 Dec 2026 14:38:10 +0000</pubDate>
       <category>geopolitics</category>
       <description>US Commerce Secretary Lutnick takes credit for warning on chip diversion</description>
-    </item>
-    <item>
-      <title>ECB&#x27;s President Lagarde ends press conference.</title>
-      <link>https://n.instantnews24.net/n/4576</link>
-      <guid isPermaLink="false">instantnews-4576</guid>
-      <pubDate>Thu, 17 Dec 2026 14:37:09 +0000</pubDate>
-      <category>fed</category>
-      <description>ECB&#x27;s President Lagarde ends press conference.</description>
-    </item>
-    <item>
-      <title>JPMorgan rolling out new AI platform to wealth advisors $JPM</title>
-      <link>https://n.instantnews24.net/n/4575</link>
-      <guid isPermaLink="false">instantnews-4575</guid>
-      <pubDate>Thu, 17 Dec 2026 14:33:05 +0000</pubDate>
-      <category>markets</category>
-      <description>JPMorgan rolling out new AI platform to wealth advisors $JPM</description>
-    </item>
-    <item>
-      <title>U.S. stocks climb at the open for a second straight day despite rising yields</title>
-      <link>https://n.instantnews24.net/n/4574</link>
-      <guid isPermaLink="false">instantnews-4574</guid>
-      <pubDate>Thu, 17 Dec 2026 14:32:44 +0000</pubDate>
-      <category>markets</category>
-      <description>Talk of the seasonal &quot;Santa Rally&quot; is gaining momentum in the market.</description>
     </item>
   </channel>
 </rss>
