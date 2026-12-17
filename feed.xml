@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 20:06:26 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 20:17:37 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Trump concludes remarks</title>
+      <link>https://n.instantnews24.net/n/4664</link>
+      <guid isPermaLink="false">instantnews-4664</guid>
+      <pubDate>Thu, 17 Dec 2026 20:17:37 +0000</pubDate>
+      <category>other</category>
+      <description>Trump concludes remarks</description>
+    </item>
+    <item>
+      <title>US money-market fund assets fall to $8.07 trillion at ICI.</title>
+      <link>https://n.instantnews24.net/n/4663</link>
+      <guid isPermaLink="false">instantnews-4663</guid>
+      <pubDate>Thu, 17 Dec 2026 20:11:31 +0000</pubDate>
+      <category>other</category>
+      <description>US money-market fund assets fall to $8.07 trillion at ICI.</description>
+    </item>
     <item>
       <title>Trump: Would veto democrats higher tax proposal.</title>
       <link>https://n.instantnews24.net/n/4662</link>
@@ -395,22 +411,6 @@ lawmakers write tech firms including Meta and SpaceXAI $SPCX $META</description>
       <pubDate>Thu, 17 Dec 2026 16:32:52 +0000</pubDate>
       <category>markets</category>
       <description>US 4-Week Bill High Yield Actual 4.135% (Forecast -, Previous 4.105%)</description>
-    </item>
-    <item>
-      <title>US Commerce Secretary Lutnick: Sure, Jensen Huang should be investigated $NVDA</title>
-      <link>https://n.instantnews24.net/n/4614</link>
-      <guid isPermaLink="false">instantnews-4614</guid>
-      <pubDate>Thu, 17 Dec 2026 16:29:49 +0000</pubDate>
-      <category>markets</category>
-      <description>US Commerce Secretary Lutnick: Sure, Jensen Huang should be investigated $NVDA</description>
-    </item>
-    <item>
-      <title>$NVDA jumps 10% to reach session high</title>
-      <link>https://n.instantnews24.net/n/4613</link>
-      <guid isPermaLink="false">instantnews-4613</guid>
-      <pubDate>Thu, 17 Dec 2026 16:27:26 +0000</pubDate>
-      <category>markets</category>
-      <description>$NVDA jumps 10% to reach session high</description>
     </item>
   </channel>
 </rss>
