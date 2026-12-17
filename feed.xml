@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 22:53:11 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 23:07:25 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Samsung Electronics: partners with Nvidia to introduce HDR10+ gaming and HDR10+ adaptive to GeForce Now, launching in H1 2027 $NVDA</title>
+      <link>https://n.instantnews24.net/n/4685</link>
+      <guid isPermaLink="false">instantnews-4685</guid>
+      <pubDate>Thu, 17 Dec 2026 23:07:25 +0000</pubDate>
+      <category>markets</category>
+      <description>Samsung Electronics: partners with Nvidia to introduce HDR10+ gaming and HDR10+ adaptive to GeForce Now, launching in H1 2027 $NVDA</description>
+    </item>
     <item>
       <title>IMF: first review under Bolivia’s 36-month extended fund facility triggers immediate US$214 million disbursement</title>
       <link>https://n.instantnews24.net/n/4684</link>
@@ -411,15 +419,6 @@ Sees Q2 Adjusted Revenue $68B ± $1.5B</description>
       <pubDate>Thu, 17 Dec 2026 18:29:47 +0000</pubDate>
       <category>markets</category>
       <description>Mistral AI launches Mistral 5 Nano and Flash with Nvidia $NVDA</description>
-    </item>
-    <item>
-      <title>JENSEN HUANG EXIT ODDS PLUNGE AS NVIDIA JUMPS 12% $NVDA</title>
-      <link>https://n.instantnews24.net/n/4635</link>
-      <guid isPermaLink="false">instantnews-4635</guid>
-      <pubDate>Thu, 17 Dec 2026 18:26:06 +0000</pubDate>
-      <category>markets</category>
-      <description>After Howard Lutnick&#x27;s hearing, prediction market odds of Jensen Huang leaving his post as Nvidia CEO before 2028 have dropped from 55% yesterday to 41%.
-Nvidia shares are climbing 12% on the day as concerns over leadership appear to fade.</description>
     </item>
   </channel>
 </rss>
