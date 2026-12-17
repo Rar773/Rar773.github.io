@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 18:08:26 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 18:19:01 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Bitcoin tops $46,000 as S&amp;P 500 climbs above 7,100 $BTC</title>
+      <link>https://n.instantnews24.net/n/4634</link>
+      <guid isPermaLink="false">instantnews-4634</guid>
+      <pubDate>Thu, 17 Dec 2026 18:19:01 +0000</pubDate>
+      <category>crypto</category>
+      <description>Gold has reached $3,700 and Brent crude has risen to $89. Meanwhile, Russia&#x27;s IMOEX index is declining, a move linked to BNY Mellon.</description>
+    </item>
+    <item>
+      <title>Senate starts voting on overriding Trump&#x27;s veto of Epstein documents bill</title>
+      <link>https://n.instantnews24.net/n/4633</link>
+      <guid isPermaLink="false">instantnews-4633</guid>
+      <pubDate>Thu, 17 Dec 2026 18:18:32 +0000</pubDate>
+      <category>other</category>
+      <description>Senate starts voting on overriding Trump&#x27;s veto of Epstein documents bill</description>
+    </item>
     <item>
       <title>Iran claims vessel hit mine, caught fire in Eastern Hormuz</title>
       <link>https://n.instantnews24.net/n/4632</link>
@@ -401,24 +417,6 @@ Winton stresses this is a theoretical modeling exercise, not a conventional earn
       <pubDate>Thu, 17 Dec 2026 15:00:32 +0000</pubDate>
       <category>markets</category>
       <description>US Pending Home Sales Change MoM Actual -0.6% (Forecast 0%, Previous -4.7%)</description>
-    </item>
-    <item>
-      <title>📈 Bitcoin +1.54% in 11 min</title>
-      <link>https://n.instantnews24.net/n/4584</link>
-      <guid isPermaLink="false">instantnews-4584</guid>
-      <pubDate>Thu, 17 Dec 2026 14:54:56 +0000</pubDate>
-      <category>crypto</category>
-      <description>BTC 45,969
-Likely driver (6 min ago):
-Nvidia $NVDA jumps 9% in the first 15 minutes of trading today, adding more than $250,000,000,000 in market value.</description>
-    </item>
-    <item>
-      <title>$NVDA - Nvidia stock builds on its rally, now up 9%</title>
-      <link>https://n.instantnews24.net/n/4583</link>
-      <guid isPermaLink="false">instantnews-4583</guid>
-      <pubDate>Thu, 17 Dec 2026 14:50:40 +0000</pubDate>
-      <category>markets</category>
-      <description>$NVDA - Nvidia stock builds on its rally, now up 9%</description>
     </item>
   </channel>
 </rss>
