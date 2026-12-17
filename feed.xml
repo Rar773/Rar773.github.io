@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 16:12:32 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 16:19:39 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>US Commerce Secretary Lutnick: Not sure 127,000 H200s ever made it into China $NVDA</title>
+      <link>https://n.instantnews24.net/n/4612</link>
+      <guid isPermaLink="false">instantnews-4612</guid>
+      <pubDate>Thu, 17 Dec 2026 16:19:39 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>US Commerce Secretary Lutnick: Not sure 127,000 H200s ever made it into China $NVDA</description>
+    </item>
+    <item>
+      <title>US Commerce Secretary Lutnick blames US Treasury Secretary Bessent and USTR Greer for suspending affiliate rule</title>
+      <link>https://n.instantnews24.net/n/4611</link>
+      <guid isPermaLink="false">instantnews-4611</guid>
+      <pubDate>Thu, 17 Dec 2026 16:18:38 +0000</pubDate>
+      <category>markets</category>
+      <description>US Commerce Secretary Lutnick blames US Treasury Secretary Bessent and USTR Greer for suspending affiliate rule</description>
+    </item>
+    <item>
+      <title>US Energy Secretary Wright: Talks with China on oil are in early stages.</title>
+      <link>https://n.instantnews24.net/n/4610</link>
+      <guid isPermaLink="false">instantnews-4610</guid>
+      <pubDate>Thu, 17 Dec 2026 16:16:36 +0000</pubDate>
+      <category>energy</category>
+      <description>US Energy Secretary Wright: Talks with China on oil are in early stages.</description>
+    </item>
     <item>
       <title>US Energy Secretary Wright: Any deal to send China crude oil would be business deals, not government to government</title>
       <link>https://n.instantnews24.net/n/4609</link>
@@ -393,30 +417,6 @@ Nvidia $NVDA jumps 9% in the first 15 minutes of trading today, adding more than
       <pubDate>Thu, 17 Dec 2026 14:03:36 +0000</pubDate>
       <category>markets</category>
       <description>Supermicro Computer: Announces petascale all-flash storage server for all data centers $SMCI</description>
-    </item>
-    <item>
-      <title>Major banks lift 1927 Brent crude price forecast</title>
-      <link>https://n.instantnews24.net/n/4562</link>
-      <guid isPermaLink="false">instantnews-4562</guid>
-      <pubDate>Thu, 17 Dec 2026 14:02:35 +0000</pubDate>
-      <category>energy</category>
-      <description>Major banks lift 1927 Brent crude price forecast</description>
-    </item>
-    <item>
-      <title>Effective fed funds rate 4.14% Dec. 16th vs 4.14% Dec. 15th</title>
-      <link>https://n.instantnews24.net/n/4561</link>
-      <guid isPermaLink="false">instantnews-4561</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:33 +0000</pubDate>
-      <category>fed</category>
-      <description>Effective fed funds rate 4.14% Dec. 16th vs 4.14% Dec. 15th</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Goolsbee: One of the &#x27;most optimistic&#x27; on the Fed about the longer-run future of low rates</title>
-      <link>https://n.instantnews24.net/n/4560</link>
-      <guid isPermaLink="false">instantnews-4560</guid>
-      <pubDate>Thu, 17 Dec 2026 13:51:24 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Goolsbee: One of the &#x27;most optimistic&#x27; on the Fed about the longer-run future of low rates</description>
     </item>
   </channel>
 </rss>
