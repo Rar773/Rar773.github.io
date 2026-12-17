@@ -6,9 +6,61 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 15:52:12 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 16:02:23 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>US Treasury Auction Schedule</title>
+      <link>https://n.instantnews24.net/n/4607</link>
+      <guid isPermaLink="false">instantnews-4607</guid>
+      <pubDate>Thu, 17 Dec 2026 16:02:23 +0000</pubDate>
+      <category>markets</category>
+      <description>US to sell $95 bln of 3-Month Bills on December 21, to settle on December 24
+US to sell $82 bln of 6-Month Bills on December 21, to settle on December 24
+US to sell $54 bln of 52-Week Bills on December 22, to settle on December 24
+US to sell $13 bln of reopened 20-Year Bonds on December 22, to settle on December 28
+US to sell $24 bln of reopened 5-Year TIPS on December 23, to settle on December 31</description>
+    </item>
+    <item>
+      <title>Kansas City Fed Manufacturing Actual 20 (Forecast -, Previous 23)</title>
+      <link>https://n.instantnews24.net/n/4606</link>
+      <guid isPermaLink="false">instantnews-4606</guid>
+      <pubDate>Thu, 17 Dec 2026 16:01:21 +0000</pubDate>
+      <category>markets</category>
+      <description>Kansas City Fed Manufacturing Actual 20 (Forecast -, Previous 23)</description>
+    </item>
+    <item>
+      <title>US Commerce Secretary Lutnick denies son sold Nvidia stock after smuggling briefing $NVDA</title>
+      <link>https://n.instantnews24.net/n/4605</link>
+      <guid isPermaLink="false">instantnews-4605</guid>
+      <pubDate>Thu, 17 Dec 2026 15:58:18 +0000</pubDate>
+      <category>markets</category>
+      <description>US Commerce Secretary Lutnick denies son sold Nvidia stock after smuggling briefing $NVDA</description>
+    </item>
+    <item>
+      <title>Kansas City Fed Composite Index Actual 14 (Forecast 14, Previous 18)</title>
+      <link>https://n.instantnews24.net/n/4604</link>
+      <guid isPermaLink="false">instantnews-4604</guid>
+      <pubDate>Thu, 17 Dec 2026 15:58:18 +0000</pubDate>
+      <category>markets</category>
+      <description>Kansas City Fed Composite Index Actual 14 (Forecast 14, Previous 18)</description>
+    </item>
+    <item>
+      <title>House passes bill to ban Chinese cars from the US market.</title>
+      <link>https://n.instantnews24.net/n/4603</link>
+      <guid isPermaLink="false">instantnews-4603</guid>
+      <pubDate>Thu, 17 Dec 2026 15:57:17 +0000</pubDate>
+      <category>other</category>
+      <description>House passes bill to ban Chinese cars from the US market.</description>
+    </item>
+    <item>
+      <title>FERC approves pipe for Oracle-OpenAI data center in New Mexico $ORCL</title>
+      <link>https://n.instantnews24.net/n/4602</link>
+      <guid isPermaLink="false">instantnews-4602</guid>
+      <pubDate>Thu, 17 Dec 2026 15:57:17 +0000</pubDate>
+      <category>markets</category>
+      <description>FERC approves pipe for Oracle-OpenAI data center in New Mexico $ORCL</description>
+    </item>
     <item>
       <title>US Commerce Secretary Lutnick: I don&#x27;t think Huang knew Megaspeed was smuggling.</title>
       <link>https://n.instantnews24.net/n/4601</link>
@@ -365,54 +417,6 @@ Nvidia $NVDA jumps 9% in the first 15 minutes of trading today, adding more than
       <pubDate>Thu, 17 Dec 2026 13:47:20 +0000</pubDate>
       <category>fed</category>
       <description>Fed&#x27;s Goolsbee: Demand-driven inflation tends to be more persistent</description>
-    </item>
-    <item>
-      <title>🚨 Fed&#x27;s Goolsbee: Steepness of rate hike path will be driven by inflation factors</title>
-      <link>https://n.instantnews24.net/n/4557</link>
-      <guid isPermaLink="false">instantnews-4557</guid>
-      <pubDate>Thu, 17 Dec 2026 13:47:20 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Goolsbee: Steepness of rate hike path will be driven by inflation factors</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Goolsbee: Concerned inflation drivers are moving from supply shocks to demand overheating</title>
-      <link>https://n.instantnews24.net/n/4556</link>
-      <guid isPermaLink="false">instantnews-4556</guid>
-      <pubDate>Thu, 17 Dec 2026 13:46:19 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Goolsbee: Concerned inflation drivers are moving from supply shocks to demand overheating</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Goolsbee: AI-related price pressure overheating must be watched</title>
-      <link>https://n.instantnews24.net/n/4555</link>
-      <guid isPermaLink="false">instantnews-4555</guid>
-      <pubDate>Thu, 17 Dec 2026 13:45:18 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Goolsbee: AI-related price pressure overheating must be watched</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Goolsbee: Cost pressures from AI are spreading</title>
-      <link>https://n.instantnews24.net/n/4554</link>
-      <guid isPermaLink="false">instantnews-4554</guid>
-      <pubDate>Thu, 17 Dec 2026 13:44:17 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Goolsbee: Cost pressures from AI are spreading</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Goolsbee: Rise in tech good prices shows impact of AI investment</title>
-      <link>https://n.instantnews24.net/n/4553</link>
-      <guid isPermaLink="false">instantnews-4553</guid>
-      <pubDate>Thu, 17 Dec 2026 13:44:17 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Goolsbee: Rise in tech good prices shows impact of AI investment</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Goolsbee: Inflation situation is not great</title>
-      <link>https://n.instantnews24.net/n/4552</link>
-      <guid isPermaLink="false">instantnews-4552</guid>
-      <pubDate>Thu, 17 Dec 2026 13:43:16 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Goolsbee: Inflation situation is not great</description>
     </item>
   </channel>
 </rss>
