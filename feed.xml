@@ -6,9 +6,41 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 04:50:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 05:03:45 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Taiwan shares gain over 4%</title>
+      <link>https://n.instantnews24.net/n/4471</link>
+      <guid isPermaLink="false">instantnews-4471</guid>
+      <pubDate>Thu, 17 Dec 2026 05:03:45 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Taiwan shares gain over 4%</description>
+    </item>
+    <item>
+      <title>Trump: H.R. 185 billion wouldn&#x27;t lead to more public transparency</title>
+      <link>https://n.instantnews24.net/n/4470</link>
+      <guid isPermaLink="false">instantnews-4470</guid>
+      <pubDate>Thu, 17 Dec 2026 05:02:44 +0000</pubDate>
+      <category>other</category>
+      <description>Trump: H.R. 185 billion wouldn&#x27;t lead to more public transparency</description>
+    </item>
+    <item>
+      <title>Trump: returning without my approval H.R. 185, the Epstein Files transparency act II</title>
+      <link>https://n.instantnews24.net/n/4469</link>
+      <guid isPermaLink="false">instantnews-4469</guid>
+      <pubDate>Thu, 17 Dec 2026 05:01:43 +0000</pubDate>
+      <category>other</category>
+      <description>Trump: returning without my approval H.R. 185, the Epstein Files transparency act II</description>
+    </item>
+    <item>
+      <title>Binance hack worth $6.39 billion makes 2026 a record year for crypto industry losses</title>
+      <link>https://n.instantnews24.net/n/4468</link>
+      <guid isPermaLink="false">instantnews-4468</guid>
+      <pubDate>Thu, 17 Dec 2026 04:58:23 +0000</pubDate>
+      <category>crypto</category>
+      <description>Excluding that incident, total losses from other breaches would have been about $3.23 billion. From January 1 to December 14, 850 incidents were recorded, with total losses reaching $9.62 billion.</description>
+    </item>
     <item>
       <title>Siluanov says Europe is wary of seizing Russian assets over fears of losing trust</title>
       <link>https://n.instantnews24.net/n/4467</link>
@@ -380,38 +412,6 @@ Australia Nov participation rate rises 66.5%, s/adj (Poll: 66.7%)</description>
       <pubDate>Wed, 16 Dec 2026 21:01:51 +0000</pubDate>
       <category>markets</category>
       <description>Meta to roll out AI token budgets in January $META</description>
-    </item>
-    <item>
-      <title>Industrial Accelerator Act would require EVs to be assembled within the EU to qualify for public support</title>
-      <link>https://n.instantnews24.net/n/4421</link>
-      <guid isPermaLink="false">instantnews-4421</guid>
-      <pubDate>Wed, 16 Dec 2026 21:00:50 +0000</pubDate>
-      <category>other</category>
-      <description>Industrial Accelerator Act would require EVs to be assembled within the EU to qualify for public support</description>
-    </item>
-    <item>
-      <title>EU weighs excluding Japan, South Korea auto parts from EV incentives</title>
-      <link>https://n.instantnews24.net/n/4420</link>
-      <guid isPermaLink="false">instantnews-4420</guid>
-      <pubDate>Wed, 16 Dec 2026 20:59:49 +0000</pubDate>
-      <category>other</category>
-      <description>EU weighs excluding Japan, South Korea auto parts from EV incentives</description>
-    </item>
-    <item>
-      <title>🚨 US Dollar Index (DXY) keeps surging as markets price in more Federal Reserve rate hikes</title>
-      <link>https://n.instantnews24.net/n/4419</link>
-      <guid isPermaLink="false">instantnews-4419</guid>
-      <pubDate>Wed, 16 Dec 2026 20:57:02 +0000</pubDate>
-      <category>fed</category>
-      <description>Historically, this trend is bearish for risk assets like stocks and cryptocurrencies. The DXY is nearing critical levels shown on the chart, and investors are watching closely.</description>
-    </item>
-    <item>
-      <title>Rep. Meeks Releases Transcribed Huang Testimony</title>
-      <link>https://n.instantnews24.net/n/4418</link>
-      <guid isPermaLink="false">instantnews-4418</guid>
-      <pubDate>Wed, 16 Dec 2026 20:45:35 +0000</pubDate>
-      <category>other</category>
-      <description>Rep. Meeks Releases Transcribed Huang Testimony</description>
     </item>
   </channel>
 </rss>
