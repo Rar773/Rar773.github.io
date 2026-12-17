@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 16:33:53 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 16:47:06 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>US Commerce Secretary Lutnick: If China ever attacks Taiwan, we are in big trouble.</title>
+      <link>https://n.instantnews24.net/n/4617</link>
+      <guid isPermaLink="false">instantnews-4617</guid>
+      <pubDate>Thu, 17 Dec 2026 16:47:06 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>US Commerce Secretary Lutnick: If China ever attacks Taiwan, we are in big trouble.</description>
+    </item>
     <item>
       <title>Traders add to BoE rate bets; favor three 25bps hikes next year.</title>
       <link>https://n.instantnews24.net/n/4616</link>
@@ -409,14 +417,6 @@ Nvidia $NVDA jumps 9% in the first 15 minutes of trading today, adding more than
       <pubDate>Thu, 17 Dec 2026 14:06:39 +0000</pubDate>
       <category>markets</category>
       <description>Wolfspeed: pact includes $200m equity investment $MU</description>
-    </item>
-    <item>
-      <title>ECB&#x27;s President Lagarde: Easing financial conditions offsetting prior tightening</title>
-      <link>https://n.instantnews24.net/n/4567</link>
-      <guid isPermaLink="false">instantnews-4567</guid>
-      <pubDate>Thu, 17 Dec 2026 14:05:38 +0000</pubDate>
-      <category>fed</category>
-      <description>ECB&#x27;s President Lagarde: Easing financial conditions offsetting prior tightening</description>
     </item>
   </channel>
 </rss>
