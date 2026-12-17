@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 02:31:15 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 02:36:20 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Japan mulls new levy on electric and hybrid vehicles from 27,000 yen to 87,000 yen annually</title>
+      <link>https://n.instantnews24.net/n/4458</link>
+      <guid isPermaLink="false">instantnews-4458</guid>
+      <pubDate>Thu, 17 Dec 2026 02:36:20 +0000</pubDate>
+      <category>other</category>
+      <description>Japan mulls new levy on electric and hybrid vehicles from 27,000 yen to 87,000 yen annually</description>
+    </item>
     <item>
       <title>Saudi-led coalition: destroyed two ballistic missiles launched by Yemen&#x27;s Houthis towards kingdom&#x27;s eastern region</title>
       <link>https://n.instantnews24.net/n/4457</link>
@@ -404,14 +412,6 @@ Australia Nov participation rate rises 66.5%, s/adj (Poll: 66.7%)</description>
       <pubDate>Wed, 16 Dec 2026 19:37:28 +0000</pubDate>
       <category>fed</category>
       <description>US Treasury Secretary Bessent suggests stocks also have dropped over Fed concerns</description>
-    </item>
-    <item>
-      <title>US Treasury&#x27;s Bessent: Not worried about near-term tax hikes from Democrats due to Trump&#x27;s veto</title>
-      <link>https://n.instantnews24.net/n/4408</link>
-      <guid isPermaLink="false">instantnews-4408</guid>
-      <pubDate>Wed, 16 Dec 2026 19:37:28 +0000</pubDate>
-      <category>markets</category>
-      <description>US Treasury&#x27;s Bessent: Not worried about near-term tax hikes from Democrats due to Trump&#x27;s veto</description>
     </item>
   </channel>
 </rss>
