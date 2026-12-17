@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 11:07:43 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 11:21:57 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Wells Fargo cuts NVIDIA target price to $200 from $250. $NVDA</title>
+      <link>https://n.instantnews24.net/n/4501</link>
+      <guid isPermaLink="false">instantnews-4501</guid>
+      <pubDate>Thu, 17 Dec 2026 11:21:57 +0000</pubDate>
+      <category>markets</category>
+      <description>Wells Fargo cuts NVIDIA target price to $200 from $250. $NVDA</description>
+    </item>
     <item>
       <title>UKMTO: Has received a report of an incident within the Strait of Hormuz.</title>
       <link>https://n.instantnews24.net/n/4500</link>
@@ -402,14 +410,6 @@ China’s official yuan midpoint set stronger than expected for first time since
       <pubDate>Thu, 17 Dec 2026 01:01:47 +0000</pubDate>
       <category>geopolitics</category>
       <description>Taiwan stocks climb over 2%</description>
-    </item>
-    <item>
-      <title>Entergy: Meta data center to deliver $4 billion in customer benefits, save Entergy Louisiana customers $100 annually $META</title>
-      <link>https://n.instantnews24.net/n/4451</link>
-      <guid isPermaLink="false">instantnews-4451</guid>
-      <pubDate>Thu, 17 Dec 2026 00:53:39 +0000</pubDate>
-      <category>markets</category>
-      <description>Entergy: Meta data center to deliver $4 billion in customer benefits, save Entergy Louisiana customers $100 annually $META</description>
     </item>
   </channel>
 </rss>
