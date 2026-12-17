@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 07:18:58 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 07:21:07 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Russia&#x27;s oil output recovery is expected to struggle in 2027 amid widening discounts, heavier tax burdens and attacks on infrastructure</title>
+      <link>https://n.instantnews24.net/n/4487</link>
+      <guid isPermaLink="false">instantnews-4487</guid>
+      <pubDate>Thu, 17 Dec 2026 07:21:07 +0000</pubDate>
+      <category>energy</category>
+      <description>Production may fall by 300,000 barrels per day, a forecast shows</description>
+    </item>
     <item>
       <title>China&#x27;s MofCom: China, US to implement further trade truce.</title>
       <link>https://n.instantnews24.net/n/4486</link>
@@ -404,14 +412,6 @@ Australia Nov participation rate rises 66.5%, s/adj (Poll: 66.7%)</description>
       <pubDate>Wed, 16 Dec 2026 22:56:44 +0000</pubDate>
       <category>other</category>
       <description>White House: US and Colombia substantially finish negotiation of reciprocal trade pact</description>
-    </item>
-    <item>
-      <title>Colombia president: 81% of Colombian exports to US exempt from reciprocal tariffs, up from 69%</title>
-      <link>https://n.instantnews24.net/n/4437</link>
-      <guid isPermaLink="false">instantnews-4437</guid>
-      <pubDate>Wed, 16 Dec 2026 22:54:42 +0000</pubDate>
-      <category>other</category>
-      <description>Colombia president: 81% of Colombian exports to US exempt from reciprocal tariffs, up from 69%</description>
     </item>
   </channel>
 </rss>
