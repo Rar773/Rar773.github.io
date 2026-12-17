@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 20:17:37 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 20:49:09 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>US Senators probe &#x27;favored&#x27; SpaceX treatment in broadband program. $SPCX</title>
+      <link>https://n.instantnews24.net/n/4665</link>
+      <guid isPermaLink="false">instantnews-4665</guid>
+      <pubDate>Thu, 17 Dec 2026 20:49:09 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>US Senators probe &#x27;favored&#x27; SpaceX treatment in broadband program. $SPCX</description>
+    </item>
     <item>
       <title>Trump concludes remarks</title>
       <link>https://n.instantnews24.net/n/4664</link>
@@ -403,14 +411,6 @@ lawmakers write tech firms including Meta and SpaceXAI $SPCX $META</description>
       <pubDate>Thu, 17 Dec 2026 16:33:53 +0000</pubDate>
       <category>fed</category>
       <description>Traders add to BoE rate bets; favor three 25bps hikes next year.</description>
-    </item>
-    <item>
-      <title>US 4-Week Bill High Yield Actual 4.135% (Forecast -, Previous 4.105%)</title>
-      <link>https://n.instantnews24.net/n/4615</link>
-      <guid isPermaLink="false">instantnews-4615</guid>
-      <pubDate>Thu, 17 Dec 2026 16:32:52 +0000</pubDate>
-      <category>markets</category>
-      <description>US 4-Week Bill High Yield Actual 4.135% (Forecast -, Previous 4.105%)</description>
     </item>
   </channel>
 </rss>
