@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 12:05:40 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:11:46 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>UK&#x27;s PM Burnham: Government to prioritise investment in domestic AI chip industry at next spending review</title>
+      <link>https://n.instantnews24.net/n/4516</link>
+      <guid isPermaLink="false">instantnews-4516</guid>
+      <pubDate>Thu, 17 Dec 2026 12:11:46 +0000</pubDate>
+      <category>other</category>
+      <description>UK&#x27;s PM Burnham: Government to prioritise investment in domestic AI chip industry at next spending review</description>
+    </item>
     <item>
       <title>Traders boost bets on BoE rate hike in February, price 21bps</title>
       <link>https://n.instantnews24.net/n/4515</link>
@@ -400,14 +408,6 @@
       <pubDate>Thu, 17 Dec 2026 04:50:00 +0000</pubDate>
       <category>geopolitics</category>
       <description>Siluanov says Europe is wary of seizing Russian assets over fears of losing trust</description>
-    </item>
-    <item>
-      <title>US House press gallery: clerk reads veto message from President Trump on H.R.185 - Epstein files transparency act II</title>
-      <link>https://n.instantnews24.net/n/4466</link>
-      <guid isPermaLink="false">instantnews-4466</guid>
-      <pubDate>Thu, 17 Dec 2026 04:43:25 +0000</pubDate>
-      <category>other</category>
-      <description>US House press gallery: clerk reads veto message from President Trump on H.R.185 - Epstein files transparency act II</description>
     </item>
   </channel>
 </rss>
