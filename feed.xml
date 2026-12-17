@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 07:04:43 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 07:18:58 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>China&#x27;s MofCom: China, US to implement further trade truce.</title>
+      <link>https://n.instantnews24.net/n/4486</link>
+      <guid isPermaLink="false">instantnews-4486</guid>
+      <pubDate>Thu, 17 Dec 2026 07:18:58 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China&#x27;s MofCom: China, US to implement further trade truce.</description>
+    </item>
+    <item>
+      <title>China Foreign Ministry, on US Chinese car ban: Urges US to abide by market economy principles.</title>
+      <link>https://n.instantnews24.net/n/4485</link>
+      <guid isPermaLink="false">instantnews-4485</guid>
+      <pubDate>Thu, 17 Dec 2026 07:18:58 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China Foreign Ministry, on US Chinese car ban: Urges US to abide by market economy principles.</description>
+    </item>
+    <item>
+      <title>China MofCom&#x27;s Huang: China to launch subsidy probes on some EU firms.</title>
+      <link>https://n.instantnews24.net/n/4484</link>
+      <guid isPermaLink="false">instantnews-4484</guid>
+      <pubDate>Thu, 17 Dec 2026 07:15:55 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China MofCom&#x27;s Huang: China to launch subsidy probes on some EU firms.</description>
+    </item>
     <item>
       <title>Zelensky says stepping down would be a betrayal of his family</title>
       <link>https://n.instantnews24.net/n/4483</link>
@@ -388,30 +412,6 @@ Australia Nov participation rate rises 66.5%, s/adj (Poll: 66.7%)</description>
       <pubDate>Wed, 16 Dec 2026 22:54:42 +0000</pubDate>
       <category>other</category>
       <description>Colombia president: 81% of Colombian exports to US exempt from reciprocal tariffs, up from 69%</description>
-    </item>
-    <item>
-      <title>Colombia president: exports worth nearly $2.1 billion to be exempt from 12.5% tariff</title>
-      <link>https://n.instantnews24.net/n/4436</link>
-      <guid isPermaLink="false">instantnews-4436</guid>
-      <pubDate>Wed, 16 Dec 2026 22:53:41 +0000</pubDate>
-      <category>other</category>
-      <description>Colombia president: exports worth nearly $2.1 billion to be exempt from 12.5% tariff</description>
-    </item>
-    <item>
-      <title>Colombia president: agreement includes zero reciprocal tariffs for flowers, apparel, palm oil, emeralds, and handicrafts among other products</title>
-      <link>https://n.instantnews24.net/n/4435</link>
-      <guid isPermaLink="false">instantnews-4435</guid>
-      <pubDate>Wed, 16 Dec 2026 22:51:39 +0000</pubDate>
-      <category>energy</category>
-      <description>Colombia president: agreement includes zero reciprocal tariffs for flowers, apparel, palm oil, emeralds, and handicrafts among other products</description>
-    </item>
-    <item>
-      <title>Taiwan Semiconductor Manufacturing Company Limited: TSMC unveils plan to build and operate advanced semiconductor fab in Texas $TSM</title>
-      <link>https://n.instantnews24.net/n/4434</link>
-      <guid isPermaLink="false">instantnews-4434</guid>
-      <pubDate>Wed, 16 Dec 2026 22:51:39 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Taiwan Semiconductor Manufacturing Company Limited: TSMC unveils plan to build and operate advanced semiconductor fab in Texas $TSM</description>
     </item>
   </channel>
 </rss>
