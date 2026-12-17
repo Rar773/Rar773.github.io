@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 11:32:52 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 11:40:06 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>$HMSTR climbs 5% as Hamster Kombat stays active</title>
+      <link>https://n.instantnews24.net/n/4505</link>
+      <guid isPermaLink="false">instantnews-4505</guid>
+      <pubDate>Thu, 17 Dec 2026 11:40:06 +0000</pubDate>
+      <category>markets</category>
+      <description>$HMSTR climbs 5% as Hamster Kombat stays active</description>
+    </item>
     <item>
       <title>EU hits TikTok with $2 billion fine</title>
       <link>https://n.instantnews24.net/n/4504</link>
@@ -402,14 +410,6 @@
       <description>BTC 45,232
 Likely driver (25 min ago):
 China’s official yuan midpoint set stronger than expected for first time since March</description>
-    </item>
-    <item>
-      <title>China’s official yuan midpoint set stronger than expected for first time since March</title>
-      <link>https://n.instantnews24.net/n/4455</link>
-      <guid isPermaLink="false">instantnews-4455</guid>
-      <pubDate>Thu, 17 Dec 2026 01:19:04 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China’s official yuan midpoint set stronger than expected for first time since March</description>
     </item>
   </channel>
 </rss>
