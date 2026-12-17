@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 11:21:57 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 11:32:52 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>EU hits TikTok with $2 billion fine</title>
+      <link>https://n.instantnews24.net/n/4504</link>
+      <guid isPermaLink="false">instantnews-4504</guid>
+      <pubDate>Thu, 17 Dec 2026 11:32:52 +0000</pubDate>
+      <category>other</category>
+      <description>The penalty underscores continued regulatory scrutiny of the platform&#x27;s data privacy practices and compliance with EU regulations. As TikTok works through these challenges, the impact on its European operations remains unclear.</description>
+    </item>
+    <item>
+      <title>US Senate Panel to Seek Public Testimony From Three Nvidia Directors Overseeing National Security, Export Controls, Nvidia General Counsel Tim Teter, Commerce&#x27;s Jeffrey Kessler - Committee Aide $NVDA</title>
+      <link>https://n.instantnews24.net/n/4503</link>
+      <guid isPermaLink="false">instantnews-4503</guid>
+      <pubDate>Thu, 17 Dec 2026 11:31:06 +0000</pubDate>
+      <category>markets</category>
+      <description>US Senate Panel to Seek Public Testimony From Three Nvidia Directors Overseeing National Security, Export Controls, Nvidia General Counsel Tim Teter, Commerce&#x27;s Jeffrey Kessler - Committee Aide $NVDA</description>
+    </item>
+    <item>
+      <title>Japan&#x27;s Remixpoint keeps buying BTC, underscoring its commitment to the crypto market. The company&#x27;s ongoing purchases point to growing interest in digital currencies across the country. $BTC</title>
+      <link>https://n.instantnews24.net/n/4502</link>
+      <guid isPermaLink="false">instantnews-4502</guid>
+      <pubDate>Thu, 17 Dec 2026 11:29:52 +0000</pubDate>
+      <category>crypto</category>
+      <description>Japan&#x27;s Remixpoint keeps buying BTC, underscoring its commitment to the crypto market. The company&#x27;s ongoing purchases point to growing interest in digital currencies across the country. $BTC</description>
+    </item>
     <item>
       <title>Wells Fargo cuts NVIDIA target price to $200 from $250. $NVDA</title>
       <link>https://n.instantnews24.net/n/4501</link>
@@ -386,30 +410,6 @@ China’s official yuan midpoint set stronger than expected for first time since
       <pubDate>Thu, 17 Dec 2026 01:19:04 +0000</pubDate>
       <category>geopolitics</category>
       <description>China’s official yuan midpoint set stronger than expected for first time since March</description>
-    </item>
-    <item>
-      <title>Microsoft&#x27;s Brad Smith: committed to enforcing accord and collaborating with task force and members $MSFT</title>
-      <link>https://n.instantnews24.net/n/4454</link>
-      <guid isPermaLink="false">instantnews-4454</guid>
-      <pubDate>Thu, 17 Dec 2026 01:12:58 +0000</pubDate>
-      <category>markets</category>
-      <description>Microsoft&#x27;s Brad Smith: committed to enforcing accord and collaborating with task force and members $MSFT</description>
-    </item>
-    <item>
-      <title>Microsoft&#x27;s Brad Smith: Microsoft pleased to join White House accord on super intelligence $MSFT</title>
-      <link>https://n.instantnews24.net/n/4453</link>
-      <guid isPermaLink="false">instantnews-4453</guid>
-      <pubDate>Thu, 17 Dec 2026 01:11:57 +0000</pubDate>
-      <category>markets</category>
-      <description>Microsoft&#x27;s Brad Smith: Microsoft pleased to join White House accord on super intelligence $MSFT</description>
-    </item>
-    <item>
-      <title>Taiwan stocks climb over 2%</title>
-      <link>https://n.instantnews24.net/n/4452</link>
-      <guid isPermaLink="false">instantnews-4452</guid>
-      <pubDate>Thu, 17 Dec 2026 01:01:47 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Taiwan stocks climb over 2%</description>
     </item>
   </channel>
 </rss>
