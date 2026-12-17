@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 12:11:46 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:21:56 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Sen. Rounds: Seeking timeline of Commerce Department, NVIDIA notifications. $NVDA</title>
+      <link>https://n.instantnews24.net/n/4518</link>
+      <guid isPermaLink="false">instantnews-4518</guid>
+      <pubDate>Thu, 17 Dec 2026 12:21:56 +0000</pubDate>
+      <category>markets</category>
+      <description>Sen. Rounds: Seeking timeline of Commerce Department, NVIDIA notifications. $NVDA</description>
+    </item>
+    <item>
+      <title>Kazakhstan says hasn&#x27;t sought OPEC+ capacity revision - IFX</title>
+      <link>https://n.instantnews24.net/n/4517</link>
+      <guid isPermaLink="false">instantnews-4517</guid>
+      <pubDate>Thu, 17 Dec 2026 12:17:52 +0000</pubDate>
+      <category>energy</category>
+      <description>Kazakhstan says hasn&#x27;t sought OPEC+ capacity revision - IFX</description>
+    </item>
     <item>
       <title>UK&#x27;s PM Burnham: Government to prioritise investment in domestic AI chip industry at next spending review</title>
       <link>https://n.instantnews24.net/n/4516</link>
@@ -392,22 +408,6 @@
       <pubDate>Thu, 17 Dec 2026 05:01:43 +0000</pubDate>
       <category>other</category>
       <description>Trump: returning without my approval H.R. 185, the Epstein Files transparency act II</description>
-    </item>
-    <item>
-      <title>Binance hack worth $6.39 billion makes 2026 a record year for crypto industry losses</title>
-      <link>https://n.instantnews24.net/n/4468</link>
-      <guid isPermaLink="false">instantnews-4468</guid>
-      <pubDate>Thu, 17 Dec 2026 04:58:23 +0000</pubDate>
-      <category>crypto</category>
-      <description>Excluding that incident, total losses from other breaches would have been about $3.23 billion. From January 1 to December 14, 850 incidents were recorded, with total losses reaching $9.62 billion.</description>
-    </item>
-    <item>
-      <title>Siluanov says Europe is wary of seizing Russian assets over fears of losing trust</title>
-      <link>https://n.instantnews24.net/n/4467</link>
-      <guid isPermaLink="false">instantnews-4467</guid>
-      <pubDate>Thu, 17 Dec 2026 04:50:00 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Siluanov says Europe is wary of seizing Russian assets over fears of losing trust</description>
     </item>
   </channel>
 </rss>
