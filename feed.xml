@@ -6,9 +6,41 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 13:05:08 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 13:16:50 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>ECB: In particular, ECB’S interest rate decisions will be based on its assessment of inflation outlook and risks surrounding it, in light of incoming economic and financial data, as well as dynamics of underlying inflation.</title>
+      <link>https://n.instantnews24.net/n/4533</link>
+      <guid isPermaLink="false">instantnews-4533</guid>
+      <pubDate>Thu, 17 Dec 2026 13:16:50 +0000</pubDate>
+      <category>fed</category>
+      <description>ECB: In particular, ECB’S interest rate decisions will be based on its assessment of inflation outlook and risks surrounding it, in light of incoming economic and financial data, as well as dynamics of underlying inflation.</description>
+    </item>
+    <item>
+      <title>ECB not pre-committing to a particular rate path.</title>
+      <link>https://n.instantnews24.net/n/4532</link>
+      <guid isPermaLink="false">instantnews-4532</guid>
+      <pubDate>Thu, 17 Dec 2026 13:15:49 +0000</pubDate>
+      <category>fed</category>
+      <description>ECB not pre-committing to a particular rate path.</description>
+    </item>
+    <item>
+      <title>ECB: Risks to growth outlook are still to downside, particularly in near term.</title>
+      <link>https://n.instantnews24.net/n/4531</link>
+      <guid isPermaLink="false">instantnews-4531</guid>
+      <pubDate>Thu, 17 Dec 2026 13:15:49 +0000</pubDate>
+      <category>fed</category>
+      <description>ECB: Risks to growth outlook are still to downside, particularly in near term.</description>
+    </item>
+    <item>
+      <title>ECB LIFTS DEPOSIT FACILITY RATE TO 2.75% FROM 2.50%, MATCHING 2.75% FORECAST</title>
+      <link>https://n.instantnews24.net/n/4530</link>
+      <guid isPermaLink="false">instantnews-4530</guid>
+      <pubDate>Thu, 17 Dec 2026 13:15:18 +0000</pubDate>
+      <category>fed</category>
+      <description>ECB LIFTS DEPOSIT FACILITY RATE TO 2.75% FROM 2.50%, MATCHING 2.75% FORECAST</description>
+    </item>
     <item>
       <title>☀️ PRE-MARKET BRIEF — Thu, Dec 17</title>
       <link>https://n.instantnews24.net/n/4529</link>
@@ -393,38 +425,6 @@ Goldman sees a clearer path to lower bond yields than to higher stock prices, an
       <pubDate>Thu, 17 Dec 2026 07:15:55 +0000</pubDate>
       <category>geopolitics</category>
       <description>China MofCom&#x27;s Huang: China to launch subsidy probes on some EU firms.</description>
-    </item>
-    <item>
-      <title>Zelensky says stepping down would be a betrayal of his family</title>
-      <link>https://n.instantnews24.net/n/4483</link>
-      <guid isPermaLink="false">instantnews-4483</guid>
-      <pubDate>Thu, 17 Dec 2026 07:04:43 +0000</pubDate>
-      <category>markets</category>
-      <description>He stressed his commitment to his role despite ongoing challenges.</description>
-    </item>
-    <item>
-      <title>Goldman Sachs sees 35% chance of Australia recession in next 12 months. $GS</title>
-      <link>https://n.instantnews24.net/n/4482</link>
-      <guid isPermaLink="false">instantnews-4482</guid>
-      <pubDate>Thu, 17 Dec 2026 06:59:39 +0000</pubDate>
-      <category>markets</category>
-      <description>Goldman Sachs sees 35% chance of Australia recession in next 12 months. $GS</description>
-    </item>
-    <item>
-      <title>🚨 Russian long-term government bond yields hit a record high</title>
-      <link>https://n.instantnews24.net/n/4481</link>
-      <guid isPermaLink="false">instantnews-4481</guid>
-      <pubDate>Thu, 17 Dec 2026 06:09:36 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Persistently high inflation and worries over the Central Bank&#x27;s upcoming key rate decisions are pushing government bond rates sharply higher. Yields on ten-year OFZs have neared 17.5% annually for the first time ever. Investor unease is also growing because the Finance Ministry plans to borrow 1.2 trillion rubles more in 2027 than this year.</description>
-    </item>
-    <item>
-      <title>UK govt: cuts to rail fares and free bus travel for young people fully backed by £550 million in government savings</title>
-      <link>https://n.instantnews24.net/n/4480</link>
-      <guid isPermaLink="false">instantnews-4480</guid>
-      <pubDate>Thu, 17 Dec 2026 06:02:43 +0000</pubDate>
-      <category>other</category>
-      <description>UK govt: cuts to rail fares and free bus travel for young people fully backed by £550 million in government savings</description>
     </item>
   </channel>
 </rss>
