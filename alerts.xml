@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 10:15:52 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 10:38:57 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 The EU has sanctioned MMK&#x27;s Turkish asset.</title>
+      <link>https://n.instantnews24.net/n/4498</link>
+      <guid isPermaLink="false">instantnews-4498</guid>
+      <pubDate>Thu, 17 Dec 2026 10:38:57 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>The EU has sanctioned MMK&#x27;s Turkish asset.</description>
+    </item>
     <item>
       <title>🚨 Iran: 2 tankers engaged in oil transfer hit mines in Hormuz</title>
       <link>https://n.instantnews24.net/n/4495</link>
@@ -240,14 +248,6 @@
       <pubDate>Sat, 12 Dec 2026 07:56:31 +0000</pubDate>
       <category>other</category>
       <description>Deaths reported in explosion at Serbia&#x27;s defense industry facility</description>
-    </item>
-    <item>
-      <title>🚨 Fed&#x27;s Cook: Fed rate hikes so far have not been &#x27;enough&#x27;.</title>
-      <link>https://n.instantnews24.net/n/3593</link>
-      <guid isPermaLink="false">instantnews-3593</guid>
-      <pubDate>Fri, 11 Dec 2026 20:02:49 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Cook: Fed rate hikes so far have not been &#x27;enough&#x27;.</description>
     </item>
   </channel>
 </rss>

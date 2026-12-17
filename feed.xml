@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 10:21:58 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 10:38:57 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 The EU has sanctioned MMK&#x27;s Turkish asset.</title>
+      <link>https://n.instantnews24.net/n/4498</link>
+      <guid isPermaLink="false">instantnews-4498</guid>
+      <pubDate>Thu, 17 Dec 2026 10:38:57 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>The EU has sanctioned MMK&#x27;s Turkish asset.</description>
+    </item>
     <item>
       <title>Taiwan studies expand export control on high-end chips, servers.</title>
       <link>https://n.instantnews24.net/n/4497</link>
@@ -404,14 +412,6 @@ China’s official yuan midpoint set stronger than expected for first time since
       <description>BTC 44,500
 Likely driver (4 min ago):
 Australia Nov participation rate rises 66.5%, s/adj (Poll: 66.7%)</description>
-    </item>
-    <item>
-      <title>Australia Nov participation rate rises 66.5%, s/adj (Poll: 66.7%)</title>
-      <link>https://n.instantnews24.net/n/4448</link>
-      <guid isPermaLink="false">instantnews-4448</guid>
-      <pubDate>Thu, 17 Dec 2026 00:31:17 +0000</pubDate>
-      <category>other</category>
-      <description>Australia Nov participation rate rises 66.5%, s/adj (Poll: 66.7%)</description>
     </item>
   </channel>
 </rss>
