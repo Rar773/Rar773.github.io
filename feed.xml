@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 16:02:23 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 16:12:32 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>US Energy Secretary Wright: Any deal to send China crude oil would be business deals, not government to government</title>
+      <link>https://n.instantnews24.net/n/4609</link>
+      <guid isPermaLink="false">instantnews-4609</guid>
+      <pubDate>Thu, 17 Dec 2026 16:12:32 +0000</pubDate>
+      <category>energy</category>
+      <description>US Energy Secretary Wright: Any deal to send China crude oil would be business deals, not government to government</description>
+    </item>
+    <item>
+      <title>🚨 Super extreme fear&quot; continues to grip the cryptocurrency market, even as signs of a rebound emerge.</title>
+      <link>https://n.instantnews24.net/n/4608</link>
+      <guid isPermaLink="false">instantnews-4608</guid>
+      <pubDate>Thu, 17 Dec 2026 16:09:33 +0000</pubDate>
+      <category>crypto</category>
+      <description>Historically, such conditions have often preceded bullish trends, since there is considerable room for a rally. Experts caution, however, that outcomes remain uncertain.</description>
+    </item>
     <item>
       <title>US Treasury Auction Schedule</title>
       <link>https://n.instantnews24.net/n/4607</link>
@@ -401,22 +417,6 @@ Nvidia $NVDA jumps 9% in the first 15 minutes of trading today, adding more than
       <pubDate>Thu, 17 Dec 2026 13:51:24 +0000</pubDate>
       <category>fed</category>
       <description>Fed&#x27;s Goolsbee: One of the &#x27;most optimistic&#x27; on the Fed about the longer-run future of low rates</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Goolsbee: Fed should not be committing to a rate path, should be focused on data</title>
-      <link>https://n.instantnews24.net/n/4559</link>
-      <guid isPermaLink="false">instantnews-4559</guid>
-      <pubDate>Thu, 17 Dec 2026 13:48:21 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Goolsbee: Fed should not be committing to a rate path, should be focused on data</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Goolsbee: Demand-driven inflation tends to be more persistent</title>
-      <link>https://n.instantnews24.net/n/4558</link>
-      <guid isPermaLink="false">instantnews-4558</guid>
-      <pubDate>Thu, 17 Dec 2026 13:47:20 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Goolsbee: Demand-driven inflation tends to be more persistent</description>
     </item>
   </channel>
 </rss>

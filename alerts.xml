@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 15:20:25 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 16:09:33 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Super extreme fear&quot; continues to grip the cryptocurrency market, even as signs of a rebound emerge.</title>
+      <link>https://n.instantnews24.net/n/4608</link>
+      <guid isPermaLink="false">instantnews-4608</guid>
+      <pubDate>Thu, 17 Dec 2026 16:09:33 +0000</pubDate>
+      <category>crypto</category>
+      <description>Historically, such conditions have often preceded bullish trends, since there is considerable room for a rally. Experts caution, however, that outcomes remain uncertain.</description>
+    </item>
     <item>
       <title>🚨 KuCoin Global contests EU transaction ban tied to Russia sanctions</title>
       <link>https://n.instantnews24.net/n/4591</link>
@@ -240,14 +248,6 @@
       <pubDate>Sun, 13 Dec 2026 20:45:50 +0000</pubDate>
       <category>geopolitics</category>
       <description>The EU will keep working on new sanctions against Russia after the expected adoption of the 22nd sanctions package next week, Kallas said.</description>
-    </item>
-    <item>
-      <title>🚨 🇮🇷 The new Prime Minister of Israel, Eizenkot, has voiced opposition to any new attacks on Iran</title>
-      <link>https://n.instantnews24.net/n/3680</link>
-      <guid isPermaLink="false">instantnews-3680</guid>
-      <pubDate>Sun, 13 Dec 2026 17:42:28 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>🇮🇷 The new Prime Minister of Israel, Eizenkot, has voiced opposition to any new attacks on Iran</description>
     </item>
   </channel>
 </rss>
