@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 23:51:38 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:14:00 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>China PBOC expected to set yuan central rate at 6.7241 per dollar: estimate</title>
+      <link>https://n.instantnews24.net/n/4445</link>
+      <guid isPermaLink="false">instantnews-4445</guid>
+      <pubDate>Thu, 17 Dec 2026 00:14:00 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China PBOC expected to set yuan central rate at 6.7241 per dollar: estimate</description>
+    </item>
+    <item>
+      <title>Saudi Arabia issues caution over possible threat in eastern province</title>
+      <link>https://n.instantnews24.net/n/4444</link>
+      <guid isPermaLink="false">instantnews-4444</guid>
+      <pubDate>Thu, 17 Dec 2026 00:11:58 +0000</pubDate>
+      <category>other</category>
+      <description>Saudi Arabia issues caution over possible threat in eastern province</description>
+    </item>
     <item>
       <title>Trump: approved two major U.S. tech firms, Amazon and Microsoft, to join White House accord $MSFT $AMZN</title>
       <link>https://n.instantnews24.net/n/4443</link>
@@ -392,24 +408,6 @@
       <pubDate>Wed, 16 Dec 2026 19:03:55 +0000</pubDate>
       <category>other</category>
       <description>Canada&#x27;s PM Carney: There will be more talks between the two sides.</description>
-    </item>
-    <item>
-      <title>Canadian PM Carney: Canadian and US officials have had detailed talks on a potential trade deal.</title>
-      <link>https://n.instantnews24.net/n/4395</link>
-      <guid isPermaLink="false">instantnews-4395</guid>
-      <pubDate>Wed, 16 Dec 2026 19:02:54 +0000</pubDate>
-      <category>other</category>
-      <description>Canadian PM Carney: Canadian and US officials have had detailed talks on a potential trade deal.</description>
-    </item>
-    <item>
-      <title>📈 Bitcoin +1.44% in 11 min</title>
-      <link>https://n.instantnews24.net/n/4394</link>
-      <guid isPermaLink="false">instantnews-4394</guid>
-      <pubDate>Wed, 16 Dec 2026 18:53:55 +0000</pubDate>
-      <category>crypto</category>
-      <description>BTC 43,501
-Likely driver (3 min ago):
-NASDAQ Composite Index climbs 2%</description>
     </item>
   </channel>
 </rss>
