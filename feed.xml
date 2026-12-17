@@ -6,9 +6,28 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 12:38:12 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:54:14 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>YEN STRENGTHENS SHARPLY AS DOLLAR/YEN SLIDES 0.67% TO 161.22</title>
+      <link>https://n.instantnews24.net/n/4525</link>
+      <guid isPermaLink="false">instantnews-4525</guid>
+      <pubDate>Thu, 17 Dec 2026 12:54:14 +0000</pubDate>
+      <category>other</category>
+      <description>YEN STRENGTHENS SHARPLY AS DOLLAR/YEN SLIDES 0.67% TO 161.22</description>
+    </item>
+    <item>
+      <title>GOLDMAN SACHS FLAGS AI SPENDING, FED AND OIL AS LASTING MARKET RISKS $GS</title>
+      <link>https://n.instantnews24.net/n/4524</link>
+      <guid isPermaLink="false">instantnews-4524</guid>
+      <pubDate>Thu, 17 Dec 2026 12:48:11 +0000</pubDate>
+      <category>fed</category>
+      <description>Goldman Sachs names three major market risks: AI spending, interest rates and oil, with only lower energy prices offering meaningful relief.
+The bank expects AI capital spending to keep rising in 2027, though at a slower pace, which could pressure technology stocks.
+Financial conditions have tightened by roughly 100 basis points since September, and hawkish Fed expectations are likely to weigh on markets until inflation cools, potentially not before spring 2027.
+Goldman sees a clearer path to lower bond yields than to higher stock prices, and favors a more balanced portfolio through bonds and hedges.</description>
+    </item>
     <item>
       <title>Fed&#x27;s Hammack: Unemployment rate has remained relatively stable.</title>
       <link>https://n.instantnews24.net/n/4523</link>
@@ -392,22 +411,6 @@
       <pubDate>Thu, 17 Dec 2026 05:26:07 +0000</pubDate>
       <category>other</category>
       <description>UKMTO: all crew safe and accounted for</description>
-    </item>
-    <item>
-      <title>UKMTO: the master reported tanker hit by unknown projectile while transiting outbound through the strait</title>
-      <link>https://n.instantnews24.net/n/4475</link>
-      <guid isPermaLink="false">instantnews-4475</guid>
-      <pubDate>Thu, 17 Dec 2026 05:26:07 +0000</pubDate>
-      <category>other</category>
-      <description>UKMTO: the master reported tanker hit by unknown projectile while transiting outbound through the strait</description>
-    </item>
-    <item>
-      <title>US bank stocks are being heavily sold off, extending a record losing streak and pushing the sector into a bear market.</title>
-      <link>https://n.instantnews24.net/n/4474</link>
-      <guid isPermaLink="false">instantnews-4474</guid>
-      <pubDate>Thu, 17 Dec 2026 05:22:09 +0000</pubDate>
-      <category>markets</category>
-      <description>Historically, the stock market tends to perform poorly when bank stocks decline.</description>
     </item>
   </channel>
 </rss>
