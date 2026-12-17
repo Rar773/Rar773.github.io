@@ -6,9 +6,41 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 16:19:39 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 16:33:53 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Traders add to BoE rate bets; favor three 25bps hikes next year.</title>
+      <link>https://n.instantnews24.net/n/4616</link>
+      <guid isPermaLink="false">instantnews-4616</guid>
+      <pubDate>Thu, 17 Dec 2026 16:33:53 +0000</pubDate>
+      <category>fed</category>
+      <description>Traders add to BoE rate bets; favor three 25bps hikes next year.</description>
+    </item>
+    <item>
+      <title>US 4-Week Bill High Yield Actual 4.135% (Forecast -, Previous 4.105%)</title>
+      <link>https://n.instantnews24.net/n/4615</link>
+      <guid isPermaLink="false">instantnews-4615</guid>
+      <pubDate>Thu, 17 Dec 2026 16:32:52 +0000</pubDate>
+      <category>markets</category>
+      <description>US 4-Week Bill High Yield Actual 4.135% (Forecast -, Previous 4.105%)</description>
+    </item>
+    <item>
+      <title>US Commerce Secretary Lutnick: Sure, Jensen Huang should be investigated $NVDA</title>
+      <link>https://n.instantnews24.net/n/4614</link>
+      <guid isPermaLink="false">instantnews-4614</guid>
+      <pubDate>Thu, 17 Dec 2026 16:29:49 +0000</pubDate>
+      <category>markets</category>
+      <description>US Commerce Secretary Lutnick: Sure, Jensen Huang should be investigated $NVDA</description>
+    </item>
+    <item>
+      <title>$NVDA jumps 10% to reach session high</title>
+      <link>https://n.instantnews24.net/n/4613</link>
+      <guid isPermaLink="false">instantnews-4613</guid>
+      <pubDate>Thu, 17 Dec 2026 16:27:26 +0000</pubDate>
+      <category>markets</category>
+      <description>$NVDA jumps 10% to reach session high</description>
+    </item>
     <item>
       <title>US Commerce Secretary Lutnick: Not sure 127,000 H200s ever made it into China $NVDA</title>
       <link>https://n.instantnews24.net/n/4612</link>
@@ -385,38 +417,6 @@ Nvidia $NVDA jumps 9% in the first 15 minutes of trading today, adding more than
       <pubDate>Thu, 17 Dec 2026 14:05:38 +0000</pubDate>
       <category>fed</category>
       <description>ECB&#x27;s President Lagarde: Easing financial conditions offsetting prior tightening</description>
-    </item>
-    <item>
-      <title>Sen. Scott asks Lutnick when the State Department first warned of Megaspeed&#x27;s China access to US chips; asks about delays in placing restrictions $NVDA</title>
-      <link>https://n.instantnews24.net/n/4566</link>
-      <guid isPermaLink="false">instantnews-4566</guid>
-      <pubDate>Thu, 17 Dec 2026 14:05:38 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Sen. Scott asks Lutnick when the State Department first warned of Megaspeed&#x27;s China access to US chips; asks about delays in placing restrictions $NVDA</description>
-    </item>
-    <item>
-      <title>Micron and Wolfspeed announce $600 million strategic collaboration $MU</title>
-      <link>https://n.instantnews24.net/n/4565</link>
-      <guid isPermaLink="false">instantnews-4565</guid>
-      <pubDate>Thu, 17 Dec 2026 14:05:38 +0000</pubDate>
-      <category>markets</category>
-      <description>Micron and Wolfspeed announce $600 million strategic collaboration $MU</description>
-    </item>
-    <item>
-      <title>OPENAI DEVICE LAUNCH PUSHED BACK TO MARCH OR APRIL</title>
-      <link>https://n.instantnews24.net/n/4564</link>
-      <guid isPermaLink="false">instantnews-4564</guid>
-      <pubDate>Thu, 17 Dec 2026 14:03:57 +0000</pubDate>
-      <category>other</category>
-      <description>OPENAI DEVICE LAUNCH PUSHED BACK TO MARCH OR APRIL</description>
-    </item>
-    <item>
-      <title>Supermicro Computer: Announces petascale all-flash storage server for all data centers $SMCI</title>
-      <link>https://n.instantnews24.net/n/4563</link>
-      <guid isPermaLink="false">instantnews-4563</guid>
-      <pubDate>Thu, 17 Dec 2026 14:03:36 +0000</pubDate>
-      <category>markets</category>
-      <description>Supermicro Computer: Announces petascale all-flash storage server for all data centers $SMCI</description>
     </item>
   </channel>
 </rss>
