@@ -6,9 +6,19 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 01:19:04 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 01:43:55 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>📈 Bitcoin +1.20% in 11 min</title>
+      <link>https://n.instantnews24.net/n/4456</link>
+      <guid isPermaLink="false">instantnews-4456</guid>
+      <pubDate>Thu, 17 Dec 2026 01:43:55 +0000</pubDate>
+      <category>crypto</category>
+      <description>BTC 45,232
+Likely driver (25 min ago):
+China’s official yuan midpoint set stronger than expected for first time since March</description>
+    </item>
     <item>
       <title>China’s official yuan midpoint set stronger than expected for first time since March</title>
       <link>https://n.instantnews24.net/n/4455</link>
@@ -402,14 +412,6 @@ Australia Nov participation rate rises 66.5%, s/adj (Poll: 66.7%)</description>
       <pubDate>Wed, 16 Dec 2026 19:35:26 +0000</pubDate>
       <category>energy</category>
       <description>NYMEX Nat Gas Jan Futures at $3.8970/MMBTU</description>
-    </item>
-    <item>
-      <title>NYMEX gasoline Jan, Futures at $2.4068 a gallon</title>
-      <link>https://n.instantnews24.net/n/4406</link>
-      <guid isPermaLink="false">instantnews-4406</guid>
-      <pubDate>Wed, 16 Dec 2026 19:34:25 +0000</pubDate>
-      <category>other</category>
-      <description>NYMEX gasoline Jan, Futures at $2.4068 a gallon</description>
     </item>
   </channel>
 </rss>
