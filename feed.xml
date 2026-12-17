@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 10:38:57 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 10:49:25 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Ukraine General Staff: Forces attacked Russia&#x27;s Ryazan oil refinery, damaging two processing units.</title>
+      <link>https://n.instantnews24.net/n/4499</link>
+      <guid isPermaLink="false">instantnews-4499</guid>
+      <pubDate>Thu, 17 Dec 2026 10:49:25 +0000</pubDate>
+      <category>energy</category>
+      <description>Ukraine General Staff: Forces attacked Russia&#x27;s Ryazan oil refinery, damaging two processing units.</description>
+    </item>
     <item>
       <title>🚨 The EU has sanctioned MMK&#x27;s Turkish asset.</title>
       <link>https://n.instantnews24.net/n/4498</link>
@@ -402,16 +410,6 @@ China’s official yuan midpoint set stronger than expected for first time since
       <pubDate>Thu, 17 Dec 2026 00:53:39 +0000</pubDate>
       <category>markets</category>
       <description>Entergy: Louisiana PSC approves infrastructure investment; Meta to cover full power costs $META</description>
-    </item>
-    <item>
-      <title>📈 Bitcoin +1.45% in 11 min</title>
-      <link>https://n.instantnews24.net/n/4449</link>
-      <guid isPermaLink="false">instantnews-4449</guid>
-      <pubDate>Thu, 17 Dec 2026 00:34:58 +0000</pubDate>
-      <category>crypto</category>
-      <description>BTC 44,500
-Likely driver (4 min ago):
-Australia Nov participation rate rises 66.5%, s/adj (Poll: 66.7%)</description>
     </item>
   </channel>
 </rss>
