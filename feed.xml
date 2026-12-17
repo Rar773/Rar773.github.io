@@ -6,9 +6,28 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 15:01:33 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 15:09:13 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>$SPCX - CATHIE WOOD&#x27;S ARK SEES $46 TRILLION IN SPACEX ANNUAL GROSS PROFIT BY 2036</title>
+      <link>https://n.instantnews24.net/n/4588</link>
+      <guid isPermaLink="false">instantnews-4588</guid>
+      <pubDate>Thu, 17 Dec 2026 15:09:13 +0000</pubDate>
+      <category>markets</category>
+      <description>ARK Invest&#x27;s Brett Winton outlines an extreme upside scenario in which SpaceX generates $46 trillion in annual gross profit by 2036, driven by AI and orbital data centers.
+ARK estimates the global AI opportunity at nearly $60 trillion, with SpaceX potentially capturing 90% of AI compute supply as orbital infrastructure becomes cheaper than terrestrial facilities.
+The model assumes SpaceX could rent computing capacity costing $35 billion per gigawatt to build for $125 billion annually.
+Winton stresses this is a theoretical modeling exercise, not a conventional earnings forecast.</description>
+    </item>
+    <item>
+      <title>ECB President Lagarde cautions that a steep drop in stock markets could seriously threaten financial system stability.</title>
+      <link>https://n.instantnews24.net/n/4587</link>
+      <guid isPermaLink="false">instantnews-4587</guid>
+      <pubDate>Thu, 17 Dec 2026 15:04:46 +0000</pubDate>
+      <category>fed</category>
+      <description>ECB President Lagarde cautions that a steep drop in stock markets could seriously threaten financial system stability.</description>
+    </item>
     <item>
       <title>US Pending Homes Index Actual 62.7 (Forecast -, Previous 63.0 ,Revision 63.1)</title>
       <link>https://n.instantnews24.net/n/4586</link>
@@ -394,22 +413,6 @@ Nvidia $NVDA jumps 9% in the first 15 minutes of trading today, adding more than
       <pubDate>Thu, 17 Dec 2026 13:34:07 +0000</pubDate>
       <category>markets</category>
       <description>US Import Prices MoM Actual 0.8% (Forecast -0.4%, Previous 1.1%)</description>
-    </item>
-    <item>
-      <title>US Building Permits Actual 1.191M (Forecast 1.31M, Previous 1.297M)</title>
-      <link>https://n.instantnews24.net/n/4538</link>
-      <guid isPermaLink="false">instantnews-4538</guid>
-      <pubDate>Thu, 17 Dec 2026 13:34:07 +0000</pubDate>
-      <category>markets</category>
-      <description>US Building Permits Actual 1.191M (Forecast 1.31M, Previous 1.297M)</description>
-    </item>
-    <item>
-      <title>US Building Permits Change MoM Actual -8.2% (Forecast 1.7%, Previous -7.2%)</title>
-      <link>https://n.instantnews24.net/n/4537</link>
-      <guid isPermaLink="false">instantnews-4537</guid>
-      <pubDate>Thu, 17 Dec 2026 13:34:07 +0000</pubDate>
-      <category>markets</category>
-      <description>US Building Permits Change MoM Actual -8.2% (Forecast 1.7%, Previous -7.2%)</description>
     </item>
   </channel>
 </rss>
