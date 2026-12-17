@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 01:01:47 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 01:12:58 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Microsoft&#x27;s Brad Smith: committed to enforcing accord and collaborating with task force and members $MSFT</title>
+      <link>https://n.instantnews24.net/n/4454</link>
+      <guid isPermaLink="false">instantnews-4454</guid>
+      <pubDate>Thu, 17 Dec 2026 01:12:58 +0000</pubDate>
+      <category>markets</category>
+      <description>Microsoft&#x27;s Brad Smith: committed to enforcing accord and collaborating with task force and members $MSFT</description>
+    </item>
+    <item>
+      <title>Microsoft&#x27;s Brad Smith: Microsoft pleased to join White House accord on super intelligence $MSFT</title>
+      <link>https://n.instantnews24.net/n/4453</link>
+      <guid isPermaLink="false">instantnews-4453</guid>
+      <pubDate>Thu, 17 Dec 2026 01:11:57 +0000</pubDate>
+      <category>markets</category>
+      <description>Microsoft&#x27;s Brad Smith: Microsoft pleased to join White House accord on super intelligence $MSFT</description>
+    </item>
     <item>
       <title>Taiwan stocks climb over 2%</title>
       <link>https://n.instantnews24.net/n/4452</link>
@@ -394,22 +410,6 @@ Australia Nov participation rate rises 66.5%, s/adj (Poll: 66.7%)</description>
       <pubDate>Wed, 16 Dec 2026 19:34:25 +0000</pubDate>
       <category>other</category>
       <description>NYMEX diesel Dec. Futures at $3.2417 a gallon</description>
-    </item>
-    <item>
-      <title>NYMEX WTI crude Jan. futures settle at $78.34</title>
-      <link>https://n.instantnews24.net/n/4404</link>
-      <guid isPermaLink="false">instantnews-4404</guid>
-      <pubDate>Wed, 16 Dec 2026 19:33:24 +0000</pubDate>
-      <category>energy</category>
-      <description>NYMEX WTI crude Jan. futures settle at $78.34</description>
-    </item>
-    <item>
-      <title>Economist Bessent forecasts US GDP will ultimately expand by 3% by 2026.</title>
-      <link>https://n.instantnews24.net/n/4403</link>
-      <guid isPermaLink="false">instantnews-4403</guid>
-      <pubDate>Wed, 16 Dec 2026 19:31:21 +0000</pubDate>
-      <category>other</category>
-      <description>Economist Bessent forecasts US GDP will ultimately expand by 3% by 2026.</description>
     </item>
   </channel>
 </rss>
