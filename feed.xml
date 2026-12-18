@@ -6,9 +6,35 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 14:34:32 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 14:45:12 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>📈 Bitcoin +1.42% in 10 min</title>
+      <link>https://n.instantnews24.net/n/4808</link>
+      <guid isPermaLink="false">instantnews-4808</guid>
+      <pubDate>Fri, 18 Dec 2026 14:45:12 +0000</pubDate>
+      <category>crypto</category>
+      <description>BTC 44,925
+Likely driver (7 min ago):
+MU shares drop 8% at the open after the company releases its latest report</description>
+    </item>
+    <item>
+      <title>MU shares drop 8% at the open after the company releases its latest report</title>
+      <link>https://n.instantnews24.net/n/4807</link>
+      <guid isPermaLink="false">instantnews-4807</guid>
+      <pubDate>Fri, 18 Dec 2026 14:37:53 +0000</pubDate>
+      <category>markets</category>
+      <description>MU shares drop 8% at the open after the company releases its latest report</description>
+    </item>
+    <item>
+      <title>🚨 Zelensky says Witkoff will raise with Moscow the prospect of a continuous ceasefire running from December 24 to January 8.</title>
+      <link>https://n.instantnews24.net/n/4806</link>
+      <guid isPermaLink="false">instantnews-4806</guid>
+      <pubDate>Fri, 18 Dec 2026 14:37:04 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Zelensky says Witkoff will raise with Moscow the prospect of a continuous ceasefire running from December 24 to January 8.</description>
+    </item>
     <item>
       <title>CPC oil loadings surge as third mooring resumes; loadings hit 2.5m b/d this week - Port agents, tracking.</title>
       <link>https://n.instantnews24.net/n/4805</link>
@@ -402,33 +428,6 @@ JPMorgan does not expect full implementation by July, but aims to have key areas
       <pubDate>Fri, 18 Dec 2026 10:31:32 +0000</pubDate>
       <category>fed</category>
       <description>ECB&#x27;s Kazaks: Weaker euro adds to medium-term inflation story.</description>
-    </item>
-    <item>
-      <title>🚨 Russian Interest Rate Decision Actual 14.00% (Forecast 14%, Previous 14.00%)</title>
-      <link>https://n.instantnews24.net/n/4758</link>
-      <guid isPermaLink="false">instantnews-4758</guid>
-      <pubDate>Fri, 18 Dec 2026 10:30:31 +0000</pubDate>
-      <category>markets</category>
-      <description>Russian Interest Rate Decision Actual 14.00% (Forecast 14%, Previous 14.00%)</description>
-    </item>
-    <item>
-      <title>Russia&#x27;s central bank holds its interest rate at 14%, in line with expectations and unchanged from the previous 14%.</title>
-      <link>https://n.instantnews24.net/n/4757</link>
-      <guid isPermaLink="false">instantnews-4757</guid>
-      <pubDate>Fri, 18 Dec 2026 10:30:11 +0000</pubDate>
-      <category>fed</category>
-      <description>Russia&#x27;s central bank holds its interest rate at 14%, in line with expectations and unchanged from the previous 14%.</description>
-    </item>
-    <item>
-      <title>RUSSIA SAYS FRANCE IS GEARING UP FOR DIRECT MILITARY CLASH WITH MOSCOW</title>
-      <link>https://n.instantnews24.net/n/4756</link>
-      <guid isPermaLink="false">instantnews-4756</guid>
-      <pubDate>Fri, 18 Dec 2026 10:26:51 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Russia&#x27;s Foreign Ministry alleges France is preparing for a direct military confrontation with Moscow, cautioning that the consequences for Europe could be catastrophic.
-Spokeswoman Maria Zakharova charged that Paris is raising military spending, sending weapons to Ukraine and expanding its missile and nuclear capabilities.
-Moscow says it will watch French actions closely to decide whether military measures are needed.
-Zakharova further claimed that French military personnel in Ukraine are carrying out tasks that go beyond humanitarian roles.</description>
     </item>
   </channel>
 </rss>

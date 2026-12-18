@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 14:07:56 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 14:37:04 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Zelensky says Witkoff will raise with Moscow the prospect of a continuous ceasefire running from December 24 to January 8.</title>
+      <link>https://n.instantnews24.net/n/4806</link>
+      <guid isPermaLink="false">instantnews-4806</guid>
+      <pubDate>Fri, 18 Dec 2026 14:37:04 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Zelensky says Witkoff will raise with Moscow the prospect of a continuous ceasefire running from December 24 to January 8.</description>
+    </item>
     <item>
       <title>🚨 Zelensky: any ceasefire must cover the Black Sea too</title>
       <link>https://n.instantnews24.net/n/4800</link>
@@ -240,14 +248,6 @@
       <pubDate>Mon, 14 Dec 2026 17:18:59 +0000</pubDate>
       <category>geopolitics</category>
       <description>Azerbaijani President Ilham Aliyev said at the G20 summit that there will be no further war between Azerbaijan and Armenia. He also announced that trade relations will resume.</description>
-    </item>
-    <item>
-      <title>🚨 Putin at G20: Sanctions could only raise costs for everyone, and severing ties with Russia has weighed on Europe.</title>
-      <link>https://n.instantnews24.net/n/3813</link>
-      <guid isPermaLink="false">instantnews-3813</guid>
-      <pubDate>Mon, 14 Dec 2026 16:50:29 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Putin at G20: Sanctions could only raise costs for everyone, and severing ties with Russia has weighed on Europe.</description>
     </item>
   </channel>
 </rss>
