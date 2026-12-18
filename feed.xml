@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 07:37:41 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 07:49:29 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Major U.S. banks are set to face waves of AI-powered cyberattacks by 2027</title>
+      <link>https://n.instantnews24.net/n/4742</link>
+      <guid isPermaLink="false">instantnews-4742</guid>
+      <pubDate>Fri, 18 Dec 2026 07:49:29 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Major U.S. banks are set to face waves of AI-powered cyberattacks by 2027</description>
+    </item>
     <item>
       <title>ECB&#x27;s Rehn: Too much uncertainty to comment on hikes next year.</title>
       <link>https://n.instantnews24.net/n/4741</link>
@@ -400,14 +408,6 @@
       <pubDate>Fri, 18 Dec 2026 00:12:29 +0000</pubDate>
       <category>other</category>
       <description>IMF completes sixth review under extended fund facility and third review under resilience and sustainability facility arrangement for Jordan</description>
-    </item>
-    <item>
-      <title>UK&#x27;s Miliband to pursue diplomatic solution to Iran conflict, restore safe navigation through Strait of Hormuz</title>
-      <link>https://n.instantnews24.net/n/4692</link>
-      <guid isPermaLink="false">instantnews-4692</guid>
-      <pubDate>Fri, 18 Dec 2026 00:01:18 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>UK&#x27;s Miliband to pursue diplomatic solution to Iran conflict, restore safe navigation through Strait of Hormuz</description>
     </item>
   </channel>
 </rss>
