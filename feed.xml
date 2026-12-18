@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 21:31:22 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:37:28 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Trump: I speak with Nvidia&#x27;s Huang through representatives. $NVDA</title>
+      <link>https://n.instantnews24.net/n/4875</link>
+      <guid isPermaLink="false">instantnews-4875</guid>
+      <pubDate>Fri, 18 Dec 2026 21:37:28 +0000</pubDate>
+      <category>markets</category>
+      <description>Trump: I speak with Nvidia&#x27;s Huang through representatives. $NVDA</description>
+    </item>
+    <item>
+      <title>OpenAI reverses summer safety shake-up after researcher clashes</title>
+      <link>https://n.instantnews24.net/n/4874</link>
+      <guid isPermaLink="false">instantnews-4874</guid>
+      <pubDate>Fri, 18 Dec 2026 21:35:26 +0000</pubDate>
+      <category>other</category>
+      <description>OpenAI reverses summer safety shake-up after researcher clashes</description>
+    </item>
+    <item>
+      <title>US Senate banking Chair asks Justice, Treasury, state departments, and CIA to preserve Nvidia, Megaspeed records - Committee Statement $NVDA</title>
+      <link>https://n.instantnews24.net/n/4873</link>
+      <guid isPermaLink="false">instantnews-4873</guid>
+      <pubDate>Fri, 18 Dec 2026 21:32:23 +0000</pubDate>
+      <category>markets</category>
+      <description>US Senate banking Chair asks Justice, Treasury, state departments, and CIA to preserve Nvidia, Megaspeed records - Committee Statement $NVDA</description>
+    </item>
     <item>
       <title>Trump, asked about a possible Cuba operation: Don&#x27;t want to discuss</title>
       <link>https://n.instantnews24.net/n/4872</link>
@@ -400,30 +424,6 @@ The reversal highlights the cost and complexity of reducing dependence on Chines
       <pubDate>Fri, 18 Dec 2026 15:56:53 +0000</pubDate>
       <category>other</category>
       <description>The EU and the UK expected to agree a two-year delay to the post-Brexit EV trade deal to avoid tariffs</description>
-    </item>
-    <item>
-      <title>Anthropic shares keep climbing, gaining 4% to hit fresh record highs.</title>
-      <link>https://n.instantnews24.net/n/4825</link>
-      <guid isPermaLink="false">instantnews-4825</guid>
-      <pubDate>Fri, 18 Dec 2026 15:52:34 +0000</pubDate>
-      <category>markets</category>
-      <description>Anthropic shares keep climbing, gaining 4% to hit fresh record highs.</description>
-    </item>
-    <item>
-      <title>Wall Street Extends Rally, Nasdaq Climbs 1.00 PCT</title>
-      <link>https://n.instantnews24.net/n/4824</link>
-      <guid isPermaLink="false">instantnews-4824</guid>
-      <pubDate>Fri, 18 Dec 2026 15:50:17 +0000</pubDate>
-      <category>markets</category>
-      <description>Wall Street Extends Rally, Nasdaq Climbs 1.00 PCT</description>
-    </item>
-    <item>
-      <title>Bessent maintains his earlier remarks about Lutnick</title>
-      <link>https://n.instantnews24.net/n/4823</link>
-      <guid isPermaLink="false">instantnews-4823</guid>
-      <pubDate>Fri, 18 Dec 2026 15:49:52 +0000</pubDate>
-      <category>other</category>
-      <description>Bessent maintains his earlier remarks about Lutnick</description>
     </item>
   </channel>
 </rss>
