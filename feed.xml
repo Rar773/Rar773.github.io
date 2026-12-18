@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 08:06:09 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 09:02:04 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>ECB sees wage growth at 2.7% in 3q 2027, 2.5% in 4q 2027</title>
+      <link>https://n.instantnews24.net/n/4744</link>
+      <guid isPermaLink="false">instantnews-4744</guid>
+      <pubDate>Fri, 18 Dec 2026 09:02:04 +0000</pubDate>
+      <category>fed</category>
+      <description>ECB sees wage growth at 2.7% in 3q 2027, 2.5% in 4q 2027</description>
+    </item>
     <item>
       <title>MUFG to raise yen deposit rate to 0.6% from 0.5% from February 1.</title>
       <link>https://n.instantnews24.net/n/4743</link>
@@ -400,14 +408,6 @@
       <pubDate>Fri, 18 Dec 2026 00:15:32 +0000</pubDate>
       <category>geopolitics</category>
       <description>China PBOC likely to set yuan midpoint at 6.7015 per dollar: estimate</description>
-    </item>
-    <item>
-      <title>IMF: agreements with Jordan to provide about $130 million under fund and about $158 million under facility</title>
-      <link>https://n.instantnews24.net/n/4694</link>
-      <guid isPermaLink="false">instantnews-4694</guid>
-      <pubDate>Fri, 18 Dec 2026 00:13:30 +0000</pubDate>
-      <category>other</category>
-      <description>IMF: agreements with Jordan to provide about $130 million under fund and about $158 million under facility</description>
     </item>
   </channel>
 </rss>
