@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 20:21:13 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:09:58 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Anthropic $ANT tops $2 trillion market cap after jumping more than 12.5% today.</title>
+      <link>https://n.instantnews24.net/n/4863</link>
+      <guid isPermaLink="false">instantnews-4863</guid>
+      <pubDate>Fri, 18 Dec 2026 21:09:58 +0000</pubDate>
+      <category>markets</category>
+      <description>Anthropic $ANT tops $2 trillion market cap after jumping more than 12.5% today.</description>
+    </item>
     <item>
       <title>French government survives all no-confidence votes, 2027 budget is passed</title>
       <link>https://n.instantnews24.net/n/4862</link>
@@ -416,14 +424,6 @@ The reversal highlights the cost and complexity of reducing dependence on Chines
       <pubDate>Fri, 18 Dec 2026 15:00:30 +0000</pubDate>
       <category>other</category>
       <description>One-year consumer inflation expectations ease to 3.5% from 3.7%, while five-year expectations slip to 3.2% from 3.3%.</description>
-    </item>
-    <item>
-      <title>Putin cites &quot;Samolyot&quot; while addressing construction company problems; Peskov says PIK&#x27;s situation is absolutely stable</title>
-      <link>https://n.instantnews24.net/n/4813</link>
-      <guid isPermaLink="false">instantnews-4813</guid>
-      <pubDate>Fri, 18 Dec 2026 14:57:19 +0000</pubDate>
-      <category>other</category>
-      <description>Putin cites &quot;Samolyot&quot; while addressing construction company problems; Peskov says PIK&#x27;s situation is absolutely stable</description>
     </item>
   </channel>
 </rss>
