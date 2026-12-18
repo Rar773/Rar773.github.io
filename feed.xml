@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 15:34:44 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 15:50:17 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Wall Street Extends Rally, Nasdaq Climbs 1.00 PCT</title>
+      <link>https://n.instantnews24.net/n/4824</link>
+      <guid isPermaLink="false">instantnews-4824</guid>
+      <pubDate>Fri, 18 Dec 2026 15:50:17 +0000</pubDate>
+      <category>markets</category>
+      <description>Wall Street Extends Rally, Nasdaq Climbs 1.00 PCT</description>
+    </item>
+    <item>
+      <title>Bessent maintains his earlier remarks about Lutnick</title>
+      <link>https://n.instantnews24.net/n/4823</link>
+      <guid isPermaLink="false">instantnews-4823</guid>
+      <pubDate>Fri, 18 Dec 2026 15:49:52 +0000</pubDate>
+      <category>other</category>
+      <description>Bessent maintains his earlier remarks about Lutnick</description>
+    </item>
     <item>
       <title>Euro slips 0.50% to $1.0673</title>
       <link>https://n.instantnews24.net/n/4822</link>
@@ -424,22 +440,6 @@ Oil $80.35 (−0.7%) · Gold $3,674 · 10Y 4.97% · BTC $44,254 (−1.2%)
 The partnership aims to ease supply-chain bottlenecks and accelerate U.S. missile production as the Pentagon works to replenish military stockpiles following extensive use in the Iran war.
 Washington is increasingly recruiting automakers and industrial suppliers to expand domestic weapons manufacturing capacity.
 GM expects approximately $700 million in defense revenue in 2026, with double-digit margins, according to CEO Mary Barra.</description>
-    </item>
-    <item>
-      <title>BofA Global Research raises Micron price objective to $1,100 from $950.</title>
-      <link>https://n.instantnews24.net/n/4774</link>
-      <guid isPermaLink="false">instantnews-4774</guid>
-      <pubDate>Fri, 18 Dec 2026 12:42:42 +0000</pubDate>
-      <category>other</category>
-      <description>BofA Global Research raises Micron price objective to $1,100 from $950.</description>
-    </item>
-    <item>
-      <title>Central Bank of Russia head Elvira Nabiullina signals a rate hike may be needed if the economy moves into an inflationary scenario.</title>
-      <link>https://n.instantnews24.net/n/4773</link>
-      <guid isPermaLink="false">instantnews-4773</guid>
-      <pubDate>Fri, 18 Dec 2026 12:20:33 +0000</pubDate>
-      <category>fed</category>
-      <description>Central Bank of Russia head Elvira Nabiullina signals a rate hike may be needed if the economy moves into an inflationary scenario.</description>
     </item>
   </channel>
 </rss>
