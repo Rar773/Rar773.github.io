@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 18:43:37 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 19:31:24 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>NYMEX WTI crude January futures settle at $81.25 a barrel, down 26 cents, 0.32%</title>
+      <link>https://n.instantnews24.net/n/4856</link>
+      <guid isPermaLink="false">instantnews-4856</guid>
+      <pubDate>Fri, 18 Dec 2026 19:31:24 +0000</pubDate>
+      <category>energy</category>
+      <description>NYMEX WTI crude January futures settle at $81.25 a barrel, down 26 cents, 0.32%</description>
+    </item>
     <item>
       <title>Saudi-led coalition: Yemen&#x27;s Houthis attacked electricity distribution station in Jazan</title>
       <link>https://n.instantnews24.net/n/4855</link>
@@ -436,14 +444,6 @@ MU shares drop 8% at the open after the company releases its latest report</desc
       <pubDate>Fri, 18 Dec 2026 14:37:53 +0000</pubDate>
       <category>markets</category>
       <description>MU shares drop 8% at the open after the company releases its latest report</description>
-    </item>
-    <item>
-      <title>🚨 Zelensky says Witkoff will raise with Moscow the prospect of a continuous ceasefire running from December 24 to January 8.</title>
-      <link>https://n.instantnews24.net/n/4806</link>
-      <guid isPermaLink="false">instantnews-4806</guid>
-      <pubDate>Fri, 18 Dec 2026 14:37:04 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Zelensky says Witkoff will raise with Moscow the prospect of a continuous ceasefire running from December 24 to January 8.</description>
     </item>
   </channel>
 </rss>
