@@ -6,9 +6,20 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 18:02:57 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 18:07:39 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>$NVDA - U.S. WIDENS AI CHIP BLACKLIST, TARGETS MEGASPEED</title>
+      <link>https://n.instantnews24.net/n/4851</link>
+      <guid isPermaLink="false">instantnews-4851</guid>
+      <pubDate>Fri, 18 Dec 2026 18:07:39 +0000</pubDate>
+      <category>markets</category>
+      <description>The Trump administration has blacklisted Megaspeed&#x27;s Indonesian affiliate along with dozens of other firms.
+The restrictions hit companies in China, Singapore, Malaysia, Brazil and other countries, limiting their access to advanced U.S. AI chips.
+Megaspeed was already blacklisted last month amid investigations into suspected Nvidia chip smuggling to China.
+The move raises scrutiny of Nvidia&#x27;s global supply chain and export compliance.</description>
+    </item>
     <item>
       <title>Hyperscale data&#x27;s alliance cloud services receives city approval to complete its Dowagiac, Michigan, AI data center</title>
       <link>https://n.instantnews24.net/n/4850</link>
@@ -432,14 +443,6 @@ MU shares drop 8% at the open after the company releases its latest report</desc
       <pubDate>Fri, 18 Dec 2026 14:15:15 +0000</pubDate>
       <category>crypto</category>
       <description>Monaco approves bill letting licensed banks and investment firms advise wealthy clients on Bitcoin and crypto investments $BTC</description>
-    </item>
-    <item>
-      <title>Spot silver slides almost 3% to $42.11/oz</title>
-      <link>https://n.instantnews24.net/n/4801</link>
-      <guid isPermaLink="false">instantnews-4801</guid>
-      <pubDate>Fri, 18 Dec 2026 14:09:51 +0000</pubDate>
-      <category>other</category>
-      <description>Spot silver slides almost 3% to $42.11/oz</description>
     </item>
   </channel>
 </rss>
