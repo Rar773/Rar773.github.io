@@ -6,9 +6,44 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 10:20:44 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 10:31:32 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>ECB&#x27;s Kazaks: Weaker euro adds to medium-term inflation story.</title>
+      <link>https://n.instantnews24.net/n/4759</link>
+      <guid isPermaLink="false">instantnews-4759</guid>
+      <pubDate>Fri, 18 Dec 2026 10:31:32 +0000</pubDate>
+      <category>fed</category>
+      <description>ECB&#x27;s Kazaks: Weaker euro adds to medium-term inflation story.</description>
+    </item>
+    <item>
+      <title>🚨 Russian Interest Rate Decision Actual 14.00% (Forecast 14%, Previous 14.00%)</title>
+      <link>https://n.instantnews24.net/n/4758</link>
+      <guid isPermaLink="false">instantnews-4758</guid>
+      <pubDate>Fri, 18 Dec 2026 10:30:31 +0000</pubDate>
+      <category>markets</category>
+      <description>Russian Interest Rate Decision Actual 14.00% (Forecast 14%, Previous 14.00%)</description>
+    </item>
+    <item>
+      <title>Russia&#x27;s central bank holds its interest rate at 14%, in line with expectations and unchanged from the previous 14%.</title>
+      <link>https://n.instantnews24.net/n/4757</link>
+      <guid isPermaLink="false">instantnews-4757</guid>
+      <pubDate>Fri, 18 Dec 2026 10:30:11 +0000</pubDate>
+      <category>fed</category>
+      <description>Russia&#x27;s central bank holds its interest rate at 14%, in line with expectations and unchanged from the previous 14%.</description>
+    </item>
+    <item>
+      <title>RUSSIA SAYS FRANCE IS GEARING UP FOR DIRECT MILITARY CLASH WITH MOSCOW</title>
+      <link>https://n.instantnews24.net/n/4756</link>
+      <guid isPermaLink="false">instantnews-4756</guid>
+      <pubDate>Fri, 18 Dec 2026 10:26:51 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Russia&#x27;s Foreign Ministry alleges France is preparing for a direct military confrontation with Moscow, cautioning that the consequences for Europe could be catastrophic.
+Spokeswoman Maria Zakharova charged that Paris is raising military spending, sending weapons to Ukraine and expanding its missile and nuclear capabilities.
+Moscow says it will watch French actions closely to decide whether military measures are needed.
+Zakharova further claimed that French military personnel in Ukraine are carrying out tasks that go beyond humanitarian roles.</description>
+    </item>
     <item>
       <title>MAX starts testing business accounts with paid and free subscription tiers.</title>
       <link>https://n.instantnews24.net/n/4755</link>
@@ -376,38 +411,6 @@
       <pubDate>Fri, 18 Dec 2026 02:57:11 +0000</pubDate>
       <category>other</category>
       <description>oj: underlying inflation expected to hold at about 2% level</description>
-    </item>
-    <item>
-      <title>oj: stabilising core inflation near 2% is crucial to avoid risk of inflation overshoot</title>
-      <link>https://n.instantnews24.net/n/4709</link>
-      <guid isPermaLink="false">instantnews-4709</guid>
-      <pubDate>Fri, 18 Dec 2026 02:55:09 +0000</pubDate>
-      <category>other</category>
-      <description>oj: stabilising core inflation near 2% is crucial to avoid risk of inflation overshoot</description>
-    </item>
-    <item>
-      <title>BOJ’s Asada considered: to further assess cumulative impact of past rate hikes on economic activity, prices emerging with time lag</title>
-      <link>https://n.instantnews24.net/n/4708</link>
-      <guid isPermaLink="false">instantnews-4708</guid>
-      <pubDate>Fri, 18 Dec 2026 02:55:09 +0000</pubDate>
-      <category>fed</category>
-      <description>BOJ’s Asada considered: to further assess cumulative impact of past rate hikes on economic activity, prices emerging with time lag</description>
-    </item>
-    <item>
-      <title>BoJ: expect to continue hiking interest rates amid economic conditions</title>
-      <link>https://n.instantnews24.net/n/4707</link>
-      <guid isPermaLink="false">instantnews-4707</guid>
-      <pubDate>Fri, 18 Dec 2026 02:55:09 +0000</pubDate>
-      <category>fed</category>
-      <description>BoJ: expect to continue hiking interest rates amid economic conditions</description>
-    </item>
-    <item>
-      <title>South Korea government approves $7.6 billion transfer to US for Texas power plant investment</title>
-      <link>https://n.instantnews24.net/n/4706</link>
-      <guid isPermaLink="false">instantnews-4706</guid>
-      <pubDate>Fri, 18 Dec 2026 02:54:08 +0000</pubDate>
-      <category>other</category>
-      <description>South Korea government approves $7.6 billion transfer to US for Texas power plant investment</description>
     </item>
   </channel>
 </rss>
