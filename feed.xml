@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 06:42:15 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 07:03:07 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>ECB&#x27;s Moulin: Policy rate still at a &quot;very moderate&quot; level</title>
+      <link>https://n.instantnews24.net/n/4738</link>
+      <guid isPermaLink="false">instantnews-4738</guid>
+      <pubDate>Fri, 18 Dec 2026 07:03:07 +0000</pubDate>
+      <category>fed</category>
+      <description>ECB&#x27;s Moulin: Policy rate still at a &quot;very moderate&quot; level</description>
+    </item>
     <item>
       <title>Netanyahu supporters stage fresh protests against new government</title>
       <link>https://n.instantnews24.net/n/4737</link>
@@ -400,14 +408,6 @@
       <pubDate>Fri, 18 Dec 2026 00:01:18 +0000</pubDate>
       <category>other</category>
       <description>UK GfK major purchases index drops 2 points to -19</description>
-    </item>
-    <item>
-      <title>Japan economy minister Kiuchi: decided to have deputy attend today&#x27;s BoJ meeting</title>
-      <link>https://n.instantnews24.net/n/4688</link>
-      <guid isPermaLink="false">instantnews-4688</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:17 +0000</pubDate>
-      <category>fed</category>
-      <description>Japan economy minister Kiuchi: decided to have deputy attend today&#x27;s BoJ meeting</description>
     </item>
   </channel>
 </rss>
