@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 16:09:05 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 16:17:13 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Edison: QatarEnergy extends force majeure until early May 2027; 51 LNG cargoes (6.4 bcm) affected since April 2026, over 80% replaced as of December 18th.</title>
+      <link>https://n.instantnews24.net/n/4830</link>
+      <guid isPermaLink="false">instantnews-4830</guid>
+      <pubDate>Fri, 18 Dec 2026 16:17:13 +0000</pubDate>
+      <category>energy</category>
+      <description>Edison: QatarEnergy extends force majeure until early May 2027; 51 LNG cargoes (6.4 bcm) affected since April 2026, over 80% replaced as of December 18th.</description>
+    </item>
     <item>
       <title>GM eases plans to have suppliers pull out of China $GM</title>
       <link>https://n.instantnews24.net/n/4829</link>
@@ -425,14 +433,6 @@ He expects easing energy and tariff factors to help cool inflation</description>
       <pubDate>Fri, 18 Dec 2026 13:18:17 +0000</pubDate>
       <category>other</category>
       <description>White House NEC Director Hassett: Trailing 6-month top-line CPI was only 1.9%</description>
-    </item>
-    <item>
-      <title>White House NEC Director Hassett: Lots of good news on forward-looking inflation</title>
-      <link>https://n.instantnews24.net/n/4780</link>
-      <guid isPermaLink="false">instantnews-4780</guid>
-      <pubDate>Fri, 18 Dec 2026 13:18:17 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>White House NEC Director Hassett: Lots of good news on forward-looking inflation</description>
     </item>
   </channel>
 </rss>
