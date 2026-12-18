@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 05:44:50 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 05:56:33 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>US companies are increasingly seeking cyber insurance as concerns over cyberattacks grow.</title>
+      <link>https://n.instantnews24.net/n/4727</link>
+      <guid isPermaLink="false">instantnews-4727</guid>
+      <pubDate>Fri, 18 Dec 2026 05:56:33 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>The trend reflects rising awareness of the risks and financial impact of cyber threats, with businesses looking for protection against potential damages.</description>
+    </item>
     <item>
       <title>Dollar/yen extends losses, last down 0.43% at 160.820</title>
       <link>https://n.instantnews24.net/n/4726</link>
@@ -400,14 +408,6 @@
       <pubDate>Thu, 17 Dec 2026 22:03:22 +0000</pubDate>
       <category>geopolitics</category>
       <description>Saudi civil defense issues warning of possible threat in Najran region</description>
-    </item>
-    <item>
-      <title>Saudi Arabia warns of possible threat in Najran province</title>
-      <link>https://n.instantnews24.net/n/4677</link>
-      <guid isPermaLink="false">instantnews-4677</guid>
-      <pubDate>Thu, 17 Dec 2026 22:03:22 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Saudi Arabia warns of possible threat in Najran province</description>
     </item>
   </channel>
 </rss>
