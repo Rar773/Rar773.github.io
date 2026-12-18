@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 05:25:54 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 05:37:43 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Three killed, eight wounded in Ukrainian strike on Russia-held Luhansk: Russia-installed official</title>
+      <link>https://n.instantnews24.net/n/4725</link>
+      <guid isPermaLink="false">instantnews-4725</guid>
+      <pubDate>Fri, 18 Dec 2026 05:37:43 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Three killed, eight wounded in Ukrainian strike on Russia-held Luhansk: Russia-installed official</description>
+    </item>
+    <item>
+      <title>Huawei aims to deliver more than 2 million AI chips by 2027</title>
+      <link>https://n.instantnews24.net/n/4724</link>
+      <guid isPermaLink="false">instantnews-4724</guid>
+      <pubDate>Fri, 18 Dec 2026 05:35:05 +0000</pubDate>
+      <category>other</category>
+      <description>Huawei aims to deliver more than 2 million AI chips by 2027</description>
+    </item>
+    <item>
+      <title>Micron Technology fell 7% after its earnings reports, while Nike dropped 2%.</title>
+      <link>https://n.instantnews24.net/n/4723</link>
+      <guid isPermaLink="false">instantnews-4723</guid>
+      <pubDate>Fri, 18 Dec 2026 05:27:39 +0000</pubDate>
+      <category>other</category>
+      <description>Micron Technology fell 7% after its earnings reports, while Nike dropped 2%.</description>
+    </item>
     <item>
       <title>Trump backs Rubio and Vance as joint candidates in the presidential election.</title>
       <link>https://n.instantnews24.net/n/4722</link>
@@ -384,30 +408,6 @@
       <pubDate>Thu, 17 Dec 2026 22:03:22 +0000</pubDate>
       <category>other</category>
       <description>LFL: disabled in-store and distribution center systems</description>
-    </item>
-    <item>
-      <title>Lfl reports unauthorized access to IT environment on Nov. 27</title>
-      <link>https://n.instantnews24.net/n/4675</link>
-      <guid isPermaLink="false">instantnews-4675</guid>
-      <pubDate>Thu, 17 Dec 2026 22:02:21 +0000</pubDate>
-      <category>other</category>
-      <description>Lfl reports unauthorized access to IT environment on Nov. 27</description>
-    </item>
-    <item>
-      <title>Fitch revises outlook on New American Funding LLC’s US RMBS servicer to stable: affirms ratings</title>
-      <link>https://n.instantnews24.net/n/4674</link>
-      <guid isPermaLink="false">instantnews-4674</guid>
-      <pubDate>Thu, 17 Dec 2026 22:02:21 +0000</pubDate>
-      <category>other</category>
-      <description>Fitch revises outlook on New American Funding LLC’s US RMBS servicer to stable: affirms ratings</description>
-    </item>
-    <item>
-      <title>Micron has made advanced payments to ASML for litho tools $MU</title>
-      <link>https://n.instantnews24.net/n/4673</link>
-      <guid isPermaLink="false">instantnews-4673</guid>
-      <pubDate>Thu, 17 Dec 2026 21:52:11 +0000</pubDate>
-      <category>markets</category>
-      <description>Micron has made advanced payments to ASML for litho tools $MU</description>
     </item>
   </channel>
 </rss>
