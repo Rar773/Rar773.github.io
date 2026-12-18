@@ -6,9 +6,21 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 16:35:31 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 16:44:27 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>$SPY $QQQ - RECORD $7.6 TRILLION OPTIONS EXPIRATION MEETS MAJOR INDEX REBALANCES</title>
+      <link>https://n.instantnews24.net/n/4834</link>
+      <guid isPermaLink="false">instantnews-4834</guid>
+      <pubDate>Fri, 18 Dec 2026 16:44:27 +0000</pubDate>
+      <category>markets</category>
+      <description>Wall Street faces an unusually large trading event at Friday&#x27;s close, with approximately $7.6 trillion in options notional value expiring alongside S&amp;P 500 and Nasdaq 100 rebalances.
+Nasdaq 100 additions: $ANT, $GM, $HLT, $KMB, $MDLN.
+Nasdaq 100 removals: $ALNY, $CRWV, $DXCM, $ODFL, $MCHP.
+Passive fund rebalancing, options hedging adjustments and closing-auction flows could amplify trading volumes and short-term volatility.
+The index changes take effect after Friday&#x27;s closing bell.</description>
+    </item>
     <item>
       <title>Google: Gemini Helium rolling out today across Gemini API, AI Studio, Antigravity, Gemini app and Google Search. $GOOGL</title>
       <link>https://n.instantnews24.net/n/4833</link>
@@ -425,14 +437,6 @@ He expects easing energy and tariff factors to help cool inflation</description>
       <pubDate>Fri, 18 Dec 2026 13:30:27 +0000</pubDate>
       <category>other</category>
       <description>U.S. Q3 CURRENT ACCOUNT BALANCE -361.4 BLN DLRS (CONS -320.0 BLN) VS Q2 BALANCE -260.0 BLN (PREV -246.0 BLN)</description>
-    </item>
-    <item>
-      <title>Nvidia asks neoclouds to report export control violations $NVDA</title>
-      <link>https://n.instantnews24.net/n/4784</link>
-      <guid isPermaLink="false">instantnews-4784</guid>
-      <pubDate>Fri, 18 Dec 2026 13:26:25 +0000</pubDate>
-      <category>markets</category>
-      <description>Nvidia asks neoclouds to report export control violations $NVDA</description>
     </item>
   </channel>
 </rss>
