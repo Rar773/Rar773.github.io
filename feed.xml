@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 14:24:22 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 14:34:32 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>CPC oil loadings surge as third mooring resumes; loadings hit 2.5m b/d this week - Port agents, tracking.</title>
+      <link>https://n.instantnews24.net/n/4805</link>
+      <guid isPermaLink="false">instantnews-4805</guid>
+      <pubDate>Fri, 18 Dec 2026 14:34:32 +0000</pubDate>
+      <category>energy</category>
+      <description>CPC oil loadings surge as third mooring resumes; loadings hit 2.5m b/d this week - Port agents, tracking.</description>
+    </item>
+    <item>
+      <title>China&#x27;s Foreign Ministry: We&#x27;re strongly dissatisfied with and firmly oppose Japan&#x27;s revised security documents, and have lodged solemn representations.</title>
+      <link>https://n.instantnews24.net/n/4804</link>
+      <guid isPermaLink="false">instantnews-4804</guid>
+      <pubDate>Fri, 18 Dec 2026 14:32:30 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China&#x27;s Foreign Ministry: We&#x27;re strongly dissatisfied with and firmly oppose Japan&#x27;s revised security documents, and have lodged solemn representations.</description>
+    </item>
     <item>
       <title>US House has enough votes to pass Chinese car ban; voting continues.</title>
       <link>https://n.instantnews24.net/n/4803</link>
@@ -413,22 +429,6 @@ JPMorgan does not expect full implementation by July, but aims to have key areas
 Spokeswoman Maria Zakharova charged that Paris is raising military spending, sending weapons to Ukraine and expanding its missile and nuclear capabilities.
 Moscow says it will watch French actions closely to decide whether military measures are needed.
 Zakharova further claimed that French military personnel in Ukraine are carrying out tasks that go beyond humanitarian roles.</description>
-    </item>
-    <item>
-      <title>MAX starts testing business accounts with paid and free subscription tiers.</title>
-      <link>https://n.instantnews24.net/n/4755</link>
-      <guid isPermaLink="false">instantnews-4755</guid>
-      <pubDate>Fri, 18 Dec 2026 10:20:44 +0000</pubDate>
-      <category>other</category>
-      <description>MAX starts testing business accounts with paid and free subscription tiers.</description>
-    </item>
-    <item>
-      <title>Bundesbank sees Germany growing 0.4% in Q4 2026, 0.3% in Q1 2027; growth driven by Govt spending, rising exports and a recovery in private domestic demand</title>
-      <link>https://n.instantnews24.net/n/4754</link>
-      <guid isPermaLink="false">instantnews-4754</guid>
-      <pubDate>Fri, 18 Dec 2026 10:01:02 +0000</pubDate>
-      <category>other</category>
-      <description>Bundesbank sees Germany growing 0.4% in Q4 2026, 0.3% in Q1 2027; growth driven by Govt spending, rising exports and a recovery in private domestic demand</description>
     </item>
   </channel>
 </rss>
