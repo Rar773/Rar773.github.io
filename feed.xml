@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 13:40:39 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 13:43:42 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Fed&#x27;s Williams: Uncertainty around AI is creating market volatility</title>
+      <link>https://n.instantnews24.net/n/4798</link>
+      <guid isPermaLink="false">instantnews-4798</guid>
+      <pubDate>Fri, 18 Dec 2026 13:43:42 +0000</pubDate>
+      <category>fed</category>
+      <description>Fed&#x27;s Williams: Uncertainty around AI is creating market volatility</description>
+    </item>
+    <item>
+      <title>FED&#x27;S WILLIAMS: DOESN&#x27;T SEE MARKETS POINTING TO RECESSION FEARS</title>
+      <link>https://n.instantnews24.net/n/4797</link>
+      <guid isPermaLink="false">instantnews-4797</guid>
+      <pubDate>Fri, 18 Dec 2026 13:43:18 +0000</pubDate>
+      <category>fed</category>
+      <description>FED&#x27;S WILLIAMS: DOESN&#x27;T SEE MARKETS POINTING TO RECESSION FEARS</description>
+    </item>
+    <item>
+      <title>Fed&#x27;s Williams: Doesn&#x27;t have further comment about retirement date</title>
+      <link>https://n.instantnews24.net/n/4796</link>
+      <guid isPermaLink="false">instantnews-4796</guid>
+      <pubDate>Fri, 18 Dec 2026 13:42:41 +0000</pubDate>
+      <category>fed</category>
+      <description>Fed&#x27;s Williams: Doesn&#x27;t have further comment about retirement date</description>
+    </item>
     <item>
       <title>Fed&#x27;s Williams: Not surprising to see volatility around AI investment</title>
       <link>https://n.instantnews24.net/n/4795</link>
@@ -405,30 +429,6 @@ Zakharova further claimed that French military personnel in Ukraine are carrying
       <pubDate>Fri, 18 Dec 2026 09:41:31 +0000</pubDate>
       <category>geopolitics</category>
       <description>Russian Foreign Ministry says confiscating Russia&#x27;s assets in Europe will be treated as theft</description>
-    </item>
-    <item>
-      <title>Russian Foreign Ministry says Western European countries&#x27; increased arms supplies to Ukraine contradict their stated goal of securing a seat at the negotiating table to resolve the Ukrainian conflict.</title>
-      <link>https://n.instantnews24.net/n/4748</link>
-      <guid isPermaLink="false">instantnews-4748</guid>
-      <pubDate>Fri, 18 Dec 2026 09:40:04 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Russian Foreign Ministry says Western European countries&#x27; increased arms supplies to Ukraine contradict their stated goal of securing a seat at the negotiating table to resolve the Ukrainian conflict.</description>
-    </item>
-    <item>
-      <title>ECB&#x27;s Kocher signals a rate hike could be possible in 2027.</title>
-      <link>https://n.instantnews24.net/n/4747</link>
-      <guid isPermaLink="false">instantnews-4747</guid>
-      <pubDate>Fri, 18 Dec 2026 09:27:09 +0000</pubDate>
-      <category>fed</category>
-      <description>ECB&#x27;s Kocher signals a rate hike could be possible in 2027.</description>
-    </item>
-    <item>
-      <title>⚠️🇬🇧 UBS Global Research anticipates a 0.25% increase in the Bank of England&#x27;s interest rate in February 2027, revising its previous forecast which expected rates to remain unchanged.</title>
-      <link>https://n.instantnews24.net/n/4746</link>
-      <guid isPermaLink="false">instantnews-4746</guid>
-      <pubDate>Fri, 18 Dec 2026 09:10:43 +0000</pubDate>
-      <category>markets</category>
-      <description>⚠️🇬🇧 UBS Global Research anticipates a 0.25% increase in the Bank of England&#x27;s interest rate in February 2027, revising its previous forecast which expected rates to remain unchanged.</description>
     </item>
   </channel>
 </rss>
