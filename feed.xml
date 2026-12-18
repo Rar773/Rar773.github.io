@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 14:09:51 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 14:24:22 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>US House has enough votes to pass Chinese car ban; voting continues.</title>
+      <link>https://n.instantnews24.net/n/4803</link>
+      <guid isPermaLink="false">instantnews-4803</guid>
+      <pubDate>Fri, 18 Dec 2026 14:24:22 +0000</pubDate>
+      <category>other</category>
+      <description>US House has enough votes to pass Chinese car ban; voting continues.</description>
+    </item>
+    <item>
+      <title>Monaco approves bill letting licensed banks and investment firms advise wealthy clients on Bitcoin and crypto investments $BTC</title>
+      <link>https://n.instantnews24.net/n/4802</link>
+      <guid isPermaLink="false">instantnews-4802</guid>
+      <pubDate>Fri, 18 Dec 2026 14:15:15 +0000</pubDate>
+      <category>crypto</category>
+      <description>Monaco approves bill letting licensed banks and investment firms advise wealthy clients on Bitcoin and crypto investments $BTC</description>
+    </item>
     <item>
       <title>Spot silver slides almost 3% to $42.11/oz</title>
       <link>https://n.instantnews24.net/n/4801</link>
@@ -413,22 +429,6 @@ Zakharova further claimed that French military personnel in Ukraine are carrying
       <pubDate>Fri, 18 Dec 2026 10:01:02 +0000</pubDate>
       <category>other</category>
       <description>Bundesbank sees Germany growing 0.4% in Q4 2026, 0.3% in Q1 2027; growth driven by Govt spending, rising exports and a recovery in private domestic demand</description>
-    </item>
-    <item>
-      <title>Bundesbank: German economic growth seen resilient, at 1.1% next year and 1.0% in 2028</title>
-      <link>https://n.instantnews24.net/n/4753</link>
-      <guid isPermaLink="false">instantnews-4753</guid>
-      <pubDate>Fri, 18 Dec 2026 10:01:02 +0000</pubDate>
-      <category>other</category>
-      <description>Bundesbank: German economic growth seen resilient, at 1.1% next year and 1.0% in 2028</description>
-    </item>
-    <item>
-      <title>ECB Rehn: Thursday&#x27;s hike was a measured, precautionary move.</title>
-      <link>https://n.instantnews24.net/n/4752</link>
-      <guid isPermaLink="false">instantnews-4752</guid>
-      <pubDate>Fri, 18 Dec 2026 10:00:01 +0000</pubDate>
-      <category>fed</category>
-      <description>ECB Rehn: Thursday&#x27;s hike was a measured, precautionary move.</description>
     </item>
   </channel>
 </rss>
