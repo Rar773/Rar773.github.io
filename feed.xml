@@ -6,9 +6,49 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 13:19:18 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 13:30:29 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Oppenheimer cut Morgan Stanley Ratings to underperform from perform $MS</title>
+      <link>https://n.instantnews24.net/n/4787</link>
+      <guid isPermaLink="false">instantnews-4787</guid>
+      <pubDate>Fri, 18 Dec 2026 13:30:29 +0000</pubDate>
+      <category>markets</category>
+      <description>Oppenheimer cut Morgan Stanley Ratings to underperform from perform $MS</description>
+    </item>
+    <item>
+      <title>US Current Account Actual -361.4B (Forecast -339B, Previous -246.0B)</title>
+      <link>https://n.instantnews24.net/n/4786</link>
+      <guid isPermaLink="false">instantnews-4786</guid>
+      <pubDate>Fri, 18 Dec 2026 13:30:29 +0000</pubDate>
+      <category>markets</category>
+      <description>US Current Account Actual -361.4B (Forecast -339B, Previous -246.0B)</description>
+    </item>
+    <item>
+      <title>U.S. Q3 CURRENT ACCOUNT BALANCE -361.4 BLN DLRS (CONS -320.0 BLN) VS Q2 BALANCE -260.0 BLN (PREV -246.0 BLN)</title>
+      <link>https://n.instantnews24.net/n/4785</link>
+      <guid isPermaLink="false">instantnews-4785</guid>
+      <pubDate>Fri, 18 Dec 2026 13:30:27 +0000</pubDate>
+      <category>other</category>
+      <description>U.S. Q3 CURRENT ACCOUNT BALANCE -361.4 BLN DLRS (CONS -320.0 BLN) VS Q2 BALANCE -260.0 BLN (PREV -246.0 BLN)</description>
+    </item>
+    <item>
+      <title>Nvidia asks neoclouds to report export control violations $NVDA</title>
+      <link>https://n.instantnews24.net/n/4784</link>
+      <guid isPermaLink="false">instantnews-4784</guid>
+      <pubDate>Fri, 18 Dec 2026 13:26:25 +0000</pubDate>
+      <category>markets</category>
+      <description>Nvidia asks neoclouds to report export control violations $NVDA</description>
+    </item>
+    <item>
+      <title>Trump&#x27;s chief economic advisor Hassett upbeat ahead of market open</title>
+      <link>https://n.instantnews24.net/n/4783</link>
+      <guid isPermaLink="false">instantnews-4783</guid>
+      <pubDate>Fri, 18 Dec 2026 13:21:08 +0000</pubDate>
+      <category>other</category>
+      <description>Hassett, who traditionally shares positive updates before markets open, said inflation is nearly stagnant and forecasts for inflation metrics look encouraging. He added that the labor market points to an economy nearing full employment, noting that growth naturally slows as employment reaches its peak.</description>
+    </item>
     <item>
       <title>US Senator McCormick: Hearing shows China chip export controls failed</title>
       <link>https://n.instantnews24.net/n/4782</link>
@@ -388,46 +428,6 @@ Zakharova further claimed that French military personnel in Ukraine are carrying
       <pubDate>Fri, 18 Dec 2026 07:03:07 +0000</pubDate>
       <category>fed</category>
       <description>ECB&#x27;s Moulin: Policy rate still at a &quot;very moderate&quot; level</description>
-    </item>
-    <item>
-      <title>Netanyahu supporters stage fresh protests against new government</title>
-      <link>https://n.instantnews24.net/n/4737</link>
-      <guid isPermaLink="false">instantnews-4737</guid>
-      <pubDate>Fri, 18 Dec 2026 06:42:15 +0000</pubDate>
-      <category>other</category>
-      <description>They vow to keep demonstrating until Netanyahu is reinstated, and Netanyahu has promised a return to power.</description>
-    </item>
-    <item>
-      <title>CitiGroup sets 12-month bitcoin target at $72,597.</title>
-      <link>https://n.instantnews24.net/n/4736</link>
-      <guid isPermaLink="false">instantnews-4736</guid>
-      <pubDate>Fri, 18 Dec 2026 06:41:46 +0000</pubDate>
-      <category>crypto</category>
-      <description>CitiGroup sets 12-month bitcoin target at $72,597.</description>
-    </item>
-    <item>
-      <title>BoJ&#x27;s Governor Ueda: No specific pace of rate hike in mind.</title>
-      <link>https://n.instantnews24.net/n/4735</link>
-      <guid isPermaLink="false">instantnews-4735</guid>
-      <pubDate>Fri, 18 Dec 2026 06:40:45 +0000</pubDate>
-      <category>fed</category>
-      <description>BoJ&#x27;s Governor Ueda: No specific pace of rate hike in mind.</description>
-    </item>
-    <item>
-      <title>Bank of Japan Governor Ueda says the central bank will keep raising interest rates</title>
-      <link>https://n.instantnews24.net/n/4734</link>
-      <guid isPermaLink="false">instantnews-4734</guid>
-      <pubDate>Fri, 18 Dec 2026 06:39:11 +0000</pubDate>
-      <category>fed</category>
-      <description>Bank of Japan Governor Ueda says the central bank will keep raising interest rates</description>
-    </item>
-    <item>
-      <title>BoJ&#x27;s Governor Ueda: Underlying inflation is consistent with price goal.</title>
-      <link>https://n.instantnews24.net/n/4733</link>
-      <guid isPermaLink="false">instantnews-4733</guid>
-      <pubDate>Fri, 18 Dec 2026 06:34:39 +0000</pubDate>
-      <category>fed</category>
-      <description>BoJ&#x27;s Governor Ueda: Underlying inflation is consistent with price goal.</description>
     </item>
   </channel>
 </rss>
