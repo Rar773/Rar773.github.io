@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 11:01:01 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 11:16:17 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Citigroup cuts Microsoft target price to $650 from $680. $MSFT $C</title>
+      <link>https://n.instantnews24.net/n/4764</link>
+      <guid isPermaLink="false">instantnews-4764</guid>
+      <pubDate>Fri, 18 Dec 2026 11:16:17 +0000</pubDate>
+      <category>markets</category>
+      <description>Citigroup cuts Microsoft target price to $650 from $680. $MSFT $C</description>
+    </item>
+    <item>
+      <title>ECB&#x27;s Makhlouf: Would back hike if inflation expectations rise.</title>
+      <link>https://n.instantnews24.net/n/4763</link>
+      <guid isPermaLink="false">instantnews-4763</guid>
+      <pubDate>Fri, 18 Dec 2026 11:16:17 +0000</pubDate>
+      <category>fed</category>
+      <description>ECB&#x27;s Makhlouf: Would back hike if inflation expectations rise.</description>
+    </item>
+    <item>
+      <title>ECB’s Makhlouf: Stable energy prices could weaken case for tightening.</title>
+      <link>https://n.instantnews24.net/n/4762</link>
+      <guid isPermaLink="false">instantnews-4762</guid>
+      <pubDate>Fri, 18 Dec 2026 11:15:16 +0000</pubDate>
+      <category>fed</category>
+      <description>ECB’s Makhlouf: Stable energy prices could weaken case for tightening.</description>
+    </item>
     <item>
       <title>US Justice Department sought to question commerce official following his intervention in NVIDIA chip smuggling probe. $NVDA</title>
       <link>https://n.instantnews24.net/n/4761</link>
@@ -387,30 +411,6 @@ Zakharova further claimed that French military personnel in Ukraine are carrying
       <pubDate>Fri, 18 Dec 2026 04:31:26 +0000</pubDate>
       <category>crypto</category>
       <description>Bitcoin developers unveil Waystone project, a proposal to upgrade the network&#x27;s cryptography for quantum resistance $BTC</description>
-    </item>
-    <item>
-      <title>China finance ministry offers 3-year bonds at 1.0289% yield: traders</title>
-      <link>https://n.instantnews24.net/n/4714</link>
-      <guid isPermaLink="false">instantnews-4714</guid>
-      <pubDate>Fri, 18 Dec 2026 03:39:53 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China finance ministry offers 3-year bonds at 1.0289% yield: traders</description>
-    </item>
-    <item>
-      <title>US Southcom: confirmed intelligence reveals vessel&#x27;s active role in drug trafficking</title>
-      <link>https://n.instantnews24.net/n/4713</link>
-      <guid isPermaLink="false">instantnews-4713</guid>
-      <pubDate>Fri, 18 Dec 2026 03:15:29 +0000</pubDate>
-      <category>other</category>
-      <description>US Southcom: confirmed intelligence reveals vessel&#x27;s active role in drug trafficking</description>
-    </item>
-    <item>
-      <title>🚨 US Southcom: operation kills three narco-terrorists</title>
-      <link>https://n.instantnews24.net/n/4712</link>
-      <guid isPermaLink="false">instantnews-4712</guid>
-      <pubDate>Fri, 18 Dec 2026 03:14:28 +0000</pubDate>
-      <category>other</category>
-      <description>US Southcom: operation kills three narco-terrorists</description>
     </item>
   </channel>
 </rss>
