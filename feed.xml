@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 13:43:42 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 13:55:54 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>A China-based researcher says OpenAI&#x27;s GPT-6.3 Astra helped him find a theoretical method for cracking the cryptography that secures Bitcoin. $BTC</title>
+      <link>https://n.instantnews24.net/n/4799</link>
+      <guid isPermaLink="false">instantnews-4799</guid>
+      <pubDate>Fri, 18 Dec 2026 13:55:54 +0000</pubDate>
+      <category>crypto</category>
+      <description>&quot;I don&#x27;t expect my work to have any immediate practical impact on the elliptic curve cryptography in use today.</description>
+    </item>
     <item>
       <title>Fed&#x27;s Williams: Uncertainty around AI is creating market volatility</title>
       <link>https://n.instantnews24.net/n/4798</link>
@@ -421,14 +429,6 @@ Zakharova further claimed that French military personnel in Ukraine are carrying
       <pubDate>Fri, 18 Dec 2026 09:44:13 +0000</pubDate>
       <category>markets</category>
       <description>📉 UBS Global Wealth Management has lowered its forecast for the S&amp;P 500 index at the end of 2027 to 7,700, down from a previous estimate of 8,200.</description>
-    </item>
-    <item>
-      <title>Russian Foreign Ministry says confiscating Russia&#x27;s assets in Europe will be treated as theft</title>
-      <link>https://n.instantnews24.net/n/4749</link>
-      <guid isPermaLink="false">instantnews-4749</guid>
-      <pubDate>Fri, 18 Dec 2026 09:41:31 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Russian Foreign Ministry says confiscating Russia&#x27;s assets in Europe will be treated as theft</description>
     </item>
   </channel>
 </rss>
