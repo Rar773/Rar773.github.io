@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 01:01:17 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 01:16:32 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>China ministry of industry and information technology: systematic, scientific and coordinated framework of industrial standards for humanoid robots to be established by 2028</title>
+      <link>https://n.instantnews24.net/n/4698</link>
+      <guid isPermaLink="false">instantnews-4698</guid>
+      <pubDate>Fri, 18 Dec 2026 01:16:32 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China ministry of industry and information technology: systematic, scientific and coordinated framework of industrial standards for humanoid robots to be established by 2028</description>
+    </item>
+    <item>
+      <title>China ministry of industry and information technology: 10 departments issue guide for national humanoid robot industry standard</title>
+      <link>https://n.instantnews24.net/n/4697</link>
+      <guid isPermaLink="false">instantnews-4697</guid>
+      <pubDate>Fri, 18 Dec 2026 01:14:30 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China ministry of industry and information technology: 10 departments issue guide for national humanoid robot industry standard</description>
+    </item>
     <item>
       <title>Taiwan stocks climb over 2%</title>
       <link>https://n.instantnews24.net/n/4696</link>
@@ -403,22 +419,6 @@ Sees Q2 Adjusted Revenue $68B ± $1.5B</description>
       <pubDate>Thu, 17 Dec 2026 19:39:56 +0000</pubDate>
       <category>other</category>
       <description>Claude: Launches enterprise frontier safeguards with zero data retention in beta.</description>
-    </item>
-    <item>
-      <title>Claude: Companies building products on Claude can now offer their eligible customers zero data retention</title>
-      <link>https://n.instantnews24.net/n/4648</link>
-      <guid isPermaLink="false">instantnews-4648</guid>
-      <pubDate>Thu, 17 Dec 2026 19:38:55 +0000</pubDate>
-      <category>other</category>
-      <description>Claude: Companies building products on Claude can now offer their eligible customers zero data retention</description>
-    </item>
-    <item>
-      <title>Meta plans to grow WhatsApp offerings $META</title>
-      <link>https://n.instantnews24.net/n/4647</link>
-      <guid isPermaLink="false">instantnews-4647</guid>
-      <pubDate>Thu, 17 Dec 2026 19:33:50 +0000</pubDate>
-      <category>markets</category>
-      <description>Meta plans to grow WhatsApp offerings $META</description>
     </item>
   </channel>
 </rss>
