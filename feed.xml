@@ -6,9 +6,41 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 09:44:13 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 10:01:02 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Bundesbank sees Germany growing 0.4% in Q4 2026, 0.3% in Q1 2027; growth driven by Govt spending, rising exports and a recovery in private domestic demand</title>
+      <link>https://n.instantnews24.net/n/4754</link>
+      <guid isPermaLink="false">instantnews-4754</guid>
+      <pubDate>Fri, 18 Dec 2026 10:01:02 +0000</pubDate>
+      <category>other</category>
+      <description>Bundesbank sees Germany growing 0.4% in Q4 2026, 0.3% in Q1 2027; growth driven by Govt spending, rising exports and a recovery in private domestic demand</description>
+    </item>
+    <item>
+      <title>Bundesbank: German economic growth seen resilient, at 1.1% next year and 1.0% in 2028</title>
+      <link>https://n.instantnews24.net/n/4753</link>
+      <guid isPermaLink="false">instantnews-4753</guid>
+      <pubDate>Fri, 18 Dec 2026 10:01:02 +0000</pubDate>
+      <category>other</category>
+      <description>Bundesbank: German economic growth seen resilient, at 1.1% next year and 1.0% in 2028</description>
+    </item>
+    <item>
+      <title>ECB Rehn: Thursday&#x27;s hike was a measured, precautionary move.</title>
+      <link>https://n.instantnews24.net/n/4752</link>
+      <guid isPermaLink="false">instantnews-4752</guid>
+      <pubDate>Fri, 18 Dec 2026 10:00:01 +0000</pubDate>
+      <category>fed</category>
+      <description>ECB Rehn: Thursday&#x27;s hike was a measured, precautionary move.</description>
+    </item>
+    <item>
+      <title>ECB Rehn: not seen clear signs of high energy prices spreading to other prices, wages.</title>
+      <link>https://n.instantnews24.net/n/4751</link>
+      <guid isPermaLink="false">instantnews-4751</guid>
+      <pubDate>Fri, 18 Dec 2026 09:55:57 +0000</pubDate>
+      <category>fed</category>
+      <description>ECB Rehn: not seen clear signs of high energy prices spreading to other prices, wages.</description>
+    </item>
     <item>
       <title>📉 UBS Global Wealth Management has lowered its forecast for the S&amp;P 500 index at the end of 2027 to 7,700, down from a previous estimate of 8,200.</title>
       <link>https://n.instantnews24.net/n/4750</link>
@@ -376,38 +408,6 @@
       <pubDate>Fri, 18 Dec 2026 02:54:08 +0000</pubDate>
       <category>fed</category>
       <description>BOJ: plans to continue hiking interest rates amid economic, price, financial changes</description>
-    </item>
-    <item>
-      <title>🚨 BoJ Rate Decision Actual 1.5% (Forecast 1.5%, Previous 1.25%)</title>
-      <link>https://n.instantnews24.net/n/4704</link>
-      <guid isPermaLink="false">instantnews-4704</guid>
-      <pubDate>Fri, 18 Dec 2026 02:54:08 +0000</pubDate>
-      <category>markets</category>
-      <description>BoJ Rate Decision Actual 1.5% (Forecast 1.5%, Previous 1.25%)</description>
-    </item>
-    <item>
-      <title>BOJ sets rate policy with 7-2 split vote</title>
-      <link>https://n.instantnews24.net/n/4703</link>
-      <guid isPermaLink="false">instantnews-4703</guid>
-      <pubDate>Fri, 18 Dec 2026 02:54:08 +0000</pubDate>
-      <category>fed</category>
-      <description>BOJ sets rate policy with 7-2 split vote</description>
-    </item>
-    <item>
-      <title>BOJ board members Asada, Sato opposed decision on rates</title>
-      <link>https://n.instantnews24.net/n/4702</link>
-      <guid isPermaLink="false">instantnews-4702</guid>
-      <pubDate>Fri, 18 Dec 2026 02:54:08 +0000</pubDate>
-      <category>fed</category>
-      <description>BOJ board members Asada, Sato opposed decision on rates</description>
-    </item>
-    <item>
-      <title>Dollar/yen last slips 0.32% to 161</title>
-      <link>https://n.instantnews24.net/n/4701</link>
-      <guid isPermaLink="false">instantnews-4701</guid>
-      <pubDate>Fri, 18 Dec 2026 02:54:08 +0000</pubDate>
-      <category>other</category>
-      <description>Dollar/yen last slips 0.32% to 161</description>
     </item>
   </channel>
 </rss>
