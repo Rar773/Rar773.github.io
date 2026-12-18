@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 04:31:26 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 04:50:40 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>CZ cautions investors against buying into crypto narratives, saying &quot;they need your crypto.&quot;</title>
+      <link>https://n.instantnews24.net/n/4716</link>
+      <guid isPermaLink="false">instantnews-4716</guid>
+      <pubDate>Fri, 18 Dec 2026 04:50:40 +0000</pubDate>
+      <category>crypto</category>
+      <description>He urges people to stay vigilant and informed about market dynamics and to be cautious when making decisions.</description>
+    </item>
     <item>
       <title>Bitcoin developers unveil Waystone project, a proposal to upgrade the network&#x27;s cryptography for quantum resistance $BTC</title>
       <link>https://n.instantnews24.net/n/4715</link>
@@ -402,23 +410,6 @@ Gross margin 40.8%, saw 40.6% y/y</description>
       <pubDate>Thu, 17 Dec 2026 21:11:31 +0000</pubDate>
       <category>geopolitics</category>
       <description>Mercor CEO: We’re ending sales to China this month</description>
-    </item>
-    <item>
-      <title>Micron Q1 2027 Earnings</title>
-      <link>https://n.instantnews24.net/n/4666</link>
-      <guid isPermaLink="false">instantnews-4666</guid>
-      <pubDate>Thu, 17 Dec 2026 21:03:24 +0000</pubDate>
-      <category>markets</category>
-      <description>Adjusted Revenue $63.61B, est. $62.16B
-Adjusted EPS $39.93, est. $38.38
-Adjusted Operating Income $53.18B, est. $51.61B
-Adjusted Gross Margin 87%, est. 86.4%
-Cash Flow from Operations $48.25B, est. $40.99B
-Core Data Center Revenue $20.89B, est. $16.96B
-Cloud Memory Revenue $20.91B, est. $17.52B
-Automotive &amp; Embedded Revenue $8.32B, est. $6.54B
-Mobile &amp; Client Revenue $13.49B, est. $14.16B
-Sees Q2 Adjusted Revenue $68B ± $1.5B</description>
     </item>
   </channel>
 </rss>
