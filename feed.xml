@@ -6,9 +6,29 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 16:02:59 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 16:09:05 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>GM eases plans to have suppliers pull out of China $GM</title>
+      <link>https://n.instantnews24.net/n/4829</link>
+      <guid isPermaLink="false">instantnews-4829</guid>
+      <pubDate>Fri, 18 Dec 2026 16:09:05 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>GM eases plans to have suppliers pull out of China $GM</description>
+    </item>
+    <item>
+      <title>$GM - GENERAL MOTORS EASES PUSH TO SHIFT SUPPLY CHAINS AWAY FROM CHINA</title>
+      <link>https://n.instantnews24.net/n/4828</link>
+      <guid isPermaLink="false">instantnews-4828</guid>
+      <pubDate>Fri, 18 Dec 2026 16:08:49 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>General Motors is scaling back efforts to move supplier production out of China.
+GM has eased or suspended requests for suppliers to stockpile years&#x27; worth of Chinese-made components, since warehousing costs threatened to reach millions of dollars.
+The automaker still wants suppliers to diversify production, but relocation has slowed, putting pressure on its earlier 2027 targets.
+Some suppliers also fear retaliation from Beijing if they move manufacturing out of China.
+The reversal highlights the cost and complexity of reducing dependence on Chinese automotive supply chains.</description>
+    </item>
     <item>
       <title>OpenAI: Introducing GPT-Live-1.2 with full-duplex video</title>
       <link>https://n.instantnews24.net/n/4827</link>
@@ -413,22 +433,6 @@ He expects easing energy and tariff factors to help cool inflation</description>
       <pubDate>Fri, 18 Dec 2026 13:18:17 +0000</pubDate>
       <category>geopolitics</category>
       <description>White House NEC Director Hassett: Lots of good news on forward-looking inflation</description>
-    </item>
-    <item>
-      <title>WH Sr. Adviser Hassett: There&#x27;s an argument for the Fed holding, cutting or hiking</title>
-      <link>https://n.instantnews24.net/n/4779</link>
-      <guid isPermaLink="false">instantnews-4779</guid>
-      <pubDate>Fri, 18 Dec 2026 13:16:15 +0000</pubDate>
-      <category>fed</category>
-      <description>WH Sr. Adviser Hassett: There&#x27;s an argument for the Fed holding, cutting or hiking</description>
-    </item>
-    <item>
-      <title>RussNeft expects oil production to fall 7% by 2026</title>
-      <link>https://n.instantnews24.net/n/4778</link>
-      <guid isPermaLink="false">instantnews-4778</guid>
-      <pubDate>Fri, 18 Dec 2026 13:09:00 +0000</pubDate>
-      <category>energy</category>
-      <description>RussNeft expects oil production to fall 7% by 2026</description>
     </item>
   </channel>
 </rss>
