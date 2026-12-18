@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 07:03:07 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 07:16:20 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>ECB&#x27;s Moulin: Rate hikes unlikely to stifle french economic growth.</title>
+      <link>https://n.instantnews24.net/n/4740</link>
+      <guid isPermaLink="false">instantnews-4740</guid>
+      <pubDate>Fri, 18 Dec 2026 07:16:20 +0000</pubDate>
+      <category>fed</category>
+      <description>ECB&#x27;s Moulin: Rate hikes unlikely to stifle french economic growth.</description>
+    </item>
+    <item>
+      <title>Zelensky Writes Off Trump as a Lost Cause, Doubts Relying on Him for Support</title>
+      <link>https://n.instantnews24.net/n/4739</link>
+      <guid isPermaLink="false">instantnews-4739</guid>
+      <pubDate>Fri, 18 Dec 2026 07:07:57 +0000</pubDate>
+      <category>other</category>
+      <description>Ukrainian President Volodymyr Zelensky has concluded that former President Donald Trump is a lost cause and has expressed doubts about counting on the U.S. leader for support.</description>
+    </item>
     <item>
       <title>ECB&#x27;s Moulin: Policy rate still at a &quot;very moderate&quot; level</title>
       <link>https://n.instantnews24.net/n/4738</link>
@@ -392,22 +408,6 @@
       <pubDate>Fri, 18 Dec 2026 00:01:18 +0000</pubDate>
       <category>other</category>
       <description>UK government: Foreign Secretary Miliband to visit Berlin Friday for talks with European counterparts, ministers from Saudi Arabia, Pakistan, Egypt, Turkey</description>
-    </item>
-    <item>
-      <title>UK GfK consumer confidence index -22 in Dec vs -22 in Nov Poll -21</title>
-      <link>https://n.instantnews24.net/n/4690</link>
-      <guid isPermaLink="false">instantnews-4690</guid>
-      <pubDate>Fri, 18 Dec 2026 00:01:18 +0000</pubDate>
-      <category>other</category>
-      <description>UK GfK consumer confidence index -22 in Dec vs -22 in Nov Poll -21</description>
-    </item>
-    <item>
-      <title>UK GfK major purchases index drops 2 points to -19</title>
-      <link>https://n.instantnews24.net/n/4689</link>
-      <guid isPermaLink="false">instantnews-4689</guid>
-      <pubDate>Fri, 18 Dec 2026 00:01:18 +0000</pubDate>
-      <category>other</category>
-      <description>UK GfK major purchases index drops 2 points to -19</description>
     </item>
   </channel>
 </rss>
