@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 07:16:20 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 07:37:41 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>ECB&#x27;s Rehn: Too much uncertainty to comment on hikes next year.</title>
+      <link>https://n.instantnews24.net/n/4741</link>
+      <guid isPermaLink="false">instantnews-4741</guid>
+      <pubDate>Fri, 18 Dec 2026 07:37:41 +0000</pubDate>
+      <category>fed</category>
+      <description>ECB&#x27;s Rehn: Too much uncertainty to comment on hikes next year.</description>
+    </item>
     <item>
       <title>ECB&#x27;s Moulin: Rate hikes unlikely to stifle french economic growth.</title>
       <link>https://n.instantnews24.net/n/4740</link>
@@ -400,14 +408,6 @@
       <pubDate>Fri, 18 Dec 2026 00:01:18 +0000</pubDate>
       <category>geopolitics</category>
       <description>UK&#x27;s Miliband to pursue diplomatic solution to Iran conflict, restore safe navigation through Strait of Hormuz</description>
-    </item>
-    <item>
-      <title>UK government: Foreign Secretary Miliband to visit Berlin Friday for talks with European counterparts, ministers from Saudi Arabia, Pakistan, Egypt, Turkey</title>
-      <link>https://n.instantnews24.net/n/4691</link>
-      <guid isPermaLink="false">instantnews-4691</guid>
-      <pubDate>Fri, 18 Dec 2026 00:01:18 +0000</pubDate>
-      <category>other</category>
-      <description>UK government: Foreign Secretary Miliband to visit Berlin Friday for talks with European counterparts, ministers from Saudi Arabia, Pakistan, Egypt, Turkey</description>
     </item>
   </channel>
 </rss>
