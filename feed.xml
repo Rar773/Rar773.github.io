@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 01:16:32 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 02:05:20 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>South Korea government approves $7.6 billion transfer to US for Texas power plant investment: industry ministry</title>
+      <link>https://n.instantnews24.net/n/4699</link>
+      <guid isPermaLink="false">instantnews-4699</guid>
+      <pubDate>Fri, 18 Dec 2026 02:05:20 +0000</pubDate>
+      <category>other</category>
+      <description>South Korea government approves $7.6 billion transfer to US for Texas power plant investment: industry ministry</description>
+    </item>
     <item>
       <title>China ministry of industry and information technology: systematic, scientific and coordinated framework of industrial standards for humanoid robots to be established by 2028</title>
       <link>https://n.instantnews24.net/n/4698</link>
@@ -411,14 +419,6 @@ Sees Q2 Adjusted Revenue $68B ± $1.5B</description>
       <pubDate>Thu, 17 Dec 2026 19:42:59 +0000</pubDate>
       <category>energy</category>
       <description>Brent crude futures settle at $89.66/bbl, up $3.48, 4.04%</description>
-    </item>
-    <item>
-      <title>Claude: Launches enterprise frontier safeguards with zero data retention in beta.</title>
-      <link>https://n.instantnews24.net/n/4649</link>
-      <guid isPermaLink="false">instantnews-4649</guid>
-      <pubDate>Thu, 17 Dec 2026 19:39:56 +0000</pubDate>
-      <category>other</category>
-      <description>Claude: Launches enterprise frontier safeguards with zero data retention in beta.</description>
     </item>
   </channel>
 </rss>
