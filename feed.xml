@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 05:37:43 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 05:44:50 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Dollar/yen extends losses, last down 0.43% at 160.820</title>
+      <link>https://n.instantnews24.net/n/4726</link>
+      <guid isPermaLink="false">instantnews-4726</guid>
+      <pubDate>Fri, 18 Dec 2026 05:44:50 +0000</pubDate>
+      <category>markets</category>
+      <description>Dollar/yen extends losses, last down 0.43% at 160.820</description>
+    </item>
     <item>
       <title>Three killed, eight wounded in Ukrainian strike on Russia-held Luhansk: Russia-installed official</title>
       <link>https://n.instantnews24.net/n/4725</link>
@@ -400,14 +408,6 @@
       <pubDate>Thu, 17 Dec 2026 22:03:22 +0000</pubDate>
       <category>geopolitics</category>
       <description>Saudi Arabia warns of possible threat in Najran province</description>
-    </item>
-    <item>
-      <title>LFL: disabled in-store and distribution center systems</title>
-      <link>https://n.instantnews24.net/n/4676</link>
-      <guid isPermaLink="false">instantnews-4676</guid>
-      <pubDate>Thu, 17 Dec 2026 22:03:22 +0000</pubDate>
-      <category>other</category>
-      <description>LFL: disabled in-store and distribution center systems</description>
     </item>
   </channel>
 </rss>
