@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 09:02:04 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 09:10:43 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>⚠️🇬🇧 UBS Global Research anticipates a 0.25% increase in the Bank of England&#x27;s interest rate in February 2027, revising its previous forecast which expected rates to remain unchanged.</title>
+      <link>https://n.instantnews24.net/n/4746</link>
+      <guid isPermaLink="false">instantnews-4746</guid>
+      <pubDate>Fri, 18 Dec 2026 09:10:43 +0000</pubDate>
+      <category>markets</category>
+      <description>⚠️🇬🇧 UBS Global Research anticipates a 0.25% increase in the Bank of England&#x27;s interest rate in February 2027, revising its previous forecast which expected rates to remain unchanged.</description>
+    </item>
+    <item>
+      <title>Ethereum&#x27;s fourth quarter of 2026 is its worst on record, with ETH down a staggering 47%. Bulls say it signals a coming recovery, while bears see it as confirmation of a bearish trend. $ETH</title>
+      <link>https://n.instantnews24.net/n/4745</link>
+      <guid isPermaLink="false">instantnews-4745</guid>
+      <pubDate>Fri, 18 Dec 2026 09:09:10 +0000</pubDate>
+      <category>crypto</category>
+      <description>Ethereum&#x27;s fourth quarter of 2026 is its worst on record, with ETH down a staggering 47%. Bulls say it signals a coming recovery, while bears see it as confirmation of a bearish trend. $ETH</description>
+    </item>
     <item>
       <title>ECB sees wage growth at 2.7% in 3q 2027, 2.5% in 4q 2027</title>
       <link>https://n.instantnews24.net/n/4744</link>
@@ -392,22 +408,6 @@
       <pubDate>Fri, 18 Dec 2026 01:14:30 +0000</pubDate>
       <category>geopolitics</category>
       <description>China ministry of industry and information technology: 10 departments issue guide for national humanoid robot industry standard</description>
-    </item>
-    <item>
-      <title>Taiwan stocks climb over 2%</title>
-      <link>https://n.instantnews24.net/n/4696</link>
-      <guid isPermaLink="false">instantnews-4696</guid>
-      <pubDate>Fri, 18 Dec 2026 01:01:17 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Taiwan stocks climb over 2%</description>
-    </item>
-    <item>
-      <title>China PBOC likely to set yuan midpoint at 6.7015 per dollar: estimate</title>
-      <link>https://n.instantnews24.net/n/4695</link>
-      <guid isPermaLink="false">instantnews-4695</guid>
-      <pubDate>Fri, 18 Dec 2026 00:15:32 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China PBOC likely to set yuan midpoint at 6.7015 per dollar: estimate</description>
     </item>
   </channel>
 </rss>
