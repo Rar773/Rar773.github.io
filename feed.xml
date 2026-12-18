@@ -6,9 +6,49 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 06:19:45 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 06:42:15 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Netanyahu supporters stage fresh protests against new government</title>
+      <link>https://n.instantnews24.net/n/4737</link>
+      <guid isPermaLink="false">instantnews-4737</guid>
+      <pubDate>Fri, 18 Dec 2026 06:42:15 +0000</pubDate>
+      <category>other</category>
+      <description>They vow to keep demonstrating until Netanyahu is reinstated, and Netanyahu has promised a return to power.</description>
+    </item>
+    <item>
+      <title>CitiGroup sets 12-month bitcoin target at $72,597.</title>
+      <link>https://n.instantnews24.net/n/4736</link>
+      <guid isPermaLink="false">instantnews-4736</guid>
+      <pubDate>Fri, 18 Dec 2026 06:41:46 +0000</pubDate>
+      <category>crypto</category>
+      <description>CitiGroup sets 12-month bitcoin target at $72,597.</description>
+    </item>
+    <item>
+      <title>BoJ&#x27;s Governor Ueda: No specific pace of rate hike in mind.</title>
+      <link>https://n.instantnews24.net/n/4735</link>
+      <guid isPermaLink="false">instantnews-4735</guid>
+      <pubDate>Fri, 18 Dec 2026 06:40:45 +0000</pubDate>
+      <category>fed</category>
+      <description>BoJ&#x27;s Governor Ueda: No specific pace of rate hike in mind.</description>
+    </item>
+    <item>
+      <title>Bank of Japan Governor Ueda says the central bank will keep raising interest rates</title>
+      <link>https://n.instantnews24.net/n/4734</link>
+      <guid isPermaLink="false">instantnews-4734</guid>
+      <pubDate>Fri, 18 Dec 2026 06:39:11 +0000</pubDate>
+      <category>fed</category>
+      <description>Bank of Japan Governor Ueda says the central bank will keep raising interest rates</description>
+    </item>
+    <item>
+      <title>BoJ&#x27;s Governor Ueda: Underlying inflation is consistent with price goal.</title>
+      <link>https://n.instantnews24.net/n/4733</link>
+      <guid isPermaLink="false">instantnews-4733</guid>
+      <pubDate>Fri, 18 Dec 2026 06:34:39 +0000</pubDate>
+      <category>fed</category>
+      <description>BoJ&#x27;s Governor Ueda: Underlying inflation is consistent with price goal.</description>
+    </item>
     <item>
       <title>British passenger car production has dropped to its lowest level since 1952.</title>
       <link>https://n.instantnews24.net/n/4732</link>
@@ -368,46 +408,6 @@
       <pubDate>Fri, 18 Dec 2026 00:00:17 +0000</pubDate>
       <category>fed</category>
       <description>Japan economy minister Kiuchi: decided to have deputy attend today&#x27;s BoJ meeting</description>
-    </item>
-    <item>
-      <title>New Zealand business activity outlook slips to 45.7% in December from 49.6% in prior survey: ANZ</title>
-      <link>https://n.instantnews24.net/n/4687</link>
-      <guid isPermaLink="false">instantnews-4687</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:17 +0000</pubDate>
-      <category>other</category>
-      <description>New Zealand business activity outlook slips to 45.7% in December from 49.6% in prior survey: ANZ</description>
-    </item>
-    <item>
-      <title>Japan economy minister Kiuchi: declines to comment on BoJ policy and economic impact</title>
-      <link>https://n.instantnews24.net/n/4686</link>
-      <guid isPermaLink="false">instantnews-4686</guid>
-      <pubDate>Thu, 17 Dec 2026 23:56:13 +0000</pubDate>
-      <category>fed</category>
-      <description>Japan economy minister Kiuchi: declines to comment on BoJ policy and economic impact</description>
-    </item>
-    <item>
-      <title>Samsung Electronics: partners with Nvidia to introduce HDR10+ gaming and HDR10+ adaptive to GeForce Now, launching in H1 2027 $NVDA</title>
-      <link>https://n.instantnews24.net/n/4685</link>
-      <guid isPermaLink="false">instantnews-4685</guid>
-      <pubDate>Thu, 17 Dec 2026 23:07:25 +0000</pubDate>
-      <category>markets</category>
-      <description>Samsung Electronics: partners with Nvidia to introduce HDR10+ gaming and HDR10+ adaptive to GeForce Now, launching in H1 2027 $NVDA</description>
-    </item>
-    <item>
-      <title>IMF: first review under Bolivia’s 36-month extended fund facility triggers immediate US$214 million disbursement</title>
-      <link>https://n.instantnews24.net/n/4684</link>
-      <guid isPermaLink="false">instantnews-4684</guid>
-      <pubDate>Thu, 17 Dec 2026 22:53:11 +0000</pubDate>
-      <category>other</category>
-      <description>IMF: first review under Bolivia’s 36-month extended fund facility triggers immediate US$214 million disbursement</description>
-    </item>
-    <item>
-      <title>IMF: executive board completes initial review of 36-month extended fund facility for Bolivia</title>
-      <link>https://n.instantnews24.net/n/4683</link>
-      <guid isPermaLink="false">instantnews-4683</guid>
-      <pubDate>Thu, 17 Dec 2026 22:52:10 +0000</pubDate>
-      <category>other</category>
-      <description>IMF: executive board completes initial review of 36-month extended fund facility for Bolivia</description>
     </item>
   </channel>
 </rss>
