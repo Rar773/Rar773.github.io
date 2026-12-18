@@ -6,9 +6,52 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 12:42:42 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 13:09:00 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>RussNeft expects oil production to fall 7% by 2026</title>
+      <link>https://n.instantnews24.net/n/4778</link>
+      <guid isPermaLink="false">instantnews-4778</guid>
+      <pubDate>Fri, 18 Dec 2026 13:09:00 +0000</pubDate>
+      <category>energy</category>
+      <description>RussNeft expects oil production to fall 7% by 2026</description>
+    </item>
+    <item>
+      <title>☀️ PRE-MARKET BRIEF — Fri, Dec 18</title>
+      <link>https://n.instantnews24.net/n/4777</link>
+      <guid isPermaLink="false">instantnews-4777</guid>
+      <pubDate>Fri, 18 Dec 2026 13:05:13 +0000</pubDate>
+      <category>markets</category>
+      <description>Futures: NQ −0.5% · S&amp;P −0.2%
+Oil $80.35 (−0.7%) · Gold $3,674 · 10Y 4.97% · BTC $44,254 (−1.2%)
+📅 US data today (ET):
+10:00 Revised UoM Consumer Sentiment — fcst 55.8
+10:00 Revised UoM Inflation Expectations
+📰 Overnight:
+1️⃣ Micron sees tight DRAM supply through 2028 and stronger data center demand, with advance ASML payments - bullish for $MU and memory and chip equipment peers
+2️⃣ UBS lowers its end-2027 S&amp;P 500 forecast to 7,700 from 8,200 - a bearish signal for broad US equity index sentiment
+3️⃣ Citigroup cuts Microsoft target to $650 from $680 - mildly negative for $MSFT and large-cap tech sentiment</description>
+    </item>
+    <item>
+      <title>Short-term BTC holders keep capitulating, with their cumulative losses approaching record levels. $BTC</title>
+      <link>https://n.instantnews24.net/n/4776</link>
+      <guid isPermaLink="false">instantnews-4776</guid>
+      <pubDate>Fri, 18 Dec 2026 13:01:52 +0000</pubDate>
+      <category>crypto</category>
+      <description>Short-term BTC holders keep capitulating, with their cumulative losses approaching record levels. $BTC</description>
+    </item>
+    <item>
+      <title>$GM $RTX - GENERAL MOTORS ENTERS TOMAHAWK MISSILE SUPPLY CHAIN</title>
+      <link>https://n.instantnews24.net/n/4775</link>
+      <guid isPermaLink="false">instantnews-4775</guid>
+      <pubDate>Fri, 18 Dec 2026 13:00:42 +0000</pubDate>
+      <category>markets</category>
+      <description>General Motors will manufacture precision-engineered components for RTX&#x27;s Tomahawk cruise missiles, expanding the automaker&#x27;s defense business.
+The partnership aims to ease supply-chain bottlenecks and accelerate U.S. missile production as the Pentagon works to replenish military stockpiles following extensive use in the Iran war.
+Washington is increasingly recruiting automakers and industrial suppliers to expand domestic weapons manufacturing capacity.
+GM expects approximately $700 million in defense revenue in 2026, with double-digit margins, according to CEO Mary Barra.</description>
+    </item>
     <item>
       <title>BofA Global Research raises Micron price objective to $1,100 from $950.</title>
       <link>https://n.instantnews24.net/n/4774</link>
@@ -385,38 +428,6 @@ Zakharova further claimed that French military personnel in Ukraine are carrying
       <pubDate>Fri, 18 Dec 2026 06:06:33 +0000</pubDate>
       <category>fed</category>
       <description>Traders are positioning for more European Central Bank rate hikes</description>
-    </item>
-    <item>
-      <title>Russian Defence Ministry: vessel with military cargo struck in Black Sea</title>
-      <link>https://n.instantnews24.net/n/4728</link>
-      <guid isPermaLink="false">instantnews-4728</guid>
-      <pubDate>Fri, 18 Dec 2026 06:02:07 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Russian Defence Ministry: vessel with military cargo struck in Black Sea</description>
-    </item>
-    <item>
-      <title>US companies are increasingly seeking cyber insurance as concerns over cyberattacks grow.</title>
-      <link>https://n.instantnews24.net/n/4727</link>
-      <guid isPermaLink="false">instantnews-4727</guid>
-      <pubDate>Fri, 18 Dec 2026 05:56:33 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>The trend reflects rising awareness of the risks and financial impact of cyber threats, with businesses looking for protection against potential damages.</description>
-    </item>
-    <item>
-      <title>Dollar/yen extends losses, last down 0.43% at 160.820</title>
-      <link>https://n.instantnews24.net/n/4726</link>
-      <guid isPermaLink="false">instantnews-4726</guid>
-      <pubDate>Fri, 18 Dec 2026 05:44:50 +0000</pubDate>
-      <category>markets</category>
-      <description>Dollar/yen extends losses, last down 0.43% at 160.820</description>
-    </item>
-    <item>
-      <title>Three killed, eight wounded in Ukrainian strike on Russia-held Luhansk: Russia-installed official</title>
-      <link>https://n.instantnews24.net/n/4725</link>
-      <guid isPermaLink="false">instantnews-4725</guid>
-      <pubDate>Fri, 18 Dec 2026 05:37:43 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Three killed, eight wounded in Ukrainian strike on Russia-held Luhansk: Russia-installed official</description>
     </item>
   </channel>
 </rss>
