@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 17:38:02 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 17:49:44 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>The US adds Megaspeed International Indonesia to the entity list.</title>
+      <link>https://n.instantnews24.net/n/4848</link>
+      <guid isPermaLink="false">instantnews-4848</guid>
+      <pubDate>Fri, 18 Dec 2026 17:49:44 +0000</pubDate>
+      <category>other</category>
+      <description>The US adds Megaspeed International Indonesia to the entity list.</description>
+    </item>
+    <item>
+      <title>US Commerce Department to add 47 entities to trade blacklist Friday, including China&#x27;s Alprotek Technology, UAE&#x27;s Phoenix Aviation, and Japanese, South Korean, Taiwanese firms</title>
+      <link>https://n.instantnews24.net/n/4847</link>
+      <guid isPermaLink="false">instantnews-4847</guid>
+      <pubDate>Fri, 18 Dec 2026 17:43:38 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>US Commerce Department to add 47 entities to trade blacklist Friday, including China&#x27;s Alprotek Technology, UAE&#x27;s Phoenix Aviation, and Japanese, South Korean, Taiwanese firms</description>
+    </item>
     <item>
       <title>Crimea hit by power outage</title>
       <link>https://n.instantnews24.net/n/4846</link>
@@ -424,22 +440,6 @@ MU shares drop 8% at the open after the company releases its latest report</desc
       <pubDate>Fri, 18 Dec 2026 13:55:54 +0000</pubDate>
       <category>crypto</category>
       <description>&quot;I don&#x27;t expect my work to have any immediate practical impact on the elliptic curve cryptography in use today.</description>
-    </item>
-    <item>
-      <title>Fed&#x27;s Williams: Uncertainty around AI is creating market volatility</title>
-      <link>https://n.instantnews24.net/n/4798</link>
-      <guid isPermaLink="false">instantnews-4798</guid>
-      <pubDate>Fri, 18 Dec 2026 13:43:42 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed&#x27;s Williams: Uncertainty around AI is creating market volatility</description>
-    </item>
-    <item>
-      <title>FED&#x27;S WILLIAMS: DOESN&#x27;T SEE MARKETS POINTING TO RECESSION FEARS</title>
-      <link>https://n.instantnews24.net/n/4797</link>
-      <guid isPermaLink="false">instantnews-4797</guid>
-      <pubDate>Fri, 18 Dec 2026 13:43:18 +0000</pubDate>
-      <category>fed</category>
-      <description>FED&#x27;S WILLIAMS: DOESN&#x27;T SEE MARKETS POINTING TO RECESSION FEARS</description>
     </item>
   </channel>
 </rss>
