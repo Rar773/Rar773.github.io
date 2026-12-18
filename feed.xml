@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 11:16:17 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 11:29:30 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>ECB&#x27;s Zigman: Energy prices must fall faster to avoid 2027 hike.</title>
+      <link>https://n.instantnews24.net/n/4766</link>
+      <guid isPermaLink="false">instantnews-4766</guid>
+      <pubDate>Fri, 18 Dec 2026 11:29:30 +0000</pubDate>
+      <category>fed</category>
+      <description>ECB&#x27;s Zigman: Energy prices must fall faster to avoid 2027 hike.</description>
+    </item>
+    <item>
+      <title>Latvia, Lithuania and Estonia jointly urge European Commission to halt Russian grain transit across EU</title>
+      <link>https://n.instantnews24.net/n/4765</link>
+      <guid isPermaLink="false">instantnews-4765</guid>
+      <pubDate>Fri, 18 Dec 2026 11:24:50 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>The three Baltic states sent a joint appeal asking for an EU-wide end to Russian grain transit, Latvian Prime Minister Andris Kulbergs announced.</description>
+    </item>
     <item>
       <title>Citigroup cuts Microsoft target price to $650 from $680. $MSFT $C</title>
       <link>https://n.instantnews24.net/n/4764</link>
@@ -395,22 +411,6 @@ Zakharova further claimed that French military personnel in Ukraine are carrying
       <pubDate>Fri, 18 Dec 2026 05:02:08 +0000</pubDate>
       <category>other</category>
       <description>Jpmorgan&#x27;s Dimon tells bank CEOs he targets July for post-quantum encryption readiness</description>
-    </item>
-    <item>
-      <title>CZ cautions investors against buying into crypto narratives, saying &quot;they need your crypto.&quot;</title>
-      <link>https://n.instantnews24.net/n/4716</link>
-      <guid isPermaLink="false">instantnews-4716</guid>
-      <pubDate>Fri, 18 Dec 2026 04:50:40 +0000</pubDate>
-      <category>crypto</category>
-      <description>He urges people to stay vigilant and informed about market dynamics and to be cautious when making decisions.</description>
-    </item>
-    <item>
-      <title>Bitcoin developers unveil Waystone project, a proposal to upgrade the network&#x27;s cryptography for quantum resistance $BTC</title>
-      <link>https://n.instantnews24.net/n/4715</link>
-      <guid isPermaLink="false">instantnews-4715</guid>
-      <pubDate>Fri, 18 Dec 2026 04:31:26 +0000</pubDate>
-      <category>crypto</category>
-      <description>Bitcoin developers unveil Waystone project, a proposal to upgrade the network&#x27;s cryptography for quantum resistance $BTC</description>
     </item>
   </channel>
 </rss>
