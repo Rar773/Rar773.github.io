@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 21:49:40 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 22:02:53 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>IMF on Congo: board finished fourth ECF and third RSF reviews, allowing new disbursements of about $755 million</title>
+      <link>https://n.instantnews24.net/n/4878</link>
+      <guid isPermaLink="false">instantnews-4878</guid>
+      <pubDate>Fri, 18 Dec 2026 22:02:53 +0000</pubDate>
+      <category>other</category>
+      <description>IMF on Congo: board finished fourth ECF and third RSF reviews, allowing new disbursements of about $755 million</description>
+    </item>
+    <item>
+      <title>IMF: board completes review of ECF and RSF, approves increased access to tackle Ebola outbreak in the Democratic Republic of the Congo</title>
+      <link>https://n.instantnews24.net/n/4877</link>
+      <guid isPermaLink="false">instantnews-4877</guid>
+      <pubDate>Fri, 18 Dec 2026 22:02:53 +0000</pubDate>
+      <category>other</category>
+      <description>IMF: board completes review of ECF and RSF, approves increased access to tackle Ebola outbreak in the Democratic Republic of the Congo</description>
+    </item>
     <item>
       <title>Trump and South Korea&#x27;s President Lee end remarks to reporters in Florida</title>
       <link>https://n.instantnews24.net/n/4876</link>
@@ -404,26 +420,6 @@ The index changes take effect after Friday&#x27;s closing bell.</description>
       <pubDate>Fri, 18 Dec 2026 16:09:05 +0000</pubDate>
       <category>geopolitics</category>
       <description>GM eases plans to have suppliers pull out of China $GM</description>
-    </item>
-    <item>
-      <title>$GM - GENERAL MOTORS EASES PUSH TO SHIFT SUPPLY CHAINS AWAY FROM CHINA</title>
-      <link>https://n.instantnews24.net/n/4828</link>
-      <guid isPermaLink="false">instantnews-4828</guid>
-      <pubDate>Fri, 18 Dec 2026 16:08:49 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>General Motors is scaling back efforts to move supplier production out of China.
-GM has eased or suspended requests for suppliers to stockpile years&#x27; worth of Chinese-made components, since warehousing costs threatened to reach millions of dollars.
-The automaker still wants suppliers to diversify production, but relocation has slowed, putting pressure on its earlier 2027 targets.
-Some suppliers also fear retaliation from Beijing if they move manufacturing out of China.
-The reversal highlights the cost and complexity of reducing dependence on Chinese automotive supply chains.</description>
-    </item>
-    <item>
-      <title>OpenAI: Introducing GPT-Live-1.2 with full-duplex video</title>
-      <link>https://n.instantnews24.net/n/4827</link>
-      <guid isPermaLink="false">instantnews-4827</guid>
-      <pubDate>Fri, 18 Dec 2026 16:02:59 +0000</pubDate>
-      <category>other</category>
-      <description>OpenAI: Introducing GPT-Live-1.2 with full-duplex video</description>
     </item>
   </channel>
 </rss>
