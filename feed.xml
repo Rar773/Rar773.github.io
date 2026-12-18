@@ -6,9 +6,20 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 11:29:30 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 11:45:55 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>$JPM - DIMON MOVES UP QUANTUM-RESISTANT ENCRYPTION GOAL TO JULY 2027</title>
+      <link>https://n.instantnews24.net/n/4767</link>
+      <guid isPermaLink="false">instantnews-4767</guid>
+      <pubDate>Fri, 18 Dec 2026 11:45:55 +0000</pubDate>
+      <category>markets</category>
+      <description>JPMorgan CEO Jamie Dimon told fellow bank CEOs the firm aims to start adopting post-quantum encryption on July 1, 2027.
+That date is years ahead of industry timelines that previously extended to 2030 or beyond, according to Bank of America analysts.
+The transition involves upgrading encryption across banking systems, customer devices and third-party vendors.
+JPMorgan does not expect full implementation by July, but aims to have key areas using quantum-resistant protection as AI advances heighten concerns over the security of existing encryption.</description>
+    </item>
     <item>
       <title>ECB&#x27;s Zigman: Energy prices must fall faster to avoid 2027 hike.</title>
       <link>https://n.instantnews24.net/n/4766</link>
@@ -403,14 +414,6 @@ Zakharova further claimed that French military personnel in Ukraine are carrying
       <pubDate>Fri, 18 Dec 2026 05:10:09 +0000</pubDate>
       <category>geopolitics</category>
       <description>Ukrainian media indicate the Crymean Bridge has been hit once more. Russia has not yet confirmed the incident.</description>
-    </item>
-    <item>
-      <title>Jpmorgan&#x27;s Dimon tells bank CEOs he targets July for post-quantum encryption readiness</title>
-      <link>https://n.instantnews24.net/n/4717</link>
-      <guid isPermaLink="false">instantnews-4717</guid>
-      <pubDate>Fri, 18 Dec 2026 05:02:08 +0000</pubDate>
-      <category>other</category>
-      <description>Jpmorgan&#x27;s Dimon tells bank CEOs he targets July for post-quantum encryption readiness</description>
     </item>
   </channel>
 </rss>
