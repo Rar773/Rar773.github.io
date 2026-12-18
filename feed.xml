@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 19:50:43 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 20:00:50 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>China closes in on Musk with successful vertical landing tests of the Firebird-6 rocket</title>
+      <link>https://n.instantnews24.net/n/4860</link>
+      <guid isPermaLink="false">instantnews-4860</guid>
+      <pubDate>Fri, 18 Dec 2026 20:00:50 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>The tests mark a significant milestone in China&#x27;s space exploration efforts. They show the country&#x27;s advances in rocket technology and its ambitions in the competitive space industry.</description>
+    </item>
     <item>
       <title>South Korea&#x27;s President Lee: BoK rate policy independence to be guaranteed; independence not basis for relocation exception</title>
       <link>https://n.instantnews24.net/n/4859</link>
@@ -429,14 +437,6 @@ He argues that such declines could jeopardize OpenAI&#x27;s ability to go public
 These are Gave&#x27;s forecasts, not established outcomes.
 Chinese competition threatens AI profits — $NVDA $AAPL $MU $TSM
 Gave believes </description>
-    </item>
-    <item>
-      <title>US cybersecurity stocks climb: SentinelOne is up 7%, while CrowdStrike, Zscaler and Palo Alto Networks have each gained 6%.</title>
-      <link>https://n.instantnews24.net/n/4810</link>
-      <guid isPermaLink="false">instantnews-4810</guid>
-      <pubDate>Fri, 18 Dec 2026 14:52:42 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>US cybersecurity stocks climb: SentinelOne is up 7%, while CrowdStrike, Zscaler and Palo Alto Networks have each gained 6%.</description>
     </item>
   </channel>
 </rss>
