@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 06:06:43 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 06:19:45 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>British passenger car production has dropped to its lowest level since 1952.</title>
+      <link>https://n.instantnews24.net/n/4732</link>
+      <guid isPermaLink="false">instantnews-4732</guid>
+      <pubDate>Fri, 18 Dec 2026 06:19:45 +0000</pubDate>
+      <category>other</category>
+      <description>The decline highlights significant challenges facing the automotive industry as it navigates a complex landscape.</description>
+    </item>
+    <item>
+      <title>Russia&#x27;s Central Bank plans to hold its interest rate steady for a third straight meeting</title>
+      <link>https://n.instantnews24.net/n/4731</link>
+      <guid isPermaLink="false">instantnews-4731</guid>
+      <pubDate>Fri, 18 Dec 2026 06:13:01 +0000</pubDate>
+      <category>fed</category>
+      <description>It may consider resuming monetary policy tightening after President Vladimir Putin approved its recent decisions.</description>
+    </item>
     <item>
       <title>Traders are positioning for more interest rate hikes from the Bank of England</title>
       <link>https://n.instantnews24.net/n/4730</link>
@@ -392,22 +408,6 @@
       <pubDate>Thu, 17 Dec 2026 22:52:10 +0000</pubDate>
       <category>other</category>
       <description>IMF: executive board completes initial review of 36-month extended fund facility for Bolivia</description>
-    </item>
-    <item>
-      <title>Alkaidsemi Shanghai Technologies plans 18.9 million h-shares in global offering</title>
-      <link>https://n.instantnews24.net/n/4682</link>
-      <guid isPermaLink="false">instantnews-4682</guid>
-      <pubDate>Thu, 17 Dec 2026 22:35:54 +0000</pubDate>
-      <category>markets</category>
-      <description>Alkaidsemi Shanghai Technologies plans 18.9 million h-shares in global offering</description>
-    </item>
-    <item>
-      <title>Claude: certified queries and live sharing in Claude data now broadly accessible - website</title>
-      <link>https://n.instantnews24.net/n/4681</link>
-      <guid isPermaLink="false">instantnews-4681</guid>
-      <pubDate>Thu, 17 Dec 2026 22:33:52 +0000</pubDate>
-      <category>other</category>
-      <description>Claude: certified queries and live sharing in Claude data now broadly accessible - website</description>
     </item>
   </channel>
 </rss>
