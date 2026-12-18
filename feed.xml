@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 13:55:54 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 14:09:51 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Spot silver slides almost 3% to $42.11/oz</title>
+      <link>https://n.instantnews24.net/n/4801</link>
+      <guid isPermaLink="false">instantnews-4801</guid>
+      <pubDate>Fri, 18 Dec 2026 14:09:51 +0000</pubDate>
+      <category>other</category>
+      <description>Spot silver slides almost 3% to $42.11/oz</description>
+    </item>
+    <item>
+      <title>🚨 Zelensky: any ceasefire must cover the Black Sea too</title>
+      <link>https://n.instantnews24.net/n/4800</link>
+      <guid isPermaLink="false">instantnews-4800</guid>
+      <pubDate>Fri, 18 Dec 2026 14:07:56 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Dmitry Peskov said yesterday that the temporary truce would apply to the Black Sea area, provided Kyiv refrains from launching strikes there.</description>
+    </item>
     <item>
       <title>A China-based researcher says OpenAI&#x27;s GPT-6.3 Astra helped him find a theoretical method for cracking the cryptography that secures Bitcoin. $BTC</title>
       <link>https://n.instantnews24.net/n/4799</link>
@@ -413,22 +429,6 @@ Zakharova further claimed that French military personnel in Ukraine are carrying
       <pubDate>Fri, 18 Dec 2026 10:00:01 +0000</pubDate>
       <category>fed</category>
       <description>ECB Rehn: Thursday&#x27;s hike was a measured, precautionary move.</description>
-    </item>
-    <item>
-      <title>ECB Rehn: not seen clear signs of high energy prices spreading to other prices, wages.</title>
-      <link>https://n.instantnews24.net/n/4751</link>
-      <guid isPermaLink="false">instantnews-4751</guid>
-      <pubDate>Fri, 18 Dec 2026 09:55:57 +0000</pubDate>
-      <category>fed</category>
-      <description>ECB Rehn: not seen clear signs of high energy prices spreading to other prices, wages.</description>
-    </item>
-    <item>
-      <title>📉 UBS Global Wealth Management has lowered its forecast for the S&amp;P 500 index at the end of 2027 to 7,700, down from a previous estimate of 8,200.</title>
-      <link>https://n.instantnews24.net/n/4750</link>
-      <guid isPermaLink="false">instantnews-4750</guid>
-      <pubDate>Fri, 18 Dec 2026 09:44:13 +0000</pubDate>
-      <category>markets</category>
-      <description>📉 UBS Global Wealth Management has lowered its forecast for the S&amp;P 500 index at the end of 2027 to 7,700, down from a previous estimate of 8,200.</description>
     </item>
   </channel>
 </rss>
