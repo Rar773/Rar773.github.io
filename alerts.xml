@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 10:30:31 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:16:27 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Nabiullina: Russia&#x27;s central bank may keep cutting rates if inflation acceleration proves temporary</title>
+      <link>https://n.instantnews24.net/n/4772</link>
+      <guid isPermaLink="false">instantnews-4772</guid>
+      <pubDate>Fri, 18 Dec 2026 12:16:27 +0000</pubDate>
+      <category>fed</category>
+      <description>Russia&#x27;s Central Bank Governor Elvira Nabiullina said the bank may continue lowering interest rates if upcoming meetings confirm that the inflation acceleration is temporary. If there are no signs of inflation slowing in the near term, that could point to no room for rate cuts in 2027, or even a need for hikes.</description>
+    </item>
     <item>
       <title>🚨 Russian Interest Rate Decision Actual 14.00% (Forecast 14%, Previous 14.00%)</title>
       <link>https://n.instantnews24.net/n/4758</link>
@@ -240,14 +248,6 @@
       <pubDate>Mon, 14 Dec 2026 09:00:54 +0000</pubDate>
       <category>markets</category>
       <description>The tech giant stresses that regulation is needed to ensure artificial intelligence is developed and deployed responsibly. With concerns about AI&#x27;s impact rising, Microsoft is pushing for prompt action to protect the public interest and set a framework for innovation.</description>
-    </item>
-    <item>
-      <title>🚨 Iran widens tanker attacks beyond the Strait of Hormuz, putting Persian Gulf oil exports at risk</title>
-      <link>https://n.instantnews24.net/n/3723</link>
-      <guid isPermaLink="false">instantnews-3723</guid>
-      <pubDate>Mon, 14 Dec 2026 07:05:31 +0000</pubDate>
-      <category>energy</category>
-      <description>Oil exports from the Persian Gulf are starting to decline again as a result.</description>
     </item>
   </channel>
 </rss>

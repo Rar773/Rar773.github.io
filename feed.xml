@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 12:02:02 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:20:33 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Central Bank of Russia head Elvira Nabiullina signals a rate hike may be needed if the economy moves into an inflationary scenario.</title>
+      <link>https://n.instantnews24.net/n/4773</link>
+      <guid isPermaLink="false">instantnews-4773</guid>
+      <pubDate>Fri, 18 Dec 2026 12:20:33 +0000</pubDate>
+      <category>fed</category>
+      <description>Central Bank of Russia head Elvira Nabiullina signals a rate hike may be needed if the economy moves into an inflationary scenario.</description>
+    </item>
+    <item>
+      <title>🚨 Nabiullina: Russia&#x27;s central bank may keep cutting rates if inflation acceleration proves temporary</title>
+      <link>https://n.instantnews24.net/n/4772</link>
+      <guid isPermaLink="false">instantnews-4772</guid>
+      <pubDate>Fri, 18 Dec 2026 12:16:27 +0000</pubDate>
+      <category>fed</category>
+      <description>Russia&#x27;s Central Bank Governor Elvira Nabiullina said the bank may continue lowering interest rates if upcoming meetings confirm that the inflation acceleration is temporary. If there are no signs of inflation slowing in the near term, that could point to no room for rate cuts in 2027, or even a need for hikes.</description>
+    </item>
     <item>
       <title>ECB’s Wunsch: More tightening may be needed to hit 2% goal.</title>
       <link>https://n.instantnews24.net/n/4771</link>
@@ -401,22 +417,6 @@ Zakharova further claimed that French military personnel in Ukraine are carrying
       <pubDate>Fri, 18 Dec 2026 05:35:05 +0000</pubDate>
       <category>other</category>
       <description>Huawei aims to deliver more than 2 million AI chips by 2027</description>
-    </item>
-    <item>
-      <title>Micron Technology fell 7% after its earnings reports, while Nike dropped 2%.</title>
-      <link>https://n.instantnews24.net/n/4723</link>
-      <guid isPermaLink="false">instantnews-4723</guid>
-      <pubDate>Fri, 18 Dec 2026 05:27:39 +0000</pubDate>
-      <category>other</category>
-      <description>Micron Technology fell 7% after its earnings reports, while Nike dropped 2%.</description>
-    </item>
-    <item>
-      <title>Trump backs Rubio and Vance as joint candidates in the presidential election.</title>
-      <link>https://n.instantnews24.net/n/4722</link>
-      <guid isPermaLink="false">instantnews-4722</guid>
-      <pubDate>Fri, 18 Dec 2026 05:25:54 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Trump backs Rubio and Vance as joint candidates in the presidential election.</description>
     </item>
   </channel>
 </rss>
