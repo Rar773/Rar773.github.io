@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 09:40:04 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 09:44:13 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>📉 UBS Global Wealth Management has lowered its forecast for the S&amp;P 500 index at the end of 2027 to 7,700, down from a previous estimate of 8,200.</title>
+      <link>https://n.instantnews24.net/n/4750</link>
+      <guid isPermaLink="false">instantnews-4750</guid>
+      <pubDate>Fri, 18 Dec 2026 09:44:13 +0000</pubDate>
+      <category>markets</category>
+      <description>📉 UBS Global Wealth Management has lowered its forecast for the S&amp;P 500 index at the end of 2027 to 7,700, down from a previous estimate of 8,200.</description>
+    </item>
+    <item>
+      <title>Russian Foreign Ministry says confiscating Russia&#x27;s assets in Europe will be treated as theft</title>
+      <link>https://n.instantnews24.net/n/4749</link>
+      <guid isPermaLink="false">instantnews-4749</guid>
+      <pubDate>Fri, 18 Dec 2026 09:41:31 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Russian Foreign Ministry says confiscating Russia&#x27;s assets in Europe will be treated as theft</description>
+    </item>
     <item>
       <title>Russian Foreign Ministry says Western European countries&#x27; increased arms supplies to Ukraine contradict their stated goal of securing a seat at the negotiating table to resolve the Ukrainian conflict.</title>
       <link>https://n.instantnews24.net/n/4748</link>
@@ -392,22 +408,6 @@
       <pubDate>Fri, 18 Dec 2026 02:54:08 +0000</pubDate>
       <category>other</category>
       <description>Dollar/yen last slips 0.32% to 161</description>
-    </item>
-    <item>
-      <title>Dollar/yen extends losses, last down 0.25% at 161.110</title>
-      <link>https://n.instantnews24.net/n/4700</link>
-      <guid isPermaLink="false">instantnews-4700</guid>
-      <pubDate>Fri, 18 Dec 2026 02:22:37 +0000</pubDate>
-      <category>markets</category>
-      <description>Dollar/yen extends losses, last down 0.25% at 161.110</description>
-    </item>
-    <item>
-      <title>South Korea government approves $7.6 billion transfer to US for Texas power plant investment: industry ministry</title>
-      <link>https://n.instantnews24.net/n/4699</link>
-      <guid isPermaLink="false">instantnews-4699</guid>
-      <pubDate>Fri, 18 Dec 2026 02:05:20 +0000</pubDate>
-      <category>other</category>
-      <description>South Korea government approves $7.6 billion transfer to US for Texas power plant investment: industry ministry</description>
     </item>
   </channel>
 </rss>
