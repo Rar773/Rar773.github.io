@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 03:39:53 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 04:31:26 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Bitcoin developers unveil Waystone project, a proposal to upgrade the network&#x27;s cryptography for quantum resistance $BTC</title>
+      <link>https://n.instantnews24.net/n/4715</link>
+      <guid isPermaLink="false">instantnews-4715</guid>
+      <pubDate>Fri, 18 Dec 2026 04:31:26 +0000</pubDate>
+      <category>crypto</category>
+      <description>Bitcoin developers unveil Waystone project, a proposal to upgrade the network&#x27;s cryptography for quantum resistance $BTC</description>
+    </item>
     <item>
       <title>China finance ministry offers 3-year bonds at 1.0289% yield: traders</title>
       <link>https://n.instantnews24.net/n/4714</link>
@@ -411,14 +419,6 @@ Cloud Memory Revenue $20.91B, est. $17.52B
 Automotive &amp; Embedded Revenue $8.32B, est. $6.54B
 Mobile &amp; Client Revenue $13.49B, est. $14.16B
 Sees Q2 Adjusted Revenue $68B ± $1.5B</description>
-    </item>
-    <item>
-      <title>US Senators probe &#x27;favored&#x27; SpaceX treatment in broadband program. $SPCX</title>
-      <link>https://n.instantnews24.net/n/4665</link>
-      <guid isPermaLink="false">instantnews-4665</guid>
-      <pubDate>Thu, 17 Dec 2026 20:49:09 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>US Senators probe &#x27;favored&#x27; SpaceX treatment in broadband program. $SPCX</description>
     </item>
   </channel>
 </rss>
