@@ -6,9 +6,49 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 21:16:07 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:31:22 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Trump, asked about a possible Cuba operation: Don&#x27;t want to discuss</title>
+      <link>https://n.instantnews24.net/n/4872</link>
+      <guid isPermaLink="false">instantnews-4872</guid>
+      <pubDate>Fri, 18 Dec 2026 21:31:22 +0000</pubDate>
+      <category>other</category>
+      <description>Trump, asked about a possible Cuba operation: Don&#x27;t want to discuss</description>
+    </item>
+    <item>
+      <title>Trump on Cuba: You&#x27;ll be seeing results as opposed to talk.</title>
+      <link>https://n.instantnews24.net/n/4871</link>
+      <guid isPermaLink="false">instantnews-4871</guid>
+      <pubDate>Fri, 18 Dec 2026 21:31:22 +0000</pubDate>
+      <category>other</category>
+      <description>Trump on Cuba: You&#x27;ll be seeing results as opposed to talk.</description>
+    </item>
+    <item>
+      <title>Trump on Iran: We want to finish off, and we&#x27;ll have no trouble</title>
+      <link>https://n.instantnews24.net/n/4870</link>
+      <guid isPermaLink="false">instantnews-4870</guid>
+      <pubDate>Fri, 18 Dec 2026 21:30:21 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Trump on Iran: We want to finish off, and we&#x27;ll have no trouble</description>
+    </item>
+    <item>
+      <title>Trump on AI Guardrails: DOJ is our automatic guardrail</title>
+      <link>https://n.instantnews24.net/n/4869</link>
+      <guid isPermaLink="false">instantnews-4869</guid>
+      <pubDate>Fri, 18 Dec 2026 21:24:15 +0000</pubDate>
+      <category>other</category>
+      <description>Trump on AI Guardrails: DOJ is our automatic guardrail</description>
+    </item>
+    <item>
+      <title>Trump on AI Guardrails: We&#x27;ll work on it in a bipartisan way</title>
+      <link>https://n.instantnews24.net/n/4868</link>
+      <guid isPermaLink="false">instantnews-4868</guid>
+      <pubDate>Fri, 18 Dec 2026 21:23:14 +0000</pubDate>
+      <category>other</category>
+      <description>Trump on AI Guardrails: We&#x27;ll work on it in a bipartisan way</description>
+    </item>
     <item>
       <title>Trump, asked on China trade truce: We&#x27;ll see about Jan. 10; we&#x27;re asking for certain things</title>
       <link>https://n.instantnews24.net/n/4867</link>
@@ -384,46 +424,6 @@ The reversal highlights the cost and complexity of reducing dependence on Chines
       <pubDate>Fri, 18 Dec 2026 15:49:52 +0000</pubDate>
       <category>other</category>
       <description>Bessent maintains his earlier remarks about Lutnick</description>
-    </item>
-    <item>
-      <title>Euro slips 0.50% to $1.0673</title>
-      <link>https://n.instantnews24.net/n/4822</link>
-      <guid isPermaLink="false">instantnews-4822</guid>
-      <pubDate>Fri, 18 Dec 2026 15:34:44 +0000</pubDate>
-      <category>other</category>
-      <description>Euro slips 0.50% to $1.0673</description>
-    </item>
-    <item>
-      <title>MU shares plunge 10%</title>
-      <link>https://n.instantnews24.net/n/4821</link>
-      <guid isPermaLink="false">instantnews-4821</guid>
-      <pubDate>Fri, 18 Dec 2026 15:07:00 +0000</pubDate>
-      <category>markets</category>
-      <description>Investors are watching closely as the market reacts. More developments are expected in the coming days.</description>
-    </item>
-    <item>
-      <title>University Michigan Expectations Final Actual 58.7 (Forecast 58.6, Previous 58.8)</title>
-      <link>https://n.instantnews24.net/n/4820</link>
-      <guid isPermaLink="false">instantnews-4820</guid>
-      <pubDate>Fri, 18 Dec 2026 15:00:58 +0000</pubDate>
-      <category>markets</category>
-      <description>University Michigan Expectations Final Actual 58.7 (Forecast 58.6, Previous 58.8)</description>
-    </item>
-    <item>
-      <title>US Leading Index Change MoM Actual -0.5% (Forecast -0.1%, Previous -0.3%)</title>
-      <link>https://n.instantnews24.net/n/4819</link>
-      <guid isPermaLink="false">instantnews-4819</guid>
-      <pubDate>Fri, 18 Dec 2026 15:00:58 +0000</pubDate>
-      <category>markets</category>
-      <description>US Leading Index Change MoM Actual -0.5% (Forecast -0.1%, Previous -0.3%)</description>
-    </item>
-    <item>
-      <title>University Michigan Conditions Final Actual 52.9 (Forecast 50.8, Previous 50.8)</title>
-      <link>https://n.instantnews24.net/n/4818</link>
-      <guid isPermaLink="false">instantnews-4818</guid>
-      <pubDate>Fri, 18 Dec 2026 15:00:58 +0000</pubDate>
-      <category>markets</category>
-      <description>University Michigan Conditions Final Actual 52.9 (Forecast 50.8, Previous 50.8)</description>
     </item>
   </channel>
 </rss>
