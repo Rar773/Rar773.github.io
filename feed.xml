@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 05:15:44 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 05:25:54 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Trump backs Rubio and Vance as joint candidates in the presidential election.</title>
+      <link>https://n.instantnews24.net/n/4722</link>
+      <guid isPermaLink="false">instantnews-4722</guid>
+      <pubDate>Fri, 18 Dec 2026 05:25:54 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Trump backs Rubio and Vance as joint candidates in the presidential election.</description>
+    </item>
+    <item>
+      <title>New property sales fell across major cities overall, but demand rose in seven of them over the first eleven months of 2026, with the biggest gains of 25% to 40% in Chelyabinsk, Omsk, and Perm.</title>
+      <link>https://n.instantnews24.net/n/4721</link>
+      <guid isPermaLink="false">instantnews-4721</guid>
+      <pubDate>Fri, 18 Dec 2026 05:25:19 +0000</pubDate>
+      <category>other</category>
+      <description>In November, only Krasnodar saw an increase in primary housing sales.</description>
+    </item>
     <item>
       <title>Fesco expects container shipping volumes to rise</title>
       <link>https://n.instantnews24.net/n/4720</link>
@@ -392,24 +408,6 @@
       <pubDate>Thu, 17 Dec 2026 21:52:11 +0000</pubDate>
       <category>markets</category>
       <description>Micron has made advanced payments to ASML for litho tools $MU</description>
-    </item>
-    <item>
-      <title>FTC and DOJ seek to clear uncertainty about reporting requirements for &#x27;significant technology and talent transfers&#x27;.</title>
-      <link>https://n.instantnews24.net/n/4672</link>
-      <guid isPermaLink="false">instantnews-4672</guid>
-      <pubDate>Thu, 17 Dec 2026 21:47:06 +0000</pubDate>
-      <category>other</category>
-      <description>FTC and DOJ seek to clear uncertainty about reporting requirements for &#x27;significant technology and talent transfers&#x27;.</description>
-    </item>
-    <item>
-      <title>$NKE Nike Q2 2027 Earnings</title>
-      <link>https://n.instantnews24.net/n/4671</link>
-      <guid isPermaLink="false">instantnews-4671</guid>
-      <pubDate>Thu, 17 Dec 2026 21:16:37 +0000</pubDate>
-      <category>markets</category>
-      <description>EPS $0.37, saw $0.53 y/y
-Inventory $7.5B, est. $7.43B
-Gross margin 40.8%, saw 40.6% y/y</description>
     </item>
   </channel>
 </rss>
