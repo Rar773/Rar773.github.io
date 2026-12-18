@@ -6,9 +6,34 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 18:21:15 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 18:43:37 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Saudi-led coalition: Yemen&#x27;s Houthis attacked electricity distribution station in Jazan</title>
+      <link>https://n.instantnews24.net/n/4855</link>
+      <guid isPermaLink="false">instantnews-4855</guid>
+      <pubDate>Fri, 18 Dec 2026 18:43:37 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Saudi-led coalition: Yemen&#x27;s Houthis attacked electricity distribution station in Jazan</description>
+    </item>
+    <item>
+      <title>TRUMP RESIGNATION ODDS JUMP TO 33.4% $NVDA</title>
+      <link>https://n.instantnews24.net/n/4854</link>
+      <guid isPermaLink="false">instantnews-4854</guid>
+      <pubDate>Fri, 18 Dec 2026 18:41:53 +0000</pubDate>
+      <category>markets</category>
+      <description>Prediction markets now give a 33.4% probability that President Trump resigns before his term ends.
+The rise comes as the Senate reportedly voted 98–1 to override Trump&#x27;s veto of the Epstein Files bill, while congressional scrutiny of the administration&#x27;s ties to Nvidia continues to grow.</description>
+    </item>
+    <item>
+      <title>Ooredoo has paused talks to acquire a group of data centers in Indonesia after new US curbs on advanced AI chips</title>
+      <link>https://n.instantnews24.net/n/4853</link>
+      <guid isPermaLink="false">instantnews-4853</guid>
+      <pubDate>Fri, 18 Dec 2026 18:40:34 +0000</pubDate>
+      <category>other</category>
+      <description>Ooredoo has paused talks to acquire a group of data centers in Indonesia after new US curbs on advanced AI chips</description>
+    </item>
     <item>
       <title>Romanian Deputy Interior Minister: Two more ships were struck by drones late on Friday off romanian black sea coast</title>
       <link>https://n.instantnews24.net/n/4852</link>
@@ -419,30 +444,6 @@ MU shares drop 8% at the open after the company releases its latest report</desc
       <pubDate>Fri, 18 Dec 2026 14:37:04 +0000</pubDate>
       <category>geopolitics</category>
       <description>Zelensky says Witkoff will raise with Moscow the prospect of a continuous ceasefire running from December 24 to January 8.</description>
-    </item>
-    <item>
-      <title>CPC oil loadings surge as third mooring resumes; loadings hit 2.5m b/d this week - Port agents, tracking.</title>
-      <link>https://n.instantnews24.net/n/4805</link>
-      <guid isPermaLink="false">instantnews-4805</guid>
-      <pubDate>Fri, 18 Dec 2026 14:34:32 +0000</pubDate>
-      <category>energy</category>
-      <description>CPC oil loadings surge as third mooring resumes; loadings hit 2.5m b/d this week - Port agents, tracking.</description>
-    </item>
-    <item>
-      <title>China&#x27;s Foreign Ministry: We&#x27;re strongly dissatisfied with and firmly oppose Japan&#x27;s revised security documents, and have lodged solemn representations.</title>
-      <link>https://n.instantnews24.net/n/4804</link>
-      <guid isPermaLink="false">instantnews-4804</guid>
-      <pubDate>Fri, 18 Dec 2026 14:32:30 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China&#x27;s Foreign Ministry: We&#x27;re strongly dissatisfied with and firmly oppose Japan&#x27;s revised security documents, and have lodged solemn representations.</description>
-    </item>
-    <item>
-      <title>US House has enough votes to pass Chinese car ban; voting continues.</title>
-      <link>https://n.instantnews24.net/n/4803</link>
-      <guid isPermaLink="false">instantnews-4803</guid>
-      <pubDate>Fri, 18 Dec 2026 14:24:22 +0000</pubDate>
-      <category>other</category>
-      <description>US House has enough votes to pass Chinese car ban; voting continues.</description>
     </item>
   </channel>
 </rss>
