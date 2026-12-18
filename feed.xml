@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 02:57:11 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 03:14:28 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 US Southcom: operation kills three narco-terrorists</title>
+      <link>https://n.instantnews24.net/n/4712</link>
+      <guid isPermaLink="false">instantnews-4712</guid>
+      <pubDate>Fri, 18 Dec 2026 03:14:28 +0000</pubDate>
+      <category>other</category>
+      <description>US Southcom: operation kills three narco-terrorists</description>
+    </item>
+    <item>
+      <title>US Southcom: joint task force western hemisphere carried out lethal strike on fast vessel along narco-trafficking routes in Caribbean</title>
+      <link>https://n.instantnews24.net/n/4711</link>
+      <guid isPermaLink="false">instantnews-4711</guid>
+      <pubDate>Fri, 18 Dec 2026 03:14:28 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>US Southcom: joint task force western hemisphere carried out lethal strike on fast vessel along narco-trafficking routes in Caribbean</description>
+    </item>
     <item>
       <title>oj: underlying inflation expected to hold at about 2% level</title>
       <link>https://n.instantnews24.net/n/4710</link>
@@ -403,22 +419,6 @@ Sees Q2 Adjusted Revenue $68B ± $1.5B</description>
       <pubDate>Thu, 17 Dec 2026 20:11:31 +0000</pubDate>
       <category>other</category>
       <description>US money-market fund assets fall to $8.07 trillion at ICI.</description>
-    </item>
-    <item>
-      <title>Trump: Would veto democrats higher tax proposal.</title>
-      <link>https://n.instantnews24.net/n/4662</link>
-      <guid isPermaLink="false">instantnews-4662</guid>
-      <pubDate>Thu, 17 Dec 2026 20:06:26 +0000</pubDate>
-      <category>other</category>
-      <description>Trump: Would veto democrats higher tax proposal.</description>
-    </item>
-    <item>
-      <title>House China Panel Chair Moolenaar writes to data-labelling companies on China sales.</title>
-      <link>https://n.instantnews24.net/n/4661</link>
-      <guid isPermaLink="false">instantnews-4661</guid>
-      <pubDate>Thu, 17 Dec 2026 20:04:20 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>House China Panel Chair Moolenaar writes to data-labelling companies on China sales.</description>
     </item>
   </channel>
 </rss>
