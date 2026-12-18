@@ -6,9 +6,44 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 11:45:55 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:02:02 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>ECB’s Wunsch: More tightening may be needed to hit 2% goal.</title>
+      <link>https://n.instantnews24.net/n/4771</link>
+      <guid isPermaLink="false">instantnews-4771</guid>
+      <pubDate>Fri, 18 Dec 2026 12:02:02 +0000</pubDate>
+      <category>fed</category>
+      <description>ECB’s Wunsch: More tightening may be needed to hit 2% goal.</description>
+    </item>
+    <item>
+      <title>NABIULLINA SAYS &quot;GOOD DAY!</title>
+      <link>https://n.instantnews24.net/n/4770</link>
+      <guid isPermaLink="false">instantnews-4770</guid>
+      <pubDate>Fri, 18 Dec 2026 12:01:48 +0000</pubDate>
+      <category>other</category>
+      <description>NABIULLINA SAYS &quot;GOOD DAY!</description>
+    </item>
+    <item>
+      <title>GOLDMAN SACHS EXPECTS BRENT-WTI OIL PRICE GAP TO STAY WIDE THROUGH 2027 $GS</title>
+      <link>https://n.instantnews24.net/n/4769</link>
+      <guid isPermaLink="false">instantnews-4769</guid>
+      <pubDate>Fri, 18 Dec 2026 11:56:32 +0000</pubDate>
+      <category>energy</category>
+      <description>The Brent-WTI crude spread is holding near $8 per barrel, over twice its 2025 average, as shipping costs remain high.
+Goldman Sachs projects a $7/barrel spread in 2027, compared with about $5 priced into futures. Factoring in U.S.-Europe freight costs lifts its estimate to $9/barrel.
+Tanker shortages, ship-to-ship transfers and ongoing Strait of Hormuz disruptions continue to keep freight rates elevated.
+Goldman anticipates shipping costs easing in 2027 but staying above historical norms, especially in the first half.</description>
+    </item>
+    <item>
+      <title>Whales keep pulling BTC off exchanges, with nearly 8,000 BTC withdrawn in the last 24 hours. $BTC</title>
+      <link>https://n.instantnews24.net/n/4768</link>
+      <guid isPermaLink="false">instantnews-4768</guid>
+      <pubDate>Fri, 18 Dec 2026 11:53:07 +0000</pubDate>
+      <category>crypto</category>
+      <description>Historically, this trend has been seen as bullish for the cryptocurrency market.</description>
+    </item>
     <item>
       <title>$JPM - DIMON MOVES UP QUANTUM-RESISTANT ENCRYPTION GOAL TO JULY 2027</title>
       <link>https://n.instantnews24.net/n/4767</link>
@@ -382,38 +417,6 @@ Zakharova further claimed that French military personnel in Ukraine are carrying
       <pubDate>Fri, 18 Dec 2026 05:25:54 +0000</pubDate>
       <category>geopolitics</category>
       <description>Trump backs Rubio and Vance as joint candidates in the presidential election.</description>
-    </item>
-    <item>
-      <title>New property sales fell across major cities overall, but demand rose in seven of them over the first eleven months of 2026, with the biggest gains of 25% to 40% in Chelyabinsk, Omsk, and Perm.</title>
-      <link>https://n.instantnews24.net/n/4721</link>
-      <guid isPermaLink="false">instantnews-4721</guid>
-      <pubDate>Fri, 18 Dec 2026 05:25:19 +0000</pubDate>
-      <category>other</category>
-      <description>In November, only Krasnodar saw an increase in primary housing sales.</description>
-    </item>
-    <item>
-      <title>Fesco expects container shipping volumes to rise</title>
-      <link>https://n.instantnews24.net/n/4720</link>
-      <guid isPermaLink="false">instantnews-4720</guid>
-      <pubDate>Fri, 18 Dec 2026 05:15:44 +0000</pubDate>
-      <category>other</category>
-      <description>The company is optimistic about growth in the sector, reflecting broader trends in global trade.</description>
-    </item>
-    <item>
-      <title>Iran Threatens Tougher Peace Deal Terms If US Escalates Economic Pressure</title>
-      <link>https://n.instantnews24.net/n/4719</link>
-      <guid isPermaLink="false">instantnews-4719</guid>
-      <pubDate>Fri, 18 Dec 2026 05:11:03 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Iranian Foreign Minister Abbas Araghchi warned that Tehran will tighten the terms of its peace agreement with the United States if Washington keeps intensifying economic pressure on Iran.</description>
-    </item>
-    <item>
-      <title>Crimean Bridge reportedly attacked again</title>
-      <link>https://n.instantnews24.net/n/4718</link>
-      <guid isPermaLink="false">instantnews-4718</guid>
-      <pubDate>Fri, 18 Dec 2026 05:10:09 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Ukrainian media indicate the Crymean Bridge has been hit once more. Russia has not yet confirmed the incident.</description>
     </item>
   </channel>
 </rss>
