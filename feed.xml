@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 16:44:27 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 16:55:51 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Nvidia board told Congress that they were worried about a future without Huang. $NVDA</title>
+      <link>https://n.instantnews24.net/n/4837</link>
+      <guid isPermaLink="false">instantnews-4837</guid>
+      <pubDate>Fri, 18 Dec 2026 16:55:51 +0000</pubDate>
+      <category>markets</category>
+      <description>Nvidia board told Congress that they were worried about a future without Huang. $NVDA</description>
+    </item>
+    <item>
+      <title>Nvidia’s board tells Congress it had to bring Huang back $NVDA</title>
+      <link>https://n.instantnews24.net/n/4836</link>
+      <guid isPermaLink="false">instantnews-4836</guid>
+      <pubDate>Fri, 18 Dec 2026 16:54:50 +0000</pubDate>
+      <category>markets</category>
+      <description>Nvidia’s board tells Congress it had to bring Huang back $NVDA</description>
+    </item>
+    <item>
+      <title>ECB&#x27;s Moulin: Don&#x27;t see inflation spiral but must be vigilant.</title>
+      <link>https://n.instantnews24.net/n/4835</link>
+      <guid isPermaLink="false">instantnews-4835</guid>
+      <pubDate>Fri, 18 Dec 2026 16:53:49 +0000</pubDate>
+      <category>fed</category>
+      <description>ECB&#x27;s Moulin: Don&#x27;t see inflation spiral but must be vigilant.</description>
+    </item>
     <item>
       <title>$SPY $QQQ - RECORD $7.6 TRILLION OPTIONS EXPIRATION MEETS MAJOR INDEX REBALANCES</title>
       <link>https://n.instantnews24.net/n/4834</link>
@@ -413,30 +437,6 @@ He expects easing energy and tariff factors to help cool inflation</description>
       <pubDate>Fri, 18 Dec 2026 13:34:33 +0000</pubDate>
       <category>markets</category>
       <description>Openheimer raises Wells Fargo to outperform from perform $WFC</description>
-    </item>
-    <item>
-      <title>Oppenheimer cut Morgan Stanley Ratings to underperform from perform $MS</title>
-      <link>https://n.instantnews24.net/n/4787</link>
-      <guid isPermaLink="false">instantnews-4787</guid>
-      <pubDate>Fri, 18 Dec 2026 13:30:29 +0000</pubDate>
-      <category>markets</category>
-      <description>Oppenheimer cut Morgan Stanley Ratings to underperform from perform $MS</description>
-    </item>
-    <item>
-      <title>US Current Account Actual -361.4B (Forecast -339B, Previous -246.0B)</title>
-      <link>https://n.instantnews24.net/n/4786</link>
-      <guid isPermaLink="false">instantnews-4786</guid>
-      <pubDate>Fri, 18 Dec 2026 13:30:29 +0000</pubDate>
-      <category>markets</category>
-      <description>US Current Account Actual -361.4B (Forecast -339B, Previous -246.0B)</description>
-    </item>
-    <item>
-      <title>U.S. Q3 CURRENT ACCOUNT BALANCE -361.4 BLN DLRS (CONS -320.0 BLN) VS Q2 BALANCE -260.0 BLN (PREV -246.0 BLN)</title>
-      <link>https://n.instantnews24.net/n/4785</link>
-      <guid isPermaLink="false">instantnews-4785</guid>
-      <pubDate>Fri, 18 Dec 2026 13:30:27 +0000</pubDate>
-      <category>other</category>
-      <description>U.S. Q3 CURRENT ACCOUNT BALANCE -361.4 BLN DLRS (CONS -320.0 BLN) VS Q2 BALANCE -260.0 BLN (PREV -246.0 BLN)</description>
     </item>
   </channel>
 </rss>
