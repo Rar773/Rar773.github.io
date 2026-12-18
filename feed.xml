@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 02:05:20 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 02:22:37 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Dollar/yen extends losses, last down 0.25% at 161.110</title>
+      <link>https://n.instantnews24.net/n/4700</link>
+      <guid isPermaLink="false">instantnews-4700</guid>
+      <pubDate>Fri, 18 Dec 2026 02:22:37 +0000</pubDate>
+      <category>markets</category>
+      <description>Dollar/yen extends losses, last down 0.25% at 161.110</description>
+    </item>
     <item>
       <title>South Korea government approves $7.6 billion transfer to US for Texas power plant investment: industry ministry</title>
       <link>https://n.instantnews24.net/n/4699</link>
@@ -411,14 +419,6 @@ Sees Q2 Adjusted Revenue $68B ± $1.5B</description>
       <pubDate>Thu, 17 Dec 2026 19:45:01 +0000</pubDate>
       <category>other</category>
       <description>Trump: Lutnick defended himself very well.</description>
-    </item>
-    <item>
-      <title>Brent crude futures settle at $89.66/bbl, up $3.48, 4.04%</title>
-      <link>https://n.instantnews24.net/n/4650</link>
-      <guid isPermaLink="false">instantnews-4650</guid>
-      <pubDate>Thu, 17 Dec 2026 19:42:59 +0000</pubDate>
-      <category>energy</category>
-      <description>Brent crude futures settle at $89.66/bbl, up $3.48, 4.04%</description>
     </item>
   </channel>
 </rss>
