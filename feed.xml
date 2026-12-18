@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 05:02:08 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 05:15:44 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Fesco expects container shipping volumes to rise</title>
+      <link>https://n.instantnews24.net/n/4720</link>
+      <guid isPermaLink="false">instantnews-4720</guid>
+      <pubDate>Fri, 18 Dec 2026 05:15:44 +0000</pubDate>
+      <category>other</category>
+      <description>The company is optimistic about growth in the sector, reflecting broader trends in global trade.</description>
+    </item>
+    <item>
+      <title>Iran Threatens Tougher Peace Deal Terms If US Escalates Economic Pressure</title>
+      <link>https://n.instantnews24.net/n/4719</link>
+      <guid isPermaLink="false">instantnews-4719</guid>
+      <pubDate>Fri, 18 Dec 2026 05:11:03 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Iranian Foreign Minister Abbas Araghchi warned that Tehran will tighten the terms of its peace agreement with the United States if Washington keeps intensifying economic pressure on Iran.</description>
+    </item>
+    <item>
+      <title>Crimean Bridge reportedly attacked again</title>
+      <link>https://n.instantnews24.net/n/4718</link>
+      <guid isPermaLink="false">instantnews-4718</guid>
+      <pubDate>Fri, 18 Dec 2026 05:10:09 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Ukrainian media indicate the Crymean Bridge has been hit once more. Russia has not yet confirmed the incident.</description>
+    </item>
     <item>
       <title>Jpmorgan&#x27;s Dimon tells bank CEOs he targets July for post-quantum encryption readiness</title>
       <link>https://n.instantnews24.net/n/4717</link>
@@ -386,30 +410,6 @@
       <description>EPS $0.37, saw $0.53 y/y
 Inventory $7.5B, est. $7.43B
 Gross margin 40.8%, saw 40.6% y/y</description>
-    </item>
-    <item>
-      <title>Micron still sees tight supply-demand conditions in 2027, 2028 $MU</title>
-      <link>https://n.instantnews24.net/n/4670</link>
-      <guid isPermaLink="false">instantnews-4670</guid>
-      <pubDate>Thu, 17 Dec 2026 21:15:34 +0000</pubDate>
-      <category>markets</category>
-      <description>Micron still sees tight supply-demand conditions in 2027, 2028 $MU</description>
-    </item>
-    <item>
-      <title>Micron: Industry data center demand projection for DRAM has strengthened above prior estimates for both calendar 2027 and 2028 $MU</title>
-      <link>https://n.instantnews24.net/n/4669</link>
-      <guid isPermaLink="false">instantnews-4669</guid>
-      <pubDate>Thu, 17 Dec 2026 21:13:32 +0000</pubDate>
-      <category>markets</category>
-      <description>Micron: Industry data center demand projection for DRAM has strengthened above prior estimates for both calendar 2027 and 2028 $MU</description>
-    </item>
-    <item>
-      <title>Micron: Continuing to monitor export control licensing, data center regulations &amp; financing, consumer market weakness, which impacted demand outlook $MU</title>
-      <link>https://n.instantnews24.net/n/4668</link>
-      <guid isPermaLink="false">instantnews-4668</guid>
-      <pubDate>Thu, 17 Dec 2026 21:12:31 +0000</pubDate>
-      <category>markets</category>
-      <description>Micron: Continuing to monitor export control licensing, data center regulations &amp; financing, consumer market weakness, which impacted demand outlook $MU</description>
     </item>
   </channel>
 </rss>
