@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 00:01:18 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:15:32 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>China PBOC likely to set yuan midpoint at 6.7015 per dollar: estimate</title>
+      <link>https://n.instantnews24.net/n/4695</link>
+      <guid isPermaLink="false">instantnews-4695</guid>
+      <pubDate>Fri, 18 Dec 2026 00:15:32 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China PBOC likely to set yuan midpoint at 6.7015 per dollar: estimate</description>
+    </item>
+    <item>
+      <title>IMF: agreements with Jordan to provide about $130 million under fund and about $158 million under facility</title>
+      <link>https://n.instantnews24.net/n/4694</link>
+      <guid isPermaLink="false">instantnews-4694</guid>
+      <pubDate>Fri, 18 Dec 2026 00:13:30 +0000</pubDate>
+      <category>other</category>
+      <description>IMF: agreements with Jordan to provide about $130 million under fund and about $158 million under facility</description>
+    </item>
+    <item>
+      <title>IMF completes sixth review under extended fund facility and third review under resilience and sustainability facility arrangement for Jordan</title>
+      <link>https://n.instantnews24.net/n/4693</link>
+      <guid isPermaLink="false">instantnews-4693</guid>
+      <pubDate>Fri, 18 Dec 2026 00:12:29 +0000</pubDate>
+      <category>other</category>
+      <description>IMF completes sixth review under extended fund facility and third review under resilience and sustainability facility arrangement for Jordan</description>
+    </item>
     <item>
       <title>UK&#x27;s Miliband to pursue diplomatic solution to Iran conflict, restore safe navigation through Strait of Hormuz</title>
       <link>https://n.instantnews24.net/n/4692</link>
@@ -395,30 +419,6 @@ Sees Q2 Adjusted Revenue $68B ± $1.5B</description>
       <pubDate>Thu, 17 Dec 2026 19:32:49 +0000</pubDate>
       <category>markets</category>
       <description>Meta plans enterprise version of its Muse assistant $META</description>
-    </item>
-    <item>
-      <title>NYMEX WTI crude futures settle at $81.51 a barrel, up $3.17, 4.05%</title>
-      <link>https://n.instantnews24.net/n/4645</link>
-      <guid isPermaLink="false">instantnews-4645</guid>
-      <pubDate>Thu, 17 Dec 2026 19:31:48 +0000</pubDate>
-      <category>energy</category>
-      <description>NYMEX WTI crude futures settle at $81.51 a barrel, up $3.17, 4.05%</description>
-    </item>
-    <item>
-      <title>Optimism surges around Ethereum $ETH</title>
-      <link>https://n.instantnews24.net/n/4644</link>
-      <guid isPermaLink="false">instantnews-4644</guid>
-      <pubDate>Thu, 17 Dec 2026 19:25:23 +0000</pubDate>
-      <category>crypto</category>
-      <description>Vitalik Buterin announced that Ethereum will soon achieve quantum resistance. Afterward, S&amp;P Global gave Ethereum&#x27;s blockchain the highest security rating. The overall market then rebounded, all within a single day.</description>
-    </item>
-    <item>
-      <title>Iran&#x27;s foreign minister says no serious negotiation process with the US is under way at present</title>
-      <link>https://n.instantnews24.net/n/4643</link>
-      <guid isPermaLink="false">instantnews-4643</guid>
-      <pubDate>Thu, 17 Dec 2026 19:22:56 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Messages are being exchanged, but there is currently no serious negotiation process with the US, he says</description>
     </item>
   </channel>
 </rss>
