@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 17:49:44 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 18:02:57 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Hyperscale data&#x27;s alliance cloud services receives city approval to complete its Dowagiac, Michigan, AI data center</title>
+      <link>https://n.instantnews24.net/n/4850</link>
+      <guid isPermaLink="false">instantnews-4850</guid>
+      <pubDate>Fri, 18 Dec 2026 18:02:57 +0000</pubDate>
+      <category>markets</category>
+      <description>Hyperscale data&#x27;s alliance cloud services receives city approval to complete its Dowagiac, Michigan, AI data center</description>
+    </item>
+    <item>
+      <title>Hyperscale Data - Alliance Cloud services to begin energizing the Michigan facility.</title>
+      <link>https://n.instantnews24.net/n/4849</link>
+      <guid isPermaLink="false">instantnews-4849</guid>
+      <pubDate>Fri, 18 Dec 2026 18:02:57 +0000</pubDate>
+      <category>other</category>
+      <description>Hyperscale Data - Alliance Cloud services to begin energizing the Michigan facility.</description>
+    </item>
     <item>
       <title>The US adds Megaspeed International Indonesia to the entity list.</title>
       <link>https://n.instantnews24.net/n/4848</link>
@@ -424,22 +440,6 @@ MU shares drop 8% at the open after the company releases its latest report</desc
       <pubDate>Fri, 18 Dec 2026 14:09:51 +0000</pubDate>
       <category>other</category>
       <description>Spot silver slides almost 3% to $42.11/oz</description>
-    </item>
-    <item>
-      <title>🚨 Zelensky: any ceasefire must cover the Black Sea too</title>
-      <link>https://n.instantnews24.net/n/4800</link>
-      <guid isPermaLink="false">instantnews-4800</guid>
-      <pubDate>Fri, 18 Dec 2026 14:07:56 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Dmitry Peskov said yesterday that the temporary truce would apply to the Black Sea area, provided Kyiv refrains from launching strikes there.</description>
-    </item>
-    <item>
-      <title>A China-based researcher says OpenAI&#x27;s GPT-6.3 Astra helped him find a theoretical method for cracking the cryptography that secures Bitcoin. $BTC</title>
-      <link>https://n.instantnews24.net/n/4799</link>
-      <guid isPermaLink="false">instantnews-4799</guid>
-      <pubDate>Fri, 18 Dec 2026 13:55:54 +0000</pubDate>
-      <category>crypto</category>
-      <description>&quot;I don&#x27;t expect my work to have any immediate practical impact on the elliptic curve cryptography in use today.</description>
     </item>
   </channel>
 </rss>
