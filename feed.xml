@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 09:27:09 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 09:40:04 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Russian Foreign Ministry says Western European countries&#x27; increased arms supplies to Ukraine contradict their stated goal of securing a seat at the negotiating table to resolve the Ukrainian conflict.</title>
+      <link>https://n.instantnews24.net/n/4748</link>
+      <guid isPermaLink="false">instantnews-4748</guid>
+      <pubDate>Fri, 18 Dec 2026 09:40:04 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Russian Foreign Ministry says Western European countries&#x27; increased arms supplies to Ukraine contradict their stated goal of securing a seat at the negotiating table to resolve the Ukrainian conflict.</description>
+    </item>
     <item>
       <title>ECB&#x27;s Kocher signals a rate hike could be possible in 2027.</title>
       <link>https://n.instantnews24.net/n/4747</link>
@@ -400,14 +408,6 @@
       <pubDate>Fri, 18 Dec 2026 02:05:20 +0000</pubDate>
       <category>other</category>
       <description>South Korea government approves $7.6 billion transfer to US for Texas power plant investment: industry ministry</description>
-    </item>
-    <item>
-      <title>China ministry of industry and information technology: systematic, scientific and coordinated framework of industrial standards for humanoid robots to be established by 2028</title>
-      <link>https://n.instantnews24.net/n/4698</link>
-      <guid isPermaLink="false">instantnews-4698</guid>
-      <pubDate>Fri, 18 Dec 2026 01:16:32 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China ministry of industry and information technology: systematic, scientific and coordinated framework of industrial standards for humanoid robots to be established by 2028</description>
     </item>
   </channel>
 </rss>
