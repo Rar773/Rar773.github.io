@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 19:42:28 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 20:20:05 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>UAE president congratulates Eisenkot on becoming Israel&#x27;s new prime minister: UAE state news agency</title>
+      <link>https://n.instantnews24.net/n/4921</link>
+      <guid isPermaLink="false">instantnews-4921</guid>
+      <pubDate>Sat, 19 Dec 2026 20:20:05 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>UAE president congratulates Eisenkot on becoming Israel&#x27;s new prime minister: UAE state news agency</description>
+    </item>
+    <item>
+      <title>UAE president, Israel&#x27;s new PM Eisenkot hold phone call: UAE state news agency</title>
+      <link>https://n.instantnews24.net/n/4920</link>
+      <guid isPermaLink="false">instantnews-4920</guid>
+      <pubDate>Sat, 19 Dec 2026 20:18:03 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>UAE president, Israel&#x27;s new PM Eisenkot hold phone call: UAE state news agency</description>
+    </item>
     <item>
       <title>Saudi-led coalition: intercepts and destroys cruise missile launched by Yemen&#x27;s Houthis toward Riyadh region</title>
       <link>https://n.instantnews24.net/n/4919</link>
@@ -392,22 +408,6 @@
       <pubDate>Fri, 18 Dec 2026 21:31:22 +0000</pubDate>
       <category>other</category>
       <description>Trump, asked about a possible Cuba operation: Don&#x27;t want to discuss</description>
-    </item>
-    <item>
-      <title>Trump on Cuba: You&#x27;ll be seeing results as opposed to talk.</title>
-      <link>https://n.instantnews24.net/n/4871</link>
-      <guid isPermaLink="false">instantnews-4871</guid>
-      <pubDate>Fri, 18 Dec 2026 21:31:22 +0000</pubDate>
-      <category>other</category>
-      <description>Trump on Cuba: You&#x27;ll be seeing results as opposed to talk.</description>
-    </item>
-    <item>
-      <title>Trump on Iran: We want to finish off, and we&#x27;ll have no trouble</title>
-      <link>https://n.instantnews24.net/n/4870</link>
-      <guid isPermaLink="false">instantnews-4870</guid>
-      <pubDate>Fri, 18 Dec 2026 21:30:21 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Trump on Iran: We want to finish off, and we&#x27;ll have no trouble</description>
     </item>
   </channel>
 </rss>
