@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 08:24:12 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 11:00:57 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Senior US lawmaker Chris Coons: hearing on Iran war origins expected early in new Congress</title>
+      <link>https://n.instantnews24.net/n/4902</link>
+      <guid isPermaLink="false">instantnews-4902</guid>
+      <pubDate>Sat, 19 Dec 2026 11:00:57 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Senior US lawmaker Chris Coons: hearing on Iran war origins expected early in new Congress</description>
+    </item>
     <item>
       <title>Anthropic shares ended yesterday&#x27;s session up 12%, lifting the company&#x27;s market capitalization above $2 trillion.</title>
       <link>https://n.instantnews24.net/n/4901</link>
@@ -401,14 +409,6 @@ The rise comes as the Senate reportedly voted 98–1 to override Trump&#x27;s ve
       <pubDate>Fri, 18 Dec 2026 18:40:34 +0000</pubDate>
       <category>other</category>
       <description>Ooredoo has paused talks to acquire a group of data centers in Indonesia after new US curbs on advanced AI chips</description>
-    </item>
-    <item>
-      <title>Romanian Deputy Interior Minister: Two more ships were struck by drones late on Friday off romanian black sea coast</title>
-      <link>https://n.instantnews24.net/n/4852</link>
-      <guid isPermaLink="false">instantnews-4852</guid>
-      <pubDate>Fri, 18 Dec 2026 18:21:15 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Romanian Deputy Interior Minister: Two more ships were struck by drones late on Friday off romanian black sea coast</description>
     </item>
   </channel>
 </rss>
