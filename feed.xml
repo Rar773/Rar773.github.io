@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 23:32:09 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 01:38:26 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Bitcoin hits $47,000 $BTC</title>
+      <link>https://n.instantnews24.net/n/4884</link>
+      <guid isPermaLink="false">instantnews-4884</guid>
+      <pubDate>Sat, 19 Dec 2026 01:38:26 +0000</pubDate>
+      <category>crypto</category>
+      <description>Bitcoin hits $47,000 $BTC</description>
+    </item>
     <item>
       <title>SEC scraps 21-year-old rule that required stock trades to match better prices available on other exchanges</title>
       <link>https://n.instantnews24.net/n/4883</link>
@@ -408,18 +416,6 @@ A detailed post-quantum migration roadmap is expected in late January 2027.</des
       <pubDate>Fri, 18 Dec 2026 16:53:49 +0000</pubDate>
       <category>fed</category>
       <description>ECB&#x27;s Moulin: Don&#x27;t see inflation spiral but must be vigilant.</description>
-    </item>
-    <item>
-      <title>$SPY $QQQ - RECORD $7.6 TRILLION OPTIONS EXPIRATION MEETS MAJOR INDEX REBALANCES</title>
-      <link>https://n.instantnews24.net/n/4834</link>
-      <guid isPermaLink="false">instantnews-4834</guid>
-      <pubDate>Fri, 18 Dec 2026 16:44:27 +0000</pubDate>
-      <category>markets</category>
-      <description>Wall Street faces an unusually large trading event at Friday&#x27;s close, with approximately $7.6 trillion in options notional value expiring alongside S&amp;P 500 and Nasdaq 100 rebalances.
-Nasdaq 100 additions: $ANT, $GM, $HLT, $KMB, $MDLN.
-Nasdaq 100 removals: $ALNY, $CRWV, $DXCM, $ODFL, $MCHP.
-Passive fund rebalancing, options hedging adjustments and closing-auction flows could amplify trading volumes and short-term volatility.
-The index changes take effect after Friday&#x27;s closing bell.</description>
     </item>
   </channel>
 </rss>
