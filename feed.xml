@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 01:47:34 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 02:28:14 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>FAA: ground stop at California&#x27;s LAX airport amid partial radar failure at SCT</title>
+      <link>https://n.instantnews24.net/n/4891</link>
+      <guid isPermaLink="false">instantnews-4891</guid>
+      <pubDate>Sat, 19 Dec 2026 02:28:14 +0000</pubDate>
+      <category>other</category>
+      <description>FAA: ground stop at California&#x27;s LAX airport amid partial radar failure at SCT</description>
+    </item>
     <item>
       <title>Anthropic limits model progress beyond Claude Opus 5.5 in large language model research</title>
       <link>https://n.instantnews24.net/n/4890</link>
@@ -404,14 +412,6 @@ The move raises scrutiny of Nvidia&#x27;s global supply chain and export complia
       <pubDate>Fri, 18 Dec 2026 17:01:57 +0000</pubDate>
       <category>markets</category>
       <description>Microsoft: Accelerating target to transition critical products and services to hybrid cryptography to end-2027 from 2029. $MSFT</description>
-    </item>
-    <item>
-      <title>OpenAI introduces ChatGPT for marketing</title>
-      <link>https://n.instantnews24.net/n/4841</link>
-      <guid isPermaLink="false">instantnews-4841</guid>
-      <pubDate>Fri, 18 Dec 2026 17:01:57 +0000</pubDate>
-      <category>other</category>
-      <description>OpenAI introduces ChatGPT for marketing</description>
     </item>
   </channel>
 </rss>
