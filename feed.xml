@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 02:28:14 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 03:18:03 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Trump, S.Korea president Lee reaffirm commitment to shipbuilding cooperation: S.Korea official</title>
+      <link>https://n.instantnews24.net/n/4893</link>
+      <guid isPermaLink="false">instantnews-4893</guid>
+      <pubDate>Sat, 19 Dec 2026 03:18:03 +0000</pubDate>
+      <category>other</category>
+      <description>Trump, S.Korea president Lee reaffirm commitment to shipbuilding cooperation: S.Korea official</description>
+    </item>
+    <item>
+      <title>Korea President Lee requested progress from Trump on nuclear-powered submarines, nuclear energy: S.Korea official</title>
+      <link>https://n.instantnews24.net/n/4892</link>
+      <guid isPermaLink="false">instantnews-4892</guid>
+      <pubDate>Sat, 19 Dec 2026 03:16:01 +0000</pubDate>
+      <category>energy</category>
+      <description>Korea President Lee requested progress from Trump on nuclear-powered submarines, nuclear energy: S.Korea official</description>
+    </item>
     <item>
       <title>FAA: ground stop at California&#x27;s LAX airport amid partial radar failure at SCT</title>
       <link>https://n.instantnews24.net/n/4891</link>
@@ -396,22 +412,6 @@ The move raises scrutiny of Nvidia&#x27;s global supply chain and export complia
       <pubDate>Fri, 18 Dec 2026 17:05:00 +0000</pubDate>
       <category>geopolitics</category>
       <description>Amazon taps Zipline for first drone delivery partnership $AMZN</description>
-    </item>
-    <item>
-      <title>Microsoft: To update technical guidance and mobilize field and partner ecosystem under move to post-quantum cryptography. $MSFT</title>
-      <link>https://n.instantnews24.net/n/4843</link>
-      <guid isPermaLink="false">instantnews-4843</guid>
-      <pubDate>Fri, 18 Dec 2026 17:01:57 +0000</pubDate>
-      <category>markets</category>
-      <description>Microsoft: To update technical guidance and mobilize field and partner ecosystem under move to post-quantum cryptography. $MSFT</description>
-    </item>
-    <item>
-      <title>Microsoft: Accelerating target to transition critical products and services to hybrid cryptography to end-2027 from 2029. $MSFT</title>
-      <link>https://n.instantnews24.net/n/4842</link>
-      <guid isPermaLink="false">instantnews-4842</guid>
-      <pubDate>Fri, 18 Dec 2026 17:01:57 +0000</pubDate>
-      <category>markets</category>
-      <description>Microsoft: Accelerating target to transition critical products and services to hybrid cryptography to end-2027 from 2029. $MSFT</description>
     </item>
   </channel>
 </rss>
