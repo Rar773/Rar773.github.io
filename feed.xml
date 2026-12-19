@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 03:20:05 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 03:32:17 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>FAA officials privately urge Alaska to assume some air traffic responsibilities</title>
+      <link>https://n.instantnews24.net/n/4895</link>
+      <guid isPermaLink="false">instantnews-4895</guid>
+      <pubDate>Sat, 19 Dec 2026 03:32:17 +0000</pubDate>
+      <category>other</category>
+      <description>FAA officials privately urge Alaska to assume some air traffic responsibilities</description>
+    </item>
     <item>
       <title>Trump reaffirms willingness to hold dialogue with North Korea: S.Korea official</title>
       <link>https://n.instantnews24.net/n/4894</link>
@@ -404,14 +412,6 @@ The move raises scrutiny of Nvidia&#x27;s global supply chain and export complia
       <pubDate>Fri, 18 Dec 2026 17:38:02 +0000</pubDate>
       <category>other</category>
       <description>Crimea hit by power outage</description>
-    </item>
-    <item>
-      <title>Quebec asks banks to prevent bond deal clashes with hyperscalers.</title>
-      <link>https://n.instantnews24.net/n/4845</link>
-      <guid isPermaLink="false">instantnews-4845</guid>
-      <pubDate>Fri, 18 Dec 2026 17:15:10 +0000</pubDate>
-      <category>markets</category>
-      <description>Quebec asks banks to prevent bond deal clashes with hyperscalers.</description>
     </item>
   </channel>
 </rss>
