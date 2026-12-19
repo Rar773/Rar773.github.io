@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 20:55:40 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 21:09:54 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>North Korean leader Kim Jong Un delivers key address at plenary meeting</title>
+      <link>https://n.instantnews24.net/n/4923</link>
+      <guid isPermaLink="false">instantnews-4923</guid>
+      <pubDate>Sat, 19 Dec 2026 21:09:54 +0000</pubDate>
+      <category>other</category>
+      <description>North Korean leader Kim Jong Un delivers key address at plenary meeting</description>
+    </item>
     <item>
       <title>Trump: asked John Solomon and his team to remain on job until January 28, 2027</title>
       <link>https://n.instantnews24.net/n/4922</link>
@@ -400,14 +408,6 @@
       <pubDate>Fri, 18 Dec 2026 21:35:26 +0000</pubDate>
       <category>other</category>
       <description>OpenAI reverses summer safety shake-up after researcher clashes</description>
-    </item>
-    <item>
-      <title>US Senate banking Chair asks Justice, Treasury, state departments, and CIA to preserve Nvidia, Megaspeed records - Committee Statement $NVDA</title>
-      <link>https://n.instantnews24.net/n/4873</link>
-      <guid isPermaLink="false">instantnews-4873</guid>
-      <pubDate>Fri, 18 Dec 2026 21:32:23 +0000</pubDate>
-      <category>markets</category>
-      <description>US Senate banking Chair asks Justice, Treasury, state departments, and CIA to preserve Nvidia, Megaspeed records - Committee Statement $NVDA</description>
     </item>
   </channel>
 </rss>
