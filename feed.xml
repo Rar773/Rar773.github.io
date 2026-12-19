@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 04:55:39 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 06:15:58 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Saudi civil defense issues warning over potential hazard in Jazan province</title>
+      <link>https://n.instantnews24.net/n/4897</link>
+      <guid isPermaLink="false">instantnews-4897</guid>
+      <pubDate>Sat, 19 Dec 2026 06:15:58 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Saudi civil defense issues warning over potential hazard in Jazan province</description>
+    </item>
     <item>
       <title>US State Department spokesman: used powers to notify Congress of 13 arms sales cases to 4 nations worth $7.775 billion</title>
       <link>https://n.instantnews24.net/n/4896</link>
@@ -404,14 +412,6 @@ The move raises scrutiny of Nvidia&#x27;s global supply chain and export complia
       <pubDate>Fri, 18 Dec 2026 17:49:44 +0000</pubDate>
       <category>other</category>
       <description>The US adds Megaspeed International Indonesia to the entity list.</description>
-    </item>
-    <item>
-      <title>US Commerce Department to add 47 entities to trade blacklist Friday, including China&#x27;s Alprotek Technology, UAE&#x27;s Phoenix Aviation, and Japanese, South Korean, Taiwanese firms</title>
-      <link>https://n.instantnews24.net/n/4847</link>
-      <guid isPermaLink="false">instantnews-4847</guid>
-      <pubDate>Fri, 18 Dec 2026 17:43:38 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>US Commerce Department to add 47 entities to trade blacklist Friday, including China&#x27;s Alprotek Technology, UAE&#x27;s Phoenix Aviation, and Japanese, South Korean, Taiwanese firms</description>
     </item>
   </channel>
 </rss>
