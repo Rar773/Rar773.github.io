@@ -1022,8 +1022,9 @@
         const today = new Date().toLocaleDateString('en-CA', { timeZone: 'America/New_York' });
         const day = d => { const x = new Date(d + 'T12:00:00Z'); return d === today ? 'Today' : x.toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', timeZone: 'UTC' }); };
         const when = { bmo: 'before open', amc: 'after close', tbd: '' };
-        const done = rows.filter(e => e.date <= today && ((e.result && e.result.eps) || e.move)).sort((a, b) => a.date === b.date ? (b.marketCap || 0) - (a.marketCap || 0) : (a.date < b.date ? 1 : -1)).slice(0, 4);
-        const up = rows.filter(e => e.date >= today && !done.includes(e)).slice(0, 8 - done.length);
+        const isDone = e => e.date <= today && ((e.result && e.result.eps) || e.move);
+        const up = rows.filter(e => e.date >= today && !isDone(e)).slice(0, 6);
+        const done = rows.filter(isDone).sort((a, b) => a.date === b.date ? (b.marketCap || 0) - (a.marketCap || 0) : (a.date < b.date ? 1 : -1)).slice(0, 8 - up.length);
         const card = e => {
           const r = e.result && e.result.eps, m = e.move;
           return '<a class="earn-c" href="' + (e.result ? 'https://n.instantnews24.net/n/' + e.result.id : '/earnings.html') + '"><b>$' + esc(e.symbol) + '</b><span class="n">' + esc(e.name) + '</span>' +
