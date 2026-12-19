@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 12:40:35 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 13:26:20 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Ukrainian military hits Ilsky oil refinery in Russia&#x27;s Krasnodar region: Ukrainian general staff</title>
+      <link>https://n.instantnews24.net/n/4904</link>
+      <guid isPermaLink="false">instantnews-4904</guid>
+      <pubDate>Sat, 19 Dec 2026 13:26:20 +0000</pubDate>
+      <category>energy</category>
+      <description>Ukrainian military hits Ilsky oil refinery in Russia&#x27;s Krasnodar region: Ukrainian general staff</description>
+    </item>
     <item>
       <title>Yemen&#x27;s Houthis say they struck three power plants in Saudi Arabia&#x27;s Jazan region, no Saudi confirmation</title>
       <link>https://n.instantnews24.net/n/4903</link>
@@ -400,15 +408,6 @@
       <pubDate>Fri, 18 Dec 2026 18:43:37 +0000</pubDate>
       <category>geopolitics</category>
       <description>Saudi-led coalition: Yemen&#x27;s Houthis attacked electricity distribution station in Jazan</description>
-    </item>
-    <item>
-      <title>TRUMP RESIGNATION ODDS JUMP TO 33.4% $NVDA</title>
-      <link>https://n.instantnews24.net/n/4854</link>
-      <guid isPermaLink="false">instantnews-4854</guid>
-      <pubDate>Fri, 18 Dec 2026 18:41:53 +0000</pubDate>
-      <category>markets</category>
-      <description>Prediction markets now give a 33.4% probability that President Trump resigns before his term ends.
-The rise comes as the Senate reportedly voted 98–1 to override Trump&#x27;s veto of the Epstein Files bill, while congressional scrutiny of the administration&#x27;s ties to Nvidia continues to grow.</description>
     </item>
   </channel>
 </rss>
