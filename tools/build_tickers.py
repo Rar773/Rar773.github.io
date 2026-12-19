@@ -32,11 +32,43 @@ CSS_EXTRA = """  <style>
     .tk-about h2 { font-size: 17px; margin: 0 0 8px; } .tk-about .dtext { margin: 0; line-height: 1.6; }
     .tk-upd { margin: 8px 0 0; font-size: 12px; color: var(--gray); }
     .rel h3 a { color: inherit; text-decoration: none; } .rel h3 a:hover { color: var(--red2); }
+    .tk-why { border-color: rgba(255,45,45,.35); }
+    .tk-why h2 { font-size: 18px; margin: 0 0 6px; }
+    .tk-move { font: 600 15px 'DM Mono', monospace; margin: 0 0 8px; } .tk-move.up { color: var(--green2); } .tk-move.down { color: var(--red2); }
+    .tk-why .dtext { margin: 0; line-height: 1.65; }
+    .tk-watch { display: inline-block; padding: 10px 14px; border-radius: 10px; border: 1px solid var(--border); color: var(--white); font-weight: 600; text-decoration: none; white-space: nowrap; }
+    .tk-watch:hover { border-color: rgba(255,45,45,.5); }
+    .tk-cta .tk-btns { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tk-movers { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+    .tk-movers a { font: 13px 'DM Mono', monospace; border: 1px solid var(--border); border-radius: 100px; padding: 6px 12px; text-decoration: none; color: var(--white); }
+    .tk-movers a.up b { color: var(--green2); } .tk-movers a.down b { color: var(--red2); }
   </style>
 """
 
 
 ABOUT = {}  # ticker -> {"name", "about", "updated_at"} from the bot (/api/ticker-about), 11 Dec 2026
+WHY = {}  # ticker -> latest {"day", "pct", "price", "text", "updated_at"} from /api/ticker-why (19 Dec 2026): stocks moving ≥ 3% on the day
+
+
+def why_block(t, label, kind):
+    """'Why is X down today?' — shown for today's move, or the last session's until the next one starts."""
+    w = WHY.get(t)
+    if not w:
+        return "", ""
+    day = datetime.date.fromisoformat(w["day"])
+    today = bd.to_et(datetime.datetime.now(datetime.timezone.utc).isoformat()).date()
+    if (today - day).days > 3:
+        return "", ""
+    up = float(w["pct"]) > 0
+    pct = f'{"+" if up else "−"}{abs(float(w["pct"])):.1f}%'
+    word = "stock" if kind == "stock" else "price"
+    if day == today:
+        q = f"Why is {label} {word} {'up' if up else 'down'} today?"
+    else:
+        q = f"Why did {label} {word} {'rise' if up else 'fall'} on {bd.short_date(day)}?"
+    html = (f'      <section class="dcard tk-why"><h2>{esc(q)}</h2><p class="tk-move {"up" if up else "down"}">{"📈" if up else "📉"} {pct} on the day · {esc(bd.short_date(day))}</p>'
+            f'<p class="dtext">{esc(w["text"])}</p><p class="tk-upd">From our own headlines · updated {esc(bd.hm(w["updated_at"]))}</p></section>\n')
+    return html, f"{q} {w['text']}"
 
 
 def name_of(t):
@@ -60,11 +92,14 @@ def ticker_page(t, n, rows):
     ab = ABOUT.get(t) or {}
     about = (ab.get("about") or "").strip()
     desc = (f"{nm} ({t}) news today: {about}" if about else f"Latest {nm} ({t}) news and market-moving headlines, as they happen. Most recent: {latest}")[:300]
+    why_html, why_desc = why_block(t, label, kind)
+    if why_desc:
+        desc = why_desc[:300]
     about_html = (f'      <section class="dcard tk-about"><h2>About {esc(label)}</h2><p class="dtext">{esc(about)}</p>'
                   f'<p class="tk-upd">Summary of our recent headlines · updated {esc(bd.short_date(bd.to_et(ab["updated_at"]).date()))}</p></section>\n') if about else ""
     body = (f'      <div class="dcrumb"><a href="/ticker/">Tickers</a> / {esc(t)}</div>\n'
-            + about_html +
-            f'      <div class="tk-cta"><p>🔔 Get every <b>{esc(label)}</b> headline as a private Telegram message — free.</p><a class="tk-btn" href="{BOT}?start=follow_{t}" target="_blank" rel="noopener">Get {esc(t)} alerts</a></div>\n'
+            + why_html + about_html +
+            f'      <div class="tk-cta"><p>🔔 Get every <b>{esc(label)}</b> headline as a private Telegram message — free.</p><div class="tk-btns"><a class="tk-btn" href="{BOT}?start=follow_{t}" target="_blank" rel="noopener">Get {esc(t)} alerts</a><a class="tk-watch" href="/watchlist.html?add={t}">★ Add to my watchlist</a></div></div>\n'
             f'      <section class="dcard">\n' + ("\n".join(items) or '        <p class="dtext">No headlines yet.</p>') + '\n      </section>\n'
             f'      <p class="dlinks">All market news live: <a href="/news.html">breaking news</a> · <a href="/calendar.html">economic calendar</a> · <a href="https://t.me/FastestNewsFeed" target="_blank" rel="noopener">Telegram @FastestNewsFeed</a> · <a href="/ticker/">all tickers</a></p>\n'
             '      <p class="dnote">Headlines as published by InstantNews, newest first, times in New York time (ET). News and information only — not financial advice.</p>')
@@ -82,6 +117,11 @@ def main():
                 ABOUT[a["ticker"]] = a
     except Exception as e:
         print("ticker about: not available", e)
+    try:
+        for w in bd.get("/api/ticker-why"):  # newest day first
+            WHY.setdefault(w["ticker"], w)
+    except Exception as e:
+        print("ticker why: not available", e)
     tickers = [x for x in bd.get("/api/tickers?min=3") if re.fullmatch(r"[A-Z]{1,5}", x.get("ticker") or "")][:200]
     built = []
     for x in tickers:
@@ -97,7 +137,16 @@ def main():
         built.append((t, x["n"], rows[0]["created_at"]))
     grid = "\n".join(f'          <div class="tk-card-wrap"><a href="/ticker/{t}.html"><b>{esc(t)}</b><span>{esc(name_of(t))} · {n} headlines</span></a>'
                      f'<button type="button" class="pk-chip" data-term="${esc(t)}" aria-pressed="false" aria-label="Alerts for {esc(t)}" title="Get {esc(t)} alerts on Telegram">🔔</button></div>' for t, n, _ in built)
-    body = (f'      <section class="dcard" data-picker><h2>Stocks &amp; crypto in the news</h2>\n'
+    have = {t for t, _, _ in built}
+    last_day = max((w["day"] for w in WHY.values()), default="")
+    mv = sorted([(t, w) for t, w in WHY.items() if w["day"] == last_day and t in have], key=lambda x: -abs(float(x[1]["pct"])))[:12]
+    movers = ""
+    if mv:
+        d = datetime.date.fromisoformat(last_day)
+        chips = "".join(f'<a class="{"up" if float(w["pct"]) > 0 else "down"}" href="/ticker/{t}.html">${esc(t)} <b>{"+" if float(w["pct"]) > 0 else "−"}{abs(float(w["pct"])):.1f}%</b></a>' for t, w in mv)
+        movers = (f'      <section class="dcard"><h2>Biggest movers — {esc(bd.short_date(d))}</h2><p class="dtext">Stocks that moved 3% or more, each with the reason from our headlines. Tap one to see why.</p>'
+                  f'<div class="tk-movers">{chips}</div></section>\n')
+    body = (movers + f'      <section class="dcard" data-picker><h2>Stocks &amp; crypto in the news</h2>\n'
             '        <p class="dtext" style="margin-bottom:14px">Open a ticker for its latest headlines — or tap 🔔 on the ones you want alerts for, add your own, and send them all to Telegram in one click. Free.</p>\n'
             f'        <div class="tk-grid">\n{grid}\n        </div>\n'
             '        <div class="pk-group"><div class="pk-label">Add your own ticker or word</div>\n'
