@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 13:33:27 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 13:58:52 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Yemen&#x27;s Houthis: hit al Madaya power station in Saudi Arabia&#x27;s Jazan region for second time; no Saudi confirmation</title>
+      <link>https://n.instantnews24.net/n/4907</link>
+      <guid isPermaLink="false">instantnews-4907</guid>
+      <pubDate>Sat, 19 Dec 2026 13:58:52 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Yemen&#x27;s Houthis: hit al Madaya power station in Saudi Arabia&#x27;s Jazan region for second time; no Saudi confirmation</description>
+    </item>
     <item>
       <title>Saudi civil defense issues warning of possible hazard in Najran province</title>
       <link>https://n.instantnews24.net/n/4906</link>
@@ -400,14 +408,6 @@
       <pubDate>Fri, 18 Dec 2026 19:48:19 +0000</pubDate>
       <category>markets</category>
       <description>Top Google AI researcher resigns, cautioning of an &quot;AI Chernobyl&quot; and calling for slower AI development. $GOOGL</description>
-    </item>
-    <item>
-      <title>Brent crude futures settle at $90.02/bbl, up 36 cents, 0.4%</title>
-      <link>https://n.instantnews24.net/n/4857</link>
-      <guid isPermaLink="false">instantnews-4857</guid>
-      <pubDate>Fri, 18 Dec 2026 19:43:36 +0000</pubDate>
-      <category>energy</category>
-      <description>Brent crude futures settle at $90.02/bbl, up 36 cents, 0.4%</description>
     </item>
   </channel>
 </rss>
