@@ -6,9 +6,57 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 01:38:26 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 01:47:34 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Anthropic limits model progress beyond Claude Opus 5.5 in large language model research</title>
+      <link>https://n.instantnews24.net/n/4890</link>
+      <guid isPermaLink="false">instantnews-4890</guid>
+      <pubDate>Sat, 19 Dec 2026 01:47:34 +0000</pubDate>
+      <category>other</category>
+      <description>Anthropic limits model progress beyond Claude Opus 5.5 in large language model research</description>
+    </item>
+    <item>
+      <title>Anthropic delays next major pretraining run by six weeks for security and alignment</title>
+      <link>https://n.instantnews24.net/n/4889</link>
+      <guid isPermaLink="false">instantnews-4889</guid>
+      <pubDate>Sat, 19 Dec 2026 01:46:33 +0000</pubDate>
+      <category>other</category>
+      <description>Anthropic delays next major pretraining run by six weeks for security and alignment</description>
+    </item>
+    <item>
+      <title>Anthropic: Blocked LLM research will revert to earlier Claude models in Anthropic apps</title>
+      <link>https://n.instantnews24.net/n/4888</link>
+      <guid isPermaLink="false">instantnews-4888</guid>
+      <pubDate>Sat, 19 Dec 2026 01:46:33 +0000</pubDate>
+      <category>other</category>
+      <description>Anthropic: Blocked LLM research will revert to earlier Claude models in Anthropic apps</description>
+    </item>
+    <item>
+      <title>Anthropic: expanding protections on Claude use for AI research</title>
+      <link>https://n.instantnews24.net/n/4887</link>
+      <guid isPermaLink="false">instantnews-4887</guid>
+      <pubDate>Sat, 19 Dec 2026 01:46:33 +0000</pubDate>
+      <category>other</category>
+      <description>Anthropic: expanding protections on Claude use for AI research</description>
+    </item>
+    <item>
+      <title>Anthropic introduces training adjustments to decelerate progress in public large language models</title>
+      <link>https://n.instantnews24.net/n/4886</link>
+      <guid isPermaLink="false">instantnews-4886</guid>
+      <pubDate>Sat, 19 Dec 2026 01:46:33 +0000</pubDate>
+      <category>other</category>
+      <description>Anthropic introduces training adjustments to decelerate progress in public large language models</description>
+    </item>
+    <item>
+      <title>Anthropic plans to block pretraining research in next Opus model for large language models</title>
+      <link>https://n.instantnews24.net/n/4885</link>
+      <guid isPermaLink="false">instantnews-4885</guid>
+      <pubDate>Sat, 19 Dec 2026 01:46:33 +0000</pubDate>
+      <category>other</category>
+      <description>Anthropic plans to block pretraining research in next Opus model for large language models</description>
+    </item>
     <item>
       <title>Bitcoin hits $47,000 $BTC</title>
       <link>https://n.instantnews24.net/n/4884</link>
@@ -364,58 +412,6 @@ The move raises scrutiny of Nvidia&#x27;s global supply chain and export complia
       <pubDate>Fri, 18 Dec 2026 17:01:57 +0000</pubDate>
       <category>other</category>
       <description>OpenAI introduces ChatGPT for marketing</description>
-    </item>
-    <item>
-      <title>Microsoft joins Post-Quantum Cryptography Alliance to form industry standard for changing cryptographic algorithms without rewriting applications. $MSFT</title>
-      <link>https://n.instantnews24.net/n/4840</link>
-      <guid isPermaLink="false">instantnews-4840</guid>
-      <pubDate>Fri, 18 Dec 2026 17:01:57 +0000</pubDate>
-      <category>markets</category>
-      <description>Microsoft joins Post-Quantum Cryptography Alliance to form industry standard for changing cryptographic algorithms without rewriting applications. $MSFT</description>
-    </item>
-    <item>
-      <title>$MSFT - MICROSOFT ACCELERATES POST-QUANTUM ENCRYPTION DEADLINE BY TWO YEARS</title>
-      <link>https://n.instantnews24.net/n/4839</link>
-      <guid isPermaLink="false">instantnews-4839</guid>
-      <pubDate>Fri, 18 Dec 2026 17:01:56 +0000</pubDate>
-      <category>markets</category>
-      <description>Microsoft is accelerating its transition to quantum-resistant cryptography, moving its deadline for critical products and services to end-2027 from 2029.
-The company is joining the Post-Quantum Cryptography Alliance to develop industry standards for switching encryption algorithms without rewriting applications.
-New security and quantum-readiness capabilities will launch in early 2027, including initiatives within Microsoft Security Exposure Management.
-Microsoft will also update technical guidance and coordinate with partners.
-A detailed post-quantum migration roadmap is expected in late January 2027.</description>
-    </item>
-    <item>
-      <title>Microsoft accelerates effort to ward off AI-assisted hacking. $MSFT</title>
-      <link>https://n.instantnews24.net/n/4838</link>
-      <guid isPermaLink="false">instantnews-4838</guid>
-      <pubDate>Fri, 18 Dec 2026 17:00:56 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Microsoft accelerates effort to ward off AI-assisted hacking. $MSFT</description>
-    </item>
-    <item>
-      <title>Nvidia board told Congress that they were worried about a future without Huang. $NVDA</title>
-      <link>https://n.instantnews24.net/n/4837</link>
-      <guid isPermaLink="false">instantnews-4837</guid>
-      <pubDate>Fri, 18 Dec 2026 16:55:51 +0000</pubDate>
-      <category>markets</category>
-      <description>Nvidia board told Congress that they were worried about a future without Huang. $NVDA</description>
-    </item>
-    <item>
-      <title>Nvidia’s board tells Congress it had to bring Huang back $NVDA</title>
-      <link>https://n.instantnews24.net/n/4836</link>
-      <guid isPermaLink="false">instantnews-4836</guid>
-      <pubDate>Fri, 18 Dec 2026 16:54:50 +0000</pubDate>
-      <category>markets</category>
-      <description>Nvidia’s board tells Congress it had to bring Huang back $NVDA</description>
-    </item>
-    <item>
-      <title>ECB&#x27;s Moulin: Don&#x27;t see inflation spiral but must be vigilant.</title>
-      <link>https://n.instantnews24.net/n/4835</link>
-      <guid isPermaLink="false">instantnews-4835</guid>
-      <pubDate>Fri, 18 Dec 2026 16:53:49 +0000</pubDate>
-      <category>fed</category>
-      <description>ECB&#x27;s Moulin: Don&#x27;t see inflation spiral but must be vigilant.</description>
     </item>
   </channel>
 </rss>
