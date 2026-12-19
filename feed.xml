@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 08:09:39 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 08:24:12 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Anthropic shares ended yesterday&#x27;s session up 12%, lifting the company&#x27;s market capitalization above $2 trillion.</title>
+      <link>https://n.instantnews24.net/n/4901</link>
+      <guid isPermaLink="false">instantnews-4901</guid>
+      <pubDate>Sat, 19 Dec 2026 08:24:12 +0000</pubDate>
+      <category>markets</category>
+      <description>Anthropic shares ended yesterday&#x27;s session up 12%, lifting the company&#x27;s market capitalization above $2 trillion.</description>
+    </item>
+    <item>
+      <title>Bitcoin tops $47,000, its highest level this week $BTC</title>
+      <link>https://n.instantnews24.net/n/4900</link>
+      <guid isPermaLink="false">instantnews-4900</guid>
+      <pubDate>Sat, 19 Dec 2026 08:16:49 +0000</pubDate>
+      <category>crypto</category>
+      <description>The cryptocurrency market remains in &quot;extreme fear,&quot; a condition that has historically pointed to bullish trends. JPMorgan previously noted a surge in record shorts on BlackRock&#x27;s IBIT spot BTC ETF, which further suggests a potentially positive outlook for Bitcoin.</description>
+    </item>
     <item>
       <title>U.S. aviation regulator pushes to shift some air traffic controller functions to artificial intelligence</title>
       <link>https://n.instantnews24.net/n/4899</link>
@@ -393,25 +409,6 @@ The rise comes as the Senate reportedly voted 98–1 to override Trump&#x27;s ve
       <pubDate>Fri, 18 Dec 2026 18:21:15 +0000</pubDate>
       <category>geopolitics</category>
       <description>Romanian Deputy Interior Minister: Two more ships were struck by drones late on Friday off romanian black sea coast</description>
-    </item>
-    <item>
-      <title>$NVDA - U.S. WIDENS AI CHIP BLACKLIST, TARGETS MEGASPEED</title>
-      <link>https://n.instantnews24.net/n/4851</link>
-      <guid isPermaLink="false">instantnews-4851</guid>
-      <pubDate>Fri, 18 Dec 2026 18:07:39 +0000</pubDate>
-      <category>markets</category>
-      <description>The Trump administration has blacklisted Megaspeed&#x27;s Indonesian affiliate along with dozens of other firms.
-The restrictions hit companies in China, Singapore, Malaysia, Brazil and other countries, limiting their access to advanced U.S. AI chips.
-Megaspeed was already blacklisted last month amid investigations into suspected Nvidia chip smuggling to China.
-The move raises scrutiny of Nvidia&#x27;s global supply chain and export compliance.</description>
-    </item>
-    <item>
-      <title>Hyperscale data&#x27;s alliance cloud services receives city approval to complete its Dowagiac, Michigan, AI data center</title>
-      <link>https://n.instantnews24.net/n/4850</link>
-      <guid isPermaLink="false">instantnews-4850</guid>
-      <pubDate>Fri, 18 Dec 2026 18:02:57 +0000</pubDate>
-      <category>markets</category>
-      <description>Hyperscale data&#x27;s alliance cloud services receives city approval to complete its Dowagiac, Michigan, AI data center</description>
     </item>
   </channel>
 </rss>
