@@ -861,7 +861,8 @@
     <a class="card-link" href="/earnings.html" style="display:inline-block;margin-top:18px">Full earnings calendar →</a>
     <style>
       .earn-sub { color: var(--gray); font-size: 14px; margin: -6px 0 18px; }
-      .earn-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+      .earn-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+      .earn-c { min-width: 0; } .earn-c .w, .earn-c .r, .earn-c .e { overflow-wrap: anywhere; }
       .earn-c { background: var(--bg2); border: 1px solid var(--border); border-radius: 12px; padding: 16px; text-decoration: none; color: inherit; display: flex; flex-direction: column; gap: 4px; transition: border-color .2s; }
       .earn-c:hover { border-color: rgba(255,45,45,.4); }
       .earn-c b { font: 600 18px 'DM Mono', monospace; color: var(--white); }
@@ -869,7 +870,7 @@
       .earn-c .w { font: 11px 'DM Mono', monospace; color: var(--gray); letter-spacing: .04em; text-transform: uppercase; margin-top: 6px; }
       .earn-c .e { font: 13px 'DM Mono', monospace; color: var(--gray); } .earn-c .e span { color: var(--white); }
       .earn-c .r { font: 12px 'DM Mono', monospace; margin-top: 4px; } .earn-c .r.beat { color: var(--green2); } .earn-c .r.miss { color: var(--red2); }
-      @media (max-width: 900px) { .earn-grid { grid-template-columns: 1fr 1fr; } }
+      @media (max-width: 900px) { .earn-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
     </style>
   </section>
 
