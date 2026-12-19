@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 20:20:05 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 20:55:40 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Trump: asked John Solomon and his team to remain on job until January 28, 2027</title>
+      <link>https://n.instantnews24.net/n/4922</link>
+      <guid isPermaLink="false">instantnews-4922</guid>
+      <pubDate>Sat, 19 Dec 2026 20:55:40 +0000</pubDate>
+      <category>other</category>
+      <description>Trump: asked John Solomon and his team to remain on job until January 28, 2027</description>
+    </item>
     <item>
       <title>UAE president congratulates Eisenkot on becoming Israel&#x27;s new prime minister: UAE state news agency</title>
       <link>https://n.instantnews24.net/n/4921</link>
@@ -400,14 +408,6 @@
       <pubDate>Fri, 18 Dec 2026 21:32:23 +0000</pubDate>
       <category>markets</category>
       <description>US Senate banking Chair asks Justice, Treasury, state departments, and CIA to preserve Nvidia, Megaspeed records - Committee Statement $NVDA</description>
-    </item>
-    <item>
-      <title>Trump, asked about a possible Cuba operation: Don&#x27;t want to discuss</title>
-      <link>https://n.instantnews24.net/n/4872</link>
-      <guid isPermaLink="false">instantnews-4872</guid>
-      <pubDate>Fri, 18 Dec 2026 21:31:22 +0000</pubDate>
-      <category>other</category>
-      <description>Trump, asked about a possible Cuba operation: Don&#x27;t want to discuss</description>
     </item>
   </channel>
 </rss>
