@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 08:01:18 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 08:09:39 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>U.S. aviation regulator pushes to shift some air traffic controller functions to artificial intelligence</title>
+      <link>https://n.instantnews24.net/n/4899</link>
+      <guid isPermaLink="false">instantnews-4899</guid>
+      <pubDate>Sat, 19 Dec 2026 08:09:39 +0000</pubDate>
+      <category>other</category>
+      <description>The move aims to improve efficiency and safety within the aviation industry.</description>
+    </item>
     <item>
       <title>Companies are strengthening security measures as AI-powered cyberattacks surge worldwide</title>
       <link>https://n.instantnews24.net/n/4898</link>
@@ -404,14 +412,6 @@ The move raises scrutiny of Nvidia&#x27;s global supply chain and export complia
       <pubDate>Fri, 18 Dec 2026 18:02:57 +0000</pubDate>
       <category>markets</category>
       <description>Hyperscale data&#x27;s alliance cloud services receives city approval to complete its Dowagiac, Michigan, AI data center</description>
-    </item>
-    <item>
-      <title>Hyperscale Data - Alliance Cloud services to begin energizing the Michigan facility.</title>
-      <link>https://n.instantnews24.net/n/4849</link>
-      <guid isPermaLink="false">instantnews-4849</guid>
-      <pubDate>Fri, 18 Dec 2026 18:02:57 +0000</pubDate>
-      <category>other</category>
-      <description>Hyperscale Data - Alliance Cloud services to begin energizing the Michigan facility.</description>
     </item>
   </channel>
 </rss>
