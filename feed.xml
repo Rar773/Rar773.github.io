@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 18:51:38 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 19:42:28 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Saudi-led coalition: intercepts and destroys cruise missile launched by Yemen&#x27;s Houthis toward Riyadh region</title>
+      <link>https://n.instantnews24.net/n/4919</link>
+      <guid isPermaLink="false">instantnews-4919</guid>
+      <pubDate>Sat, 19 Dec 2026 19:42:28 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Saudi-led coalition: intercepts and destroys cruise missile launched by Yemen&#x27;s Houthis toward Riyadh region</description>
+    </item>
     <item>
       <title>Yemen&#x27;s Houthis: all Saudi Red Sea ports may be attacked after Ras Isa port strike</title>
       <link>https://n.instantnews24.net/n/4918</link>
@@ -400,14 +408,6 @@
       <pubDate>Fri, 18 Dec 2026 21:30:21 +0000</pubDate>
       <category>geopolitics</category>
       <description>Trump on Iran: We want to finish off, and we&#x27;ll have no trouble</description>
-    </item>
-    <item>
-      <title>Trump on AI Guardrails: DOJ is our automatic guardrail</title>
-      <link>https://n.instantnews24.net/n/4869</link>
-      <guid isPermaLink="false">instantnews-4869</guid>
-      <pubDate>Fri, 18 Dec 2026 21:24:15 +0000</pubDate>
-      <category>other</category>
-      <description>Trump on AI Guardrails: DOJ is our automatic guardrail</description>
     </item>
   </channel>
 </rss>
