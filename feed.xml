@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 11:00:57 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 12:40:35 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Yemen&#x27;s Houthis say they struck three power plants in Saudi Arabia&#x27;s Jazan region, no Saudi confirmation</title>
+      <link>https://n.instantnews24.net/n/4903</link>
+      <guid isPermaLink="false">instantnews-4903</guid>
+      <pubDate>Sat, 19 Dec 2026 12:40:35 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Yemen&#x27;s Houthis say they struck three power plants in Saudi Arabia&#x27;s Jazan region, no Saudi confirmation</description>
+    </item>
     <item>
       <title>Senior US lawmaker Chris Coons: hearing on Iran war origins expected early in new Congress</title>
       <link>https://n.instantnews24.net/n/4902</link>
@@ -401,14 +409,6 @@
       <category>markets</category>
       <description>Prediction markets now give a 33.4% probability that President Trump resigns before his term ends.
 The rise comes as the Senate reportedly voted 98–1 to override Trump&#x27;s veto of the Epstein Files bill, while congressional scrutiny of the administration&#x27;s ties to Nvidia continues to grow.</description>
-    </item>
-    <item>
-      <title>Ooredoo has paused talks to acquire a group of data centers in Indonesia after new US curbs on advanced AI chips</title>
-      <link>https://n.instantnews24.net/n/4853</link>
-      <guid isPermaLink="false">instantnews-4853</guid>
-      <pubDate>Fri, 18 Dec 2026 18:40:34 +0000</pubDate>
-      <category>other</category>
-      <description>Ooredoo has paused talks to acquire a group of data centers in Indonesia after new US curbs on advanced AI chips</description>
     </item>
   </channel>
 </rss>
