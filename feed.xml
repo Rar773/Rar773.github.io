@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 15:57:05 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 17:59:47 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Anthropic: probing problem with Apple sign-in on Claude iOS app $AAPL</title>
+      <link>https://n.instantnews24.net/n/4914</link>
+      <guid isPermaLink="false">instantnews-4914</guid>
+      <pubDate>Sat, 19 Dec 2026 17:59:47 +0000</pubDate>
+      <category>markets</category>
+      <description>Anthropic: probing problem with Apple sign-in on Claude iOS app $AAPL</description>
+    </item>
+    <item>
+      <title>Anthropic: certain users unable to log in with Apple on Claude iOS app $AAPL</title>
+      <link>https://n.instantnews24.net/n/4913</link>
+      <guid isPermaLink="false">instantnews-4913</guid>
+      <pubDate>Sat, 19 Dec 2026 17:58:46 +0000</pubDate>
+      <category>markets</category>
+      <description>Anthropic: certain users unable to log in with Apple on Claude iOS app $AAPL</description>
+    </item>
     <item>
       <title>Five killed, more than 50 injured in clashes in Bangladesh&#x27;s Gopalganj and Madaripur: police and doctors</title>
       <link>https://n.instantnews24.net/n/4912</link>
@@ -392,22 +408,6 @@
       <pubDate>Fri, 18 Dec 2026 21:12:03 +0000</pubDate>
       <category>other</category>
       <description>Trump: It is good for South Korea that I get along with Xi and Kim Jong Un.</description>
-    </item>
-    <item>
-      <title>Trump: Have a good relationship with Kim Jong Un, and South Korean President Lee</title>
-      <link>https://n.instantnews24.net/n/4864</link>
-      <guid isPermaLink="false">instantnews-4864</guid>
-      <pubDate>Fri, 18 Dec 2026 21:11:02 +0000</pubDate>
-      <category>other</category>
-      <description>Trump: Have a good relationship with Kim Jong Un, and South Korean President Lee</description>
-    </item>
-    <item>
-      <title>Anthropic $ANT tops $2 trillion market cap after jumping more than 12.5% today.</title>
-      <link>https://n.instantnews24.net/n/4863</link>
-      <guid isPermaLink="false">instantnews-4863</guid>
-      <pubDate>Fri, 18 Dec 2026 21:09:58 +0000</pubDate>
-      <category>markets</category>
-      <description>Anthropic $ANT tops $2 trillion market cap after jumping more than 12.5% today.</description>
     </item>
   </channel>
 </rss>
