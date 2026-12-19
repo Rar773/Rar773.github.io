@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 13:26:20 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 13:33:27 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Saudi civil defense issues warning of possible hazard in Najran province</title>
+      <link>https://n.instantnews24.net/n/4906</link>
+      <guid isPermaLink="false">instantnews-4906</guid>
+      <pubDate>Sat, 19 Dec 2026 13:33:27 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Saudi civil defense issues warning of possible hazard in Najran province</description>
+    </item>
+    <item>
+      <title>Colombia&#x27;s congress approves tax reform law, weakened by significant changes to government&#x27;s initial plan</title>
+      <link>https://n.instantnews24.net/n/4905</link>
+      <guid isPermaLink="false">instantnews-4905</guid>
+      <pubDate>Sat, 19 Dec 2026 13:33:27 +0000</pubDate>
+      <category>other</category>
+      <description>Colombia&#x27;s congress approves tax reform law, weakened by significant changes to government&#x27;s initial plan</description>
+    </item>
     <item>
       <title>Ukrainian military hits Ilsky oil refinery in Russia&#x27;s Krasnodar region: Ukrainian general staff</title>
       <link>https://n.instantnews24.net/n/4904</link>
@@ -392,22 +408,6 @@
       <pubDate>Fri, 18 Dec 2026 19:43:36 +0000</pubDate>
       <category>energy</category>
       <description>Brent crude futures settle at $90.02/bbl, up 36 cents, 0.4%</description>
-    </item>
-    <item>
-      <title>NYMEX WTI crude January futures settle at $81.25 a barrel, down 26 cents, 0.32%</title>
-      <link>https://n.instantnews24.net/n/4856</link>
-      <guid isPermaLink="false">instantnews-4856</guid>
-      <pubDate>Fri, 18 Dec 2026 19:31:24 +0000</pubDate>
-      <category>energy</category>
-      <description>NYMEX WTI crude January futures settle at $81.25 a barrel, down 26 cents, 0.32%</description>
-    </item>
-    <item>
-      <title>Saudi-led coalition: Yemen&#x27;s Houthis attacked electricity distribution station in Jazan</title>
-      <link>https://n.instantnews24.net/n/4855</link>
-      <guid isPermaLink="false">instantnews-4855</guid>
-      <pubDate>Fri, 18 Dec 2026 18:43:37 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Saudi-led coalition: Yemen&#x27;s Houthis attacked electricity distribution station in Jazan</description>
     </item>
   </channel>
 </rss>
