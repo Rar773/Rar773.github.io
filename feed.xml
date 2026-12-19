@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 14:28:21 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 14:41:34 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Iran blocks vessel traffic in Strait of Hormuz until Sunday morning due to high winds and rough seas: state media</title>
+      <link>https://n.instantnews24.net/n/4909</link>
+      <guid isPermaLink="false">instantnews-4909</guid>
+      <pubDate>Sat, 19 Dec 2026 14:41:34 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Iran blocks vessel traffic in Strait of Hormuz until Sunday morning due to high winds and rough seas: state media</description>
+    </item>
     <item>
       <title>Romanian Defence Ministry: F-16 pilot downs drone breaching national airspace</title>
       <link>https://n.instantnews24.net/n/4908</link>
@@ -400,14 +408,6 @@
       <pubDate>Fri, 18 Dec 2026 20:00:50 +0000</pubDate>
       <category>geopolitics</category>
       <description>The tests mark a significant milestone in China&#x27;s space exploration efforts. They show the country&#x27;s advances in rocket technology and its ambitions in the competitive space industry.</description>
-    </item>
-    <item>
-      <title>South Korea&#x27;s President Lee: BoK rate policy independence to be guaranteed; independence not basis for relocation exception</title>
-      <link>https://n.instantnews24.net/n/4859</link>
-      <guid isPermaLink="false">instantnews-4859</guid>
-      <pubDate>Fri, 18 Dec 2026 19:50:43 +0000</pubDate>
-      <category>other</category>
-      <description>South Korea&#x27;s President Lee: BoK rate policy independence to be guaranteed; independence not basis for relocation exception</description>
     </item>
   </channel>
 </rss>
