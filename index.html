@@ -754,6 +754,7 @@
     <a href="/crypto-options.html">Options</a>
     <a href="/calendar.html">Calendar</a>
     <a href="/earnings.html">Earnings</a>
+    <a href="/fed.html">Fed</a>
     <a href="/tools.html">Tools</a>
     <a href="/index.html#faq">About</a>
     <a href="https://x.com/InstantNews73" target="_blank" rel="noopener" class="mobile-cta">Follow on X</a>
@@ -772,6 +773,7 @@
       <li><a href="/crypto-options.html">Options</a></li>
       <li><a href="/calendar.html">Calendar</a></li>
       <li><a href="/earnings.html">Earnings</a></li>
+      <li><a href="/fed.html">Fed</a></li>
       <li><a href="/tools.html">Tools<span class="nav-new" aria-hidden="true"></span></a></li>
       <li><a href="/index.html#faq">About</a></li>
         <li><a href="https://x.com/InstantNews73" target="_blank" rel="noopener" class="nav-cta">Follow on X</a></li>
@@ -823,6 +825,7 @@
         <a class="tool-card" href="/ticker/"><span class="tool-ico" aria-hidden="true">🏷️</span><span class="tool-tag">Web</span><h3>News by ticker</h3><p>Every stock and coin in the news on its own page — Nvidia, Tesla, Apple, Bitcoin and more.</p><span class="tool-go">Browse tickers →</span></a>
         <a class="tool-card" href="/embed.html"><span class="tool-ico" aria-hidden="true">🧩</span><span class="tool-tag">Your website</span><h3>Free news widget</h3><p>Live headlines, HIGH ALERTs or the US calendar on your own site or blog. Copy one line of code.</p><span class="tool-go">Get the widget →</span></a>
         <a class="tool-card" href="/alerts.html#browser"><span class="tool-ico" aria-hidden="true">🚨</span><span class="tool-tag">Browser · Phone · New</span><h3>Alerts without Telegram</h3><p>HIGH ALERTs as notifications on your computer or phone, straight from our website. One click, no account.</p><span class="tool-go">Turn on alerts →</span></a>
+        <a class="tool-card" href="/watchlist.html" style="grid-column:1/-1"><span class="tool-ico" aria-hidden="true">★</span><span class="tool-tag">Web · New</span><h3>My watchlist</h3><p>Pick your stocks and coins and see only their headlines, how they are moving and why, and when they report earnings. Saved in your browser — no account.</p><span class="tool-go">Build my list →</span></a>
       </div>
     </div>
   </section>
@@ -853,7 +856,7 @@
   <section class="section" aria-labelledby="earn-title" id="earnings">
     <div class="section-label">// Earnings</div>
     <h2 class="section-title" id="earn-title">Earnings This Week</h2>
-    <p class="earn-sub">Big US companies reporting next — EPS estimate before, beat or miss the moment results are out.</p>
+    <p class="earn-sub">Big US companies reporting next — the EPS estimate before, then beat or miss and how the stock reacted.</p>
     <div class="earn-grid" id="home-earn"><div class="empty">Loading…</div></div>
     <a class="card-link" href="/earnings.html" style="display:inline-block;margin-top:18px">Full earnings calendar →</a>
     <style>
@@ -952,6 +955,8 @@
         <li><a href="/moo-moc.html?view=cftc">CFTC positioning</a></li>
         <li><a href="/calendar.html">Live releases &amp; calendar</a></li>
         <li><a href="/earnings.html">Earnings calendar</a></li>
+        <li><a href="/fed.html">Fed Watch</a></li>
+        <li><a href="/watchlist.html">My watchlist</a></li>
         <li><a href="/crypto-options.html">Crypto options</a></li>
       </ul>
     </div>
@@ -1017,14 +1022,15 @@
         const today = new Date().toLocaleDateString('en-CA', { timeZone: 'America/New_York' });
         const day = d => { const x = new Date(d + 'T12:00:00Z'); return d === today ? 'Today' : x.toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', timeZone: 'UTC' }); };
         const when = { bmo: 'before open', amc: 'after close', tbd: '' };
-        const done = rows.filter(e => e.result && e.result.eps).sort((a, b) => a.date < b.date ? 1 : -1).slice(0, 2);
-        const up = rows.filter(e => e.date >= today && !e.result).slice(0, 8 - done.length);
+        const done = rows.filter(e => e.date <= today && ((e.result && e.result.eps) || e.move)).sort((a, b) => a.date === b.date ? (b.marketCap || 0) - (a.marketCap || 0) : (a.date < b.date ? 1 : -1)).slice(0, 4);
+        const up = rows.filter(e => e.date >= today && !done.includes(e)).slice(0, 8 - done.length);
         const card = e => {
-          const r = e.result && e.result.eps;
-          return '<a class="earn-c" href="' + (r ? 'https://n.instantnews24.net/n/' + e.result.id : '/earnings.html') + '"><b>$' + esc(e.symbol) + '</b><span class="n">' + esc(e.name) + '</span>' +
+          const r = e.result && e.result.eps, m = e.move;
+          return '<a class="earn-c" href="' + (e.result ? 'https://n.instantnews24.net/n/' + e.result.id : '/earnings.html') + '"><b>$' + esc(e.symbol) + '</b><span class="n">' + esc(e.name) + '</span>' +
             '<span class="w">' + esc(day(e.date)) + (when[e.time] ? ' · ' + when[e.time] : '') + '</span>' +
+            (m ? '<span class="r ' + (m.pct > 0 ? 'beat' : 'miss') + '">Stock ' + (m.pct > 0 ? '+' : '−') + Math.abs(m.pct).toFixed(1) + '% · ' + esc(m.label) + '</span>' : '') +
             (r ? '<span class="r ' + r.beat + '">EPS ' + esc(r.actual) + ' vs ' + esc(r.est) + ' ' + ({ beat: '▲ beat', miss: '▼ miss', inline: '= in line' })[r.beat] + '</span>'
-               : '<span class="e">EPS est. <span>' + esc(e.epsForecast || '—') + '</span></span>') + '</a>';
+               : m ? '' : '<span class="e">EPS est. <span>' + esc(e.epsForecast || '—') + '</span></span>') + '</a>';
         };
         const list = [...up, ...done];
         el.innerHTML = list.length ? list.map(card).join('') : '<div class="empty">No big US companies report this week.</div>';

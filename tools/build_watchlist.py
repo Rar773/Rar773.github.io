@@ -30,7 +30,7 @@ CSS = """  <style>
     .wl-name { color: var(--gray); font-size: 14px; flex: 1; min-width: 80px; }
     .wl-px { font: 16px 'DM Mono', monospace; color: var(--white); }
     .wl-chg { font: 600 15px 'DM Mono', monospace; } .wl-chg.up { color: var(--green2); } .wl-chg.down { color: var(--red2); }
-    .wl-x { background: none; border: 1px solid var(--border); color: var(--gray); border-radius: 8px; width: 32px; height: 32px; cursor: pointer; font-size: 16px; line-height: 1; }
+    .wl-x { margin-left: auto; background: none; border: 1px solid var(--border); color: var(--gray); border-radius: 8px; width: 32px; height: 32px; cursor: pointer; font-size: 16px; line-height: 1; }
     .wl-x:hover { color: var(--white); border-color: rgba(255,45,45,.5); }
     .wl-why { margin: 12px 0 0; font-size: 14px; line-height: 1.6; color: #d6d6d6; border-left: 2px solid var(--red); padding-left: 12px; }
     .wl-why b { color: var(--white); }

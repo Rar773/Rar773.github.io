@@ -88,7 +88,8 @@ def render_statements(st):
     if not st:
         return '<li><span>No Fed comments in our feed in the last days.</span></li>'
     out = []
-    for s in st[:25]:
+    lean = [s for s in st if s["tone"] != "neutral"] or st  # neutral remarks (off-topic for rates) stay in the count only
+    for s in lean[:20]:
         et = bd.to_et(s["created_at"])
         when = et.strftime("%b ") + str(et.day) + ", " + bd.hm(s["created_at"])
         out.append(f'<li class="fd-st"><span class="fd-tone {esc(s["tone"])}">{esc(s["tone"])}</span><span><a href="{SHARE}/n/{s["id"]}">{esc(s["headline"])}</a><time datetime="{esc(s["created_at"])}">{esc(when)}</time></span></li>')
@@ -121,7 +122,8 @@ JS = r"""  <script>
           const f = await api('/api/fed');
           if (f.events) document.getElementById('fd-ev').innerHTML = f.events.length ? f.events.map(e => '<li><span class="fd-when">' + esc(etWhen(e.date)) + '</span><span>' + esc(e.title) + (e.impact === 'High' ? ' 🔴' : '') + '</span></li>').join('') : '<li><span>No Fed speeches or events on the calendar for the coming days.</span></li>';
           if (f.statements && f.statements.length) {
-            document.getElementById('fd-st').innerHTML = f.statements.slice(0, 25).map(s => '<li class="fd-st"><span class="fd-tone ' + esc(s.tone) + '">' + esc(s.tone) + '</span><span><a href="' + SHARE + '/n/' + s.id + '">' + esc(s.headline) + '</a><time datetime="' + esc(s.created_at) + '">' + timeAgo(s.created_at) + '</time></span></li>').join('');
+            const lean = f.statements.filter(s => s.tone !== 'neutral');
+            document.getElementById('fd-st').innerHTML = (lean.length ? lean : f.statements).slice(0, 20).map(s => '<li class="fd-st"><span class="fd-tone ' + esc(s.tone) + '">' + esc(s.tone) + '</span><span><a href="' + SHARE + '/n/' + s.id + '">' + esc(s.headline) + '</a><time datetime="' + esc(s.created_at) + '">' + timeAgo(s.created_at) + '</time></span></li>').join('');
             const t = f.tally || {}, h = t.hawkish || 0, n = t.neutral || 0, d = t.dovish || 0, tot = Math.max(1, h + n + d);
             document.getElementById('fd-tally').innerHTML = '<div class="fd-tally" role="img" aria-label="Last 7 days: ' + h + ' hawkish, ' + n + ' neutral, ' + d + ' dovish"><i class="h" style="width:' + (h * 100 / tot).toFixed(1) + '%"></i><i class="n" style="width:' + (n * 100 / tot).toFixed(1) + '%"></i><i class="d" style="width:' + (d * 100 / tot).toFixed(1) + '%"></i></div>' +
               '<div class="fd-legend"><span>Hawkish <b>' + h + '</b></span><span>Neutral <b>' + n + '</b></span><span>Dovish <b>' + d + '</b></span><span>last 7 days</span></div>';
@@ -151,7 +153,7 @@ def main():
         f'<div class="sub">FOMC meeting {esc(span(nxt))} · decision usually at 2:00 p.m. New York time, press conference at 2:30 p.m.</div>'
         f'<div class="fd-cd" id="fd-cd" data-day="{esc(nxt["end"])}" aria-live="off"></div></section>\n'
         '      <div class="fd-cta"><p>🔔 Every Fed headline as a private Telegram message — free.</p><a href="https://t.me/InstantNewsLiveBot?start=follow_fed" target="_blank" rel="noopener">Fed alerts on Telegram</a></div>\n'
-        f'      <section class="dcard"><h2>What Fed officials are saying</h2>\n        <p class="dtext">Our latest Fed headlines, each marked by its lean on US interest rates. Right now the tone is <b>{lean}</b>.</p>\n'
+        f'      <section class="dcard"><h2>What Fed officials are saying</h2>\n        <p class="dtext">Our latest Fed headlines that lean one way on US interest rates. Over the last 7 days the tone is <b>{lean}</b>. Neutral remarks are counted but not listed.</p>\n'
         f'        <div id="fd-tally">{render_tally(t)}</div>\n        <ul class="fd-list" id="fd-st">\n{render_statements(f.get("statements") or [])}\n        </ul>\n      </section>\n'
         f'      <section class="dcard"><h2>Fed speakers &amp; events</h2>\n        <ul class="fd-list" id="fd-ev">\n{render_events(f.get("events") or [])}\n        </ul>\n'
         '        <p class="dlinks" style="margin-top:10px">All US data and events: <a href="/calendar.html">economic calendar</a></p>\n      </section>\n'

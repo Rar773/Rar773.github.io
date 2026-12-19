@@ -3,7 +3,7 @@
    The choice is stored by the bot for 14 days and opened with t.me/InstantNewsLiveBot?start=fs_<code>. */
 (function () {
   const API = 'https://bot-production-77f512be.up.railway.app/api/follow-preset';
-  const TOPICS = ['alerts', 'data', 'fed', 'moves', 'earnings', 'oil', 'energy', 'crypto', 'geopolitics'];
+  const TOPICS = ['alerts', 'data', 'fed', 'moves', 'earnings', 'brief', 'movers', 'oil', 'energy', 'crypto', 'geopolitics'];
   const NAMES = ['nvidia', 'apple', 'tesla', 'microsoft', 'amazon', 'google', 'alphabet', 'netflix', 'intel', 'broadcom', 'oracle', 'palantir', 'coinbase', 'bitcoin', 'ethereum', 'solana', 'boeing', 'disney', 'walmart', 'exxon', 'anthropic', 'citigroup', 'coreweave'];
   function init(box) {
     const go = box.querySelector('.pk-go'), count = box.querySelector('.pk-count'), msg = box.querySelector('.pk-msg'), form = box.querySelector('.pk-add');
