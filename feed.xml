@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 15:53:01 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 15:57:05 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Five killed, more than 50 injured in clashes in Bangladesh&#x27;s Gopalganj and Madaripur: police and doctors</title>
+      <link>https://n.instantnews24.net/n/4912</link>
+      <guid isPermaLink="false">instantnews-4912</guid>
+      <pubDate>Sat, 19 Dec 2026 15:57:05 +0000</pubDate>
+      <category>other</category>
+      <description>Five killed, more than 50 injured in clashes in Bangladesh&#x27;s Gopalganj and Madaripur: police and doctors</description>
+    </item>
     <item>
       <title>🚨 IRGC navy: four tankers ablaze after explosions in Strait of Hormuz since Saturday morning - Iranian state media</title>
       <link>https://n.instantnews24.net/n/4911</link>
@@ -400,14 +408,6 @@
       <pubDate>Fri, 18 Dec 2026 21:09:58 +0000</pubDate>
       <category>markets</category>
       <description>Anthropic $ANT tops $2 trillion market cap after jumping more than 12.5% today.</description>
-    </item>
-    <item>
-      <title>French government survives all no-confidence votes, 2027 budget is passed</title>
-      <link>https://n.instantnews24.net/n/4862</link>
-      <guid isPermaLink="false">instantnews-4862</guid>
-      <pubDate>Fri, 18 Dec 2026 20:21:13 +0000</pubDate>
-      <category>other</category>
-      <description>French government survives all no-confidence votes, 2027 budget is passed</description>
     </item>
   </channel>
 </rss>
