@@ -9,11 +9,23 @@ X-WR-CALDESC:High and medium impact US economic releases. Live numbers: htt
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:b67c1537b2902a9ae821@instantnews24.net
-DTSTAMP:20261215T133000Z
-DTSTART:20261215T133000Z
-DTEND:20261215T134500Z
-SUMMARY:★ 🇺🇸 Core PPI m/m
+UID:bf31ec4334306608553d@instantnews24.net
+DTSTAMP:20261222T150000Z
+DTSTART:20261222T150000Z
+DTEND:20261222T151500Z
+SUMMARY:🇺🇸 CB Consumer Confidence
+DESCRIPTION:Impact: Medium\nForecast: 101.6\nPrevious: 103.3\nActual number
+  the second it is out: https://t.me/FastestNewsFeed\nLive calendar: https:
+ //instantnews24.net/calendar.html
+URL:https://instantnews24.net/calendar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:29c1555cf69826d23751@instantnews24.net
+DTSTAMP:20261222T150000Z
+DTSTART:20261223T133000Z
+DTEND:20261223T134500Z
+SUMMARY:★ 🇺🇸 Core PCE Price Index m/m
 DESCRIPTION:Impact: High\nForecast: 0.2%\nPrevious: 0.3%\nActual number the
   second it is out: https://t.me/FastestNewsFeed\nLive calendar: https://in
  stantnews24.net/calendar.html
@@ -21,74 +33,26 @@ URL:https://instantnews24.net/calendar.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:4901732fede3156d7bd9@instantnews24.net
-DTSTAMP:20261215T133000Z
-DTSTART:20261215T133000Z
-DTEND:20261215T134500Z
-SUMMARY:★ 🇺🇸 PPI m/m
-DESCRIPTION:Impact: High\nForecast: -0.1%\nPrevious: 0.3%\nActual number th
- e second it is out: https://t.me/FastestNewsFeed\nLive calendar: https://i
- nstantnews24.net/calendar.html
-URL:https://instantnews24.net/calendar.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:bd55fd3008c6b78314e0@instantnews24.net
-DTSTAMP:20261215T133000Z
-DTSTART:20261216T133000Z
-DTEND:20261216T134500Z
-SUMMARY:★ 🇺🇸 Core Retail Sales m/m
-DESCRIPTION:Impact: High\nForecast: -0.1%\nPrevious: 0.6%\nActual number th
- e second it is out: https://t.me/FastestNewsFeed\nLive calendar: https://i
- nstantnews24.net/calendar.html
-URL:https://instantnews24.net/calendar.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:55d125e92c801d85cc21@instantnews24.net
-DTSTAMP:20261215T133000Z
-DTSTART:20261216T133000Z
-DTEND:20261216T134500Z
-SUMMARY:★ 🇺🇸 Retail Sales m/m
-DESCRIPTION:Impact: High\nForecast: 0.0%\nPrevious: 0.2%\nActual number the
+UID:237affdee127c172b7bd@instantnews24.net
+DTSTAMP:20261222T150000Z
+DTSTART:20261223T133000Z
+DTEND:20261223T134500Z
+SUMMARY:★ 🇺🇸 Final GDP q/q
+DESCRIPTION:Impact: High\nForecast: 4.3%\nPrevious: 4.3%\nActual number the
   second it is out: https://t.me/FastestNewsFeed\nLive calendar: https://in
  stantnews24.net/calendar.html
 URL:https://instantnews24.net/calendar.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:1db5f0a1a7538f88cf01@instantnews24.net
-DTSTAMP:20261215T133000Z
-DTSTART:20261217T133000Z
-DTEND:20261217T134500Z
-SUMMARY:🇺🇸 Philly Fed Manufacturing Index
-DESCRIPTION:Impact: Medium\nForecast: 12.3\nPrevious: 6.3\nActual number th
- e second it is out: https://t.me/FastestNewsFeed\nLive calendar: https://i
- nstantnews24.net/calendar.html
-URL:https://instantnews24.net/calendar.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:07da29c0f16f54701e10@instantnews24.net
-DTSTAMP:20261215T133000Z
-DTSTART:20261218T150000Z
-DTEND:20261218T151500Z
-SUMMARY:🇺🇸 Revised UoM Consumer Sentiment
-DESCRIPTION:Impact: Medium\nForecast: 55.8\nPrevious: 55.7\nActual number t
+UID:a4525ff17a7cf5264b88@instantnews24.net
+DTSTAMP:20261222T150000Z
+DTSTART:20261223T133000Z
+DTEND:20261223T134500Z
+SUMMARY:🇺🇸 Final GDP Price Index q/q
+DESCRIPTION:Impact: Medium\nForecast: 1.9%\nPrevious: 1.9%\nActual number t
  he second it is out: https://t.me/FastestNewsFeed\nLive calendar: https://
  instantnews24.net/calendar.html
-URL:https://instantnews24.net/calendar.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:7d90828c7afa9d409ad8@instantnews24.net
-DTSTAMP:20261215T133000Z
-DTSTART:20261218T150000Z
-DTEND:20261218T151500Z
-SUMMARY:🇺🇸 Revised UoM Inflation Expectations
-DESCRIPTION:Impact: Medium\nPrevious: 3.5%\nActual number the second it is 
- out: https://t.me/FastestNewsFeed\nLive calendar: https://instantnews24.ne
- t/calendar.html
 URL:https://instantnews24.net/calendar.html
 TRANSP:TRANSPARENT
 END:VEVENT
