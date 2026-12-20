@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 06:15:52 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 06:50:26 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Gas firm in Jeddah hit by drone from Yemen&#x27;s Houthi: Saudi-led coalition</title>
+      <link>https://n.instantnews24.net/n/4928</link>
+      <guid isPermaLink="false">instantnews-4928</guid>
+      <pubDate>Sun, 20 Dec 2026 06:50:26 +0000</pubDate>
+      <category>energy</category>
+      <description>Gas firm in Jeddah hit by drone from Yemen&#x27;s Houthi: Saudi-led coalition</description>
+    </item>
     <item>
       <title>Senate also approves nominations to SEC and CFTC</title>
       <link>https://n.instantnews24.net/n/4927</link>
@@ -400,14 +408,6 @@
       <pubDate>Fri, 18 Dec 2026 22:42:32 +0000</pubDate>
       <category>other</category>
       <description>IMF concludes 2026 Article IV consultation, completes sixth reviews under extended fund and credit facility arrangements for Honduras</description>
-    </item>
-    <item>
-      <title>IMF on Congo: board finished fourth ECF and third RSF reviews, allowing new disbursements of about $755 million</title>
-      <link>https://n.instantnews24.net/n/4878</link>
-      <guid isPermaLink="false">instantnews-4878</guid>
-      <pubDate>Fri, 18 Dec 2026 22:02:53 +0000</pubDate>
-      <category>other</category>
-      <description>IMF on Congo: board finished fourth ECF and third RSF reviews, allowing new disbursements of about $755 million</description>
     </item>
   </channel>
 </rss>
