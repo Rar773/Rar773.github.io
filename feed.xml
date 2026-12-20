@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 20:44:18 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 20:54:34 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Bitcoin (BTC) keeps tracking price patterns seen between halvings in earlier cycles $BTC</title>
+      <link>https://n.instantnews24.net/n/4960</link>
+      <guid isPermaLink="false">instantnews-4960</guid>
+      <pubDate>Sun, 20 Dec 2026 20:54:34 +0000</pubDate>
+      <category>crypto</category>
+      <description>Current data points to the market nearing a cyclical bottom, and the MVRV Z-score indicator backs this view, showing the market approaching a cyclical low.</description>
+    </item>
     <item>
       <title>Trump Seeks to Build Largest State-Owned US Oil Company $XOM</title>
       <link>https://n.instantnews24.net/n/4959</link>
@@ -400,14 +408,6 @@
       <pubDate>Sat, 19 Dec 2026 15:53:01 +0000</pubDate>
       <category>geopolitics</category>
       <description>IRGC navy: four tankers ablaze after explosions in Strait of Hormuz since Saturday morning - Iranian state media</description>
-    </item>
-    <item>
-      <title>Scores wounded, killed in Bangladesh security forces clash with supporters of ex-leader Hasina</title>
-      <link>https://n.instantnews24.net/n/4910</link>
-      <guid isPermaLink="false">instantnews-4910</guid>
-      <pubDate>Sat, 19 Dec 2026 15:41:34 +0000</pubDate>
-      <category>other</category>
-      <description>Scores wounded, killed in Bangladesh security forces clash with supporters of ex-leader Hasina</description>
     </item>
   </channel>
 </rss>
