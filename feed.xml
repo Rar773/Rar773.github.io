@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 06:50:26 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 11:02:34 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>OpenAI encounters tougher lender demands as concerns about its future rise</title>
+      <link>https://n.instantnews24.net/n/4929</link>
+      <guid isPermaLink="false">instantnews-4929</guid>
+      <pubDate>Sun, 20 Dec 2026 11:02:34 +0000</pubDate>
+      <category>other</category>
+      <description>OpenAI encounters tougher lender demands as concerns about its future rise</description>
+    </item>
     <item>
       <title>Gas firm in Jeddah hit by drone from Yemen&#x27;s Houthi: Saudi-led coalition</title>
       <link>https://n.instantnews24.net/n/4928</link>
@@ -400,14 +408,6 @@
       <pubDate>Fri, 18 Dec 2026 22:42:32 +0000</pubDate>
       <category>other</category>
       <description>IMF: enabling disbursement of about $120 million to Honduras</description>
-    </item>
-    <item>
-      <title>IMF concludes 2026 Article IV consultation, completes sixth reviews under extended fund and credit facility arrangements for Honduras</title>
-      <link>https://n.instantnews24.net/n/4879</link>
-      <guid isPermaLink="false">instantnews-4879</guid>
-      <pubDate>Fri, 18 Dec 2026 22:42:32 +0000</pubDate>
-      <category>other</category>
-      <description>IMF concludes 2026 Article IV consultation, completes sixth reviews under extended fund and credit facility arrangements for Honduras</description>
     </item>
   </channel>
 </rss>
