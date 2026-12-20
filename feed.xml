@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 18:38:20 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 18:43:27 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Rubio admitted that efforts to resolve the situation surrounding Iran have made no progress.</title>
+      <link>https://n.instantnews24.net/n/4954</link>
+      <guid isPermaLink="false">instantnews-4954</guid>
+      <pubDate>Sun, 20 Dec 2026 18:43:27 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Rubio admitted that efforts to resolve the situation surrounding Iran have made no progress.</description>
+    </item>
     <item>
       <title>Russia says Ukraine tried to strike Moscow with modified ballistic missiles</title>
       <link>https://n.instantnews24.net/n/4953</link>
@@ -400,14 +408,6 @@
       <pubDate>Sat, 19 Dec 2026 13:33:27 +0000</pubDate>
       <category>other</category>
       <description>Colombia&#x27;s congress approves tax reform law, weakened by significant changes to government&#x27;s initial plan</description>
-    </item>
-    <item>
-      <title>Ukrainian military hits Ilsky oil refinery in Russia&#x27;s Krasnodar region: Ukrainian general staff</title>
-      <link>https://n.instantnews24.net/n/4904</link>
-      <guid isPermaLink="false">instantnews-4904</guid>
-      <pubDate>Sat, 19 Dec 2026 13:26:20 +0000</pubDate>
-      <category>energy</category>
-      <description>Ukrainian military hits Ilsky oil refinery in Russia&#x27;s Krasnodar region: Ukrainian general staff</description>
     </item>
   </channel>
 </rss>
