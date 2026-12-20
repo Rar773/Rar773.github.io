@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 03:05:45 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 06:15:52 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Senate also approves nominations to SEC and CFTC</title>
+      <link>https://n.instantnews24.net/n/4927</link>
+      <guid isPermaLink="false">instantnews-4927</guid>
+      <pubDate>Sun, 20 Dec 2026 06:15:52 +0000</pubDate>
+      <category>other</category>
+      <description>Senate also approves nominations to SEC and CFTC</description>
+    </item>
     <item>
       <title>🚨 US Southcom: operation killed four drug cartel terrorists</title>
       <link>https://n.instantnews24.net/n/4926</link>
@@ -400,14 +408,6 @@
       <pubDate>Fri, 18 Dec 2026 22:02:53 +0000</pubDate>
       <category>other</category>
       <description>IMF on Congo: board finished fourth ECF and third RSF reviews, allowing new disbursements of about $755 million</description>
-    </item>
-    <item>
-      <title>IMF: board completes review of ECF and RSF, approves increased access to tackle Ebola outbreak in the Democratic Republic of the Congo</title>
-      <link>https://n.instantnews24.net/n/4877</link>
-      <guid isPermaLink="false">instantnews-4877</guid>
-      <pubDate>Fri, 18 Dec 2026 22:02:53 +0000</pubDate>
-      <category>other</category>
-      <description>IMF: board completes review of ECF and RSF, approves increased access to tackle Ebola outbreak in the Democratic Republic of the Congo</description>
     </item>
   </channel>
 </rss>
