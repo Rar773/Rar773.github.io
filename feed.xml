@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 14:55:23 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 15:30:58 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Pakistan foreign ministry: pakistan&#x27;s diplomatic mission in Iran in touch with Iranian authorities</title>
+      <link>https://n.instantnews24.net/n/4949</link>
+      <guid isPermaLink="false">instantnews-4949</guid>
+      <pubDate>Sun, 20 Dec 2026 15:30:58 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Pakistan foreign ministry: pakistan&#x27;s diplomatic mission in Iran in touch with Iranian authorities</description>
+    </item>
+    <item>
+      <title>Pakistan foreign ministry: strongly condemns attack in Iran&#x27;s Sistan and Balochistan province that killed 4 Pakistanis, injured 2 seriously</title>
+      <link>https://n.instantnews24.net/n/4948</link>
+      <guid isPermaLink="false">instantnews-4948</guid>
+      <pubDate>Sun, 20 Dec 2026 15:29:57 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Pakistan foreign ministry: strongly condemns attack in Iran&#x27;s Sistan and Balochistan province that killed 4 Pakistanis, injured 2 seriously</description>
+    </item>
     <item>
       <title>Lebanese army detains suspected gunman after Beirut Hezbollah rally incident</title>
       <link>https://n.instantnews24.net/n/4947</link>
@@ -392,22 +408,6 @@
       <pubDate>Sat, 19 Dec 2026 08:16:49 +0000</pubDate>
       <category>crypto</category>
       <description>The cryptocurrency market remains in &quot;extreme fear,&quot; a condition that has historically pointed to bullish trends. JPMorgan previously noted a surge in record shorts on BlackRock&#x27;s IBIT spot BTC ETF, which further suggests a potentially positive outlook for Bitcoin.</description>
-    </item>
-    <item>
-      <title>U.S. aviation regulator pushes to shift some air traffic controller functions to artificial intelligence</title>
-      <link>https://n.instantnews24.net/n/4899</link>
-      <guid isPermaLink="false">instantnews-4899</guid>
-      <pubDate>Sat, 19 Dec 2026 08:09:39 +0000</pubDate>
-      <category>other</category>
-      <description>The move aims to improve efficiency and safety within the aviation industry.</description>
-    </item>
-    <item>
-      <title>Companies are strengthening security measures as AI-powered cyberattacks surge worldwide</title>
-      <link>https://n.instantnews24.net/n/4898</link>
-      <guid isPermaLink="false">instantnews-4898</guid>
-      <pubDate>Sat, 19 Dec 2026 08:01:18 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Companies are strengthening security measures as AI-powered cyberattacks surge worldwide</description>
     </item>
   </channel>
 </rss>
