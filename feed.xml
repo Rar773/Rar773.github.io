@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 22:46:06 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 23:25:45 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>UKMTO: master of bulk carrier reports hit by unidentified projectile on starboard quarter, fire ignited</title>
+      <link>https://n.instantnews24.net/n/4965</link>
+      <guid isPermaLink="false">instantnews-4965</guid>
+      <pubDate>Sun, 20 Dec 2026 23:25:45 +0000</pubDate>
+      <category>other</category>
+      <description>UKMTO: master of bulk carrier reports hit by unidentified projectile on starboard quarter, fire ignited</description>
+    </item>
+    <item>
+      <title>Saudi civil defense issues warning of possible threat in Jazan province</title>
+      <link>https://n.instantnews24.net/n/4964</link>
+      <guid isPermaLink="false">instantnews-4964</guid>
+      <pubDate>Sun, 20 Dec 2026 23:25:45 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Saudi civil defense issues warning of possible threat in Jazan province</description>
+    </item>
+    <item>
+      <title>UKMTO reports incident in Strait of Hormuz</title>
+      <link>https://n.instantnews24.net/n/4963</link>
+      <guid isPermaLink="false">instantnews-4963</guid>
+      <pubDate>Sun, 20 Dec 2026 23:25:45 +0000</pubDate>
+      <category>other</category>
+      <description>UKMTO reports incident in Strait of Hormuz</description>
+    </item>
     <item>
       <title>Saudiled coalition: marine pier at Saudi Arabia&#x27;s Jazan port targeted by Yemen&#x27;s Houthis</title>
       <link>https://n.instantnews24.net/n/4962</link>
@@ -384,30 +408,6 @@
       <pubDate>Sat, 19 Dec 2026 18:17:04 +0000</pubDate>
       <category>other</category>
       <description>Saudi-led coalition: unauthorized vessels entering Yemeni ports will face consequences</description>
-    </item>
-    <item>
-      <title>Saudi-led coalition: targeted Yemen&#x27;s Ras Isa port used by Houthis</title>
-      <link>https://n.instantnews24.net/n/4915</link>
-      <guid isPermaLink="false">instantnews-4915</guid>
-      <pubDate>Sat, 19 Dec 2026 18:15:02 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Saudi-led coalition: targeted Yemen&#x27;s Ras Isa port used by Houthis</description>
-    </item>
-    <item>
-      <title>Anthropic: probing problem with Apple sign-in on Claude iOS app $AAPL</title>
-      <link>https://n.instantnews24.net/n/4914</link>
-      <guid isPermaLink="false">instantnews-4914</guid>
-      <pubDate>Sat, 19 Dec 2026 17:59:47 +0000</pubDate>
-      <category>markets</category>
-      <description>Anthropic: probing problem with Apple sign-in on Claude iOS app $AAPL</description>
-    </item>
-    <item>
-      <title>Anthropic: certain users unable to log in with Apple on Claude iOS app $AAPL</title>
-      <link>https://n.instantnews24.net/n/4913</link>
-      <guid isPermaLink="false">instantnews-4913</guid>
-      <pubDate>Sat, 19 Dec 2026 17:58:46 +0000</pubDate>
-      <category>markets</category>
-      <description>Anthropic: certain users unable to log in with Apple on Claude iOS app $AAPL</description>
     </item>
   </channel>
 </rss>
