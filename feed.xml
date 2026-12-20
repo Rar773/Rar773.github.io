@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 18:43:27 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 19:02:26 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Ukraine’s Zelenskiy: thanks to Canada for move enabling about $3.15 billion in backing for Ukraine’s 2027 budget</title>
+      <link>https://n.instantnews24.net/n/4956</link>
+      <guid isPermaLink="false">instantnews-4956</guid>
+      <pubDate>Sun, 20 Dec 2026 19:02:26 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Ukraine’s Zelenskiy: thanks to Canada for move enabling about $3.15 billion in backing for Ukraine’s 2027 budget</description>
+    </item>
+    <item>
+      <title>Modern neural networks have advanced significantly, now able to decipher, track, simulate and solve a wide array of challenges.</title>
+      <link>https://n.instantnews24.net/n/4955</link>
+      <guid isPermaLink="false">instantnews-4955</guid>
+      <pubDate>Sun, 20 Dec 2026 19:01:25 +0000</pubDate>
+      <category>other</category>
+      <description>The newly launched GPT-6.3 Astra has tackled a major human dilemma known as the &quot;Poseidon&#x27;s Kiss,&quot; designing an ideal toilet that prevents splashes from soiling the user.</description>
+    </item>
     <item>
       <title>Rubio admitted that efforts to resolve the situation surrounding Iran have made no progress.</title>
       <link>https://n.instantnews24.net/n/4954</link>
@@ -392,22 +408,6 @@
       <pubDate>Sat, 19 Dec 2026 13:58:52 +0000</pubDate>
       <category>geopolitics</category>
       <description>Yemen&#x27;s Houthis: hit al Madaya power station in Saudi Arabia&#x27;s Jazan region for second time; no Saudi confirmation</description>
-    </item>
-    <item>
-      <title>Saudi civil defense issues warning of possible hazard in Najran province</title>
-      <link>https://n.instantnews24.net/n/4906</link>
-      <guid isPermaLink="false">instantnews-4906</guid>
-      <pubDate>Sat, 19 Dec 2026 13:33:27 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Saudi civil defense issues warning of possible hazard in Najran province</description>
-    </item>
-    <item>
-      <title>Colombia&#x27;s congress approves tax reform law, weakened by significant changes to government&#x27;s initial plan</title>
-      <link>https://n.instantnews24.net/n/4905</link>
-      <guid isPermaLink="false">instantnews-4905</guid>
-      <pubDate>Sat, 19 Dec 2026 13:33:27 +0000</pubDate>
-      <category>other</category>
-      <description>Colombia&#x27;s congress approves tax reform law, weakened by significant changes to government&#x27;s initial plan</description>
     </item>
   </channel>
 </rss>
