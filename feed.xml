@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 23:25:45 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 23:43:02 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Saudi civil defense: danger over in Riyadh province</title>
+      <link>https://n.instantnews24.net/n/4966</link>
+      <guid isPermaLink="false">instantnews-4966</guid>
+      <pubDate>Sun, 20 Dec 2026 23:43:02 +0000</pubDate>
+      <category>other</category>
+      <description>Saudi civil defense: danger over in Riyadh province</description>
+    </item>
     <item>
       <title>UKMTO: master of bulk carrier reports hit by unidentified projectile on starboard quarter, fire ignited</title>
       <link>https://n.instantnews24.net/n/4965</link>
@@ -400,14 +408,6 @@
       <pubDate>Sat, 19 Dec 2026 18:50:37 +0000</pubDate>
       <category>geopolitics</category>
       <description>Yemen&#x27;s Houthis issue evacuation alert for Saudi Arabia&#x27;s Jeddah port</description>
-    </item>
-    <item>
-      <title>Saudi-led coalition: unauthorized vessels entering Yemeni ports will face consequences</title>
-      <link>https://n.instantnews24.net/n/4916</link>
-      <guid isPermaLink="false">instantnews-4916</guid>
-      <pubDate>Sat, 19 Dec 2026 18:17:04 +0000</pubDate>
-      <category>other</category>
-      <description>Saudi-led coalition: unauthorized vessels entering Yemeni ports will face consequences</description>
     </item>
   </channel>
 </rss>
