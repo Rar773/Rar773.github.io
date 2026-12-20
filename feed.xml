@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 21:09:54 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 03:05:45 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 US Southcom: operation killed four drug cartel terrorists</title>
+      <link>https://n.instantnews24.net/n/4926</link>
+      <guid isPermaLink="false">instantnews-4926</guid>
+      <pubDate>Sun, 20 Dec 2026 03:05:45 +0000</pubDate>
+      <category>other</category>
+      <description>US Southcom: operation killed four drug cartel terrorists</description>
+    </item>
+    <item>
+      <title>US Southcom: on Dec 19 joint task force Western Hemisphere carried out lethal kinetic strike on go-fast vessel along known narco-trafficking routes in Caribbean</title>
+      <link>https://n.instantnews24.net/n/4925</link>
+      <guid isPermaLink="false">instantnews-4925</guid>
+      <pubDate>Sun, 20 Dec 2026 03:05:45 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>US Southcom: on Dec 19 joint task force Western Hemisphere carried out lethal kinetic strike on go-fast vessel along known narco-trafficking routes in Caribbean</description>
+    </item>
+    <item>
+      <title>US Southcom: confirmed intelligence reveals the ship&#x27;s active role in drug trafficking</title>
+      <link>https://n.instantnews24.net/n/4924</link>
+      <guid isPermaLink="false">instantnews-4924</guid>
+      <pubDate>Sun, 20 Dec 2026 03:05:45 +0000</pubDate>
+      <category>other</category>
+      <description>US Southcom: confirmed intelligence reveals the ship&#x27;s active role in drug trafficking</description>
+    </item>
     <item>
       <title>North Korean leader Kim Jong Un delivers key address at plenary meeting</title>
       <link>https://n.instantnews24.net/n/4923</link>
@@ -384,30 +408,6 @@
       <pubDate>Fri, 18 Dec 2026 22:02:53 +0000</pubDate>
       <category>other</category>
       <description>IMF: board completes review of ECF and RSF, approves increased access to tackle Ebola outbreak in the Democratic Republic of the Congo</description>
-    </item>
-    <item>
-      <title>Trump and South Korea&#x27;s President Lee end remarks to reporters in Florida</title>
-      <link>https://n.instantnews24.net/n/4876</link>
-      <guid isPermaLink="false">instantnews-4876</guid>
-      <pubDate>Fri, 18 Dec 2026 21:49:40 +0000</pubDate>
-      <category>other</category>
-      <description>Trump and South Korea&#x27;s President Lee end remarks to reporters in Florida</description>
-    </item>
-    <item>
-      <title>Trump: I speak with Nvidia&#x27;s Huang through representatives. $NVDA</title>
-      <link>https://n.instantnews24.net/n/4875</link>
-      <guid isPermaLink="false">instantnews-4875</guid>
-      <pubDate>Fri, 18 Dec 2026 21:37:28 +0000</pubDate>
-      <category>markets</category>
-      <description>Trump: I speak with Nvidia&#x27;s Huang through representatives. $NVDA</description>
-    </item>
-    <item>
-      <title>OpenAI reverses summer safety shake-up after researcher clashes</title>
-      <link>https://n.instantnews24.net/n/4874</link>
-      <guid isPermaLink="false">instantnews-4874</guid>
-      <pubDate>Fri, 18 Dec 2026 21:35:26 +0000</pubDate>
-      <category>other</category>
-      <description>OpenAI reverses summer safety shake-up after researcher clashes</description>
     </item>
   </channel>
 </rss>
