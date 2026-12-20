@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 13:04:34 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 13:05:35 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Iraq’s joint border security operations room to be led by commander-in-chief of armed forces; army to head field operations, prime minister’s office says</title>
+      <link>https://n.instantnews24.net/n/4937</link>
+      <guid isPermaLink="false">instantnews-4937</guid>
+      <pubDate>Sun, 20 Dec 2026 13:05:35 +0000</pubDate>
+      <category>other</category>
+      <description>Iraq’s joint border security operations room to be led by commander-in-chief of armed forces; army to head field operations, prime minister’s office says</description>
+    </item>
     <item>
       <title>Iraq agrees to set up joint operations room to oversee security across all international borders, including Kurdistan region: PM&#x27;s office</title>
       <link>https://n.instantnews24.net/n/4936</link>
@@ -400,14 +408,6 @@
       <pubDate>Sat, 19 Dec 2026 01:46:33 +0000</pubDate>
       <category>other</category>
       <description>Anthropic: Blocked LLM research will revert to earlier Claude models in Anthropic apps</description>
-    </item>
-    <item>
-      <title>Anthropic: expanding protections on Claude use for AI research</title>
-      <link>https://n.instantnews24.net/n/4887</link>
-      <guid isPermaLink="false">instantnews-4887</guid>
-      <pubDate>Sat, 19 Dec 2026 01:46:33 +0000</pubDate>
-      <category>other</category>
-      <description>Anthropic: expanding protections on Claude use for AI research</description>
     </item>
   </channel>
 </rss>
