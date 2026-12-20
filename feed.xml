@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 19:21:44 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 19:34:59 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Saylor Says Classical Computers Can&#x27;t Break Bitcoin (BTC) Cryptography, Quantum Threats Remain Theoretical $BTC</title>
+      <link>https://n.instantnews24.net/n/4958</link>
+      <guid isPermaLink="false">instantnews-4958</guid>
+      <pubDate>Sun, 20 Dec 2026 19:34:59 +0000</pubDate>
+      <category>crypto</category>
+      <description>Macl Saylor argues that quantum risks are still purely theoretical, and he warns against rushing post-quantum upgrades out of panic. He supports post-quantum enhancements that don&#x27;t require a hard fork.</description>
+    </item>
     <item>
       <title>US Senate fails to pass defense budget after Democrats block it over missing ban on offensive actions against Iran</title>
       <link>https://n.instantnews24.net/n/4957</link>
@@ -400,14 +408,6 @@
       <pubDate>Sat, 19 Dec 2026 14:41:34 +0000</pubDate>
       <category>geopolitics</category>
       <description>Iran blocks vessel traffic in Strait of Hormuz until Sunday morning due to high winds and rough seas: state media</description>
-    </item>
-    <item>
-      <title>Romanian Defence Ministry: F-16 pilot downs drone breaching national airspace</title>
-      <link>https://n.instantnews24.net/n/4908</link>
-      <guid isPermaLink="false">instantnews-4908</guid>
-      <pubDate>Sat, 19 Dec 2026 14:28:21 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Romanian Defence Ministry: F-16 pilot downs drone breaching national airspace</description>
     </item>
   </channel>
 </rss>
