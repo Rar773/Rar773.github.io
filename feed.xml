@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 15:30:58 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 17:56:21 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>No Saudi confirmation of Houthi claim</title>
+      <link>https://n.instantnews24.net/n/4952</link>
+      <guid isPermaLink="false">instantnews-4952</guid>
+      <pubDate>Sun, 20 Dec 2026 17:56:21 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>No Saudi confirmation of Houthi claim</description>
+    </item>
+    <item>
+      <title>Yemen&#x27;s Houthis: Attack on pumping station along east-west pipeline in Riyadh region</title>
+      <link>https://n.instantnews24.net/n/4951</link>
+      <guid isPermaLink="false">instantnews-4951</guid>
+      <pubDate>Sun, 20 Dec 2026 17:56:21 +0000</pubDate>
+      <category>energy</category>
+      <description>Yemen&#x27;s Houthis: Attack on pumping station along east-west pipeline in Riyadh region</description>
+    </item>
+    <item>
+      <title>Yemen’s Houthis: attack on gas firm in Saudi Arabia’s Jeddah</title>
+      <link>https://n.instantnews24.net/n/4950</link>
+      <guid isPermaLink="false">instantnews-4950</guid>
+      <pubDate>Sun, 20 Dec 2026 17:55:20 +0000</pubDate>
+      <category>energy</category>
+      <description>Yemen’s Houthis: attack on gas firm in Saudi Arabia’s Jeddah</description>
+    </item>
     <item>
       <title>Pakistan foreign ministry: pakistan&#x27;s diplomatic mission in Iran in touch with Iranian authorities</title>
       <link>https://n.instantnews24.net/n/4949</link>
@@ -384,30 +408,6 @@
       <pubDate>Sat, 19 Dec 2026 12:40:35 +0000</pubDate>
       <category>geopolitics</category>
       <description>Yemen&#x27;s Houthis say they struck three power plants in Saudi Arabia&#x27;s Jazan region, no Saudi confirmation</description>
-    </item>
-    <item>
-      <title>Senior US lawmaker Chris Coons: hearing on Iran war origins expected early in new Congress</title>
-      <link>https://n.instantnews24.net/n/4902</link>
-      <guid isPermaLink="false">instantnews-4902</guid>
-      <pubDate>Sat, 19 Dec 2026 11:00:57 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Senior US lawmaker Chris Coons: hearing on Iran war origins expected early in new Congress</description>
-    </item>
-    <item>
-      <title>Anthropic shares ended yesterday&#x27;s session up 12%, lifting the company&#x27;s market capitalization above $2 trillion.</title>
-      <link>https://n.instantnews24.net/n/4901</link>
-      <guid isPermaLink="false">instantnews-4901</guid>
-      <pubDate>Sat, 19 Dec 2026 08:24:12 +0000</pubDate>
-      <category>markets</category>
-      <description>Anthropic shares ended yesterday&#x27;s session up 12%, lifting the company&#x27;s market capitalization above $2 trillion.</description>
-    </item>
-    <item>
-      <title>Bitcoin tops $47,000, its highest level this week $BTC</title>
-      <link>https://n.instantnews24.net/n/4900</link>
-      <guid isPermaLink="false">instantnews-4900</guid>
-      <pubDate>Sat, 19 Dec 2026 08:16:49 +0000</pubDate>
-      <category>crypto</category>
-      <description>The cryptocurrency market remains in &quot;extreme fear,&quot; a condition that has historically pointed to bullish trends. JPMorgan previously noted a surge in record shorts on BlackRock&#x27;s IBIT spot BTC ETF, which further suggests a potentially positive outlook for Bitcoin.</description>
     </item>
   </channel>
 </rss>
