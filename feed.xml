@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 20:54:34 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 22:06:27 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>ChinaAMC FTSE Hong Kong Growth ETF HKD: announces adjustments to index methodology for FTSE Hong Kong Core Growth Net Tax Index</title>
+      <link>https://n.instantnews24.net/n/4961</link>
+      <guid isPermaLink="false">instantnews-4961</guid>
+      <pubDate>Sun, 20 Dec 2026 22:06:27 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>ChinaAMC FTSE Hong Kong Growth ETF HKD: announces adjustments to index methodology for FTSE Hong Kong Core Growth Net Tax Index</description>
+    </item>
     <item>
       <title>Bitcoin (BTC) keeps tracking price patterns seen between halvings in earlier cycles $BTC</title>
       <link>https://n.instantnews24.net/n/4960</link>
@@ -400,14 +408,6 @@
       <pubDate>Sat, 19 Dec 2026 15:57:05 +0000</pubDate>
       <category>other</category>
       <description>Five killed, more than 50 injured in clashes in Bangladesh&#x27;s Gopalganj and Madaripur: police and doctors</description>
-    </item>
-    <item>
-      <title>🚨 IRGC navy: four tankers ablaze after explosions in Strait of Hormuz since Saturday morning - Iranian state media</title>
-      <link>https://n.instantnews24.net/n/4911</link>
-      <guid isPermaLink="false">instantnews-4911</guid>
-      <pubDate>Sat, 19 Dec 2026 15:53:01 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>IRGC navy: four tankers ablaze after explosions in Strait of Hormuz since Saturday morning - Iranian state media</description>
     </item>
   </channel>
 </rss>
