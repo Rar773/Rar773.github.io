@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 13:56:25 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 14:03:32 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Several injured in shooting near Hezbollah protesters as rally ends, security sources say</title>
+      <link>https://n.instantnews24.net/n/4945</link>
+      <guid isPermaLink="false">instantnews-4945</guid>
+      <pubDate>Sun, 20 Dec 2026 14:03:32 +0000</pubDate>
+      <category>other</category>
+      <description>Several injured in shooting near Hezbollah protesters as rally ends, security sources say</description>
+    </item>
+    <item>
+      <title>Elenskiy: Ukraine receives another iris-t air-defense system from Germany</title>
+      <link>https://n.instantnews24.net/n/4944</link>
+      <guid isPermaLink="false">instantnews-4944</guid>
+      <pubDate>Sun, 20 Dec 2026 13:59:28 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Elenskiy: Ukraine receives another iris-t air-defense system from Germany</description>
+    </item>
     <item>
       <title>Elenskiy: Ukraine expects to get 9.8 billion euro EU tranche this week, majority to defense</title>
       <link>https://n.instantnews24.net/n/4943</link>
@@ -392,22 +408,6 @@
       <pubDate>Sat, 19 Dec 2026 04:55:39 +0000</pubDate>
       <category>other</category>
       <description>US State Department spokesman: used powers to notify Congress of 13 arms sales cases to 4 nations worth $7.775 billion</description>
-    </item>
-    <item>
-      <title>FAA officials privately urge Alaska to assume some air traffic responsibilities</title>
-      <link>https://n.instantnews24.net/n/4895</link>
-      <guid isPermaLink="false">instantnews-4895</guid>
-      <pubDate>Sat, 19 Dec 2026 03:32:17 +0000</pubDate>
-      <category>other</category>
-      <description>FAA officials privately urge Alaska to assume some air traffic responsibilities</description>
-    </item>
-    <item>
-      <title>Trump reaffirms willingness to hold dialogue with North Korea: S.Korea official</title>
-      <link>https://n.instantnews24.net/n/4894</link>
-      <guid isPermaLink="false">instantnews-4894</guid>
-      <pubDate>Sat, 19 Dec 2026 03:20:05 +0000</pubDate>
-      <category>other</category>
-      <description>Trump reaffirms willingness to hold dialogue with North Korea: S.Korea official</description>
     </item>
   </channel>
 </rss>
