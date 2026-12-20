@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 19:02:26 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 19:21:44 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>US Senate fails to pass defense budget after Democrats block it over missing ban on offensive actions against Iran</title>
+      <link>https://n.instantnews24.net/n/4957</link>
+      <guid isPermaLink="false">instantnews-4957</guid>
+      <pubDate>Sun, 20 Dec 2026 19:21:44 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Both chambers have adjourned for the Christmas break, ending the 119th Congress. The new legislative body, controlled by Democrats, will begin its duties on January 3, 2027.</description>
+    </item>
     <item>
       <title>Ukraine’s Zelenskiy: thanks to Canada for move enabling about $3.15 billion in backing for Ukraine’s 2027 budget</title>
       <link>https://n.instantnews24.net/n/4956</link>
@@ -400,14 +408,6 @@
       <pubDate>Sat, 19 Dec 2026 14:28:21 +0000</pubDate>
       <category>geopolitics</category>
       <description>Romanian Defence Ministry: F-16 pilot downs drone breaching national airspace</description>
-    </item>
-    <item>
-      <title>Yemen&#x27;s Houthis: hit al Madaya power station in Saudi Arabia&#x27;s Jazan region for second time; no Saudi confirmation</title>
-      <link>https://n.instantnews24.net/n/4907</link>
-      <guid isPermaLink="false">instantnews-4907</guid>
-      <pubDate>Sat, 19 Dec 2026 13:58:52 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Yemen&#x27;s Houthis: hit al Madaya power station in Saudi Arabia&#x27;s Jazan region for second time; no Saudi confirmation</description>
     </item>
   </channel>
 </rss>
