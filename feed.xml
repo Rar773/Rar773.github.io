@@ -6,9 +6,41 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 13:44:13 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 13:56:25 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Elenskiy: Ukraine expects to get 9.8 billion euro EU tranche this week, majority to defense</title>
+      <link>https://n.instantnews24.net/n/4943</link>
+      <guid isPermaLink="false">instantnews-4943</guid>
+      <pubDate>Sun, 20 Dec 2026 13:56:25 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Elenskiy: Ukraine expects to get 9.8 billion euro EU tranche this week, majority to defense</description>
+    </item>
+    <item>
+      <title>UKMTO reports no casualties at this time</title>
+      <link>https://n.instantnews24.net/n/4942</link>
+      <guid isPermaLink="false">instantnews-4942</guid>
+      <pubDate>Sun, 20 Dec 2026 13:54:23 +0000</pubDate>
+      <category>other</category>
+      <description>UKMTO reports no casualties at this time</description>
+    </item>
+    <item>
+      <title>Ukmto: tanker hit by unidentified projectile, sustaining damage</title>
+      <link>https://n.instantnews24.net/n/4941</link>
+      <guid isPermaLink="false">instantnews-4941</guid>
+      <pubDate>Sun, 20 Dec 2026 13:54:23 +0000</pubDate>
+      <category>other</category>
+      <description>Ukmto: tanker hit by unidentified projectile, sustaining damage</description>
+    </item>
+    <item>
+      <title>UKMTO reports incident 22.5nm south of Al Faw, Iraq</title>
+      <link>https://n.instantnews24.net/n/4940</link>
+      <guid isPermaLink="false">instantnews-4940</guid>
+      <pubDate>Sun, 20 Dec 2026 13:53:22 +0000</pubDate>
+      <category>other</category>
+      <description>UKMTO reports incident 22.5nm south of Al Faw, Iraq</description>
+    </item>
     <item>
       <title>Saudi Civil Defense issues warning of possible threat in Jazan region</title>
       <link>https://n.instantnews24.net/n/4939</link>
@@ -376,38 +408,6 @@
       <pubDate>Sat, 19 Dec 2026 03:20:05 +0000</pubDate>
       <category>other</category>
       <description>Trump reaffirms willingness to hold dialogue with North Korea: S.Korea official</description>
-    </item>
-    <item>
-      <title>Trump, S.Korea president Lee reaffirm commitment to shipbuilding cooperation: S.Korea official</title>
-      <link>https://n.instantnews24.net/n/4893</link>
-      <guid isPermaLink="false">instantnews-4893</guid>
-      <pubDate>Sat, 19 Dec 2026 03:18:03 +0000</pubDate>
-      <category>other</category>
-      <description>Trump, S.Korea president Lee reaffirm commitment to shipbuilding cooperation: S.Korea official</description>
-    </item>
-    <item>
-      <title>Korea President Lee requested progress from Trump on nuclear-powered submarines, nuclear energy: S.Korea official</title>
-      <link>https://n.instantnews24.net/n/4892</link>
-      <guid isPermaLink="false">instantnews-4892</guid>
-      <pubDate>Sat, 19 Dec 2026 03:16:01 +0000</pubDate>
-      <category>energy</category>
-      <description>Korea President Lee requested progress from Trump on nuclear-powered submarines, nuclear energy: S.Korea official</description>
-    </item>
-    <item>
-      <title>FAA: ground stop at California&#x27;s LAX airport amid partial radar failure at SCT</title>
-      <link>https://n.instantnews24.net/n/4891</link>
-      <guid isPermaLink="false">instantnews-4891</guid>
-      <pubDate>Sat, 19 Dec 2026 02:28:14 +0000</pubDate>
-      <category>other</category>
-      <description>FAA: ground stop at California&#x27;s LAX airport amid partial radar failure at SCT</description>
-    </item>
-    <item>
-      <title>Anthropic limits model progress beyond Claude Opus 5.5 in large language model research</title>
-      <link>https://n.instantnews24.net/n/4890</link>
-      <guid isPermaLink="false">instantnews-4890</guid>
-      <pubDate>Sat, 19 Dec 2026 01:47:34 +0000</pubDate>
-      <category>other</category>
-      <description>Anthropic limits model progress beyond Claude Opus 5.5 in large language model research</description>
     </item>
   </channel>
 </rss>
