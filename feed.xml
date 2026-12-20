@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 14:03:32 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 14:18:47 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>One killed, three injured in unknown gunfire after Hezbollah rally in Beirut: security sources</title>
+      <link>https://n.instantnews24.net/n/4946</link>
+      <guid isPermaLink="false">instantnews-4946</guid>
+      <pubDate>Sun, 20 Dec 2026 14:18:47 +0000</pubDate>
+      <category>other</category>
+      <description>One killed, three injured in unknown gunfire after Hezbollah rally in Beirut: security sources</description>
+    </item>
     <item>
       <title>🚨 Several injured in shooting near Hezbollah protesters as rally ends, security sources say</title>
       <link>https://n.instantnews24.net/n/4945</link>
@@ -400,14 +408,6 @@
       <pubDate>Sat, 19 Dec 2026 06:15:58 +0000</pubDate>
       <category>geopolitics</category>
       <description>Saudi civil defense issues warning over potential hazard in Jazan province</description>
-    </item>
-    <item>
-      <title>US State Department spokesman: used powers to notify Congress of 13 arms sales cases to 4 nations worth $7.775 billion</title>
-      <link>https://n.instantnews24.net/n/4896</link>
-      <guid isPermaLink="false">instantnews-4896</guid>
-      <pubDate>Sat, 19 Dec 2026 04:55:39 +0000</pubDate>
-      <category>other</category>
-      <description>US State Department spokesman: used powers to notify Congress of 13 arms sales cases to 4 nations worth $7.775 billion</description>
     </item>
   </channel>
 </rss>
