@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 12:27:58 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 13:04:34 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Iraq agrees to set up joint operations room to oversee security across all international borders, including Kurdistan region: PM&#x27;s office</title>
+      <link>https://n.instantnews24.net/n/4936</link>
+      <guid isPermaLink="false">instantnews-4936</guid>
+      <pubDate>Sun, 20 Dec 2026 13:04:34 +0000</pubDate>
+      <category>other</category>
+      <description>Iraq agrees to set up joint operations room to oversee security across all international borders, including Kurdistan region: PM&#x27;s office</description>
+    </item>
+    <item>
+      <title>Two oil tankers hit by drones in ship-to-ship transfer zone at Iraq&#x27;s Basra ports: security and port sources</title>
+      <link>https://n.instantnews24.net/n/4935</link>
+      <guid isPermaLink="false">instantnews-4935</guid>
+      <pubDate>Sun, 20 Dec 2026 13:01:31 +0000</pubDate>
+      <category>energy</category>
+      <description>Two oil tankers hit by drones in ship-to-ship transfer zone at Iraq&#x27;s Basra ports: security and port sources</description>
+    </item>
     <item>
       <title>Hezbollah chief Naim Qassem calls for ousting of US ambassador from Lebanon</title>
       <link>https://n.instantnews24.net/n/4934</link>
@@ -392,22 +408,6 @@
       <pubDate>Sat, 19 Dec 2026 01:46:33 +0000</pubDate>
       <category>other</category>
       <description>Anthropic: expanding protections on Claude use for AI research</description>
-    </item>
-    <item>
-      <title>Anthropic introduces training adjustments to decelerate progress in public large language models</title>
-      <link>https://n.instantnews24.net/n/4886</link>
-      <guid isPermaLink="false">instantnews-4886</guid>
-      <pubDate>Sat, 19 Dec 2026 01:46:33 +0000</pubDate>
-      <category>other</category>
-      <description>Anthropic introduces training adjustments to decelerate progress in public large language models</description>
-    </item>
-    <item>
-      <title>Anthropic plans to block pretraining research in next Opus model for large language models</title>
-      <link>https://n.instantnews24.net/n/4885</link>
-      <guid isPermaLink="false">instantnews-4885</guid>
-      <pubDate>Sat, 19 Dec 2026 01:46:33 +0000</pubDate>
-      <category>other</category>
-      <description>Anthropic plans to block pretraining research in next Opus model for large language models</description>
     </item>
   </channel>
 </rss>
