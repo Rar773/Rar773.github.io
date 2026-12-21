@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 05:04:07 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:13:16 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Russian defence ministry: strike vessel carrying military cargo in Black Sea</title>
+      <link>https://n.instantnews24.net/n/4991</link>
+      <guid isPermaLink="false">instantnews-4991</guid>
+      <pubDate>Mon, 21 Dec 2026 05:13:16 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Russian defence ministry: strike vessel carrying military cargo in Black Sea</description>
+    </item>
+    <item>
+      <title>Developer activity across multiple crypto projects has jumped since early December</title>
+      <link>https://n.instantnews24.net/n/4990</link>
+      <guid isPermaLink="false">instantnews-4990</guid>
+      <pubDate>Mon, 21 Dec 2026 05:06:24 +0000</pubDate>
+      <category>crypto</category>
+      <description>Many teams are rushing to roll out new post-quantum security solutions as fast as possible.</description>
+    </item>
+    <item>
+      <title>Maros Sefcovic tells FT Brussels aims to prevent a €1bn-a-day shortfall with other nations like China</title>
+      <link>https://n.instantnews24.net/n/4989</link>
+      <guid isPermaLink="false">instantnews-4989</guid>
+      <pubDate>Mon, 21 Dec 2026 05:05:08 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Maros Sefcovic tells FT Brussels aims to prevent a €1bn-a-day shortfall with other nations like China</description>
+    </item>
     <item>
       <title>EU to review free trade agreements to eliminate hidden obstacles</title>
       <link>https://n.instantnews24.net/n/4988</link>
@@ -385,30 +409,6 @@ Today is the last day for dividends for #DIAS, and Anthropic&#x27;s shares join 
       <pubDate>Sun, 20 Dec 2026 13:54:23 +0000</pubDate>
       <category>other</category>
       <description>UKMTO reports no casualties at this time</description>
-    </item>
-    <item>
-      <title>Ukmto: tanker hit by unidentified projectile, sustaining damage</title>
-      <link>https://n.instantnews24.net/n/4941</link>
-      <guid isPermaLink="false">instantnews-4941</guid>
-      <pubDate>Sun, 20 Dec 2026 13:54:23 +0000</pubDate>
-      <category>other</category>
-      <description>Ukmto: tanker hit by unidentified projectile, sustaining damage</description>
-    </item>
-    <item>
-      <title>UKMTO reports incident 22.5nm south of Al Faw, Iraq</title>
-      <link>https://n.instantnews24.net/n/4940</link>
-      <guid isPermaLink="false">instantnews-4940</guid>
-      <pubDate>Sun, 20 Dec 2026 13:53:22 +0000</pubDate>
-      <category>other</category>
-      <description>UKMTO reports incident 22.5nm south of Al Faw, Iraq</description>
-    </item>
-    <item>
-      <title>Saudi Civil Defense issues warning of possible threat in Jazan region</title>
-      <link>https://n.instantnews24.net/n/4939</link>
-      <guid isPermaLink="false">instantnews-4939</guid>
-      <pubDate>Sun, 20 Dec 2026 13:44:13 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Saudi Civil Defense issues warning of possible threat in Jazan region</description>
     </item>
   </channel>
 </rss>
