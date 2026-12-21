@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 17:47:36 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 17:50:39 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>US revokes visas for those acting on behalf of China.</title>
+      <link>https://n.instantnews24.net/n/5057</link>
+      <guid isPermaLink="false">instantnews-5057</guid>
+      <pubDate>Mon, 21 Dec 2026 17:50:39 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>US revokes visas for those acting on behalf of China.</description>
+    </item>
     <item>
       <title>Attack targeted Iranian elements</title>
       <link>https://n.instantnews24.net/n/5056</link>
@@ -411,14 +419,6 @@ Oil $81.21 (+0.6%) · Gold $3,652 · 10Y 4.98% · BTC $45,105 (−2.8%)
       <pubDate>Mon, 21 Dec 2026 10:24:51 +0000</pubDate>
       <category>markets</category>
       <description>💼 The auction for the sale of a 49% stake in the diamond mining company Alrosa in the mining and metallurgy company Timir has been declared unsuccessful, according to TASS. The joint venture between Alrosa and Evraz had its Russian assets transferred to PAO Evraz on April 1, 2026. This information was revealed in materials posted on the trading platform Fabrikant.</description>
-    </item>
-    <item>
-      <title>EU Prioritizes South Caucasus Engagement, Focuses on Armenia, Naryshkin Says</title>
-      <link>https://n.instantnews24.net/n/5007</link>
-      <guid isPermaLink="false">instantnews-5007</guid>
-      <pubDate>Mon, 21 Dec 2026 10:09:43 +0000</pubDate>
-      <category>other</category>
-      <description>Naryshkin says the West is focusing on Armenia and aims for it to experience a fate similar to that of Ukraine.</description>
     </item>
   </channel>
 </rss>
