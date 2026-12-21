@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 15:30:06 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 15:41:27 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Stocks of Crude oil in the US Strategic Petroleum Reserve fell to 259.4 mln barrels last week, the lowest level on record.</title>
+      <link>https://n.instantnews24.net/n/5046</link>
+      <guid isPermaLink="false">instantnews-5046</guid>
+      <pubDate>Mon, 21 Dec 2026 15:41:27 +0000</pubDate>
+      <category>energy</category>
+      <description>Stocks of Crude oil in the US Strategic Petroleum Reserve fell to 259.4 mln barrels last week, the lowest level on record.</description>
+    </item>
     <item>
       <title>Anthropic shares suffer biggest one-day decline since IPO, sinking 11%</title>
       <link>https://n.instantnews24.net/n/5045</link>
@@ -411,14 +419,6 @@ Oil $81.21 (+0.6%) · Gold $3,652 · 10Y 4.98% · BTC $45,105 (−2.8%)
       <pubDate>Mon, 21 Dec 2026 06:19:43 +0000</pubDate>
       <category>geopolitics</category>
       <description>Limited Middle East supplies and low stock levels are expected to keep tensions in the European fuel market going.</description>
-    </item>
-    <item>
-      <title>Oil prices climb as attacks intensify in the Strait of Hormuz and on Saudi Arabian facilities</title>
-      <link>https://n.instantnews24.net/n/4996</link>
-      <guid isPermaLink="false">instantnews-4996</guid>
-      <pubDate>Mon, 21 Dec 2026 06:15:07 +0000</pubDate>
-      <category>energy</category>
-      <description>Geopolitical tensions are fueling market swings and investor worries about supply disruptions.</description>
     </item>
   </channel>
 </rss>
