@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 23:43:02 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 23:55:14 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>OpenAI: no sign eim1 independently breached containment, harmed others, or tried to share sensitive data without permission</title>
+      <link>https://n.instantnews24.net/n/4969</link>
+      <guid isPermaLink="false">instantnews-4969</guid>
+      <pubDate>Sun, 20 Dec 2026 23:55:14 +0000</pubDate>
+      <category>other</category>
+      <description>OpenAI: no sign eim1 independently breached containment, harmed others, or tried to share sensitive data without permission</description>
+    </item>
+    <item>
+      <title>OpenAI on Dec 19: identified incident involving team of agents powered by experimental internal model not meant for external deployment</title>
+      <link>https://n.instantnews24.net/n/4968</link>
+      <guid isPermaLink="false">instantnews-4968</guid>
+      <pubDate>Sun, 20 Dec 2026 23:53:12 +0000</pubDate>
+      <category>other</category>
+      <description>OpenAI on Dec 19: identified incident involving team of agents powered by experimental internal model not meant for external deployment</description>
+    </item>
+    <item>
+      <title>OpenAI: We paused agents’ activity and found no proof the incident impacted anyone beyond OpenAI</title>
+      <link>https://n.instantnews24.net/n/4967</link>
+      <guid isPermaLink="false">instantnews-4967</guid>
+      <pubDate>Sun, 20 Dec 2026 23:53:12 +0000</pubDate>
+      <category>other</category>
+      <description>OpenAI: We paused agents’ activity and found no proof the incident impacted anyone beyond OpenAI</description>
+    </item>
     <item>
       <title>Saudi civil defense: danger over in Riyadh province</title>
       <link>https://n.instantnews24.net/n/4966</link>
@@ -384,30 +408,6 @@
       <pubDate>Sat, 19 Dec 2026 20:18:03 +0000</pubDate>
       <category>geopolitics</category>
       <description>UAE president, Israel&#x27;s new PM Eisenkot hold phone call: UAE state news agency</description>
-    </item>
-    <item>
-      <title>Saudi-led coalition: intercepts and destroys cruise missile launched by Yemen&#x27;s Houthis toward Riyadh region</title>
-      <link>https://n.instantnews24.net/n/4919</link>
-      <guid isPermaLink="false">instantnews-4919</guid>
-      <pubDate>Sat, 19 Dec 2026 19:42:28 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Saudi-led coalition: intercepts and destroys cruise missile launched by Yemen&#x27;s Houthis toward Riyadh region</description>
-    </item>
-    <item>
-      <title>Yemen&#x27;s Houthis: all Saudi Red Sea ports may be attacked after Ras Isa port strike</title>
-      <link>https://n.instantnews24.net/n/4918</link>
-      <guid isPermaLink="false">instantnews-4918</guid>
-      <pubDate>Sat, 19 Dec 2026 18:51:38 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Yemen&#x27;s Houthis: all Saudi Red Sea ports may be attacked after Ras Isa port strike</description>
-    </item>
-    <item>
-      <title>Yemen&#x27;s Houthis issue evacuation alert for Saudi Arabia&#x27;s Jeddah port</title>
-      <link>https://n.instantnews24.net/n/4917</link>
-      <guid isPermaLink="false">instantnews-4917</guid>
-      <pubDate>Sat, 19 Dec 2026 18:50:37 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Yemen&#x27;s Houthis issue evacuation alert for Saudi Arabia&#x27;s Jeddah port</description>
     </item>
   </channel>
 </rss>
