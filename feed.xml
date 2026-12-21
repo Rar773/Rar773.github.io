@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 10:09:43 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 10:27:58 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Global stocks keep climbing as Christmas thins out trading</title>
+      <link>https://n.instantnews24.net/n/5009</link>
+      <guid isPermaLink="false">instantnews-5009</guid>
+      <pubDate>Mon, 21 Dec 2026 10:27:58 +0000</pubDate>
+      <category>markets</category>
+      <description>In the US and Europe, this week is marked by low liquidity and shortened trading schedules for the holiday. Many countries will hold shortened sessions on Thursday, and numerous markets will be closed on Friday.</description>
+    </item>
+    <item>
+      <title>💼 The auction for the sale of a 49% stake in the diamond mining company Alrosa in the mining and metallurgy company Timir has been declared unsuccessful, according to TASS. The joint venture between Alrosa and Evraz had its Russian assets transferred to PAO Evraz on April 1, 2026. This information was revealed in materials posted on the trading platform Fabrikant.</title>
+      <link>https://n.instantnews24.net/n/5008</link>
+      <guid isPermaLink="false">instantnews-5008</guid>
+      <pubDate>Mon, 21 Dec 2026 10:24:51 +0000</pubDate>
+      <category>markets</category>
+      <description>💼 The auction for the sale of a 49% stake in the diamond mining company Alrosa in the mining and metallurgy company Timir has been declared unsuccessful, according to TASS. The joint venture between Alrosa and Evraz had its Russian assets transferred to PAO Evraz on April 1, 2026. This information was revealed in materials posted on the trading platform Fabrikant.</description>
+    </item>
     <item>
       <title>EU Prioritizes South Caucasus Engagement, Focuses on Armenia, Naryshkin Says</title>
       <link>https://n.instantnews24.net/n/5007</link>
@@ -393,22 +409,6 @@ Today is the last day for dividends for #DIAS, and Anthropic&#x27;s shares join 
       <pubDate>Sun, 20 Dec 2026 20:54:34 +0000</pubDate>
       <category>crypto</category>
       <description>Current data points to the market nearing a cyclical bottom, and the MVRV Z-score indicator backs this view, showing the market approaching a cyclical low.</description>
-    </item>
-    <item>
-      <title>Trump Seeks to Build Largest State-Owned US Oil Company $XOM</title>
-      <link>https://n.instantnews24.net/n/4959</link>
-      <guid isPermaLink="false">instantnews-4959</guid>
-      <pubDate>Sun, 20 Dec 2026 20:44:18 +0000</pubDate>
-      <category>energy</category>
-      <description>Venezuela has granted Trump control over oil, a long-held ambition, bringing him closer to U.S. control over foreign oil. The U.S. is currently the world&#x27;s largest oil producer but, unlike Saudi Arabia or Russia, does not own or control oil companies, relying instead on Exxon, Chevron and various smaller firms for exploration, extraction, transportation and refining.</description>
-    </item>
-    <item>
-      <title>Saylor Says Classical Computers Can&#x27;t Break Bitcoin (BTC) Cryptography, Quantum Threats Remain Theoretical $BTC</title>
-      <link>https://n.instantnews24.net/n/4958</link>
-      <guid isPermaLink="false">instantnews-4958</guid>
-      <pubDate>Sun, 20 Dec 2026 19:34:59 +0000</pubDate>
-      <category>crypto</category>
-      <description>Macl Saylor argues that quantum risks are still purely theoretical, and he warns against rushing post-quantum upgrades out of panic. He supports post-quantum enhancements that don&#x27;t require a hard fork.</description>
     </item>
   </channel>
 </rss>
