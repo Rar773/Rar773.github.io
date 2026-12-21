@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 05:21:10 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:30:33 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Dutch December consumer confidence drops to -31 points after -32 in November</title>
+      <link>https://n.instantnews24.net/n/4993</link>
+      <guid isPermaLink="false">instantnews-4993</guid>
+      <pubDate>Mon, 21 Dec 2026 05:30:33 +0000</pubDate>
+      <category>other</category>
+      <description>Dutch December consumer confidence drops to -31 points after -32 in November</description>
+    </item>
     <item>
       <title>🚨 Steel prices in Russia seen rising modestly by 2027</title>
       <link>https://n.instantnews24.net/n/4992</link>
@@ -401,14 +409,6 @@ Today is the last day for dividends for #DIAS, and Anthropic&#x27;s shares join 
       <pubDate>Sun, 20 Dec 2026 13:59:28 +0000</pubDate>
       <category>geopolitics</category>
       <description>Elenskiy: Ukraine receives another iris-t air-defense system from Germany</description>
-    </item>
-    <item>
-      <title>Elenskiy: Ukraine expects to get 9.8 billion euro EU tranche this week, majority to defense</title>
-      <link>https://n.instantnews24.net/n/4943</link>
-      <guid isPermaLink="false">instantnews-4943</guid>
-      <pubDate>Sun, 20 Dec 2026 13:56:25 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Elenskiy: Ukraine expects to get 9.8 billion euro EU tranche this week, majority to defense</description>
     </item>
   </channel>
 </rss>
