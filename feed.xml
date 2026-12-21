@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 21:05:51 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 21:06:52 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>North Korea&#x27;s Kim Jong Un: Country&#x27;s nuclear response readiness is very satisfactory</title>
+      <link>https://n.instantnews24.net/n/5078</link>
+      <guid isPermaLink="false">instantnews-5078</guid>
+      <pubDate>Mon, 21 Dec 2026 21:06:52 +0000</pubDate>
+      <category>other</category>
+      <description>North Korea&#x27;s Kim Jong Un: Country&#x27;s nuclear response readiness is very satisfactory</description>
+    </item>
     <item>
       <title>North Korea&#x27;s Kim Jong Un: Party decides on additional measures to strengthen nuclear posture</title>
       <link>https://n.instantnews24.net/n/5077</link>
@@ -419,14 +427,6 @@
 📈 $BABA +3.1%
 📉 $ANTT −2.9%
 Nasdaq futures +0.3% · S&amp;P futures +0.5%</description>
-    </item>
-    <item>
-      <title>OpenAI: GPT-Ada meets critical threshold for cybersecurity, high thresholds for biological and chemical capabilities and AI self-improvement.</title>
-      <link>https://n.instantnews24.net/n/5028</link>
-      <guid isPermaLink="false">instantnews-5028</guid>
-      <pubDate>Mon, 21 Dec 2026 13:50:45 +0000</pubDate>
-      <category>other</category>
-      <description>OpenAI: GPT-Ada meets critical threshold for cybersecurity, high thresholds for biological and chemical capabilities and AI self-improvement.</description>
     </item>
   </channel>
 </rss>
