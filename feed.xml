@@ -6,9 +6,41 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 16:22:07 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 16:34:19 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Turkey&#x27;s Erdogan: Excluding Turkey from &#x27;Made in Europe&#x27; rules will lead to more problems for Europe, Turkey will have to retaliate</title>
+      <link>https://n.instantnews24.net/n/5052</link>
+      <guid isPermaLink="false">instantnews-5052</guid>
+      <pubDate>Mon, 21 Dec 2026 16:34:19 +0000</pubDate>
+      <category>other</category>
+      <description>Turkey&#x27;s Erdogan: Excluding Turkey from &#x27;Made in Europe&#x27; rules will lead to more problems for Europe, Turkey will have to retaliate</description>
+    </item>
+    <item>
+      <title>US 6-Month Bill High Yield Actual 4.5% (Forecast -, Previous 4.435%)</title>
+      <link>https://n.instantnews24.net/n/5051</link>
+      <guid isPermaLink="false">instantnews-5051</guid>
+      <pubDate>Mon, 21 Dec 2026 16:32:17 +0000</pubDate>
+      <category>markets</category>
+      <description>US 6-Month Bill High Yield Actual 4.5% (Forecast -, Previous 4.435%)</description>
+    </item>
+    <item>
+      <title>US 3-Month Bill High Yield Actual 4.345% (Forecast -, Previous 4.280%)</title>
+      <link>https://n.instantnews24.net/n/5050</link>
+      <guid isPermaLink="false">instantnews-5050</guid>
+      <pubDate>Mon, 21 Dec 2026 16:32:17 +0000</pubDate>
+      <category>markets</category>
+      <description>US 3-Month Bill High Yield Actual 4.345% (Forecast -, Previous 4.280%)</description>
+    </item>
+    <item>
+      <title>Israel&#x27;s PM Eisenkot: Will do all to stop Iran obtaining nuclear arms</title>
+      <link>https://n.instantnews24.net/n/5049</link>
+      <guid isPermaLink="false">instantnews-5049</guid>
+      <pubDate>Mon, 21 Dec 2026 16:25:11 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Israel&#x27;s PM Eisenkot: Will do all to stop Iran obtaining nuclear arms</description>
+    </item>
     <item>
       <title>Israel&#x27;s PM Eisenkot: Iran to be main topic in meeting with Trump.</title>
       <link>https://n.instantnews24.net/n/5048</link>
@@ -387,38 +419,6 @@ Oil $81.21 (+0.6%) · Gold $3,652 · 10Y 4.98% · BTC $45,105 (−2.8%)
       <pubDate>Mon, 21 Dec 2026 09:30:39 +0000</pubDate>
       <category>geopolitics</category>
       <description>Amid tightening U.S. restrictions on semiconductor supplies, Chinese Foreign Minister Wang Yi said China opposes the U.S. abuse of export controls. He cautioned that Beijing will take measures to safeguard its security, development interests and businesses.</description>
-    </item>
-    <item>
-      <title>Malaysia tells data centers to screen clients for US compliance</title>
-      <link>https://n.instantnews24.net/n/5002</link>
-      <guid isPermaLink="false">instantnews-5002</guid>
-      <pubDate>Mon, 21 Dec 2026 08:36:36 +0000</pubDate>
-      <category>other</category>
-      <description>Malaysia tells data centers to screen clients for US compliance</description>
-    </item>
-    <item>
-      <title>Attack on Sunday on Saudi Jazan port caused limited fire that was controlled - SPA</title>
-      <link>https://n.instantnews24.net/n/5001</link>
-      <guid isPermaLink="false">instantnews-5001</guid>
-      <pubDate>Mon, 21 Dec 2026 08:31:31 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Attack on Sunday on Saudi Jazan port caused limited fire that was controlled - SPA</description>
-    </item>
-    <item>
-      <title>Rheinmetall has scrapped its plan to build an ammunition plant in Latvia.</title>
-      <link>https://n.instantnews24.net/n/5000</link>
-      <guid isPermaLink="false">instantnews-5000</guid>
-      <pubDate>Mon, 21 Dec 2026 08:11:10 +0000</pubDate>
-      <category>other</category>
-      <description>Rheinmetall has scrapped its plan to build an ammunition plant in Latvia.</description>
-    </item>
-    <item>
-      <title>🌟 Bitcoin (BTC) is nearing a bottom, similar to previous cycles, suggesting an imminent price surge that could lead to significant wealth for many investors. However, this forecast comes with uncertainty. For more insights, check out the full presentation.</title>
-      <link>https://n.instantnews24.net/n/4999</link>
-      <guid isPermaLink="false">instantnews-4999</guid>
-      <pubDate>Mon, 21 Dec 2026 06:55:23 +0000</pubDate>
-      <category>markets</category>
-      <description>🌟 Bitcoin (BTC) is nearing a bottom, similar to previous cycles, suggesting an imminent price surge that could lead to significant wealth for many investors. However, this forecast comes with uncertainty. For more insights, check out the full presentation.</description>
     </item>
   </channel>
 </rss>
