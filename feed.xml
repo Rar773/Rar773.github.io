@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 08:36:36 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 09:30:39 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>China warns US against building a &quot;silicon curtain&quot; around AI and chips</title>
+      <link>https://n.instantnews24.net/n/5003</link>
+      <guid isPermaLink="false">instantnews-5003</guid>
+      <pubDate>Mon, 21 Dec 2026 09:30:39 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Amid tightening U.S. restrictions on semiconductor supplies, Chinese Foreign Minister Wang Yi said China opposes the U.S. abuse of export controls. He cautioned that Beijing will take measures to safeguard its security, development interests and businesses.</description>
+    </item>
     <item>
       <title>Malaysia tells data centers to screen clients for US compliance</title>
       <link>https://n.instantnews24.net/n/5002</link>
@@ -401,14 +409,6 @@ Today is the last day for dividends for #DIAS, and Anthropic&#x27;s shares join 
       <pubDate>Sun, 20 Dec 2026 18:43:27 +0000</pubDate>
       <category>geopolitics</category>
       <description>Rubio admitted that efforts to resolve the situation surrounding Iran have made no progress.</description>
-    </item>
-    <item>
-      <title>Russia says Ukraine tried to strike Moscow with modified ballistic missiles</title>
-      <link>https://n.instantnews24.net/n/4953</link>
-      <guid isPermaLink="false">instantnews-4953</guid>
-      <pubDate>Sun, 20 Dec 2026 18:38:20 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Russian military officials claim the missiles were allegedly repurposed from the S-200 anti-aircraft missile system.</description>
     </item>
   </channel>
 </rss>
