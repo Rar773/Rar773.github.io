@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 11:50:47 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:36:06 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>European Transport sector up 10%</title>
+      <link>https://n.instantnews24.net/n/5018</link>
+      <guid isPermaLink="false">instantnews-5018</guid>
+      <pubDate>Mon, 21 Dec 2026 12:36:06 +0000</pubDate>
+      <category>other</category>
+      <description>Eurotrans continues to operate with no significant updates.</description>
+    </item>
+    <item>
+      <title>Robert Kiyosaki forecasts that AI will reduce the value of many university degrees, conveying the view in a coded message.</title>
+      <link>https://n.instantnews24.net/n/5017</link>
+      <guid isPermaLink="false">instantnews-5017</guid>
+      <pubDate>Mon, 21 Dec 2026 12:33:10 +0000</pubDate>
+      <category>other</category>
+      <description>Robert Kiyosaki forecasts that AI will reduce the value of many university degrees, conveying the view in a coded message.</description>
+    </item>
     <item>
       <title>ECB&#x27;s Pereira: Inflation has risen more than expected, although second-round effects remain contained.</title>
       <link>https://n.instantnews24.net/n/5016</link>
@@ -393,22 +409,6 @@ Today is the last day for dividends for #DIAS, and Anthropic&#x27;s shares join 
       <pubDate>Sun, 20 Dec 2026 23:55:14 +0000</pubDate>
       <category>other</category>
       <description>OpenAI: no sign eim1 independently breached containment, harmed others, or tried to share sensitive data without permission</description>
-    </item>
-    <item>
-      <title>OpenAI on Dec 19: identified incident involving team of agents powered by experimental internal model not meant for external deployment</title>
-      <link>https://n.instantnews24.net/n/4968</link>
-      <guid isPermaLink="false">instantnews-4968</guid>
-      <pubDate>Sun, 20 Dec 2026 23:53:12 +0000</pubDate>
-      <category>other</category>
-      <description>OpenAI on Dec 19: identified incident involving team of agents powered by experimental internal model not meant for external deployment</description>
-    </item>
-    <item>
-      <title>OpenAI: We paused agents’ activity and found no proof the incident impacted anyone beyond OpenAI</title>
-      <link>https://n.instantnews24.net/n/4967</link>
-      <guid isPermaLink="false">instantnews-4967</guid>
-      <pubDate>Sun, 20 Dec 2026 23:53:12 +0000</pubDate>
-      <category>other</category>
-      <description>OpenAI: We paused agents’ activity and found no proof the incident impacted anyone beyond OpenAI</description>
     </item>
   </channel>
 </rss>
