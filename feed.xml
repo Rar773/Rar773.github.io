@@ -6,9 +6,41 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 14:28:09 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 14:40:10 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Anthropic shares slip 7% following successful entry into the Nasdaq 100 index</title>
+      <link>https://n.instantnews24.net/n/5040</link>
+      <guid isPermaLink="false">instantnews-5040</guid>
+      <pubDate>Mon, 21 Dec 2026 14:40:10 +0000</pubDate>
+      <category>markets</category>
+      <description>Anthropic shares slip 7% following successful entry into the Nasdaq 100 index</description>
+    </item>
+    <item>
+      <title>Vistra stock jumps 5% after partnership with Amazon is announced $AMZN</title>
+      <link>https://n.instantnews24.net/n/5039</link>
+      <guid isPermaLink="false">instantnews-5039</guid>
+      <pubDate>Mon, 21 Dec 2026 14:35:49 +0000</pubDate>
+      <category>markets</category>
+      <description>The collaboration is expected to strengthen Vistra&#x27;s operational capabilities and widen its market reach. Investors are optimistic about the potential benefits of the alliance.</description>
+    </item>
+    <item>
+      <title>Trump slams Democrats as &quot;losers&quot;</title>
+      <link>https://n.instantnews24.net/n/5038</link>
+      <guid isPermaLink="false">instantnews-5038</guid>
+      <pubDate>Mon, 21 Dec 2026 14:34:47 +0000</pubDate>
+      <category>other</category>
+      <description>He made the remark amid ongoing debate over the U.S. budget and military spending. The former president&#x27;s comments come as the political climate intensifies ahead of upcoming elections.</description>
+    </item>
+    <item>
+      <title>Trump: Iran is losing badly and desperate to surrender, or make a deal</title>
+      <link>https://n.instantnews24.net/n/5037</link>
+      <guid isPermaLink="false">instantnews-5037</guid>
+      <pubDate>Mon, 21 Dec 2026 14:32:16 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Trump: Iran is losing badly and desperate to surrender, or make a deal</description>
+    </item>
     <item>
       <title>The UK has formally invited Russia to take part in G20 events planned for 2027.</title>
       <link>https://n.instantnews24.net/n/5036</link>
@@ -387,38 +419,6 @@ Oil $81.21 (+0.6%) · Gold $3,652 · 10Y 4.98% · BTC $45,105 (−2.8%)
       <pubDate>Mon, 21 Dec 2026 05:13:16 +0000</pubDate>
       <category>geopolitics</category>
       <description>Russian defence ministry: strike vessel carrying military cargo in Black Sea</description>
-    </item>
-    <item>
-      <title>Developer activity across multiple crypto projects has jumped since early December</title>
-      <link>https://n.instantnews24.net/n/4990</link>
-      <guid isPermaLink="false">instantnews-4990</guid>
-      <pubDate>Mon, 21 Dec 2026 05:06:24 +0000</pubDate>
-      <category>crypto</category>
-      <description>Many teams are rushing to roll out new post-quantum security solutions as fast as possible.</description>
-    </item>
-    <item>
-      <title>Maros Sefcovic tells FT Brussels aims to prevent a €1bn-a-day shortfall with other nations like China</title>
-      <link>https://n.instantnews24.net/n/4989</link>
-      <guid isPermaLink="false">instantnews-4989</guid>
-      <pubDate>Mon, 21 Dec 2026 05:05:08 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Maros Sefcovic tells FT Brussels aims to prevent a €1bn-a-day shortfall with other nations like China</description>
-    </item>
-    <item>
-      <title>EU to review free trade agreements to eliminate hidden obstacles</title>
-      <link>https://n.instantnews24.net/n/4988</link>
-      <guid isPermaLink="false">instantnews-4988</guid>
-      <pubDate>Mon, 21 Dec 2026 05:04:07 +0000</pubDate>
-      <category>other</category>
-      <description>EU to review free trade agreements to eliminate hidden obstacles</description>
-    </item>
-    <item>
-      <title>China c.bank: to release 20 bln yuan 1-year notes in Hong Kong on Dec 23</title>
-      <link>https://n.instantnews24.net/n/4987</link>
-      <guid isPermaLink="false">instantnews-4987</guid>
-      <pubDate>Mon, 21 Dec 2026 05:04:07 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China c.bank: to release 20 bln yuan 1-year notes in Hong Kong on Dec 23</description>
     </item>
   </channel>
 </rss>
