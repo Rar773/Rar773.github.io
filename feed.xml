@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 23:55:14 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:17:36 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>China PBOC likely to set yuan midpoint at 6.7104 per dollar: estimate</title>
+      <link>https://n.instantnews24.net/n/4970</link>
+      <guid isPermaLink="false">instantnews-4970</guid>
+      <pubDate>Mon, 21 Dec 2026 00:17:36 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China PBOC likely to set yuan midpoint at 6.7104 per dollar: estimate</description>
+    </item>
     <item>
       <title>OpenAI: no sign eim1 independently breached containment, harmed others, or tried to share sensitive data without permission</title>
       <link>https://n.instantnews24.net/n/4969</link>
@@ -400,14 +408,6 @@
       <pubDate>Sat, 19 Dec 2026 20:20:05 +0000</pubDate>
       <category>geopolitics</category>
       <description>UAE president congratulates Eisenkot on becoming Israel&#x27;s new prime minister: UAE state news agency</description>
-    </item>
-    <item>
-      <title>UAE president, Israel&#x27;s new PM Eisenkot hold phone call: UAE state news agency</title>
-      <link>https://n.instantnews24.net/n/4920</link>
-      <guid isPermaLink="false">instantnews-4920</guid>
-      <pubDate>Sat, 19 Dec 2026 20:18:03 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>UAE president, Israel&#x27;s new PM Eisenkot hold phone call: UAE state news agency</description>
     </item>
   </channel>
 </rss>
