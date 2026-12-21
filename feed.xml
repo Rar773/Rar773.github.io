@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 18:10:02 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 18:39:01 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Markets price in an 85% probability that the Fed raises interest rates by another 25 basis points next month.</title>
+      <link>https://n.instantnews24.net/n/5062</link>
+      <guid isPermaLink="false">instantnews-5062</guid>
+      <pubDate>Mon, 21 Dec 2026 18:39:01 +0000</pubDate>
+      <category>fed</category>
+      <description>Markets price in an 85% probability that the Fed raises interest rates by another 25 basis points next month.</description>
+    </item>
+    <item>
+      <title>Nvidia&#x27;s Huang sent end of year note to staff Monday $NVDA</title>
+      <link>https://n.instantnews24.net/n/5061</link>
+      <guid isPermaLink="false">instantnews-5061</guid>
+      <pubDate>Mon, 21 Dec 2026 18:34:22 +0000</pubDate>
+      <category>markets</category>
+      <description>Nvidia&#x27;s Huang sent end of year note to staff Monday $NVDA</description>
+    </item>
+    <item>
+      <title>The European Central Bank cautions banks to brace for AI-driven cyberattacks &quot;on a whole new scale.</title>
+      <link>https://n.instantnews24.net/n/5060</link>
+      <guid isPermaLink="false">instantnews-5060</guid>
+      <pubDate>Mon, 21 Dec 2026 18:30:47 +0000</pubDate>
+      <category>fed</category>
+      <description>The European Central Bank cautions banks to brace for AI-driven cyberattacks &quot;on a whole new scale.</description>
+    </item>
     <item>
       <title>BTC is sliding in tandem with Nasdaq, showing a stronger tendency to fall than to rise. $BTC</title>
       <link>https://n.instantnews24.net/n/5059</link>
@@ -395,30 +419,6 @@ Oil $81.21 (+0.6%) · Gold $3,652 · 10Y 4.98% · BTC $45,105 (−2.8%)
       <pubDate>Mon, 21 Dec 2026 11:38:14 +0000</pubDate>
       <category>crypto</category>
       <description>The leading cryptocurrency&#x27;s recent drop has fueled debate over market trends and possible recovery strategies. Traders are watching price moves closely as they weigh their next steps in a volatile market.</description>
-    </item>
-    <item>
-      <title>EU talks on ‘made in Europe’ rules and car emissions collapse</title>
-      <link>https://n.instantnews24.net/n/5012</link>
-      <guid isPermaLink="false">instantnews-5012</guid>
-      <pubDate>Mon, 21 Dec 2026 11:24:21 +0000</pubDate>
-      <category>other</category>
-      <description>EU talks on ‘made in Europe’ rules and car emissions collapse</description>
-    </item>
-    <item>
-      <title>🚨 Iran&#x27;s IRGC: We will soon break US naval blockade</title>
-      <link>https://n.instantnews24.net/n/5011</link>
-      <guid isPermaLink="false">instantnews-5011</guid>
-      <pubDate>Mon, 21 Dec 2026 11:03:00 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Iran&#x27;s IRGC: We will soon break US naval blockade</description>
-    </item>
-    <item>
-      <title>Commission to Assess Nvidia&#x27;s Proposed Hugging Face Acquisition, Expects Notification - Statement $NVDA</title>
-      <link>https://n.instantnews24.net/n/5010</link>
-      <guid isPermaLink="false">instantnews-5010</guid>
-      <pubDate>Mon, 21 Dec 2026 10:54:52 +0000</pubDate>
-      <category>markets</category>
-      <description>Deal Cannot Proceed Before Clearance</description>
     </item>
   </channel>
 </rss>
