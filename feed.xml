@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 16:34:19 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 16:44:10 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>House passes AI chip export controls bill, sending it to Trump.</title>
+      <link>https://n.instantnews24.net/n/5054</link>
+      <guid isPermaLink="false">instantnews-5054</guid>
+      <pubDate>Mon, 21 Dec 2026 16:44:10 +0000</pubDate>
+      <category>other</category>
+      <description>House passes AI chip export controls bill, sending it to Trump.</description>
+    </item>
+    <item>
+      <title>JPMorgan to open blockchain payment system to Japanese banks $JPM</title>
+      <link>https://n.instantnews24.net/n/5053</link>
+      <guid isPermaLink="false">instantnews-5053</guid>
+      <pubDate>Mon, 21 Dec 2026 16:43:09 +0000</pubDate>
+      <category>crypto</category>
+      <description>JPMorgan to open blockchain payment system to Japanese banks $JPM</description>
+    </item>
     <item>
       <title>Turkey&#x27;s Erdogan: Excluding Turkey from &#x27;Made in Europe&#x27; rules will lead to more problems for Europe, Turkey will have to retaliate</title>
       <link>https://n.instantnews24.net/n/5052</link>
@@ -403,22 +419,6 @@ Oil $81.21 (+0.6%) · Gold $3,652 · 10Y 4.98% · BTC $45,105 (−2.8%)
       <pubDate>Mon, 21 Dec 2026 09:46:09 +0000</pubDate>
       <category>other</category>
       <description>Ryabkov again invites Europeans to Moscow, noting Zelensky also has an invitation</description>
-    </item>
-    <item>
-      <title>Hyperliquid has rolled out post-quantum signatures on its HyperCore test network.</title>
-      <link>https://n.instantnews24.net/n/5004</link>
-      <guid isPermaLink="false">instantnews-5004</guid>
-      <pubDate>Mon, 21 Dec 2026 09:40:22 +0000</pubDate>
-      <category>other</category>
-      <description>Hyperliquid has rolled out post-quantum signatures on its HyperCore test network.</description>
-    </item>
-    <item>
-      <title>China warns US against building a &quot;silicon curtain&quot; around AI and chips</title>
-      <link>https://n.instantnews24.net/n/5003</link>
-      <guid isPermaLink="false">instantnews-5003</guid>
-      <pubDate>Mon, 21 Dec 2026 09:30:39 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Amid tightening U.S. restrictions on semiconductor supplies, Chinese Foreign Minister Wang Yi said China opposes the U.S. abuse of export controls. He cautioned that Beijing will take measures to safeguard its security, development interests and businesses.</description>
     </item>
   </channel>
 </rss>
