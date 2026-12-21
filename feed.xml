@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 09:46:09 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 09:56:55 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>rench European Affairs Minister Haddad: France aims to reach EU budget agreement in January</title>
+      <link>https://n.instantnews24.net/n/5006</link>
+      <guid isPermaLink="false">instantnews-5006</guid>
+      <pubDate>Mon, 21 Dec 2026 09:56:55 +0000</pubDate>
+      <category>other</category>
+      <description>rench European Affairs Minister Haddad: France aims to reach EU budget agreement in January</description>
+    </item>
     <item>
       <title>Ryabkov again invites Europeans to Moscow, noting Zelensky also has an invitation</title>
       <link>https://n.instantnews24.net/n/5005</link>
@@ -401,14 +409,6 @@ Today is the last day for dividends for #DIAS, and Anthropic&#x27;s shares join 
       <pubDate>Sun, 20 Dec 2026 19:21:44 +0000</pubDate>
       <category>geopolitics</category>
       <description>Both chambers have adjourned for the Christmas break, ending the 119th Congress. The new legislative body, controlled by Democrats, will begin its duties on January 3, 2027.</description>
-    </item>
-    <item>
-      <title>Ukraine’s Zelenskiy: thanks to Canada for move enabling about $3.15 billion in backing for Ukraine’s 2027 budget</title>
-      <link>https://n.instantnews24.net/n/4956</link>
-      <guid isPermaLink="false">instantnews-4956</guid>
-      <pubDate>Sun, 20 Dec 2026 19:02:26 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Ukraine’s Zelenskiy: thanks to Canada for move enabling about $3.15 billion in backing for Ukraine’s 2027 budget</description>
     </item>
   </channel>
 </rss>
