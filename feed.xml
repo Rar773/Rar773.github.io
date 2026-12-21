@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 09:30:39 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 09:40:22 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Hyperliquid has rolled out post-quantum signatures on its HyperCore test network.</title>
+      <link>https://n.instantnews24.net/n/5004</link>
+      <guid isPermaLink="false">instantnews-5004</guid>
+      <pubDate>Mon, 21 Dec 2026 09:40:22 +0000</pubDate>
+      <category>other</category>
+      <description>Hyperliquid has rolled out post-quantum signatures on its HyperCore test network.</description>
+    </item>
     <item>
       <title>China warns US against building a &quot;silicon curtain&quot; around AI and chips</title>
       <link>https://n.instantnews24.net/n/5003</link>
@@ -401,14 +409,6 @@ Today is the last day for dividends for #DIAS, and Anthropic&#x27;s shares join 
       <pubDate>Sun, 20 Dec 2026 19:01:25 +0000</pubDate>
       <category>other</category>
       <description>The newly launched GPT-6.3 Astra has tackled a major human dilemma known as the &quot;Poseidon&#x27;s Kiss,&quot; designing an ideal toilet that prevents splashes from soiling the user.</description>
-    </item>
-    <item>
-      <title>Rubio admitted that efforts to resolve the situation surrounding Iran have made no progress.</title>
-      <link>https://n.instantnews24.net/n/4954</link>
-      <guid isPermaLink="false">instantnews-4954</guid>
-      <pubDate>Sun, 20 Dec 2026 18:43:27 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Rubio admitted that efforts to resolve the situation surrounding Iran have made no progress.</description>
     </item>
   </channel>
 </rss>
