@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 20:42:28 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 20:54:42 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Autodesk shares drop 3%, Synopsys slides 2%</title>
+      <link>https://n.instantnews24.net/n/5075</link>
+      <guid isPermaLink="false">instantnews-5075</guid>
+      <pubDate>Mon, 21 Dec 2026 20:54:42 +0000</pubDate>
+      <category>markets</category>
+      <description>Two new Anthropic models unveiled today showed significant advances in 3D modeling.</description>
+    </item>
+    <item>
+      <title>RBNZ&#x27;s Breman: Gradual tightening still appropriate</title>
+      <link>https://n.instantnews24.net/n/5074</link>
+      <guid isPermaLink="false">instantnews-5074</guid>
+      <pubDate>Mon, 21 Dec 2026 20:51:37 +0000</pubDate>
+      <category>other</category>
+      <description>RBNZ&#x27;s Breman: Gradual tightening still appropriate</description>
+    </item>
     <item>
       <title>Trump and Eisenkot are going to talk about Iran and Gaza tomorrow - White House Official.</title>
       <link>https://n.instantnews24.net/n/5073</link>
@@ -411,22 +427,6 @@ Nasdaq futures +0.3% · S&amp;P futures +0.5%</description>
       <pubDate>Mon, 21 Dec 2026 13:46:41 +0000</pubDate>
       <category>other</category>
       <description>OpenAI: Unreleased GPT-Ada model better at chip design.</description>
-    </item>
-    <item>
-      <title>Amazon and Instinct launch AI shopping experience via iMessage and RCS in the US. $AMZN</title>
-      <link>https://n.instantnews24.net/n/5025</link>
-      <guid isPermaLink="false">instantnews-5025</guid>
-      <pubDate>Mon, 21 Dec 2026 13:34:29 +0000</pubDate>
-      <category>markets</category>
-      <description>Amazon and Instinct launch AI shopping experience via iMessage and RCS in the US. $AMZN</description>
-    </item>
-    <item>
-      <title>Chicago National Activity Index Actual -0.15 (Forecast -0.02, Previous -0.06)</title>
-      <link>https://n.instantnews24.net/n/5024</link>
-      <guid isPermaLink="false">instantnews-5024</guid>
-      <pubDate>Mon, 21 Dec 2026 13:30:27 +0000</pubDate>
-      <category>markets</category>
-      <description>Chicago National Activity Index Actual -0.15 (Forecast -0.02, Previous -0.06)</description>
     </item>
   </channel>
 </rss>
