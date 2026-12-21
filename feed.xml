@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 16:44:10 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 17:47:36 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Attack targeted Iranian elements</title>
+      <link>https://n.instantnews24.net/n/5056</link>
+      <guid isPermaLink="false">instantnews-5056</guid>
+      <pubDate>Mon, 21 Dec 2026 17:47:36 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Attack targeted Iranian elements</description>
+    </item>
+    <item>
+      <title>US forces conducted the strike in Iraq on Monday</title>
+      <link>https://n.instantnews24.net/n/5055</link>
+      <guid isPermaLink="false">instantnews-5055</guid>
+      <pubDate>Mon, 21 Dec 2026 17:45:34 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>US forces conducted the strike in Iraq on Monday</description>
+    </item>
     <item>
       <title>House passes AI chip export controls bill, sending it to Trump.</title>
       <link>https://n.instantnews24.net/n/5054</link>
@@ -403,22 +419,6 @@ Oil $81.21 (+0.6%) · Gold $3,652 · 10Y 4.98% · BTC $45,105 (−2.8%)
       <pubDate>Mon, 21 Dec 2026 10:09:43 +0000</pubDate>
       <category>other</category>
       <description>Naryshkin says the West is focusing on Armenia and aims for it to experience a fate similar to that of Ukraine.</description>
-    </item>
-    <item>
-      <title>rench European Affairs Minister Haddad: France aims to reach EU budget agreement in January</title>
-      <link>https://n.instantnews24.net/n/5006</link>
-      <guid isPermaLink="false">instantnews-5006</guid>
-      <pubDate>Mon, 21 Dec 2026 09:56:55 +0000</pubDate>
-      <category>other</category>
-      <description>rench European Affairs Minister Haddad: France aims to reach EU budget agreement in January</description>
-    </item>
-    <item>
-      <title>Ryabkov again invites Europeans to Moscow, noting Zelensky also has an invitation</title>
-      <link>https://n.instantnews24.net/n/5005</link>
-      <guid isPermaLink="false">instantnews-5005</guid>
-      <pubDate>Mon, 21 Dec 2026 09:46:09 +0000</pubDate>
-      <category>other</category>
-      <description>Ryabkov again invites Europeans to Moscow, noting Zelensky also has an invitation</description>
     </item>
   </channel>
 </rss>
