@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 05:13:16 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:21:10 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Steel prices in Russia seen rising modestly by 2027</title>
+      <link>https://n.instantnews24.net/n/4992</link>
+      <guid isPermaLink="false">instantnews-4992</guid>
+      <pubDate>Mon, 21 Dec 2026 05:21:10 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Analysts expect a modest increase in Russian steel prices by 2027, with optimistic estimates pointing to an average rise of 5%. Ongoing export challenges limit the potential for price hikes.</description>
+    </item>
     <item>
       <title>Russian defence ministry: strike vessel carrying military cargo in Black Sea</title>
       <link>https://n.instantnews24.net/n/4991</link>
@@ -401,14 +409,6 @@ Today is the last day for dividends for #DIAS, and Anthropic&#x27;s shares join 
       <pubDate>Sun, 20 Dec 2026 13:56:25 +0000</pubDate>
       <category>geopolitics</category>
       <description>Elenskiy: Ukraine expects to get 9.8 billion euro EU tranche this week, majority to defense</description>
-    </item>
-    <item>
-      <title>UKMTO reports no casualties at this time</title>
-      <link>https://n.instantnews24.net/n/4942</link>
-      <guid isPermaLink="false">instantnews-4942</guid>
-      <pubDate>Sun, 20 Dec 2026 13:54:23 +0000</pubDate>
-      <category>other</category>
-      <description>UKMTO reports no casualties at this time</description>
     </item>
   </channel>
 </rss>
