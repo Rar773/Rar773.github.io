@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 01:36:54 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 01:40:58 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Korea c.bank: sells 91-day monetary stabilisation bonds with yield of 3.270%</title>
+      <link>https://n.instantnews24.net/n/4977</link>
+      <guid isPermaLink="false">instantnews-4977</guid>
+      <pubDate>Mon, 21 Dec 2026 01:40:58 +0000</pubDate>
+      <category>fed</category>
+      <description>Korea c.bank: sells 91-day monetary stabilisation bonds with yield of 3.270%</description>
+    </item>
+    <item>
+      <title>China c.bank: to release 40 bln yuan 6-month notes in Hong Kong on Dec 23</title>
+      <link>https://n.instantnews24.net/n/4976</link>
+      <guid isPermaLink="false">instantnews-4976</guid>
+      <pubDate>Mon, 21 Dec 2026 01:40:58 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China c.bank: to release 40 bln yuan 6-month notes in Hong Kong on Dec 23</description>
+    </item>
     <item>
       <title>South Korea defence ministry: no talks with US on US troop withdrawal from South Korea</title>
       <link>https://n.instantnews24.net/n/4975</link>
@@ -392,22 +408,6 @@
       <pubDate>Sun, 20 Dec 2026 06:50:26 +0000</pubDate>
       <category>energy</category>
       <description>Gas firm in Jeddah hit by drone from Yemen&#x27;s Houthi: Saudi-led coalition</description>
-    </item>
-    <item>
-      <title>Senate also approves nominations to SEC and CFTC</title>
-      <link>https://n.instantnews24.net/n/4927</link>
-      <guid isPermaLink="false">instantnews-4927</guid>
-      <pubDate>Sun, 20 Dec 2026 06:15:52 +0000</pubDate>
-      <category>other</category>
-      <description>Senate also approves nominations to SEC and CFTC</description>
-    </item>
-    <item>
-      <title>🚨 US Southcom: operation killed four drug cartel terrorists</title>
-      <link>https://n.instantnews24.net/n/4926</link>
-      <guid isPermaLink="false">instantnews-4926</guid>
-      <pubDate>Sun, 20 Dec 2026 03:05:45 +0000</pubDate>
-      <category>other</category>
-      <description>US Southcom: operation killed four drug cartel terrorists</description>
     </item>
   </channel>
 </rss>
