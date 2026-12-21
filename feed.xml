@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 21:47:32 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 21:50:35 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>European Commission: EU regrets the adoption by the US Congress of the MATCH Act.</title>
+      <link>https://n.instantnews24.net/n/5083</link>
+      <guid isPermaLink="false">instantnews-5083</guid>
+      <pubDate>Mon, 21 Dec 2026 21:50:35 +0000</pubDate>
+      <category>other</category>
+      <description>European Commission: EU regrets the adoption by the US Congress of the MATCH Act.</description>
+    </item>
     <item>
       <title>Kuwait Army: Responding to hostile drone and missile threats</title>
       <link>https://n.instantnews24.net/n/5082</link>
@@ -414,14 +422,6 @@
       <pubDate>Mon, 21 Dec 2026 14:17:11 +0000</pubDate>
       <category>other</category>
       <description>EU Commission Spokesperson: EU, UK agree to two-year flexibility for trade in EVs and batteries to avoid tariffs</description>
-    </item>
-    <item>
-      <title>Russia&#x27;s Deputy PM Novak: Russian gas exports seen rising to 155 bcm in 2026</title>
-      <link>https://n.instantnews24.net/n/5033</link>
-      <guid isPermaLink="false">instantnews-5033</guid>
-      <pubDate>Mon, 21 Dec 2026 14:10:04 +0000</pubDate>
-      <category>energy</category>
-      <description>Russia&#x27;s Deputy PM Novak: Russian gas exports seen rising to 155 bcm in 2026</description>
     </item>
   </channel>
 </rss>
