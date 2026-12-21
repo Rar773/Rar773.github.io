@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 23:07:51 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 23:51:34 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>India&#x27;s Acko submits draft prospectus for IPO</title>
+      <link>https://n.instantnews24.net/n/5091</link>
+      <guid isPermaLink="false">instantnews-5091</guid>
+      <pubDate>Mon, 21 Dec 2026 23:51:34 +0000</pubDate>
+      <category>markets</category>
+      <description>India&#x27;s Acko submits draft prospectus for IPO</description>
+    </item>
     <item>
       <title>Iran&#x27;s Revolutionary Guards: Iran targeted Kuwait base and US Patriot missile sites after violation of Iranian airspace - Iranian media</title>
       <link>https://n.instantnews24.net/n/5090</link>
@@ -414,14 +422,6 @@
       <pubDate>Mon, 21 Dec 2026 15:15:01 +0000</pubDate>
       <category>markets</category>
       <description>US House to vote Monday on export control legislation in bid to crack down on Chinese access to sensitive American technology.</description>
-    </item>
-    <item>
-      <title>IMOEX, the Russian benchmark, falls 2.1%</title>
-      <link>https://n.instantnews24.net/n/5041</link>
-      <guid isPermaLink="false">instantnews-5041</guid>
-      <pubDate>Mon, 21 Dec 2026 14:45:16 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>The drop reflects continued market fluctuations, affecting investors and industry players alike.</description>
     </item>
   </channel>
 </rss>
