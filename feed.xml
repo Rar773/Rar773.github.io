@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 18:39:01 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 18:47:24 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Stripe wins final US regulatory approval to set up a national trust bank focused on crypto.</title>
+      <link>https://n.instantnews24.net/n/5064</link>
+      <guid isPermaLink="false">instantnews-5064</guid>
+      <pubDate>Mon, 21 Dec 2026 18:47:24 +0000</pubDate>
+      <category>crypto</category>
+      <description>Stripe wins final US regulatory approval to set up a national trust bank focused on crypto.</description>
+    </item>
+    <item>
+      <title>SpaceX distributes one Class A share to each of 9.2 mln Trump Accounts for American children as of Dec 17 - Website. $SPCX</title>
+      <link>https://n.instantnews24.net/n/5063</link>
+      <guid isPermaLink="false">instantnews-5063</guid>
+      <pubDate>Mon, 21 Dec 2026 18:45:33 +0000</pubDate>
+      <category>markets</category>
+      <description>SpaceX distributes one Class A share to each of 9.2 mln Trump Accounts for American children as of Dec 17 - Website. $SPCX</description>
+    </item>
     <item>
       <title>Markets price in an 85% probability that the Fed raises interest rates by another 25 basis points next month.</title>
       <link>https://n.instantnews24.net/n/5062</link>
@@ -403,22 +419,6 @@ Oil $81.21 (+0.6%) · Gold $3,652 · 10Y 4.98% · BTC $45,105 (−2.8%)
       <pubDate>Mon, 21 Dec 2026 11:49:46 +0000</pubDate>
       <category>other</category>
       <description>UKMTO gets report of incident 8NM North of Sohar, Oman.</description>
-    </item>
-    <item>
-      <title>Miners have sharply cut their sales but are still moving BTC to exchanges. The full capitulation seen in &quot;bottom&quot; phases of past cycles has yet to appear. $BTC</title>
-      <link>https://n.instantnews24.net/n/5014</link>
-      <guid isPermaLink="false">instantnews-5014</guid>
-      <pubDate>Mon, 21 Dec 2026 11:40:20 +0000</pubDate>
-      <category>crypto</category>
-      <description>Miners have sharply cut their sales but are still moving BTC to exchanges. The full capitulation seen in &quot;bottom&quot; phases of past cycles has yet to appear. $BTC</description>
-    </item>
-    <item>
-      <title>🚨 Bitcoin Slips Below $45,000, Unsettling Investors $BTC</title>
-      <link>https://n.instantnews24.net/n/5013</link>
-      <guid isPermaLink="false">instantnews-5013</guid>
-      <pubDate>Mon, 21 Dec 2026 11:38:14 +0000</pubDate>
-      <category>crypto</category>
-      <description>The leading cryptocurrency&#x27;s recent drop has fueled debate over market trends and possible recovery strategies. Traders are watching price moves closely as they weigh their next steps in a volatile market.</description>
     </item>
   </channel>
 </rss>
