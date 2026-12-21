@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 08:11:10 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 08:36:36 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Malaysia tells data centers to screen clients for US compliance</title>
+      <link>https://n.instantnews24.net/n/5002</link>
+      <guid isPermaLink="false">instantnews-5002</guid>
+      <pubDate>Mon, 21 Dec 2026 08:36:36 +0000</pubDate>
+      <category>other</category>
+      <description>Malaysia tells data centers to screen clients for US compliance</description>
+    </item>
+    <item>
+      <title>Attack on Sunday on Saudi Jazan port caused limited fire that was controlled - SPA</title>
+      <link>https://n.instantnews24.net/n/5001</link>
+      <guid isPermaLink="false">instantnews-5001</guid>
+      <pubDate>Mon, 21 Dec 2026 08:31:31 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Attack on Sunday on Saudi Jazan port caused limited fire that was controlled - SPA</description>
+    </item>
     <item>
       <title>Rheinmetall has scrapped its plan to build an ammunition plant in Latvia.</title>
       <link>https://n.instantnews24.net/n/5000</link>
@@ -393,22 +409,6 @@ Today is the last day for dividends for #DIAS, and Anthropic&#x27;s shares join 
       <pubDate>Sun, 20 Dec 2026 18:38:20 +0000</pubDate>
       <category>geopolitics</category>
       <description>Russian military officials claim the missiles were allegedly repurposed from the S-200 anti-aircraft missile system.</description>
-    </item>
-    <item>
-      <title>No Saudi confirmation of Houthi claim</title>
-      <link>https://n.instantnews24.net/n/4952</link>
-      <guid isPermaLink="false">instantnews-4952</guid>
-      <pubDate>Sun, 20 Dec 2026 17:56:21 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>No Saudi confirmation of Houthi claim</description>
-    </item>
-    <item>
-      <title>Yemen&#x27;s Houthis: Attack on pumping station along east-west pipeline in Riyadh region</title>
-      <link>https://n.instantnews24.net/n/4951</link>
-      <guid isPermaLink="false">instantnews-4951</guid>
-      <pubDate>Sun, 20 Dec 2026 17:56:21 +0000</pubDate>
-      <category>energy</category>
-      <description>Yemen&#x27;s Houthis: Attack on pumping station along east-west pipeline in Riyadh region</description>
     </item>
   </channel>
 </rss>
