@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 22:44:28 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 23:07:51 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Iran&#x27;s Revolutionary Guards: Iran targeted Kuwait base and US Patriot missile sites after violation of Iranian airspace - Iranian media</title>
+      <link>https://n.instantnews24.net/n/5090</link>
+      <guid isPermaLink="false">instantnews-5090</guid>
+      <pubDate>Mon, 21 Dec 2026 23:07:51 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Iran&#x27;s Revolutionary Guards: Iran targeted Kuwait base and US Patriot missile sites after violation of Iranian airspace - Iranian media</description>
+    </item>
     <item>
       <title>US State Department approves potential $115 mln sale of Mark 41 vertical launching systems to United Kingdom</title>
       <link>https://n.instantnews24.net/n/5089</link>
@@ -414,14 +422,6 @@
       <pubDate>Mon, 21 Dec 2026 14:45:16 +0000</pubDate>
       <category>geopolitics</category>
       <description>The drop reflects continued market fluctuations, affecting investors and industry players alike.</description>
-    </item>
-    <item>
-      <title>Anthropic shares slip 7% following successful entry into the Nasdaq 100 index</title>
-      <link>https://n.instantnews24.net/n/5040</link>
-      <guid isPermaLink="false">instantnews-5040</guid>
-      <pubDate>Mon, 21 Dec 2026 14:40:10 +0000</pubDate>
-      <category>markets</category>
-      <description>Anthropic shares slip 7% following successful entry into the Nasdaq 100 index</description>
     </item>
   </channel>
 </rss>
