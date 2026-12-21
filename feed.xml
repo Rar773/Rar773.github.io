@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 09:56:55 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 10:09:43 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>EU Prioritizes South Caucasus Engagement, Focuses on Armenia, Naryshkin Says</title>
+      <link>https://n.instantnews24.net/n/5007</link>
+      <guid isPermaLink="false">instantnews-5007</guid>
+      <pubDate>Mon, 21 Dec 2026 10:09:43 +0000</pubDate>
+      <category>other</category>
+      <description>Naryshkin says the West is focusing on Armenia and aims for it to experience a fate similar to that of Ukraine.</description>
+    </item>
     <item>
       <title>rench European Affairs Minister Haddad: France aims to reach EU budget agreement in January</title>
       <link>https://n.instantnews24.net/n/5006</link>
@@ -401,14 +409,6 @@ Today is the last day for dividends for #DIAS, and Anthropic&#x27;s shares join 
       <pubDate>Sun, 20 Dec 2026 19:34:59 +0000</pubDate>
       <category>crypto</category>
       <description>Macl Saylor argues that quantum risks are still purely theoretical, and he warns against rushing post-quantum upgrades out of panic. He supports post-quantum enhancements that don&#x27;t require a hard fork.</description>
-    </item>
-    <item>
-      <title>US Senate fails to pass defense budget after Democrats block it over missing ban on offensive actions against Iran</title>
-      <link>https://n.instantnews24.net/n/4957</link>
-      <guid isPermaLink="false">instantnews-4957</guid>
-      <pubDate>Sun, 20 Dec 2026 19:21:44 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Both chambers have adjourned for the Christmas break, ending the 119th Congress. The new legislative body, controlled by Democrats, will begin its duties on January 3, 2027.</description>
     </item>
   </channel>
 </rss>
