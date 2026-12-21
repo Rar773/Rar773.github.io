@@ -47,6 +47,9 @@ CSS_EXTRA = """  <style>
 
 
 ABOUT = {}  # ticker -> {"name", "about", "updated_at"} from the bot (/api/ticker-about), 11 Dec 2026
+# a "why" text must read as a plain statement about the stock: no talk about headlines, no second thoughts, no first person
+WHY_BAD = re.compile(r"\bheadlines?\b|\bclosest\b|\bwait\b|\brevised\b|\bframing\b|\blet me\b|\bactually\b|\bmy own\b|\bI(['’]m|['’]ll| am| will| should| need)\b"
+                     r"|(n['’]t|\bnot) (state|say|give|mention|specify|provide|explain)|\bno (stated )?(cause|reason|explanation)\b|not (stated|given|specified)", re.I)
 WHY = {}  # ticker -> latest {"day", "pct", "price", "text", "updated_at"} from /api/ticker-why (19 Dec 2026): stocks moving ≥ 3% on the day
 
 
@@ -119,6 +122,8 @@ def main():
         print("ticker about: not available", e)
     try:
         for w in bd.get("/api/ticker-why"):  # newest day first
+            if WHY_BAD.search(w.get("text") or "") or len((w.get("text") or "").split()) > 60:
+                continue  # 21 Dec 2026: a model note ("The headlines don't state…", "Wait—… Revised:") reached the ANT page
             WHY.setdefault(w["ticker"], w)
     except Exception as e:
         print("ticker why: not available", e)
