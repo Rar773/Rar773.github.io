@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 21:50:35 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 22:12:57 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Saudi-led coalition: ballistic missile launched by Yemen&#x27;s Houthis towards east Saudi Arabia intercepted and destroyed</title>
+      <link>https://n.instantnews24.net/n/5084</link>
+      <guid isPermaLink="false">instantnews-5084</guid>
+      <pubDate>Mon, 21 Dec 2026 22:12:57 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Saudi-led coalition: ballistic missile launched by Yemen&#x27;s Houthis towards east Saudi Arabia intercepted and destroyed</description>
+    </item>
     <item>
       <title>European Commission: EU regrets the adoption by the US Congress of the MATCH Act.</title>
       <link>https://n.instantnews24.net/n/5083</link>
@@ -414,14 +422,6 @@
       <pubDate>Mon, 21 Dec 2026 14:27:37 +0000</pubDate>
       <category>geopolitics</category>
       <description>Putin announces plan to upgrade infrastructure at no fewer than 50 to 75 airports across Russia by 2030</description>
-    </item>
-    <item>
-      <title>EU Commission Spokesperson: EU, UK agree to two-year flexibility for trade in EVs and batteries to avoid tariffs</title>
-      <link>https://n.instantnews24.net/n/5034</link>
-      <guid isPermaLink="false">instantnews-5034</guid>
-      <pubDate>Mon, 21 Dec 2026 14:17:11 +0000</pubDate>
-      <category>other</category>
-      <description>EU Commission Spokesperson: EU, UK agree to two-year flexibility for trade in EVs and batteries to avoid tariffs</description>
     </item>
   </channel>
 </rss>
