@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 04:42:40 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 04:52:56 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Japan plans over 150 trillion yen budget for next fiscal year, combined with this year&#x27;s supplementary budget: TBS reports</title>
+      <link>https://n.instantnews24.net/n/4986</link>
+      <guid isPermaLink="false">instantnews-4986</guid>
+      <pubDate>Mon, 21 Dec 2026 04:52:56 +0000</pubDate>
+      <category>other</category>
+      <description>Japan plans over 150 trillion yen budget for next fiscal year, combined with this year&#x27;s supplementary budget: TBS reports</description>
+    </item>
+    <item>
+      <title>Anthropic $ANT says its AI agents built their own rules and bureaucracy, bringing on 11 more AI agents to manage the paperwork.</title>
+      <link>https://n.instantnews24.net/n/4985</link>
+      <guid isPermaLink="false">instantnews-4985</guid>
+      <pubDate>Mon, 21 Dec 2026 04:52:19 +0000</pubDate>
+      <category>markets</category>
+      <description>In a single day, one team asked another AI agent for permission 61,435 times.</description>
+    </item>
+    <item>
+      <title>Fertilizer Export Prices Seen Falling in 2027</title>
+      <link>https://n.instantnews24.net/n/4984</link>
+      <guid isPermaLink="false">instantnews-4984</guid>
+      <pubDate>Mon, 21 Dec 2026 04:47:13 +0000</pubDate>
+      <category>other</category>
+      <description>Experts forecast that export prices for fertilizers will decline in 2027, with average prices for key fertilizer types expected to fall 8-14% compared with this year&#x27;s projections, according to a report from the Center for Price Indices (CPI).</description>
+    </item>
     <item>
       <title>AI is speeding up cyberattacks and widening their reach, Microsoft&#x27;s chief says $MSFT</title>
       <link>https://n.instantnews24.net/n/4983</link>
@@ -385,30 +409,6 @@ Today is the last day for dividends for #DIAS, and Anthropic&#x27;s shares join 
       <pubDate>Sun, 20 Dec 2026 13:05:35 +0000</pubDate>
       <category>other</category>
       <description>Iraq’s joint border security operations room to be led by commander-in-chief of armed forces; army to head field operations, prime minister’s office says</description>
-    </item>
-    <item>
-      <title>Iraq agrees to set up joint operations room to oversee security across all international borders, including Kurdistan region: PM&#x27;s office</title>
-      <link>https://n.instantnews24.net/n/4936</link>
-      <guid isPermaLink="false">instantnews-4936</guid>
-      <pubDate>Sun, 20 Dec 2026 13:04:34 +0000</pubDate>
-      <category>other</category>
-      <description>Iraq agrees to set up joint operations room to oversee security across all international borders, including Kurdistan region: PM&#x27;s office</description>
-    </item>
-    <item>
-      <title>Two oil tankers hit by drones in ship-to-ship transfer zone at Iraq&#x27;s Basra ports: security and port sources</title>
-      <link>https://n.instantnews24.net/n/4935</link>
-      <guid isPermaLink="false">instantnews-4935</guid>
-      <pubDate>Sun, 20 Dec 2026 13:01:31 +0000</pubDate>
-      <category>energy</category>
-      <description>Two oil tankers hit by drones in ship-to-ship transfer zone at Iraq&#x27;s Basra ports: security and port sources</description>
-    </item>
-    <item>
-      <title>Hezbollah chief Naim Qassem calls for ousting of US ambassador from Lebanon</title>
-      <link>https://n.instantnews24.net/n/4934</link>
-      <guid isPermaLink="false">instantnews-4934</guid>
-      <pubDate>Sun, 20 Dec 2026 12:27:58 +0000</pubDate>
-      <category>other</category>
-      <description>Hezbollah chief Naim Qassem calls for ousting of US ambassador from Lebanon</description>
     </item>
   </channel>
 </rss>
