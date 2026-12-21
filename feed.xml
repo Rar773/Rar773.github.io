@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 11:24:21 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 11:40:20 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Miners have sharply cut their sales but are still moving BTC to exchanges. The full capitulation seen in &quot;bottom&quot; phases of past cycles has yet to appear. $BTC</title>
+      <link>https://n.instantnews24.net/n/5014</link>
+      <guid isPermaLink="false">instantnews-5014</guid>
+      <pubDate>Mon, 21 Dec 2026 11:40:20 +0000</pubDate>
+      <category>crypto</category>
+      <description>Miners have sharply cut their sales but are still moving BTC to exchanges. The full capitulation seen in &quot;bottom&quot; phases of past cycles has yet to appear. $BTC</description>
+    </item>
+    <item>
+      <title>🚨 Bitcoin Slips Below $45,000, Unsettling Investors $BTC</title>
+      <link>https://n.instantnews24.net/n/5013</link>
+      <guid isPermaLink="false">instantnews-5013</guid>
+      <pubDate>Mon, 21 Dec 2026 11:38:14 +0000</pubDate>
+      <category>crypto</category>
+      <description>The leading cryptocurrency&#x27;s recent drop has fueled debate over market trends and possible recovery strategies. Traders are watching price moves closely as they weigh their next steps in a volatile market.</description>
+    </item>
     <item>
       <title>EU talks on ‘made in Europe’ rules and car emissions collapse</title>
       <link>https://n.instantnews24.net/n/5012</link>
@@ -393,22 +409,6 @@ Today is the last day for dividends for #DIAS, and Anthropic&#x27;s shares join 
       <pubDate>Sun, 20 Dec 2026 23:25:45 +0000</pubDate>
       <category>other</category>
       <description>UKMTO: master of bulk carrier reports hit by unidentified projectile on starboard quarter, fire ignited</description>
-    </item>
-    <item>
-      <title>Saudi civil defense issues warning of possible threat in Jazan province</title>
-      <link>https://n.instantnews24.net/n/4964</link>
-      <guid isPermaLink="false">instantnews-4964</guid>
-      <pubDate>Sun, 20 Dec 2026 23:25:45 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Saudi civil defense issues warning of possible threat in Jazan province</description>
-    </item>
-    <item>
-      <title>UKMTO reports incident in Strait of Hormuz</title>
-      <link>https://n.instantnews24.net/n/4963</link>
-      <guid isPermaLink="false">instantnews-4963</guid>
-      <pubDate>Sun, 20 Dec 2026 23:25:45 +0000</pubDate>
-      <category>other</category>
-      <description>UKMTO reports incident in Strait of Hormuz</description>
     </item>
   </channel>
 </rss>
