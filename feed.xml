@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 22:34:19 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 22:44:28 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>US State Department approves potential $115 mln sale of Mark 41 vertical launching systems to United Kingdom</title>
+      <link>https://n.instantnews24.net/n/5089</link>
+      <guid isPermaLink="false">instantnews-5089</guid>
+      <pubDate>Mon, 21 Dec 2026 22:44:28 +0000</pubDate>
+      <category>other</category>
+      <description>US State Department approves potential $115 mln sale of Mark 41 vertical launching systems to United Kingdom</description>
+    </item>
+    <item>
+      <title>Senegalese government party: IMF has approved loan program to disburse $365 million</title>
+      <link>https://n.instantnews24.net/n/5088</link>
+      <guid isPermaLink="false">instantnews-5088</guid>
+      <pubDate>Mon, 21 Dec 2026 22:42:26 +0000</pubDate>
+      <category>other</category>
+      <description>Senegalese government party: IMF has approved loan program to disburse $365 million</description>
+    </item>
     <item>
       <title>Iraq&#x27;s Iran-backed Kataib Hezbollah blames US for attack in southern Iraq: statement</title>
       <link>https://n.instantnews24.net/n/5087</link>
@@ -406,22 +422,6 @@
       <pubDate>Mon, 21 Dec 2026 14:40:10 +0000</pubDate>
       <category>markets</category>
       <description>Anthropic shares slip 7% following successful entry into the Nasdaq 100 index</description>
-    </item>
-    <item>
-      <title>Vistra stock jumps 5% after partnership with Amazon is announced $AMZN</title>
-      <link>https://n.instantnews24.net/n/5039</link>
-      <guid isPermaLink="false">instantnews-5039</guid>
-      <pubDate>Mon, 21 Dec 2026 14:35:49 +0000</pubDate>
-      <category>markets</category>
-      <description>The collaboration is expected to strengthen Vistra&#x27;s operational capabilities and widen its market reach. Investors are optimistic about the potential benefits of the alliance.</description>
-    </item>
-    <item>
-      <title>Trump slams Democrats as &quot;losers&quot;</title>
-      <link>https://n.instantnews24.net/n/5038</link>
-      <guid isPermaLink="false">instantnews-5038</guid>
-      <pubDate>Mon, 21 Dec 2026 14:34:47 +0000</pubDate>
-      <category>other</category>
-      <description>He made the remark amid ongoing debate over the U.S. budget and military spending. The former president&#x27;s comments come as the political climate intensifies ahead of upcoming elections.</description>
     </item>
   </channel>
 </rss>
