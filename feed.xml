@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 14:17:11 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 14:28:09 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>The UK has formally invited Russia to take part in G20 events planned for 2027.</title>
+      <link>https://n.instantnews24.net/n/5036</link>
+      <guid isPermaLink="false">instantnews-5036</guid>
+      <pubDate>Mon, 21 Dec 2026 14:28:09 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>The UK has formally invited Russia to take part in G20 events planned for 2027.</description>
+    </item>
+    <item>
+      <title>Putin announces plan to upgrade infrastructure at no fewer than 50 to 75 airports across Russia by 2030</title>
+      <link>https://n.instantnews24.net/n/5035</link>
+      <guid isPermaLink="false">instantnews-5035</guid>
+      <pubDate>Mon, 21 Dec 2026 14:27:37 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Putin announces plan to upgrade infrastructure at no fewer than 50 to 75 airports across Russia by 2030</description>
+    </item>
     <item>
       <title>EU Commission Spokesperson: EU, UK agree to two-year flexibility for trade in EVs and batteries to avoid tariffs</title>
       <link>https://n.instantnews24.net/n/5034</link>
@@ -403,22 +419,6 @@ Oil $81.21 (+0.6%) · Gold $3,652 · 10Y 4.98% · BTC $45,105 (−2.8%)
       <pubDate>Mon, 21 Dec 2026 05:04:07 +0000</pubDate>
       <category>geopolitics</category>
       <description>China c.bank: to release 20 bln yuan 1-year notes in Hong Kong on Dec 23</description>
-    </item>
-    <item>
-      <title>Japan plans over 150 trillion yen budget for next fiscal year, combined with this year&#x27;s supplementary budget: TBS reports</title>
-      <link>https://n.instantnews24.net/n/4986</link>
-      <guid isPermaLink="false">instantnews-4986</guid>
-      <pubDate>Mon, 21 Dec 2026 04:52:56 +0000</pubDate>
-      <category>other</category>
-      <description>Japan plans over 150 trillion yen budget for next fiscal year, combined with this year&#x27;s supplementary budget: TBS reports</description>
-    </item>
-    <item>
-      <title>Anthropic $ANT says its AI agents built their own rules and bureaucracy, bringing on 11 more AI agents to manage the paperwork.</title>
-      <link>https://n.instantnews24.net/n/4985</link>
-      <guid isPermaLink="false">instantnews-4985</guid>
-      <pubDate>Mon, 21 Dec 2026 04:52:19 +0000</pubDate>
-      <category>markets</category>
-      <description>In a single day, one team asked another AI agent for permission 61,435 times.</description>
     </item>
   </channel>
 </rss>
