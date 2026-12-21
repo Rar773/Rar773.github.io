@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 13:34:29 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 13:47:42 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>OpenAI, Anthropic float multi-million dollar deals for unreleased frontier AI</title>
+      <link>https://n.instantnews24.net/n/5027</link>
+      <guid isPermaLink="false">instantnews-5027</guid>
+      <pubDate>Mon, 21 Dec 2026 13:47:42 +0000</pubDate>
+      <category>other</category>
+      <description>OpenAI, Anthropic float multi-million dollar deals for unreleased frontier AI</description>
+    </item>
+    <item>
+      <title>OpenAI: Unreleased GPT-Ada model better at chip design.</title>
+      <link>https://n.instantnews24.net/n/5026</link>
+      <guid isPermaLink="false">instantnews-5026</guid>
+      <pubDate>Mon, 21 Dec 2026 13:46:41 +0000</pubDate>
+      <category>other</category>
+      <description>OpenAI: Unreleased GPT-Ada model better at chip design.</description>
+    </item>
     <item>
       <title>Amazon and Instinct launch AI shopping experience via iMessage and RCS in the US. $AMZN</title>
       <link>https://n.instantnews24.net/n/5025</link>
@@ -399,22 +415,6 @@ Today is the last day for dividends for #DIAS, and Anthropic&#x27;s shares join 
       <pubDate>Mon, 21 Dec 2026 01:49:06 +0000</pubDate>
       <category>geopolitics</category>
       <description>Taiwan stocks gain over 2%</description>
-    </item>
-    <item>
-      <title>Korea c.bank: sells 91-day monetary stabilisation bonds with yield of 3.270%</title>
-      <link>https://n.instantnews24.net/n/4977</link>
-      <guid isPermaLink="false">instantnews-4977</guid>
-      <pubDate>Mon, 21 Dec 2026 01:40:58 +0000</pubDate>
-      <category>fed</category>
-      <description>Korea c.bank: sells 91-day monetary stabilisation bonds with yield of 3.270%</description>
-    </item>
-    <item>
-      <title>China c.bank: to release 40 bln yuan 6-month notes in Hong Kong on Dec 23</title>
-      <link>https://n.instantnews24.net/n/4976</link>
-      <guid isPermaLink="false">instantnews-4976</guid>
-      <pubDate>Mon, 21 Dec 2026 01:40:58 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China c.bank: to release 40 bln yuan 6-month notes in Hong Kong on Dec 23</description>
     </item>
   </channel>
 </rss>
