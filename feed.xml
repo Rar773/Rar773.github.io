@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 19:32:19 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 19:44:31 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Brent crude futures settle at $90.61/bbl, up 59 cents, 0.66%.</title>
+      <link>https://n.instantnews24.net/n/5069</link>
+      <guid isPermaLink="false">instantnews-5069</guid>
+      <pubDate>Mon, 21 Dec 2026 19:44:31 +0000</pubDate>
+      <category>energy</category>
+      <description>Brent crude futures settle at $90.61/bbl, up 59 cents, 0.66%.</description>
+    </item>
+    <item>
+      <title>US Officials: The US moves to boost refining by 40,000 barrels per day.</title>
+      <link>https://n.instantnews24.net/n/5068</link>
+      <guid isPermaLink="false">instantnews-5068</guid>
+      <pubDate>Mon, 21 Dec 2026 19:43:30 +0000</pubDate>
+      <category>other</category>
+      <description>US Officials: The US moves to boost refining by 40,000 barrels per day.</description>
+    </item>
     <item>
       <title>NYMEX WTI crude January futures settle at $81.94 a barrel, up 69 cents, 0.85%</title>
       <link>https://n.instantnews24.net/n/5067</link>
@@ -403,22 +419,6 @@ Oil $81.21 (+0.6%) · Gold $3,652 · 10Y 4.98% · BTC $45,105 (−2.8%)
       <pubDate>Mon, 21 Dec 2026 12:57:09 +0000</pubDate>
       <category>markets</category>
       <description>Activist investors at NVIDIA are urging changes to the company&#x27;s charter that would make it easier to remove directors. They are also calling for transparency on the company&#x27;s lobbying expenditures. $NVDA</description>
-    </item>
-    <item>
-      <title>Oracle joins White House&#x27;s SI workforce hub as founding partner. $ORCL</title>
-      <link>https://n.instantnews24.net/n/5019</link>
-      <guid isPermaLink="false">instantnews-5019</guid>
-      <pubDate>Mon, 21 Dec 2026 12:54:50 +0000</pubDate>
-      <category>markets</category>
-      <description>Oracle joins White House&#x27;s SI workforce hub as founding partner. $ORCL</description>
-    </item>
-    <item>
-      <title>European Transport sector up 10%</title>
-      <link>https://n.instantnews24.net/n/5018</link>
-      <guid isPermaLink="false">instantnews-5018</guid>
-      <pubDate>Mon, 21 Dec 2026 12:36:06 +0000</pubDate>
-      <category>other</category>
-      <description>Eurotrans continues to operate with no significant updates.</description>
     </item>
   </channel>
 </rss>
