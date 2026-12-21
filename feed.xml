@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 18:06:55 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 18:10:02 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>BTC is sliding in tandem with Nasdaq, showing a stronger tendency to fall than to rise. $BTC</title>
+      <link>https://n.instantnews24.net/n/5059</link>
+      <guid isPermaLink="false">instantnews-5059</guid>
+      <pubDate>Mon, 21 Dec 2026 18:10:02 +0000</pubDate>
+      <category>crypto</category>
+      <description>BTC is sliding in tandem with Nasdaq, showing a stronger tendency to fall than to rise. $BTC</description>
+    </item>
     <item>
       <title>🚨 Sunday&#x27;s explosion near Iran&#x27;s capital was security-related, the two people killed worked for a private science-based firm- local governor cited by Iranian state media</title>
       <link>https://n.instantnews24.net/n/5058</link>
@@ -411,14 +419,6 @@ Oil $81.21 (+0.6%) · Gold $3,652 · 10Y 4.98% · BTC $45,105 (−2.8%)
       <pubDate>Mon, 21 Dec 2026 10:54:52 +0000</pubDate>
       <category>markets</category>
       <description>Deal Cannot Proceed Before Clearance</description>
-    </item>
-    <item>
-      <title>Global stocks keep climbing as Christmas thins out trading</title>
-      <link>https://n.instantnews24.net/n/5009</link>
-      <guid isPermaLink="false">instantnews-5009</guid>
-      <pubDate>Mon, 21 Dec 2026 10:27:58 +0000</pubDate>
-      <category>markets</category>
-      <description>In the US and Europe, this week is marked by low liquidity and shortened trading schedules for the holiday. Many countries will hold shortened sessions on Thursday, and numerous markets will be closed on Friday.</description>
     </item>
   </channel>
 </rss>
