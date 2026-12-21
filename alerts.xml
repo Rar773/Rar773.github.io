@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 14:03:32 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 04:11:12 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 China holds Loan Prime Rates steady for 19th straight month</title>
+      <link>https://n.instantnews24.net/n/4981</link>
+      <guid isPermaLink="false">instantnews-4981</guid>
+      <pubDate>Mon, 21 Dec 2026 04:11:12 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>The 1-year LPR stays at 3%, as expected, while the 5-year LPR remains at 3.50%, also in line with forecasts. The decision reflects the country&#x27;s ongoing economic strategy.</description>
+    </item>
     <item>
       <title>🚨 Several injured in shooting near Hezbollah protesters as rally ends, security sources say</title>
       <link>https://n.instantnews24.net/n/4945</link>
@@ -240,14 +248,6 @@
       <pubDate>Tue, 15 Dec 2026 09:32:46 +0000</pubDate>
       <category>geopolitics</category>
       <description>Iran IRGC claims 2 tankers hit mines in Hormuz overnight</description>
-    </item>
-    <item>
-      <title>🚨 Global LNG Market Faces Major Shortage as Supply Drops by 85 Million Tons a Year, Novak Says</title>
-      <link>https://n.instantnews24.net/n/3981</link>
-      <guid isPermaLink="false">instantnews-3981</guid>
-      <pubDate>Tue, 15 Dec 2026 06:02:56 +0000</pubDate>
-      <category>energy</category>
-      <description>Global LNG Market Faces Major Shortage as Supply Drops by 85 Million Tons a Year, Novak Says</description>
     </item>
   </channel>
 </rss>
