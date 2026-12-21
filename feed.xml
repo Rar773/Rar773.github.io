@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 20:23:09 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 20:42:28 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Trump and Eisenkot are going to talk about Iran and Gaza tomorrow - White House Official.</title>
+      <link>https://n.instantnews24.net/n/5073</link>
+      <guid isPermaLink="false">instantnews-5073</guid>
+      <pubDate>Mon, 21 Dec 2026 20:42:28 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Trump and Eisenkot are going to talk about Iran and Gaza tomorrow - White House Official.</description>
+    </item>
+    <item>
+      <title>OpenAI launches GPT-6.2 Cyber for exploit finding and patching.</title>
+      <link>https://n.instantnews24.net/n/5072</link>
+      <guid isPermaLink="false">instantnews-5072</guid>
+      <pubDate>Mon, 21 Dec 2026 20:35:21 +0000</pubDate>
+      <category>other</category>
+      <description>OpenAI launches GPT-6.2 Cyber for exploit finding and patching.</description>
+    </item>
     <item>
       <title>Meta launches Muse Network for agent-to-agent collaboration. $META</title>
       <link>https://n.instantnews24.net/n/5071</link>
@@ -411,28 +427,6 @@ Nasdaq futures +0.3% · S&amp;P futures +0.5%</description>
       <pubDate>Mon, 21 Dec 2026 13:30:27 +0000</pubDate>
       <category>markets</category>
       <description>Chicago National Activity Index Actual -0.15 (Forecast -0.02, Previous -0.06)</description>
-    </item>
-    <item>
-      <title>☀️ PRE-MARKET BRIEF — Mon, Dec 21</title>
-      <link>https://n.instantnews24.net/n/5023</link>
-      <guid isPermaLink="false">instantnews-5023</guid>
-      <pubDate>Mon, 21 Dec 2026 13:05:15 +0000</pubDate>
-      <category>markets</category>
-      <description>Futures: NQ +0.4% · S&amp;P +0.5%
-Oil $81.21 (+0.6%) · Gold $3,652 · 10Y 4.98% · BTC $45,105 (−2.8%)
-📅 No major US data today
-📰 Overnight:
-1️⃣ Nvidia activist push on director removal and lobbying transparency – governance pressure could add headline volatility to $NVDA shares at the open.
-2️⃣ Bitcoin slips below $45,000 as miners keep moving BTC to exchanges – continued selling pressure on $BTC and crypto-linked equities, with no capitulation yet.
-3️⃣ Iran&#x27;s IRGC vows to soon break US naval blockade – geopolitical escalation risk could unsettle broad US equities and lift oil and defense-sensitive assets.</description>
-    </item>
-    <item>
-      <title>BitGo: Plans to introduce automated migration in Q1 2027 to help clients move bitcoin away from addresses with exposed public keys</title>
-      <link>https://n.instantnews24.net/n/5022</link>
-      <guid isPermaLink="false">instantnews-5022</guid>
-      <pubDate>Mon, 21 Dec 2026 13:05:00 +0000</pubDate>
-      <category>crypto</category>
-      <description>BitGo: Plans to introduce automated migration in Q1 2027 to help clients move bitcoin away from addresses with exposed public keys</description>
     </item>
   </channel>
 </rss>
