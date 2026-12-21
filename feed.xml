@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 10:27:58 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 11:03:00 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Iran&#x27;s IRGC: We will soon break US naval blockade</title>
+      <link>https://n.instantnews24.net/n/5011</link>
+      <guid isPermaLink="false">instantnews-5011</guid>
+      <pubDate>Mon, 21 Dec 2026 11:03:00 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Iran&#x27;s IRGC: We will soon break US naval blockade</description>
+    </item>
+    <item>
+      <title>Commission to Assess Nvidia&#x27;s Proposed Hugging Face Acquisition, Expects Notification - Statement $NVDA</title>
+      <link>https://n.instantnews24.net/n/5010</link>
+      <guid isPermaLink="false">instantnews-5010</guid>
+      <pubDate>Mon, 21 Dec 2026 10:54:52 +0000</pubDate>
+      <category>markets</category>
+      <description>Deal Cannot Proceed Before Clearance</description>
+    </item>
     <item>
       <title>Global stocks keep climbing as Christmas thins out trading</title>
       <link>https://n.instantnews24.net/n/5009</link>
@@ -393,22 +409,6 @@ Today is the last day for dividends for #DIAS, and Anthropic&#x27;s shares join 
       <pubDate>Sun, 20 Dec 2026 22:46:06 +0000</pubDate>
       <category>geopolitics</category>
       <description>Saudiled coalition: marine pier at Saudi Arabia&#x27;s Jazan port targeted by Yemen&#x27;s Houthis</description>
-    </item>
-    <item>
-      <title>ChinaAMC FTSE Hong Kong Growth ETF HKD: announces adjustments to index methodology for FTSE Hong Kong Core Growth Net Tax Index</title>
-      <link>https://n.instantnews24.net/n/4961</link>
-      <guid isPermaLink="false">instantnews-4961</guid>
-      <pubDate>Sun, 20 Dec 2026 22:06:27 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>ChinaAMC FTSE Hong Kong Growth ETF HKD: announces adjustments to index methodology for FTSE Hong Kong Core Growth Net Tax Index</description>
-    </item>
-    <item>
-      <title>Bitcoin (BTC) keeps tracking price patterns seen between halvings in earlier cycles $BTC</title>
-      <link>https://n.instantnews24.net/n/4960</link>
-      <guid isPermaLink="false">instantnews-4960</guid>
-      <pubDate>Sun, 20 Dec 2026 20:54:34 +0000</pubDate>
-      <category>crypto</category>
-      <description>Current data points to the market nearing a cyclical bottom, and the MVRV Z-score indicator backs this view, showing the market approaching a cyclical low.</description>
     </item>
   </channel>
 </rss>
