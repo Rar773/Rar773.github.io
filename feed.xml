@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 17:50:39 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 18:06:55 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Sunday&#x27;s explosion near Iran&#x27;s capital was security-related, the two people killed worked for a private science-based firm- local governor cited by Iranian state media</title>
+      <link>https://n.instantnews24.net/n/5058</link>
+      <guid isPermaLink="false">instantnews-5058</guid>
+      <pubDate>Mon, 21 Dec 2026 18:06:55 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Sunday&#x27;s explosion near Iran&#x27;s capital was security-related, the two people killed worked for a private science-based firm- local governor cited by Iranian state media</description>
+    </item>
     <item>
       <title>US revokes visas for those acting on behalf of China.</title>
       <link>https://n.instantnews24.net/n/5057</link>
@@ -411,14 +419,6 @@ Oil $81.21 (+0.6%) · Gold $3,652 · 10Y 4.98% · BTC $45,105 (−2.8%)
       <pubDate>Mon, 21 Dec 2026 10:27:58 +0000</pubDate>
       <category>markets</category>
       <description>In the US and Europe, this week is marked by low liquidity and shortened trading schedules for the holiday. Many countries will hold shortened sessions on Thursday, and numerous markets will be closed on Friday.</description>
-    </item>
-    <item>
-      <title>💼 The auction for the sale of a 49% stake in the diamond mining company Alrosa in the mining and metallurgy company Timir has been declared unsuccessful, according to TASS. The joint venture between Alrosa and Evraz had its Russian assets transferred to PAO Evraz on April 1, 2026. This information was revealed in materials posted on the trading platform Fabrikant.</title>
-      <link>https://n.instantnews24.net/n/5008</link>
-      <guid isPermaLink="false">instantnews-5008</guid>
-      <pubDate>Mon, 21 Dec 2026 10:24:51 +0000</pubDate>
-      <category>markets</category>
-      <description>💼 The auction for the sale of a 49% stake in the diamond mining company Alrosa in the mining and metallurgy company Timir has been declared unsuccessful, according to TASS. The joint venture between Alrosa and Evraz had its Russian assets transferred to PAO Evraz on April 1, 2026. This information was revealed in materials posted on the trading platform Fabrikant.</description>
     </item>
   </channel>
 </rss>
