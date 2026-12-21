@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 14:45:16 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 15:20:26 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Major crypto exchanges have limited their dealings with KuCoin following the European Union&#x27;s 22nd sanctions package against Russia.</title>
+      <link>https://n.instantnews24.net/n/5043</link>
+      <guid isPermaLink="false">instantnews-5043</guid>
+      <pubDate>Mon, 21 Dec 2026 15:20:26 +0000</pubDate>
+      <category>crypto</category>
+      <description>Major crypto exchanges have limited their dealings with KuCoin following the European Union&#x27;s 22nd sanctions package against Russia.</description>
+    </item>
+    <item>
+      <title>US House to vote Monday on export control legislation in bid to crack down on Chinese access to sensitive American technology.</title>
+      <link>https://n.instantnews24.net/n/5042</link>
+      <guid isPermaLink="false">instantnews-5042</guid>
+      <pubDate>Mon, 21 Dec 2026 15:15:01 +0000</pubDate>
+      <category>markets</category>
+      <description>US House to vote Monday on export control legislation in bid to crack down on Chinese access to sensitive American technology.</description>
+    </item>
     <item>
       <title>IMOEX, the Russian benchmark, falls 2.1%</title>
       <link>https://n.instantnews24.net/n/5041</link>
@@ -403,22 +419,6 @@ Oil $81.21 (+0.6%) · Gold $3,652 · 10Y 4.98% · BTC $45,105 (−2.8%)
       <pubDate>Mon, 21 Dec 2026 05:42:31 +0000</pubDate>
       <category>markets</category>
       <description>Pension funds are forecast to put $63 billion into U.S. stocks in December, the second-largest monthly total on record after March 2020.</description>
-    </item>
-    <item>
-      <title>Dutch December consumer confidence drops to -31 points after -32 in November</title>
-      <link>https://n.instantnews24.net/n/4993</link>
-      <guid isPermaLink="false">instantnews-4993</guid>
-      <pubDate>Mon, 21 Dec 2026 05:30:33 +0000</pubDate>
-      <category>other</category>
-      <description>Dutch December consumer confidence drops to -31 points after -32 in November</description>
-    </item>
-    <item>
-      <title>🚨 Steel prices in Russia seen rising modestly by 2027</title>
-      <link>https://n.instantnews24.net/n/4992</link>
-      <guid isPermaLink="false">instantnews-4992</guid>
-      <pubDate>Mon, 21 Dec 2026 05:21:10 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Analysts expect a modest increase in Russian steel prices by 2027, with optimistic estimates pointing to an average rise of 5%. Ongoing export challenges limit the potential for price hikes.</description>
     </item>
   </channel>
 </rss>
