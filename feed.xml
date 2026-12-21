@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 21:35:20 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 21:47:32 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Kuwait Army: Responding to hostile drone and missile threats</title>
+      <link>https://n.instantnews24.net/n/5082</link>
+      <guid isPermaLink="false">instantnews-5082</guid>
+      <pubDate>Mon, 21 Dec 2026 21:47:32 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Kuwait Army: Responding to hostile drone and missile threats</description>
+    </item>
+    <item>
+      <title>SpaceX: President &amp; COO Gwynne Shotwell plans to sell 123,970 shares, aggregate market value $19.1 mln, on Dec 21 - Filing. $SPCX</title>
+      <link>https://n.instantnews24.net/n/5081</link>
+      <guid isPermaLink="false">instantnews-5081</guid>
+      <pubDate>Mon, 21 Dec 2026 21:37:22 +0000</pubDate>
+      <category>markets</category>
+      <description>SpaceX: President &amp; COO Gwynne Shotwell plans to sell 123,970 shares, aggregate market value $19.1 mln, on Dec 21 - Filing. $SPCX</description>
+    </item>
     <item>
       <title>US House approves chips export controls legislation, sends to Trump.</title>
       <link>https://n.instantnews24.net/n/5080</link>
@@ -406,22 +422,6 @@
       <pubDate>Mon, 21 Dec 2026 14:10:04 +0000</pubDate>
       <category>energy</category>
       <description>Russia&#x27;s Deputy PM Novak: Russian gas exports seen rising to 155 bcm in 2026</description>
-    </item>
-    <item>
-      <title>AT&amp;T, T-Mobile and Verizon joint venture names AST SpaceMobile as first strategic direct-to-device satellite partner. $T $TMUS</title>
-      <link>https://n.instantnews24.net/n/5032</link>
-      <guid isPermaLink="false">instantnews-5032</guid>
-      <pubDate>Mon, 21 Dec 2026 14:03:58 +0000</pubDate>
-      <category>markets</category>
-      <description>AT&amp;T, T-Mobile and Verizon joint venture names AST SpaceMobile as first strategic direct-to-device satellite partner. $T $TMUS</description>
-    </item>
-    <item>
-      <title>Meta to begin capping staff AI usage in January $META</title>
-      <link>https://n.instantnews24.net/n/5031</link>
-      <guid isPermaLink="false">instantnews-5031</guid>
-      <pubDate>Mon, 21 Dec 2026 14:02:57 +0000</pubDate>
-      <category>markets</category>
-      <description>Meta to begin capping staff AI usage in January $META</description>
     </item>
   </channel>
 </rss>
