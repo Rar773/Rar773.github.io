@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 14:10:04 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 14:17:11 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>EU Commission Spokesperson: EU, UK agree to two-year flexibility for trade in EVs and batteries to avoid tariffs</title>
+      <link>https://n.instantnews24.net/n/5034</link>
+      <guid isPermaLink="false">instantnews-5034</guid>
+      <pubDate>Mon, 21 Dec 2026 14:17:11 +0000</pubDate>
+      <category>other</category>
+      <description>EU Commission Spokesperson: EU, UK agree to two-year flexibility for trade in EVs and batteries to avoid tariffs</description>
+    </item>
     <item>
       <title>Russia&#x27;s Deputy PM Novak: Russian gas exports seen rising to 155 bcm in 2026</title>
       <link>https://n.instantnews24.net/n/5033</link>
@@ -411,14 +419,6 @@ Oil $81.21 (+0.6%) · Gold $3,652 · 10Y 4.98% · BTC $45,105 (−2.8%)
       <pubDate>Mon, 21 Dec 2026 04:52:19 +0000</pubDate>
       <category>markets</category>
       <description>In a single day, one team asked another AI agent for permission 61,435 times.</description>
-    </item>
-    <item>
-      <title>Fertilizer Export Prices Seen Falling in 2027</title>
-      <link>https://n.instantnews24.net/n/4984</link>
-      <guid isPermaLink="false">instantnews-4984</guid>
-      <pubDate>Mon, 21 Dec 2026 04:47:13 +0000</pubDate>
-      <category>other</category>
-      <description>Experts forecast that export prices for fertilizers will decline in 2027, with average prices for key fertilizer types expected to fall 8-14% compared with this year&#x27;s projections, according to a report from the Center for Price Indices (CPI).</description>
     </item>
   </channel>
 </rss>
