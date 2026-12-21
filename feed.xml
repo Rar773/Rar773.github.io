@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 11:40:20 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 11:50:47 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>ECB&#x27;s Pereira: Inflation has risen more than expected, although second-round effects remain contained.</title>
+      <link>https://n.instantnews24.net/n/5016</link>
+      <guid isPermaLink="false">instantnews-5016</guid>
+      <pubDate>Mon, 21 Dec 2026 11:50:47 +0000</pubDate>
+      <category>fed</category>
+      <description>ECB&#x27;s Pereira: Inflation has risen more than expected, although second-round effects remain contained.</description>
+    </item>
+    <item>
+      <title>UKMTO gets report of incident 8NM North of Sohar, Oman.</title>
+      <link>https://n.instantnews24.net/n/5015</link>
+      <guid isPermaLink="false">instantnews-5015</guid>
+      <pubDate>Mon, 21 Dec 2026 11:49:46 +0000</pubDate>
+      <category>other</category>
+      <description>UKMTO gets report of incident 8NM North of Sohar, Oman.</description>
+    </item>
     <item>
       <title>Miners have sharply cut their sales but are still moving BTC to exchanges. The full capitulation seen in &quot;bottom&quot; phases of past cycles has yet to appear. $BTC</title>
       <link>https://n.instantnews24.net/n/5014</link>
@@ -393,22 +409,6 @@ Today is the last day for dividends for #DIAS, and Anthropic&#x27;s shares join 
       <pubDate>Sun, 20 Dec 2026 23:53:12 +0000</pubDate>
       <category>other</category>
       <description>OpenAI: We paused agents’ activity and found no proof the incident impacted anyone beyond OpenAI</description>
-    </item>
-    <item>
-      <title>Saudi civil defense: danger over in Riyadh province</title>
-      <link>https://n.instantnews24.net/n/4966</link>
-      <guid isPermaLink="false">instantnews-4966</guid>
-      <pubDate>Sun, 20 Dec 2026 23:43:02 +0000</pubDate>
-      <category>other</category>
-      <description>Saudi civil defense: danger over in Riyadh province</description>
-    </item>
-    <item>
-      <title>UKMTO: master of bulk carrier reports hit by unidentified projectile on starboard quarter, fire ignited</title>
-      <link>https://n.instantnews24.net/n/4965</link>
-      <guid isPermaLink="false">instantnews-4965</guid>
-      <pubDate>Sun, 20 Dec 2026 23:25:45 +0000</pubDate>
-      <category>other</category>
-      <description>UKMTO: master of bulk carrier reports hit by unidentified projectile on starboard quarter, fire ignited</description>
     </item>
   </channel>
 </rss>
