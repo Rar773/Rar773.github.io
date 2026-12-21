@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 06:19:43 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 06:28:06 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Copper keeps rebounding from its annual low, helped by a weaker dollar and the closure of Anglo American Plc&#x27;s mine in Chile.</title>
+      <link>https://n.instantnews24.net/n/4998</link>
+      <guid isPermaLink="false">instantnews-4998</guid>
+      <pubDate>Mon, 21 Dec 2026 06:28:06 +0000</pubDate>
+      <category>other</category>
+      <description>Export restrictions from Congo have also been reported.</description>
+    </item>
     <item>
       <title>Russia&#x27;s diesel exports may stay restricted through 2027</title>
       <link>https://n.instantnews24.net/n/4997</link>
@@ -401,14 +409,6 @@ Today is the last day for dividends for #DIAS, and Anthropic&#x27;s shares join 
       <pubDate>Sun, 20 Dec 2026 15:30:58 +0000</pubDate>
       <category>geopolitics</category>
       <description>Pakistan foreign ministry: pakistan&#x27;s diplomatic mission in Iran in touch with Iranian authorities</description>
-    </item>
-    <item>
-      <title>Pakistan foreign ministry: strongly condemns attack in Iran&#x27;s Sistan and Balochistan province that killed 4 Pakistanis, injured 2 seriously</title>
-      <link>https://n.instantnews24.net/n/4948</link>
-      <guid isPermaLink="false">instantnews-4948</guid>
-      <pubDate>Sun, 20 Dec 2026 15:29:57 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Pakistan foreign ministry: strongly condemns attack in Iran&#x27;s Sistan and Balochistan province that killed 4 Pakistanis, injured 2 seriously</description>
     </item>
   </channel>
 </rss>
