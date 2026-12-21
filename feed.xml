@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 04:52:56 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:04:07 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>EU to review free trade agreements to eliminate hidden obstacles</title>
+      <link>https://n.instantnews24.net/n/4988</link>
+      <guid isPermaLink="false">instantnews-4988</guid>
+      <pubDate>Mon, 21 Dec 2026 05:04:07 +0000</pubDate>
+      <category>other</category>
+      <description>EU to review free trade agreements to eliminate hidden obstacles</description>
+    </item>
+    <item>
+      <title>China c.bank: to release 20 bln yuan 1-year notes in Hong Kong on Dec 23</title>
+      <link>https://n.instantnews24.net/n/4987</link>
+      <guid isPermaLink="false">instantnews-4987</guid>
+      <pubDate>Mon, 21 Dec 2026 05:04:07 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China c.bank: to release 20 bln yuan 1-year notes in Hong Kong on Dec 23</description>
+    </item>
     <item>
       <title>Japan plans over 150 trillion yen budget for next fiscal year, combined with this year&#x27;s supplementary budget: TBS reports</title>
       <link>https://n.instantnews24.net/n/4986</link>
@@ -393,22 +409,6 @@ Today is the last day for dividends for #DIAS, and Anthropic&#x27;s shares join 
       <pubDate>Sun, 20 Dec 2026 13:44:13 +0000</pubDate>
       <category>geopolitics</category>
       <description>Saudi Civil Defense issues warning of possible threat in Jazan region</description>
-    </item>
-    <item>
-      <title>Ukrainian military: railway section of Crimean bridge hit, transport halted</title>
-      <link>https://n.instantnews24.net/n/4938</link>
-      <guid isPermaLink="false">instantnews-4938</guid>
-      <pubDate>Sun, 20 Dec 2026 13:15:45 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Ukrainian military: railway section of Crimean bridge hit, transport halted</description>
-    </item>
-    <item>
-      <title>Iraq’s joint border security operations room to be led by commander-in-chief of armed forces; army to head field operations, prime minister’s office says</title>
-      <link>https://n.instantnews24.net/n/4937</link>
-      <guid isPermaLink="false">instantnews-4937</guid>
-      <pubDate>Sun, 20 Dec 2026 13:05:35 +0000</pubDate>
-      <category>other</category>
-      <description>Iraq’s joint border security operations room to be led by commander-in-chief of armed forces; army to head field operations, prime minister’s office says</description>
     </item>
   </channel>
 </rss>
