@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 05:42:31 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:55:35 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Russia&#x27;s LNG output is projected to hold at last year&#x27;s levels through the end of 2026</title>
+      <link>https://n.instantnews24.net/n/4995</link>
+      <guid isPermaLink="false">instantnews-4995</guid>
+      <pubDate>Mon, 21 Dec 2026 05:55:35 +0000</pubDate>
+      <category>energy</category>
+      <description>Russian LNG will be supplied to Southeast Asia, Turkey, China and India.</description>
+    </item>
     <item>
       <title>Goldman Sachs Sees Pension Funds Investing $63 Billion in U.S. Stocks in December $GS</title>
       <link>https://n.instantnews24.net/n/4994</link>
@@ -401,14 +409,6 @@ Today is the last day for dividends for #DIAS, and Anthropic&#x27;s shares join 
       <pubDate>Sun, 20 Dec 2026 14:18:47 +0000</pubDate>
       <category>other</category>
       <description>One killed, three injured in unknown gunfire after Hezbollah rally in Beirut: security sources</description>
-    </item>
-    <item>
-      <title>🚨 Several injured in shooting near Hezbollah protesters as rally ends, security sources say</title>
-      <link>https://n.instantnews24.net/n/4945</link>
-      <guid isPermaLink="false">instantnews-4945</guid>
-      <pubDate>Sun, 20 Dec 2026 14:03:32 +0000</pubDate>
-      <category>other</category>
-      <description>Several injured in shooting near Hezbollah protesters as rally ends, security sources say</description>
     </item>
   </channel>
 </rss>
