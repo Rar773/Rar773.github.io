@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 19:05:16 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 19:32:19 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>NYMEX WTI crude January futures settle at $81.94 a barrel, up 69 cents, 0.85%</title>
+      <link>https://n.instantnews24.net/n/5067</link>
+      <guid isPermaLink="false">instantnews-5067</guid>
+      <pubDate>Mon, 21 Dec 2026 19:32:19 +0000</pubDate>
+      <category>energy</category>
+      <description>NYMEX WTI crude January futures settle at $81.94 a barrel, up 69 cents, 0.85%</description>
+    </item>
+    <item>
+      <title>Anthropic prices Sonnet 5.6 at $2 per mln input tokens and $10 per mln output tokens. $ANT</title>
+      <link>https://n.instantnews24.net/n/5066</link>
+      <guid isPermaLink="false">instantnews-5066</guid>
+      <pubDate>Mon, 21 Dec 2026 19:32:19 +0000</pubDate>
+      <category>markets</category>
+      <description>Anthropic prices Sonnet 5.6 at $2 per mln input tokens and $10 per mln output tokens. $ANT</description>
+    </item>
     <item>
       <title>Anthropic $ANT rolls out its latest AI models, Claude Opus 5.6 and Claude Sonnet 5.6.</title>
       <link>https://n.instantnews24.net/n/5065</link>
@@ -403,22 +419,6 @@ Oil $81.21 (+0.6%) · Gold $3,652 · 10Y 4.98% · BTC $45,105 (−2.8%)
       <pubDate>Mon, 21 Dec 2026 12:36:06 +0000</pubDate>
       <category>other</category>
       <description>Eurotrans continues to operate with no significant updates.</description>
-    </item>
-    <item>
-      <title>Robert Kiyosaki forecasts that AI will reduce the value of many university degrees, conveying the view in a coded message.</title>
-      <link>https://n.instantnews24.net/n/5017</link>
-      <guid isPermaLink="false">instantnews-5017</guid>
-      <pubDate>Mon, 21 Dec 2026 12:33:10 +0000</pubDate>
-      <category>other</category>
-      <description>Robert Kiyosaki forecasts that AI will reduce the value of many university degrees, conveying the view in a coded message.</description>
-    </item>
-    <item>
-      <title>ECB&#x27;s Pereira: Inflation has risen more than expected, although second-round effects remain contained.</title>
-      <link>https://n.instantnews24.net/n/5016</link>
-      <guid isPermaLink="false">instantnews-5016</guid>
-      <pubDate>Mon, 21 Dec 2026 11:50:47 +0000</pubDate>
-      <category>fed</category>
-      <description>ECB&#x27;s Pereira: Inflation has risen more than expected, although second-round effects remain contained.</description>
     </item>
   </channel>
 </rss>
