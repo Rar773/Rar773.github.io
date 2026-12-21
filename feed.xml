@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 21:06:52 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 21:35:20 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>US House approves chips export controls legislation, sends to Trump.</title>
+      <link>https://n.instantnews24.net/n/5080</link>
+      <guid isPermaLink="false">instantnews-5080</guid>
+      <pubDate>Mon, 21 Dec 2026 21:35:20 +0000</pubDate>
+      <category>other</category>
+      <description>US House approves chips export controls legislation, sends to Trump.</description>
+    </item>
+    <item>
+      <title>AI chip export controls bill on track for final House passage</title>
+      <link>https://n.instantnews24.net/n/5079</link>
+      <guid isPermaLink="false">instantnews-5079</guid>
+      <pubDate>Mon, 21 Dec 2026 21:30:16 +0000</pubDate>
+      <category>other</category>
+      <description>AI chip export controls bill on track for final House passage</description>
+    </item>
     <item>
       <title>North Korea&#x27;s Kim Jong Un: Country&#x27;s nuclear response readiness is very satisfactory</title>
       <link>https://n.instantnews24.net/n/5078</link>
@@ -406,27 +422,6 @@
       <pubDate>Mon, 21 Dec 2026 14:02:57 +0000</pubDate>
       <category>markets</category>
       <description>Meta to begin capping staff AI usage in January $META</description>
-    </item>
-    <item>
-      <title>Amazon strikes first AI shopping assistant deal with instinct. $AMZN</title>
-      <link>https://n.instantnews24.net/n/5030</link>
-      <guid isPermaLink="false">instantnews-5030</guid>
-      <pubDate>Mon, 21 Dec 2026 14:00:55 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Amazon strikes first AI shopping assistant deal with instinct. $AMZN</description>
-    </item>
-    <item>
-      <title>🔥 PRE-MARKET MOVERS — Mon, Dec 21</title>
-      <link>https://n.instantnews24.net/n/5029</link>
-      <guid isPermaLink="false">instantnews-5029</guid>
-      <pubDate>Mon, 21 Dec 2026 14:00:31 +0000</pubDate>
-      <category>markets</category>
-      <description>📈 $GOOGL +3.9%
-📈 $GOOG +3.9%
-📈 $ORCL +3.3% — Oracle joined the White House&#x27;s SI workforce hub as a founding partner
-📈 $BABA +3.1%
-📉 $ANTT −2.9%
-Nasdaq futures +0.3% · S&amp;P futures +0.5%</description>
     </item>
   </channel>
 </rss>
