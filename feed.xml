@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 00:30:49 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:39:58 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>UKMTO: no casualties or environmental damage reported</title>
+      <link>https://n.instantnews24.net/n/4973</link>
+      <guid isPermaLink="false">instantnews-4973</guid>
+      <pubDate>Mon, 21 Dec 2026 00:39:58 +0000</pubDate>
+      <category>other</category>
+      <description>UKMTO: no casualties or environmental damage reported</description>
+    </item>
+    <item>
+      <title>UkMto: tanker master reports bow hit by unidentified projectile, fire extinguished</title>
+      <link>https://n.instantnews24.net/n/4972</link>
+      <guid isPermaLink="false">instantnews-4972</guid>
+      <pubDate>Mon, 21 Dec 2026 00:38:57 +0000</pubDate>
+      <category>other</category>
+      <description>UkMto: tanker master reports bow hit by unidentified projectile, fire extinguished</description>
+    </item>
     <item>
       <title>Australia November private-sector credit rises 0.6% m/m, seasonally adjusted: central bank</title>
       <link>https://n.instantnews24.net/n/4971</link>
@@ -392,22 +408,6 @@
       <pubDate>Sun, 20 Dec 2026 03:05:45 +0000</pubDate>
       <category>other</category>
       <description>US Southcom: confirmed intelligence reveals the ship&#x27;s active role in drug trafficking</description>
-    </item>
-    <item>
-      <title>North Korean leader Kim Jong Un delivers key address at plenary meeting</title>
-      <link>https://n.instantnews24.net/n/4923</link>
-      <guid isPermaLink="false">instantnews-4923</guid>
-      <pubDate>Sat, 19 Dec 2026 21:09:54 +0000</pubDate>
-      <category>other</category>
-      <description>North Korean leader Kim Jong Un delivers key address at plenary meeting</description>
-    </item>
-    <item>
-      <title>Trump: asked John Solomon and his team to remain on job until January 28, 2027</title>
-      <link>https://n.instantnews24.net/n/4922</link>
-      <guid isPermaLink="false">instantnews-4922</guid>
-      <pubDate>Sat, 19 Dec 2026 20:55:40 +0000</pubDate>
-      <category>other</category>
-      <description>Trump: asked John Solomon and his team to remain on job until January 28, 2027</description>
     </item>
   </channel>
 </rss>
