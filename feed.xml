@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 19:47:44 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:13:43 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Lawmakers ask financial services for post-quantum cryptography</title>
+      <link>https://n.instantnews24.net/n/5196</link>
+      <guid isPermaLink="false">instantnews-5196</guid>
+      <pubDate>Tue, 22 Dec 2026 20:13:43 +0000</pubDate>
+      <category>other</category>
+      <description>Lawmakers ask financial services for post-quantum cryptography</description>
+    </item>
     <item>
       <title>Starship rocket successfully caught at launch tower by Elon Musk&#x27;s SpaceX $SPCX.</title>
       <link>https://n.instantnews24.net/n/5195</link>
@@ -419,14 +427,6 @@ Oil $83.37 (+2.1%) · Gold $3,591 · 10Y 5.01% · BTC $45,144 (+0.4%)
       <pubDate>Tue, 22 Dec 2026 13:00:32 +0000</pubDate>
       <category>geopolitics</category>
       <description>Iran&#x27;s IRGC claims 4 tankers caught fire in Hormuz today</description>
-    </item>
-    <item>
-      <title>US agencies to prioritize AI rules enforcement, modernization.</title>
-      <link>https://n.instantnews24.net/n/5146</link>
-      <guid isPermaLink="false">instantnews-5146</guid>
-      <pubDate>Tue, 22 Dec 2026 12:03:35 +0000</pubDate>
-      <category>other</category>
-      <description>US agencies to prioritize AI rules enforcement, modernization.</description>
     </item>
   </channel>
 </rss>
