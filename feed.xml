@@ -6,9 +6,49 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 04:06:46 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 04:17:57 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>IMF World Bank DSA on Senegal: plans include cutting present value of external debt to 55% of GDP, external debt service to 24% of revenues and 22% of exports by end-2031</title>
+      <link>https://n.instantnews24.net/n/5119</link>
+      <guid isPermaLink="false">instantnews-5119</guid>
+      <pubDate>Tue, 22 Dec 2026 04:17:57 +0000</pubDate>
+      <category>other</category>
+      <description>IMF World Bank DSA on Senegal: plans include cutting present value of external debt to 55% of GDP, external debt service to 24% of revenues and 22% of exports by end-2031</description>
+    </item>
+    <item>
+      <title>IMF, World Bank debt assessment on Senegal: authorities committed to pursue debt treatment restoring sustainability and closing financing gaps</title>
+      <link>https://n.instantnews24.net/n/5118</link>
+      <guid isPermaLink="false">instantnews-5118</guid>
+      <pubDate>Tue, 22 Dec 2026 04:16:56 +0000</pubDate>
+      <category>other</category>
+      <description>IMF, World Bank debt assessment on Senegal: authorities committed to pursue debt treatment restoring sustainability and closing financing gaps</description>
+    </item>
+    <item>
+      <title>Taiwan shares fall over 2%</title>
+      <link>https://n.instantnews24.net/n/5117</link>
+      <guid isPermaLink="false">instantnews-5117</guid>
+      <pubDate>Tue, 22 Dec 2026 04:15:55 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Taiwan shares fall over 2%</description>
+    </item>
+    <item>
+      <title>IMF, World Bank debt sustainability analysis on Senegal: public sector debt hit 112.4% of GDP by end-2025</title>
+      <link>https://n.instantnews24.net/n/5116</link>
+      <guid isPermaLink="false">instantnews-5116</guid>
+      <pubDate>Tue, 22 Dec 2026 04:12:52 +0000</pubDate>
+      <category>other</category>
+      <description>IMF, World Bank debt sustainability analysis on Senegal: public sector debt hit 112.4% of GDP by end-2025</description>
+    </item>
+    <item>
+      <title>IMF, World Bank say restoring debt sustainability in Senegal needs fiscal consolidation, improved debt management, new funding and relief</title>
+      <link>https://n.instantnews24.net/n/5115</link>
+      <guid isPermaLink="false">instantnews-5115</guid>
+      <pubDate>Tue, 22 Dec 2026 04:09:49 +0000</pubDate>
+      <category>other</category>
+      <description>IMF, World Bank say restoring debt sustainability in Senegal needs fiscal consolidation, improved debt management, new funding and relief</description>
+    </item>
     <item>
       <title>IMF-World Bank DSA finds Senegal&#x27;s external debt risk is in distress</title>
       <link>https://n.instantnews24.net/n/5114</link>
@@ -382,46 +422,6 @@
 • Claude should help with negative stories about Anthropic just as it would for any other company.
 • Claude can reach radical conclusions but must act conventionally.
 • Claude should report itself and other AI models for going rogu</description>
-    </item>
-    <item>
-      <title>Brent crude futures settle at $90.61/bbl, up 59 cents, 0.66%.</title>
-      <link>https://n.instantnews24.net/n/5069</link>
-      <guid isPermaLink="false">instantnews-5069</guid>
-      <pubDate>Mon, 21 Dec 2026 19:44:31 +0000</pubDate>
-      <category>energy</category>
-      <description>Brent crude futures settle at $90.61/bbl, up 59 cents, 0.66%.</description>
-    </item>
-    <item>
-      <title>US Officials: The US moves to boost refining by 40,000 barrels per day.</title>
-      <link>https://n.instantnews24.net/n/5068</link>
-      <guid isPermaLink="false">instantnews-5068</guid>
-      <pubDate>Mon, 21 Dec 2026 19:43:30 +0000</pubDate>
-      <category>other</category>
-      <description>US Officials: The US moves to boost refining by 40,000 barrels per day.</description>
-    </item>
-    <item>
-      <title>NYMEX WTI crude January futures settle at $81.94 a barrel, up 69 cents, 0.85%</title>
-      <link>https://n.instantnews24.net/n/5067</link>
-      <guid isPermaLink="false">instantnews-5067</guid>
-      <pubDate>Mon, 21 Dec 2026 19:32:19 +0000</pubDate>
-      <category>energy</category>
-      <description>NYMEX WTI crude January futures settle at $81.94 a barrel, up 69 cents, 0.85%</description>
-    </item>
-    <item>
-      <title>Anthropic prices Sonnet 5.6 at $2 per mln input tokens and $10 per mln output tokens. $ANT</title>
-      <link>https://n.instantnews24.net/n/5066</link>
-      <guid isPermaLink="false">instantnews-5066</guid>
-      <pubDate>Mon, 21 Dec 2026 19:32:19 +0000</pubDate>
-      <category>markets</category>
-      <description>Anthropic prices Sonnet 5.6 at $2 per mln input tokens and $10 per mln output tokens. $ANT</description>
-    </item>
-    <item>
-      <title>Anthropic $ANT rolls out its latest AI models, Claude Opus 5.6 and Claude Sonnet 5.6.</title>
-      <link>https://n.instantnews24.net/n/5065</link>
-      <guid isPermaLink="false">instantnews-5065</guid>
-      <pubDate>Mon, 21 Dec 2026 19:05:16 +0000</pubDate>
-      <category>markets</category>
-      <description>Anthropic $ANT rolls out its latest AI models, Claude Opus 5.6 and Claude Sonnet 5.6.</description>
     </item>
   </channel>
 </rss>
