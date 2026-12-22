@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 14:02:32 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 14:07:37 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>METR: Not significantly more misaligned or harder to control than other public models - Website $AMZN</title>
+      <link>https://n.instantnews24.net/n/5165</link>
+      <guid isPermaLink="false">instantnews-5165</guid>
+      <pubDate>Tue, 22 Dec 2026 14:07:37 +0000</pubDate>
+      <category>markets</category>
+      <description>METR: Not significantly more misaligned or harder to control than other public models - Website $AMZN</description>
+    </item>
+    <item>
+      <title>METR believe its capabilities insufficient for severe loss of control risks - Website. $AMZN</title>
+      <link>https://n.instantnews24.net/n/5164</link>
+      <guid isPermaLink="false">instantnews-5164</guid>
+      <pubDate>Tue, 22 Dec 2026 14:07:37 +0000</pubDate>
+      <category>markets</category>
+      <description>METR believe its capabilities insufficient for severe loss of control risks - Website. $AMZN</description>
+    </item>
+    <item>
+      <title>METR: Amazon Ergo model poses loss-of-control risks no greater than most capable public frontier models - Website $AMZN</title>
+      <link>https://n.instantnews24.net/n/5163</link>
+      <guid isPermaLink="false">instantnews-5163</guid>
+      <pubDate>Tue, 22 Dec 2026 14:06:36 +0000</pubDate>
+      <category>markets</category>
+      <description>METR: Amazon Ergo model poses loss-of-control risks no greater than most capable public frontier models - Website $AMZN</description>
+    </item>
     <item>
       <title>Hegseth summoned to testify before Senate panel on Jan. 12</title>
       <link>https://n.instantnews24.net/n/5162</link>
@@ -397,30 +421,6 @@ Oil $83.37 (+2.1%) · Gold $3,591 · 10Y 5.01% · BTC $45,144 (+0.4%)
       <pubDate>Tue, 22 Dec 2026 04:12:52 +0000</pubDate>
       <category>other</category>
       <description>IMF, World Bank debt sustainability analysis on Senegal: public sector debt hit 112.4% of GDP by end-2025</description>
-    </item>
-    <item>
-      <title>IMF, World Bank say restoring debt sustainability in Senegal needs fiscal consolidation, improved debt management, new funding and relief</title>
-      <link>https://n.instantnews24.net/n/5115</link>
-      <guid isPermaLink="false">instantnews-5115</guid>
-      <pubDate>Tue, 22 Dec 2026 04:09:49 +0000</pubDate>
-      <category>other</category>
-      <description>IMF, World Bank say restoring debt sustainability in Senegal needs fiscal consolidation, improved debt management, new funding and relief</description>
-    </item>
-    <item>
-      <title>IMF-World Bank DSA finds Senegal&#x27;s external debt risk is in distress</title>
-      <link>https://n.instantnews24.net/n/5114</link>
-      <guid isPermaLink="false">instantnews-5114</guid>
-      <pubDate>Tue, 22 Dec 2026 04:06:46 +0000</pubDate>
-      <category>other</category>
-      <description>IMF-World Bank DSA finds Senegal&#x27;s external debt risk is in distress</description>
-    </item>
-    <item>
-      <title>Israeli military: sirens blare near Arab al-Aramshe in northern Israel</title>
-      <link>https://n.instantnews24.net/n/5113</link>
-      <guid isPermaLink="false">instantnews-5113</guid>
-      <pubDate>Tue, 22 Dec 2026 03:52:32 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Israeli military: sirens blare near Arab al-Aramshe in northern Israel</description>
     </item>
   </channel>
 </rss>
