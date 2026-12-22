@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 22:52:26 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 23:24:58 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Argentina privatizes state-owned water firm Aysa: economy minister</title>
+      <link>https://n.instantnews24.net/n/5222</link>
+      <guid isPermaLink="false">instantnews-5222</guid>
+      <pubDate>Tue, 22 Dec 2026 23:24:58 +0000</pubDate>
+      <category>other</category>
+      <description>Argentina privatizes state-owned water firm Aysa: economy minister</description>
+    </item>
     <item>
       <title>Rubio and Brazilian foreign minister agree Brazil will grant agrement and issue visa for U.S. ambassador-designate: statement</title>
       <link>https://n.instantnews24.net/n/5221</link>
@@ -415,14 +423,6 @@ Indirect 61.55%</description>
       <pubDate>Tue, 22 Dec 2026 16:34:32 +0000</pubDate>
       <category>other</category>
       <description>BofA&#x27;s Moynihan: Constructive growth puts economy in a good place.</description>
-    </item>
-    <item>
-      <title>US 52-Week Bill High Yield Actual 4.515% (Forecast -, Previous 4.365%)</title>
-      <link>https://n.instantnews24.net/n/5172</link>
-      <guid isPermaLink="false">instantnews-5172</guid>
-      <pubDate>Tue, 22 Dec 2026 16:32:30 +0000</pubDate>
-      <category>markets</category>
-      <description>US 52-Week Bill High Yield Actual 4.515% (Forecast -, Previous 4.365%)</description>
     </item>
   </channel>
 </rss>
