@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 23:51:34 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:01:44 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Anthropic recently finished initial waiting period</title>
+      <link>https://n.instantnews24.net/n/5093</link>
+      <guid isPermaLink="false">instantnews-5093</guid>
+      <pubDate>Tue, 22 Dec 2026 00:01:44 +0000</pubDate>
+      <category>other</category>
+      <description>Anthropic recently finished initial waiting period</description>
+    </item>
+    <item>
+      <title>Anthropic pilots 14-day waiting period for new Frontier AI model features research</title>
+      <link>https://n.instantnews24.net/n/5092</link>
+      <guid isPermaLink="false">instantnews-5092</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:44 +0000</pubDate>
+      <category>other</category>
+      <description>Anthropic pilots 14-day waiting period for new Frontier AI model features research</description>
+    </item>
     <item>
       <title>India&#x27;s Acko submits draft prospectus for IPO</title>
       <link>https://n.instantnews24.net/n/5091</link>
@@ -406,22 +422,6 @@
       <pubDate>Mon, 21 Dec 2026 15:29:03 +0000</pubDate>
       <category>other</category>
       <description>🇺🇸 US workers&#x27; share of GDP in pay has dropped below half for the first time since the Great Depression.</description>
-    </item>
-    <item>
-      <title>Major crypto exchanges have limited their dealings with KuCoin following the European Union&#x27;s 22nd sanctions package against Russia.</title>
-      <link>https://n.instantnews24.net/n/5043</link>
-      <guid isPermaLink="false">instantnews-5043</guid>
-      <pubDate>Mon, 21 Dec 2026 15:20:26 +0000</pubDate>
-      <category>crypto</category>
-      <description>Major crypto exchanges have limited their dealings with KuCoin following the European Union&#x27;s 22nd sanctions package against Russia.</description>
-    </item>
-    <item>
-      <title>US House to vote Monday on export control legislation in bid to crack down on Chinese access to sensitive American technology.</title>
-      <link>https://n.instantnews24.net/n/5042</link>
-      <guid isPermaLink="false">instantnews-5042</guid>
-      <pubDate>Mon, 21 Dec 2026 15:15:01 +0000</pubDate>
-      <category>markets</category>
-      <description>US House to vote Monday on export control legislation in bid to crack down on Chinese access to sensitive American technology.</description>
     </item>
   </channel>
 </rss>
