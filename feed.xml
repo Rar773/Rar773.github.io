@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 19:23:54 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 19:32:02 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>NYMEX WTI crude Feb. futures settle at $84.34 a barrel, up $2.67, 3.27%.</title>
+      <link>https://n.instantnews24.net/n/5192</link>
+      <guid isPermaLink="false">instantnews-5192</guid>
+      <pubDate>Tue, 22 Dec 2026 19:32:02 +0000</pubDate>
+      <category>energy</category>
+      <description>NYMEX WTI crude Feb. futures settle at $84.34 a barrel, up $2.67, 3.27%.</description>
+    </item>
     <item>
       <title>OpenAI issues update on approach to safety cases, requires safety cases for all research inference jobs.</title>
       <link>https://n.instantnews24.net/n/5191</link>
@@ -419,14 +427,6 @@ Oil $83.37 (+2.1%) · Gold $3,591 · 10Y 5.01% · BTC $45,144 (+0.4%)
       <pubDate>Tue, 22 Dec 2026 08:34:09 +0000</pubDate>
       <category>fed</category>
       <description>ECB&#x27;s Kazaks: Another hike needed as things stand, but price path key.</description>
-    </item>
-    <item>
-      <title>Iraqi Security Media Cell: Oil tanker attacked by unknown projectile in Basra port - State News Agency</title>
-      <link>https://n.instantnews24.net/n/5142</link>
-      <guid isPermaLink="false">instantnews-5142</guid>
-      <pubDate>Tue, 22 Dec 2026 08:14:50 +0000</pubDate>
-      <category>energy</category>
-      <description>Iraqi Security Media Cell: Oil tanker attacked by unknown projectile in Basra port - State News Agency</description>
     </item>
   </channel>
 </rss>
