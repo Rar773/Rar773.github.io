@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 04:49:28 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 04:56:35 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>US Southcom: conducting series of maritime and amphibious exercises in Caribbean, including near US Naval Station Guantanamo Bay, Cuba</title>
+      <link>https://n.instantnews24.net/n/5124</link>
+      <guid isPermaLink="false">instantnews-5124</guid>
+      <pubDate>Tue, 22 Dec 2026 04:56:35 +0000</pubDate>
+      <category>other</category>
+      <description>US Southcom: conducting series of maritime and amphibious exercises in Caribbean, including near US Naval Station Guantanamo Bay, Cuba</description>
+    </item>
+    <item>
+      <title>Russian military hits two cargo vessels in Ukraine&#x27;s port of Chornomorsk: Russian newswires quote defense ministry</title>
+      <link>https://n.instantnews24.net/n/5123</link>
+      <guid isPermaLink="false">instantnews-5123</guid>
+      <pubDate>Tue, 22 Dec 2026 04:52:31 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Russian military hits two cargo vessels in Ukraine&#x27;s port of Chornomorsk: Russian newswires quote defense ministry</description>
+    </item>
+    <item>
+      <title>Russian military strikes bridge in Ukraine&#x27;s Zaporizhzhia: Russian newswires cite defense ministry</title>
+      <link>https://n.instantnews24.net/n/5122</link>
+      <guid isPermaLink="false">instantnews-5122</guid>
+      <pubDate>Tue, 22 Dec 2026 04:51:30 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Russian military strikes bridge in Ukraine&#x27;s Zaporizhzhia: Russian newswires cite defense ministry</description>
+    </item>
     <item>
       <title>Russian military strikes cargo ship carrying military supplies in Black Sea: Russian newswires cite defence ministry</title>
       <link>https://n.instantnews24.net/n/5121</link>
@@ -384,30 +408,6 @@
       <pubDate>Mon, 21 Dec 2026 20:54:42 +0000</pubDate>
       <category>markets</category>
       <description>Two new Anthropic models unveiled today showed significant advances in 3D modeling.</description>
-    </item>
-    <item>
-      <title>RBNZ&#x27;s Breman: Gradual tightening still appropriate</title>
-      <link>https://n.instantnews24.net/n/5074</link>
-      <guid isPermaLink="false">instantnews-5074</guid>
-      <pubDate>Mon, 21 Dec 2026 20:51:37 +0000</pubDate>
-      <category>other</category>
-      <description>RBNZ&#x27;s Breman: Gradual tightening still appropriate</description>
-    </item>
-    <item>
-      <title>Trump and Eisenkot are going to talk about Iran and Gaza tomorrow - White House Official.</title>
-      <link>https://n.instantnews24.net/n/5073</link>
-      <guid isPermaLink="false">instantnews-5073</guid>
-      <pubDate>Mon, 21 Dec 2026 20:42:28 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Trump and Eisenkot are going to talk about Iran and Gaza tomorrow - White House Official.</description>
-    </item>
-    <item>
-      <title>OpenAI launches GPT-6.2 Cyber for exploit finding and patching.</title>
-      <link>https://n.instantnews24.net/n/5072</link>
-      <guid isPermaLink="false">instantnews-5072</guid>
-      <pubDate>Mon, 21 Dec 2026 20:35:21 +0000</pubDate>
-      <category>other</category>
-      <description>OpenAI launches GPT-6.2 Cyber for exploit finding and patching.</description>
     </item>
   </channel>
 </rss>
