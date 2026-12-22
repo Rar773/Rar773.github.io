@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 22:05:04 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 22:24:23 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Iraq’s PM: country won’t tolerate assaults on security or resources after drone strike in southern Iraq</title>
+      <link>https://n.instantnews24.net/n/5213</link>
+      <guid isPermaLink="false">instantnews-5213</guid>
+      <pubDate>Tue, 22 Dec 2026 22:24:23 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Iraq’s PM: country won’t tolerate assaults on security or resources after drone strike in southern Iraq</description>
+    </item>
+    <item>
+      <title>Saudi-led coalition: missile launched by Yemen&#x27;s Houthis towards western Saudi Arabia intercepted and destroyed</title>
+      <link>https://n.instantnews24.net/n/5212</link>
+      <guid isPermaLink="false">instantnews-5212</guid>
+      <pubDate>Tue, 22 Dec 2026 22:21:20 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Saudi-led coalition: missile launched by Yemen&#x27;s Houthis towards western Saudi Arabia intercepted and destroyed</description>
+    </item>
+    <item>
+      <title>Trump to sign agriculture bill on Wednesday: White House official</title>
+      <link>https://n.instantnews24.net/n/5211</link>
+      <guid isPermaLink="false">instantnews-5211</guid>
+      <pubDate>Tue, 22 Dec 2026 22:20:19 +0000</pubDate>
+      <category>other</category>
+      <description>Trump to sign agriculture bill on Wednesday: White House official</description>
+    </item>
     <item>
       <title>IMF: Ukraine&#x27;s Black Sea export route closure likely through June 2027 under baseline scenario</title>
       <link>https://n.instantnews24.net/n/5210</link>
@@ -393,30 +417,6 @@ Indirect 61.55%</description>
       <pubDate>Tue, 22 Dec 2026 14:07:37 +0000</pubDate>
       <category>markets</category>
       <description>METR believe its capabilities insufficient for severe loss of control risks - Website. $AMZN</description>
-    </item>
-    <item>
-      <title>METR: Amazon Ergo model poses loss-of-control risks no greater than most capable public frontier models - Website $AMZN</title>
-      <link>https://n.instantnews24.net/n/5163</link>
-      <guid isPermaLink="false">instantnews-5163</guid>
-      <pubDate>Tue, 22 Dec 2026 14:06:36 +0000</pubDate>
-      <category>markets</category>
-      <description>METR: Amazon Ergo model poses loss-of-control risks no greater than most capable public frontier models - Website $AMZN</description>
-    </item>
-    <item>
-      <title>Hegseth summoned to testify before Senate panel on Jan. 12</title>
-      <link>https://n.instantnews24.net/n/5162</link>
-      <guid isPermaLink="false">instantnews-5162</guid>
-      <pubDate>Tue, 22 Dec 2026 14:02:32 +0000</pubDate>
-      <category>other</category>
-      <description>Hegseth summoned to testify before Senate panel on Jan. 12</description>
-    </item>
-    <item>
-      <title>France keeps 2027 issuance target unchanged at record €340B net of buybacks, plans optional fourth monthly bond auction depending on demand - AFT.</title>
-      <link>https://n.instantnews24.net/n/5161</link>
-      <guid isPermaLink="false">instantnews-5161</guid>
-      <pubDate>Tue, 22 Dec 2026 14:01:32 +0000</pubDate>
-      <category>markets</category>
-      <description>France keeps 2027 issuance target unchanged at record €340B net of buybacks, plans optional fourth monthly bond auction depending on demand - AFT.</description>
     </item>
   </channel>
 </rss>
