@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 19:17:41 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 19:23:54 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>OpenAI issues update on approach to safety cases, requires safety cases for all research inference jobs.</title>
+      <link>https://n.instantnews24.net/n/5191</link>
+      <guid isPermaLink="false">instantnews-5191</guid>
+      <pubDate>Tue, 22 Dec 2026 19:23:54 +0000</pubDate>
+      <category>other</category>
+      <description>OpenAI issues update on approach to safety cases, requires safety cases for all research inference jobs.</description>
+    </item>
+    <item>
+      <title>Trump to Axios&#x27; Ravid about Israel&#x27;s PM Eisankot Meeting: &quot;I feel good about the meeting. There is a lot of good spirit - Phone Interview.</title>
+      <link>https://n.instantnews24.net/n/5190</link>
+      <guid isPermaLink="false">instantnews-5190</guid>
+      <pubDate>Tue, 22 Dec 2026 19:20:51 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Trump to Axios&#x27; Ravid about Israel&#x27;s PM Eisankot Meeting: &quot;I feel good about the meeting. There is a lot of good spirit - Phone Interview.</description>
+    </item>
     <item>
       <title>Neuralink&#x27;s brain chip designed to restore vision to completely blind people is ready for its first human implant, awaiting FDA approval, Elon Musk says.</title>
       <link>https://n.instantnews24.net/n/5189</link>
@@ -411,22 +427,6 @@ Oil $83.37 (+2.1%) · Gold $3,591 · 10Y 5.01% · BTC $45,144 (+0.4%)
       <pubDate>Tue, 22 Dec 2026 08:14:50 +0000</pubDate>
       <category>energy</category>
       <description>Iraqi Security Media Cell: Oil tanker attacked by unknown projectile in Basra port - State News Agency</description>
-    </item>
-    <item>
-      <title>UKMTO gets report of incident near Saudi&#x27;s Jazan on December 20</title>
-      <link>https://n.instantnews24.net/n/5141</link>
-      <guid isPermaLink="false">instantnews-5141</guid>
-      <pubDate>Tue, 22 Dec 2026 07:56:32 +0000</pubDate>
-      <category>other</category>
-      <description>UKMTO gets report of incident near Saudi&#x27;s Jazan on December 20</description>
-    </item>
-    <item>
-      <title>South Korea sees limited impact from new US chip laws.</title>
-      <link>https://n.instantnews24.net/n/5140</link>
-      <guid isPermaLink="false">instantnews-5140</guid>
-      <pubDate>Tue, 22 Dec 2026 07:34:10 +0000</pubDate>
-      <category>other</category>
-      <description>South Korea sees limited impact from new US chip laws.</description>
     </item>
   </channel>
 </rss>
