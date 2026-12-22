@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:02:46 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:18:01 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>China PBOC likely to set yuan midpoint at 6.7026 per dollar: estimate</title>
+      <link>https://n.instantnews24.net/n/5096</link>
+      <guid isPermaLink="false">instantnews-5096</guid>
+      <pubDate>Tue, 22 Dec 2026 00:18:01 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China PBOC likely to set yuan midpoint at 6.7026 per dollar: estimate</description>
+    </item>
     <item>
       <title>Anthropic: waiting period fulfilled its main objectives</title>
       <link>https://n.instantnews24.net/n/5095</link>
@@ -414,14 +422,6 @@
       <pubDate>Mon, 21 Dec 2026 16:15:19 +0000</pubDate>
       <category>other</category>
       <description>Avengers &#x27;Doomsday&#x27; hits $1,000,000,000 in 3 days, the fastest any movie has ever reached that mark.</description>
-    </item>
-    <item>
-      <title>Stocks of Crude oil in the US Strategic Petroleum Reserve fell to 259.4 mln barrels last week, the lowest level on record.</title>
-      <link>https://n.instantnews24.net/n/5046</link>
-      <guid isPermaLink="false">instantnews-5046</guid>
-      <pubDate>Mon, 21 Dec 2026 15:41:27 +0000</pubDate>
-      <category>energy</category>
-      <description>Stocks of Crude oil in the US Strategic Petroleum Reserve fell to 259.4 mln barrels last week, the lowest level on record.</description>
     </item>
   </channel>
 </rss>
