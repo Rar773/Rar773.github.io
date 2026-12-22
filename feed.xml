@@ -6,9 +6,41 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 05:14:53 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 05:24:02 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>China commerce ministry: U.S. export restrictions will disrupt stable operation of global semiconductor and AI industries</title>
+      <link>https://n.instantnews24.net/n/5133</link>
+      <guid isPermaLink="false">instantnews-5133</guid>
+      <pubDate>Tue, 22 Dec 2026 05:24:02 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China commerce ministry: U.S. export restrictions will disrupt stable operation of global semiconductor and AI industries</description>
+    </item>
+    <item>
+      <title>China’s commerce ministry on US export control act: if US persists, China will firmly adopt countermeasures</title>
+      <link>https://n.instantnews24.net/n/5132</link>
+      <guid isPermaLink="false">instantnews-5132</guid>
+      <pubDate>Tue, 22 Dec 2026 05:24:02 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China’s commerce ministry on US export control act: if US persists, China will firmly adopt countermeasures</description>
+    </item>
+    <item>
+      <title>China commerce ministry: strongly urges U.S. to immediately halt improper export control measures</title>
+      <link>https://n.instantnews24.net/n/5131</link>
+      <guid isPermaLink="false">instantnews-5131</guid>
+      <pubDate>Tue, 22 Dec 2026 05:24:02 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China commerce ministry: strongly urges U.S. to immediately halt improper export control measures</description>
+    </item>
+    <item>
+      <title>China&#x27;s commerce ministry on US export controls: urges US to immediately end &#x27;wrong practices&#x27; and cooperate with China to implement leaders&#x27; consensus</title>
+      <link>https://n.instantnews24.net/n/5130</link>
+      <guid isPermaLink="false">instantnews-5130</guid>
+      <pubDate>Tue, 22 Dec 2026 05:23:01 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China&#x27;s commerce ministry on US export controls: urges US to immediately end &#x27;wrong practices&#x27; and cooperate with China to implement leaders&#x27; consensus</description>
+    </item>
     <item>
       <title>China summons chipmakers over risks from new US export curbs</title>
       <link>https://n.instantnews24.net/n/5129</link>
@@ -376,38 +408,6 @@
       <pubDate>Mon, 21 Dec 2026 22:12:57 +0000</pubDate>
       <category>geopolitics</category>
       <description>Saudi-led coalition: ballistic missile launched by Yemen&#x27;s Houthis towards east Saudi Arabia intercepted and destroyed</description>
-    </item>
-    <item>
-      <title>European Commission: EU regrets the adoption by the US Congress of the MATCH Act.</title>
-      <link>https://n.instantnews24.net/n/5083</link>
-      <guid isPermaLink="false">instantnews-5083</guid>
-      <pubDate>Mon, 21 Dec 2026 21:50:35 +0000</pubDate>
-      <category>other</category>
-      <description>European Commission: EU regrets the adoption by the US Congress of the MATCH Act.</description>
-    </item>
-    <item>
-      <title>Kuwait Army: Responding to hostile drone and missile threats</title>
-      <link>https://n.instantnews24.net/n/5082</link>
-      <guid isPermaLink="false">instantnews-5082</guid>
-      <pubDate>Mon, 21 Dec 2026 21:47:32 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Kuwait Army: Responding to hostile drone and missile threats</description>
-    </item>
-    <item>
-      <title>SpaceX: President &amp; COO Gwynne Shotwell plans to sell 123,970 shares, aggregate market value $19.1 mln, on Dec 21 - Filing. $SPCX</title>
-      <link>https://n.instantnews24.net/n/5081</link>
-      <guid isPermaLink="false">instantnews-5081</guid>
-      <pubDate>Mon, 21 Dec 2026 21:37:22 +0000</pubDate>
-      <category>markets</category>
-      <description>SpaceX: President &amp; COO Gwynne Shotwell plans to sell 123,970 shares, aggregate market value $19.1 mln, on Dec 21 - Filing. $SPCX</description>
-    </item>
-    <item>
-      <title>US House approves chips export controls legislation, sends to Trump.</title>
-      <link>https://n.instantnews24.net/n/5080</link>
-      <guid isPermaLink="false">instantnews-5080</guid>
-      <pubDate>Mon, 21 Dec 2026 21:35:20 +0000</pubDate>
-      <category>other</category>
-      <description>US House approves chips export controls legislation, sends to Trump.</description>
     </item>
   </channel>
 </rss>
