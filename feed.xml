@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 16:08:53 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 16:35:33 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>BofA&#x27;s Moynihan: Labor market in good shape despite effects of AI.</title>
+      <link>https://n.instantnews24.net/n/5174</link>
+      <guid isPermaLink="false">instantnews-5174</guid>
+      <pubDate>Tue, 22 Dec 2026 16:35:33 +0000</pubDate>
+      <category>other</category>
+      <description>BofA&#x27;s Moynihan: Labor market in good shape despite effects of AI.</description>
+    </item>
+    <item>
+      <title>BofA&#x27;s Moynihan: Constructive growth puts economy in a good place.</title>
+      <link>https://n.instantnews24.net/n/5173</link>
+      <guid isPermaLink="false">instantnews-5173</guid>
+      <pubDate>Tue, 22 Dec 2026 16:34:32 +0000</pubDate>
+      <category>other</category>
+      <description>BofA&#x27;s Moynihan: Constructive growth puts economy in a good place.</description>
+    </item>
+    <item>
+      <title>US 52-Week Bill High Yield Actual 4.515% (Forecast -, Previous 4.365%)</title>
+      <link>https://n.instantnews24.net/n/5172</link>
+      <guid isPermaLink="false">instantnews-5172</guid>
+      <pubDate>Tue, 22 Dec 2026 16:32:30 +0000</pubDate>
+      <category>markets</category>
+      <description>US 52-Week Bill High Yield Actual 4.515% (Forecast -, Previous 4.365%)</description>
+    </item>
     <item>
       <title>UK concedes hackers may offer taxpayers&#x27; personal data for sale on the dark web after cyberattack</title>
       <link>https://n.instantnews24.net/n/5171</link>
@@ -397,30 +421,6 @@ Oil $83.37 (+2.1%) · Gold $3,591 · 10Y 5.01% · BTC $45,144 (+0.4%)
       <pubDate>Tue, 22 Dec 2026 05:00:39 +0000</pubDate>
       <category>other</category>
       <description>Passenger car registrations in EU, Britain and EFTA rise 7.3% yoy in November, up 6.1% ytd: ACEA</description>
-    </item>
-    <item>
-      <title>US Southcom: conducting series of maritime and amphibious exercises in Caribbean, including near US Naval Station Guantanamo Bay, Cuba</title>
-      <link>https://n.instantnews24.net/n/5124</link>
-      <guid isPermaLink="false">instantnews-5124</guid>
-      <pubDate>Tue, 22 Dec 2026 04:56:35 +0000</pubDate>
-      <category>other</category>
-      <description>US Southcom: conducting series of maritime and amphibious exercises in Caribbean, including near US Naval Station Guantanamo Bay, Cuba</description>
-    </item>
-    <item>
-      <title>Russian military hits two cargo vessels in Ukraine&#x27;s port of Chornomorsk: Russian newswires quote defense ministry</title>
-      <link>https://n.instantnews24.net/n/5123</link>
-      <guid isPermaLink="false">instantnews-5123</guid>
-      <pubDate>Tue, 22 Dec 2026 04:52:31 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Russian military hits two cargo vessels in Ukraine&#x27;s port of Chornomorsk: Russian newswires quote defense ministry</description>
-    </item>
-    <item>
-      <title>Russian military strikes bridge in Ukraine&#x27;s Zaporizhzhia: Russian newswires cite defense ministry</title>
-      <link>https://n.instantnews24.net/n/5122</link>
-      <guid isPermaLink="false">instantnews-5122</guid>
-      <pubDate>Tue, 22 Dec 2026 04:51:30 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Russian military strikes bridge in Ukraine&#x27;s Zaporizhzhia: Russian newswires cite defense ministry</description>
     </item>
   </channel>
 </rss>
