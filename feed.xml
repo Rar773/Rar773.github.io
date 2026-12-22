@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 13:12:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:14:45 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>MasterCard Spendingpulse: Electronics and software spending climbed 18.4% YoY.</title>
+      <link>https://n.instantnews24.net/n/5151</link>
+      <guid isPermaLink="false">instantnews-5151</guid>
+      <pubDate>Tue, 22 Dec 2026 13:14:45 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>MasterCard Spendingpulse: Electronics and software spending climbed 18.4% YoY.</description>
+    </item>
     <item>
       <title>Mastercard SpendingPulse: US holiday retail sales rise 5.7%, fueled by strong tech spending.</title>
       <link>https://n.instantnews24.net/n/5150</link>
@@ -408,14 +416,6 @@ Oil $83.37 (+2.1%) · Gold $3,591 · 10Y 5.01% · BTC $45,144 (+0.4%)
       <pubDate>Tue, 22 Dec 2026 01:19:01 +0000</pubDate>
       <category>markets</category>
       <description>Japan finmin Katayama: new bond sales for next fiscal year will be capped to maintain market trust</description>
-    </item>
-    <item>
-      <title>Japan finmin katayama: fy2027 budget should ensure economic growth, deliver solid macro impact</title>
-      <link>https://n.instantnews24.net/n/5101</link>
-      <guid isPermaLink="false">instantnews-5101</guid>
-      <pubDate>Tue, 22 Dec 2026 01:18:00 +0000</pubDate>
-      <category>other</category>
-      <description>Japan finmin katayama: fy2027 budget should ensure economic growth, deliver solid macro impact</description>
     </item>
   </channel>
 </rss>
