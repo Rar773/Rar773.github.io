@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 21:01:30 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:04:33 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Nvidia chips went to Iran via China and Southeast Asia $NVDA</title>
+      <link>https://n.instantnews24.net/n/5201</link>
+      <guid isPermaLink="false">instantnews-5201</guid>
+      <pubDate>Tue, 22 Dec 2026 21:04:33 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Nvidia chips went to Iran via China and Southeast Asia $NVDA</description>
+    </item>
     <item>
       <title>Nvidia chips found this year in Iranian drones $NVDA</title>
       <link>https://n.instantnews24.net/n/5200</link>
@@ -411,14 +419,6 @@ Nasdaq futures −1.4% · S&amp;P futures −0.5%</description>
       <pubDate>Tue, 22 Dec 2026 13:32:02 +0000</pubDate>
       <category>other</category>
       <description>Bitmine Immersion Technologies announces formation of Post-Quantum Institutional Alliance.</description>
-    </item>
-    <item>
-      <title>MasterCard Spendingpulse: Electronics and software spending climbed 18.4% YoY.</title>
-      <link>https://n.instantnews24.net/n/5151</link>
-      <guid isPermaLink="false">instantnews-5151</guid>
-      <pubDate>Tue, 22 Dec 2026 13:14:45 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>MasterCard Spendingpulse: Electronics and software spending climbed 18.4% YoY.</description>
     </item>
   </channel>
 </rss>
