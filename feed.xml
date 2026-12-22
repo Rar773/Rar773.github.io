@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 13:42:12 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:52:22 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>China: Accelerate development of tech innovation in market regulation.</title>
+      <link>https://n.instantnews24.net/n/5156</link>
+      <guid isPermaLink="false">instantnews-5156</guid>
+      <pubDate>Tue, 22 Dec 2026 13:52:22 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China: Accelerate development of tech innovation in market regulation.</description>
+    </item>
     <item>
       <title>🚨 Adviser to Iran&#x27;s Supreme Leader: &#x27;Terrorist&#x27; attack on Iranian nationals and interests in Iraq will not go unanswered - State Media</title>
       <link>https://n.instantnews24.net/n/5155</link>
@@ -408,14 +416,6 @@ Oil $83.37 (+2.1%) · Gold $3,591 · 10Y 5.01% · BTC $45,144 (+0.4%)
       <pubDate>Tue, 22 Dec 2026 01:23:05 +0000</pubDate>
       <category>other</category>
       <description>IMF: Data show public and central government debt reached 120.6% and 111.6% of GDP in Senegal at end-2023</description>
-    </item>
-    <item>
-      <title>executive board also considers corrective steps already implemented and future promises by authorities</title>
-      <link>https://n.instantnews24.net/n/5106</link>
-      <guid isPermaLink="false">instantnews-5106</guid>
-      <pubDate>Tue, 22 Dec 2026 01:22:04 +0000</pubDate>
-      <category>other</category>
-      <description>executive board also considers corrective steps already implemented and future promises by authorities</description>
     </item>
   </channel>
 </rss>
