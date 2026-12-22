@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 11:17:50 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 12:03:35 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>US agencies to prioritize AI rules enforcement, modernization.</title>
+      <link>https://n.instantnews24.net/n/5146</link>
+      <guid isPermaLink="false">instantnews-5146</guid>
+      <pubDate>Tue, 22 Dec 2026 12:03:35 +0000</pubDate>
+      <category>other</category>
+      <description>US agencies to prioritize AI rules enforcement, modernization.</description>
+    </item>
     <item>
       <title>EU Spokesperson: The EU is ready to take necessary steps to protect its interest in light of us match act.</title>
       <link>https://n.instantnews24.net/n/5145</link>
@@ -400,14 +408,6 @@
       <pubDate>Tue, 22 Dec 2026 00:30:14 +0000</pubDate>
       <category>other</category>
       <description>RBA: members had some confidence cash rate would reduce inflation, but assessment remains uncertain</description>
-    </item>
-    <item>
-      <title>China PBOC likely to set yuan midpoint at 6.7026 per dollar: estimate</title>
-      <link>https://n.instantnews24.net/n/5096</link>
-      <guid isPermaLink="false">instantnews-5096</guid>
-      <pubDate>Tue, 22 Dec 2026 00:18:01 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China PBOC likely to set yuan midpoint at 6.7026 per dollar: estimate</description>
     </item>
   </channel>
 </rss>
