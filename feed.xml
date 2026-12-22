@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 22:04:03 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 22:05:04 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>IMF: Ukraine&#x27;s Black Sea export route closure likely through June 2027 under baseline scenario</title>
+      <link>https://n.instantnews24.net/n/5210</link>
+      <guid isPermaLink="false">instantnews-5210</guid>
+      <pubDate>Tue, 22 Dec 2026 22:05:04 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>IMF: Ukraine&#x27;s Black Sea export route closure likely through June 2027 under baseline scenario</description>
+    </item>
+    <item>
+      <title>Trump: &#x27;we&#x27;ll see&#x27; when asked if he will approve AI chips export control bill</title>
+      <link>https://n.instantnews24.net/n/5209</link>
+      <guid isPermaLink="false">instantnews-5209</guid>
+      <pubDate>Tue, 22 Dec 2026 22:05:04 +0000</pubDate>
+      <category>other</category>
+      <description>Trump: &#x27;we&#x27;ll see&#x27; when asked if he will approve AI chips export control bill</description>
+    </item>
     <item>
       <title>Trump, Israel&#x27;s new Prime Minister Eisenkot start initial in-person discussions</title>
       <link>https://n.instantnews24.net/n/5208</link>
@@ -401,27 +417,6 @@ Indirect 61.55%</description>
       <pubDate>Tue, 22 Dec 2026 14:01:32 +0000</pubDate>
       <category>markets</category>
       <description>France keeps 2027 issuance target unchanged at record €340B net of buybacks, plans optional fourth monthly bond auction depending on demand - AFT.</description>
-    </item>
-    <item>
-      <title>Marvell LiquidSecurity 2 hardware security module receives NIST certification for post-quantum cryptography algorithms. $MRVL</title>
-      <link>https://n.instantnews24.net/n/5160</link>
-      <guid isPermaLink="false">instantnews-5160</guid>
-      <pubDate>Tue, 22 Dec 2026 14:01:31 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Marvell LiquidSecurity 2 hardware security module receives NIST certification for post-quantum cryptography algorithms. $MRVL</description>
-    </item>
-    <item>
-      <title>🔥 PRE-MARKET MOVERS — Tue, Dec 22</title>
-      <link>https://n.instantnews24.net/n/5159</link>
-      <guid isPermaLink="false">instantnews-5159</guid>
-      <pubDate>Tue, 22 Dec 2026 14:00:28 +0000</pubDate>
-      <category>markets</category>
-      <description>📉 $MRVL −6.7%
-📉 $ARM −6.5%
-📉 $AMD −5.6%
-📉 $NVDA −5.2%
-📉 $ASML −5.0% — Congressional vote on MATCH Act raises concerns over potential restrictions on ASML&#x27;s operations
-Nasdaq futures −1.4% · S&amp;P futures −0.5%</description>
     </item>
   </channel>
 </rss>
