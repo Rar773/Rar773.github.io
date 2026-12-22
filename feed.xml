@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 20:13:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:37:04 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Anthropic releases AI research on upgrading cryptography for Bitcoin and other cryptocurrencies, including possible ways to defend them against quantum attacks. $BTC</title>
+      <link>https://n.instantnews24.net/n/5197</link>
+      <guid isPermaLink="false">instantnews-5197</guid>
+      <pubDate>Tue, 22 Dec 2026 20:37:04 +0000</pubDate>
+      <category>crypto</category>
+      <description>Anthropic releases AI research on upgrading cryptography for Bitcoin and other cryptocurrencies, including possible ways to defend them against quantum attacks. $BTC</description>
+    </item>
     <item>
       <title>Lawmakers ask financial services for post-quantum cryptography</title>
       <link>https://n.instantnews24.net/n/5196</link>
@@ -419,14 +427,6 @@ Oil $83.37 (+2.1%) · Gold $3,591 · 10Y 5.01% · BTC $45,144 (+0.4%)
 1️⃣ Intel wins China chip commitments from Bytedance, Alibaba, Tencent – bullish $INTC, with read-through to $BABA and AI chip demand sentiment
 2️⃣ Intel plans Q2 2027 Crescent Island AI chip production, 2 million+ China chips committed – supports $INTC long-term AI revenue outlook
 3️⃣ Iran security chief threatens painful revenge after assassinations – geopolitical risk could lift oil and defense shares, pressure broader equities</description>
-    </item>
-    <item>
-      <title>Iran&#x27;s IRGC claims 4 tankers caught fire in Hormuz today</title>
-      <link>https://n.instantnews24.net/n/5147</link>
-      <guid isPermaLink="false">instantnews-5147</guid>
-      <pubDate>Tue, 22 Dec 2026 13:00:32 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Iran&#x27;s IRGC claims 4 tankers caught fire in Hormuz today</description>
     </item>
   </channel>
 </rss>
