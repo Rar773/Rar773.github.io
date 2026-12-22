@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 19:32:02 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 19:47:44 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Starship rocket successfully caught at launch tower by Elon Musk&#x27;s SpaceX $SPCX.</title>
+      <link>https://n.instantnews24.net/n/5195</link>
+      <guid isPermaLink="false">instantnews-5195</guid>
+      <pubDate>Tue, 22 Dec 2026 19:47:44 +0000</pubDate>
+      <category>markets</category>
+      <description>Starship rocket successfully caught at launch tower by Elon Musk&#x27;s SpaceX $SPCX.</description>
+    </item>
+    <item>
+      <title>Brent crude futures settle at $93.90/bbl, up $3.29, 3.63%</title>
+      <link>https://n.instantnews24.net/n/5194</link>
+      <guid isPermaLink="false">instantnews-5194</guid>
+      <pubDate>Tue, 22 Dec 2026 19:47:17 +0000</pubDate>
+      <category>energy</category>
+      <description>Brent crude futures settle at $93.90/bbl, up $3.29, 3.63%</description>
+    </item>
+    <item>
+      <title>RBNZ reviews operations to prepare for shocks to the economy</title>
+      <link>https://n.instantnews24.net/n/5193</link>
+      <guid isPermaLink="false">instantnews-5193</guid>
+      <pubDate>Tue, 22 Dec 2026 19:42:12 +0000</pubDate>
+      <category>other</category>
+      <description>RBNZ reviews operations to prepare for shocks to the economy</description>
+    </item>
     <item>
       <title>NYMEX WTI crude Feb. futures settle at $84.34 a barrel, up $2.67, 3.27%.</title>
       <link>https://n.instantnews24.net/n/5192</link>
@@ -403,30 +427,6 @@ Oil $83.37 (+2.1%) · Gold $3,591 · 10Y 5.01% · BTC $45,144 (+0.4%)
       <pubDate>Tue, 22 Dec 2026 12:03:35 +0000</pubDate>
       <category>other</category>
       <description>US agencies to prioritize AI rules enforcement, modernization.</description>
-    </item>
-    <item>
-      <title>EU Spokesperson: The EU is ready to take necessary steps to protect its interest in light of us match act.</title>
-      <link>https://n.instantnews24.net/n/5145</link>
-      <guid isPermaLink="false">instantnews-5145</guid>
-      <pubDate>Tue, 22 Dec 2026 11:17:50 +0000</pubDate>
-      <category>other</category>
-      <description>EU Spokesperson: The EU is ready to take necessary steps to protect its interest in light of us match act.</description>
-    </item>
-    <item>
-      <title>UKMTO gets report of incident 7nm southeast of Khor Fakkan, UAE.</title>
-      <link>https://n.instantnews24.net/n/5144</link>
-      <guid isPermaLink="false">instantnews-5144</guid>
-      <pubDate>Tue, 22 Dec 2026 09:02:37 +0000</pubDate>
-      <category>other</category>
-      <description>UKMTO gets report of incident 7nm southeast of Khor Fakkan, UAE.</description>
-    </item>
-    <item>
-      <title>ECB&#x27;s Kazaks: Another hike needed as things stand, but price path key.</title>
-      <link>https://n.instantnews24.net/n/5143</link>
-      <guid isPermaLink="false">instantnews-5143</guid>
-      <pubDate>Tue, 22 Dec 2026 08:34:09 +0000</pubDate>
-      <category>fed</category>
-      <description>ECB&#x27;s Kazaks: Another hike needed as things stand, but price path key.</description>
     </item>
   </channel>
 </rss>
