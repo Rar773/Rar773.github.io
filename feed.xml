@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 13:14:45 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:33:03 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Bitmine: alliance includes Bitmine, Anchorage Digital, BitGo, BNY, Coinbase, Ethereum Institutional, ETHLabs, Fireblocks, Kraken. $ETH $COIN</title>
+      <link>https://n.instantnews24.net/n/5153</link>
+      <guid isPermaLink="false">instantnews-5153</guid>
+      <pubDate>Tue, 22 Dec 2026 13:33:03 +0000</pubDate>
+      <category>crypto</category>
+      <description>Bitmine: alliance includes Bitmine, Anchorage Digital, BitGo, BNY, Coinbase, Ethereum Institutional, ETHLabs, Fireblocks, Kraken. $ETH $COIN</description>
+    </item>
+    <item>
+      <title>Bitmine Immersion Technologies announces formation of Post-Quantum Institutional Alliance.</title>
+      <link>https://n.instantnews24.net/n/5152</link>
+      <guid isPermaLink="false">instantnews-5152</guid>
+      <pubDate>Tue, 22 Dec 2026 13:32:02 +0000</pubDate>
+      <category>other</category>
+      <description>Bitmine Immersion Technologies announces formation of Post-Quantum Institutional Alliance.</description>
+    </item>
     <item>
       <title>MasterCard Spendingpulse: Electronics and software spending climbed 18.4% YoY.</title>
       <link>https://n.instantnews24.net/n/5151</link>
@@ -400,22 +416,6 @@ Oil $83.37 (+2.1%) · Gold $3,591 · 10Y 5.01% · BTC $45,144 (+0.4%)
       <pubDate>Tue, 22 Dec 2026 01:21:03 +0000</pubDate>
       <category>other</category>
       <description>IMF: positive assessment of Senegal program performance under 2020 policy coordination instrument can no longer be maintained</description>
-    </item>
-    <item>
-      <title>IMF executive board reviews Senegal&#x27;s misreporting under policy coordination instrument</title>
-      <link>https://n.instantnews24.net/n/5103</link>
-      <guid isPermaLink="false">instantnews-5103</guid>
-      <pubDate>Tue, 22 Dec 2026 01:20:02 +0000</pubDate>
-      <category>other</category>
-      <description>IMF executive board reviews Senegal&#x27;s misreporting under policy coordination instrument</description>
-    </item>
-    <item>
-      <title>Japan finmin Katayama: new bond sales for next fiscal year will be capped to maintain market trust</title>
-      <link>https://n.instantnews24.net/n/5102</link>
-      <guid isPermaLink="false">instantnews-5102</guid>
-      <pubDate>Tue, 22 Dec 2026 01:19:01 +0000</pubDate>
-      <category>markets</category>
-      <description>Japan finmin Katayama: new bond sales for next fiscal year will be capped to maintain market trust</description>
     </item>
   </channel>
 </rss>
