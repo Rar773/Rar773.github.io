@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 21:14:15 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:28:34 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>UKMTO gets a report of an incident involving a bulk carrier and forces.</title>
+      <link>https://n.instantnews24.net/n/5203</link>
+      <guid isPermaLink="false">instantnews-5203</guid>
+      <pubDate>Tue, 22 Dec 2026 21:28:34 +0000</pubDate>
+      <category>other</category>
+      <description>UKMTO gets a report of an incident involving a bulk carrier and forces.</description>
+    </item>
     <item>
       <title>🚨 Kyiv Mayor: Under Russian ballistic missile attack</title>
       <link>https://n.instantnews24.net/n/5202</link>
@@ -411,14 +419,6 @@ Nasdaq futures −1.4% · S&amp;P futures −0.5%</description>
       <pubDate>Tue, 22 Dec 2026 13:37:07 +0000</pubDate>
       <category>geopolitics</category>
       <description>China Semiconductor Association urges China to review tariff on US chip products.</description>
-    </item>
-    <item>
-      <title>Bitmine: alliance includes Bitmine, Anchorage Digital, BitGo, BNY, Coinbase, Ethereum Institutional, ETHLabs, Fireblocks, Kraken. $ETH $COIN</title>
-      <link>https://n.instantnews24.net/n/5153</link>
-      <guid isPermaLink="false">instantnews-5153</guid>
-      <pubDate>Tue, 22 Dec 2026 13:33:03 +0000</pubDate>
-      <category>crypto</category>
-      <description>Bitmine: alliance includes Bitmine, Anchorage Digital, BitGo, BNY, Coinbase, Ethereum Institutional, ETHLabs, Fireblocks, Kraken. $ETH $COIN</description>
     </item>
   </channel>
 </rss>
