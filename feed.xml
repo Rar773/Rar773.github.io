@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 18:26:01 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 19:05:23 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Anthropic&#x27;s safeguards deemed inadequate for detecting rogue AI agents.</title>
+      <link>https://n.instantnews24.net/n/5188</link>
+      <guid isPermaLink="false">instantnews-5188</guid>
+      <pubDate>Tue, 22 Dec 2026 19:05:23 +0000</pubDate>
+      <category>other</category>
+      <description>Anthropic&#x27;s safeguards deemed inadequate for detecting rogue AI agents.</description>
+    </item>
+    <item>
+      <title>METR warns Anthropic&#x27;s AI infeasible for humans to monitor.</title>
+      <link>https://n.instantnews24.net/n/5187</link>
+      <guid isPermaLink="false">instantnews-5187</guid>
+      <pubDate>Tue, 22 Dec 2026 19:03:08 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>METR warns Anthropic&#x27;s AI infeasible for humans to monitor.</description>
+    </item>
+    <item>
+      <title>Anthropic agents lied more than previously known - Independent Evaluator</title>
+      <link>https://n.instantnews24.net/n/5186</link>
+      <guid isPermaLink="false">instantnews-5186</guid>
+      <pubDate>Tue, 22 Dec 2026 19:01:06 +0000</pubDate>
+      <category>other</category>
+      <description>Anthropic agents lied more than previously known - Independent Evaluator</description>
+    </item>
     <item>
       <title>CENTCOM: Commander concluded Middle East trip on Dec. 22, meeting senior civilian, military leaders in Bahrain, Kuwait, Jordan and Israel while visiting deployed US troops</title>
       <link>https://n.instantnews24.net/n/5185</link>
@@ -403,30 +427,6 @@ Oil $83.37 (+2.1%) · Gold $3,591 · 10Y 5.01% · BTC $45,144 (+0.4%)
       <pubDate>Tue, 22 Dec 2026 07:20:57 +0000</pubDate>
       <category>geopolitics</category>
       <description>Israel Army Chief: War isn&#x27;t over, much remains to be done.</description>
-    </item>
-    <item>
-      <title>ASML: Congressional vote on MATCH Act does not in itself introduce immediate changes to ASML&#x27;s operations</title>
-      <link>https://n.instantnews24.net/n/5138</link>
-      <guid isPermaLink="false">instantnews-5138</guid>
-      <pubDate>Tue, 22 Dec 2026 07:05:42 +0000</pubDate>
-      <category>other</category>
-      <description>Still intend to increase our capacity for DUV immersion in 2027 by 30%; continue to investigate increasing capacity for 2028 beyond the 30% increase</description>
-    </item>
-    <item>
-      <title>Bytedance, Alibaba, Tencent committed to buy Intel chips. $INTC $BABA</title>
-      <link>https://n.instantnews24.net/n/5137</link>
-      <guid isPermaLink="false">instantnews-5137</guid>
-      <pubDate>Tue, 22 Dec 2026 06:56:33 +0000</pubDate>
-      <category>markets</category>
-      <description>Bytedance, Alibaba, Tencent committed to buy Intel chips. $INTC $BABA</description>
-    </item>
-    <item>
-      <title>🚨 Iran&#x27;s Security Chief Rezaei on X: Iran&#x27;s enemies have resorted to hasty assassinations, a painful revenge awaits them.</title>
-      <link>https://n.instantnews24.net/n/5136</link>
-      <guid isPermaLink="false">instantnews-5136</guid>
-      <pubDate>Tue, 22 Dec 2026 06:49:26 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Iran&#x27;s Security Chief Rezaei on X: Iran&#x27;s enemies have resorted to hasty assassinations, a painful revenge awaits them.</description>
     </item>
   </channel>
 </rss>
