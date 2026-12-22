@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 01:32:14 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 01:57:39 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Oasis Management to initiate tender offers for three Japanese REITs valued at about 274 billion yen</title>
+      <link>https://n.instantnews24.net/n/5112</link>
+      <guid isPermaLink="false">instantnews-5112</guid>
+      <pubDate>Tue, 22 Dec 2026 01:57:39 +0000</pubDate>
+      <category>other</category>
+      <description>Oasis Management to initiate tender offers for three Japanese REITs valued at about 274 billion yen</description>
+    </item>
     <item>
       <title>IMF on Senegal: growth forecast to ease to 3.5% in 2026</title>
       <link>https://n.instantnews24.net/n/5111</link>
@@ -414,14 +422,6 @@
       <pubDate>Mon, 21 Dec 2026 18:45:33 +0000</pubDate>
       <category>markets</category>
       <description>SpaceX distributes one Class A share to each of 9.2 mln Trump Accounts for American children as of Dec 17 - Website. $SPCX</description>
-    </item>
-    <item>
-      <title>Markets price in an 85% probability that the Fed raises interest rates by another 25 basis points next month.</title>
-      <link>https://n.instantnews24.net/n/5062</link>
-      <guid isPermaLink="false">instantnews-5062</guid>
-      <pubDate>Mon, 21 Dec 2026 18:39:01 +0000</pubDate>
-      <category>fed</category>
-      <description>Markets price in an 85% probability that the Fed raises interest rates by another 25 basis points next month.</description>
     </item>
   </channel>
 </rss>
