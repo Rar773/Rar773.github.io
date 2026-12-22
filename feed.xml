@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 14:33:02 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 15:01:47 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Over $500 billion wiped from the US stock market in the first 30 minutes of trading today.</title>
+      <link>https://n.instantnews24.net/n/5169</link>
+      <guid isPermaLink="false">instantnews-5169</guid>
+      <pubDate>Tue, 22 Dec 2026 15:01:47 +0000</pubDate>
+      <category>markets</category>
+      <description>Over $500 billion wiped from the US stock market in the first 30 minutes of trading today.</description>
+    </item>
+    <item>
+      <title>Richmond Fed Comp. Index Actual 4 (Forecast 4, Previous 3)</title>
+      <link>https://n.instantnews24.net/n/5168</link>
+      <guid isPermaLink="false">instantnews-5168</guid>
+      <pubDate>Tue, 22 Dec 2026 15:01:30 +0000</pubDate>
+      <category>markets</category>
+      <description>Richmond Fed Comp. Index Actual 4 (Forecast 4, Previous 3)</description>
+    </item>
+    <item>
+      <title>US CB Consumer Confidence Actual 92.2 (Forecast 101.8, Previous 103.3)</title>
+      <link>https://n.instantnews24.net/n/5167</link>
+      <guid isPermaLink="false">instantnews-5167</guid>
+      <pubDate>Tue, 22 Dec 2026 15:00:29 +0000</pubDate>
+      <category>markets</category>
+      <description>US CB Consumer Confidence Actual 92.2 (Forecast 101.8, Previous 103.3)</description>
+    </item>
     <item>
       <title>Google DeepMind: Security agent cut prompt injections by 3x. $GOOGL</title>
       <link>https://n.instantnews24.net/n/5166</link>
@@ -397,30 +421,6 @@ Oil $83.37 (+2.1%) · Gold $3,591 · 10Y 5.01% · BTC $45,144 (+0.4%)
       <pubDate>Tue, 22 Dec 2026 04:18:58 +0000</pubDate>
       <category>geopolitics</category>
       <description>Israeli military: interceptor fired at decoy</description>
-    </item>
-    <item>
-      <title>IMF World Bank DSA on Senegal: plans include cutting present value of external debt to 55% of GDP, external debt service to 24% of revenues and 22% of exports by end-2031</title>
-      <link>https://n.instantnews24.net/n/5119</link>
-      <guid isPermaLink="false">instantnews-5119</guid>
-      <pubDate>Tue, 22 Dec 2026 04:17:57 +0000</pubDate>
-      <category>other</category>
-      <description>IMF World Bank DSA on Senegal: plans include cutting present value of external debt to 55% of GDP, external debt service to 24% of revenues and 22% of exports by end-2031</description>
-    </item>
-    <item>
-      <title>IMF, World Bank debt assessment on Senegal: authorities committed to pursue debt treatment restoring sustainability and closing financing gaps</title>
-      <link>https://n.instantnews24.net/n/5118</link>
-      <guid isPermaLink="false">instantnews-5118</guid>
-      <pubDate>Tue, 22 Dec 2026 04:16:56 +0000</pubDate>
-      <category>other</category>
-      <description>IMF, World Bank debt assessment on Senegal: authorities committed to pursue debt treatment restoring sustainability and closing financing gaps</description>
-    </item>
-    <item>
-      <title>Taiwan shares fall over 2%</title>
-      <link>https://n.instantnews24.net/n/5117</link>
-      <guid isPermaLink="false">instantnews-5117</guid>
-      <pubDate>Tue, 22 Dec 2026 04:15:55 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Taiwan shares fall over 2%</description>
     </item>
   </channel>
 </rss>
