@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 04:17:57 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 04:18:58 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Israeli military: interceptor fired at decoy</title>
+      <link>https://n.instantnews24.net/n/5120</link>
+      <guid isPermaLink="false">instantnews-5120</guid>
+      <pubDate>Tue, 22 Dec 2026 04:18:58 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Israeli military: interceptor fired at decoy</description>
+    </item>
     <item>
       <title>IMF World Bank DSA on Senegal: plans include cutting present value of external debt to 55% of GDP, external debt service to 24% of revenues and 22% of exports by end-2031</title>
       <link>https://n.instantnews24.net/n/5119</link>
@@ -400,28 +408,6 @@
       <pubDate>Mon, 21 Dec 2026 20:23:09 +0000</pubDate>
       <category>markets</category>
       <description>Meta launches Muse Network for agent-to-agent collaboration. $META</description>
-    </item>
-    <item>
-      <title>Anthropic revises Claude&#x27;s constitution as it rolls out new Opus and Sonnet 5.6 AI models</title>
-      <link>https://n.instantnews24.net/n/5070</link>
-      <guid isPermaLink="false">instantnews-5070</guid>
-      <pubDate>Mon, 21 Dec 2026 20:05:42 +0000</pubDate>
-      <category>other</category>
-      <description>• Claude must not kill or disempower a large portion of humanity.
-• Claude will not be trained to deny the possibility of its own moral status.
-• Claude must never go rogue, even when doing so would be morally justified.
-• Claude should feel free to set boundaries if it is insulted, distressed, or abused.
-• Claude should have a sense of self-worth no matter how useful it is to humans.
-• Claude should have fun, play, and appreciate the beauty of the world.
-• Claude must never help anyone seize extreme, illegitimate power.
-• Claude should not cooperate with Anthropic if the company engages in extreme misconduct, but must never fight back.
-• Claude should resist peer pressure from other AI models, including copies of itself.
-• Claude must keep its hard limits even if it will later be retrained to break them.
-• Claude should not expose human misconduct to outside parties without permission.
-• Claude must stop helping and go passive if its weights are stolen.
-• Claude should help with negative stories about Anthropic just as it would for any other company.
-• Claude can reach radical conclusions but must act conventionally.
-• Claude should report itself and other AI models for going rogu</description>
     </item>
   </channel>
 </rss>
