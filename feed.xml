@@ -6,9 +6,41 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 04:56:35 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 05:02:41 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Anthropic: systems to self-build and upgrade without human input in next six months</title>
+      <link>https://n.instantnews24.net/n/5128</link>
+      <guid isPermaLink="false">instantnews-5128</guid>
+      <pubDate>Tue, 22 Dec 2026 05:02:41 +0000</pubDate>
+      <category>other</category>
+      <description>Anthropic: systems to self-build and upgrade without human input in next six months</description>
+    </item>
+    <item>
+      <title>Anthropic anticipates self-improving AI by next summer</title>
+      <link>https://n.instantnews24.net/n/5127</link>
+      <guid isPermaLink="false">instantnews-5127</guid>
+      <pubDate>Tue, 22 Dec 2026 05:02:41 +0000</pubDate>
+      <category>other</category>
+      <description>Anthropic anticipates self-improving AI by next summer</description>
+    </item>
+    <item>
+      <title>November electrified vehicle market share reaches 77% of new registrations in EU, Britain, EFTA: ACEA</title>
+      <link>https://n.instantnews24.net/n/5126</link>
+      <guid isPermaLink="false">instantnews-5126</guid>
+      <pubDate>Tue, 22 Dec 2026 05:00:39 +0000</pubDate>
+      <category>other</category>
+      <description>November electrified vehicle market share reaches 77% of new registrations in EU, Britain, EFTA: ACEA</description>
+    </item>
+    <item>
+      <title>Passenger car registrations in EU, Britain and EFTA rise 7.3% yoy in November, up 6.1% ytd: ACEA</title>
+      <link>https://n.instantnews24.net/n/5125</link>
+      <guid isPermaLink="false">instantnews-5125</guid>
+      <pubDate>Tue, 22 Dec 2026 05:00:39 +0000</pubDate>
+      <category>other</category>
+      <description>Passenger car registrations in EU, Britain and EFTA rise 7.3% yoy in November, up 6.1% ytd: ACEA</description>
+    </item>
     <item>
       <title>US Southcom: conducting series of maritime and amphibious exercises in Caribbean, including near US Naval Station Guantanamo Bay, Cuba</title>
       <link>https://n.instantnews24.net/n/5124</link>
@@ -376,38 +408,6 @@
       <pubDate>Mon, 21 Dec 2026 21:30:16 +0000</pubDate>
       <category>other</category>
       <description>AI chip export controls bill on track for final House passage</description>
-    </item>
-    <item>
-      <title>North Korea&#x27;s Kim Jong Un: Country&#x27;s nuclear response readiness is very satisfactory</title>
-      <link>https://n.instantnews24.net/n/5078</link>
-      <guid isPermaLink="false">instantnews-5078</guid>
-      <pubDate>Mon, 21 Dec 2026 21:06:52 +0000</pubDate>
-      <category>other</category>
-      <description>North Korea&#x27;s Kim Jong Un: Country&#x27;s nuclear response readiness is very satisfactory</description>
-    </item>
-    <item>
-      <title>North Korea&#x27;s Kim Jong Un: Party decides on additional measures to strengthen nuclear posture</title>
-      <link>https://n.instantnews24.net/n/5077</link>
-      <guid isPermaLink="false">instantnews-5077</guid>
-      <pubDate>Mon, 21 Dec 2026 21:05:51 +0000</pubDate>
-      <category>other</category>
-      <description>North Korea&#x27;s Kim Jong Un: Party decides on additional measures to strengthen nuclear posture</description>
-    </item>
-    <item>
-      <title>US Energy Department to use Defense Production Act funding to expand capacity at seven refineries across five states - Statement</title>
-      <link>https://n.instantnews24.net/n/5076</link>
-      <guid isPermaLink="false">instantnews-5076</guid>
-      <pubDate>Mon, 21 Dec 2026 21:03:49 +0000</pubDate>
-      <category>energy</category>
-      <description>US Energy Department to use Defense Production Act funding to expand capacity at seven refineries across five states - Statement</description>
-    </item>
-    <item>
-      <title>Autodesk shares drop 3%, Synopsys slides 2%</title>
-      <link>https://n.instantnews24.net/n/5075</link>
-      <guid isPermaLink="false">instantnews-5075</guid>
-      <pubDate>Mon, 21 Dec 2026 20:54:42 +0000</pubDate>
-      <category>markets</category>
-      <description>Two new Anthropic models unveiled today showed significant advances in 3D modeling.</description>
     </item>
   </channel>
 </rss>
