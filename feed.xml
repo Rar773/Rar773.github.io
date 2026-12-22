@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 20:49:36 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:01:30 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Nvidia chips found this year in Iranian drones $NVDA</title>
+      <link>https://n.instantnews24.net/n/5200</link>
+      <guid isPermaLink="false">instantnews-5200</guid>
+      <pubDate>Tue, 22 Dec 2026 21:01:30 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Nvidia chips found this year in Iranian drones $NVDA</description>
+    </item>
+    <item>
+      <title>Zcash &quot;runs perhaps the most sophisticated cryptography ever deployed,&quot; new AI research from Anthropic says</title>
+      <link>https://n.instantnews24.net/n/5199</link>
+      <guid isPermaLink="false">instantnews-5199</guid>
+      <pubDate>Tue, 22 Dec 2026 20:54:23 +0000</pubDate>
+      <category>other</category>
+      <description>$ZEC has climbed 20% today to $729.</description>
+    </item>
     <item>
       <title>Crypto market sees $100,000,000 in shorts liquidated over the past 30 minutes.</title>
       <link>https://n.instantnews24.net/n/5198</link>
@@ -403,22 +419,6 @@ Nasdaq futures −1.4% · S&amp;P futures −0.5%</description>
       <pubDate>Tue, 22 Dec 2026 13:14:45 +0000</pubDate>
       <category>geopolitics</category>
       <description>MasterCard Spendingpulse: Electronics and software spending climbed 18.4% YoY.</description>
-    </item>
-    <item>
-      <title>Mastercard SpendingPulse: US holiday retail sales rise 5.7%, fueled by strong tech spending.</title>
-      <link>https://n.instantnews24.net/n/5150</link>
-      <guid isPermaLink="false">instantnews-5150</guid>
-      <pubDate>Tue, 22 Dec 2026 13:12:43 +0000</pubDate>
-      <category>other</category>
-      <description>Mastercard SpendingPulse: US holiday retail sales rise 5.7%, fueled by strong tech spending.</description>
-    </item>
-    <item>
-      <title>Redfin: US home prices slipped 0.1% in November, first monthly decline in more than a year</title>
-      <link>https://n.instantnews24.net/n/5149</link>
-      <guid isPermaLink="false">instantnews-5149</guid>
-      <pubDate>Tue, 22 Dec 2026 13:07:38 +0000</pubDate>
-      <category>other</category>
-      <description>Redfin: US home prices slipped 0.1% in November, first monthly decline in more than a year</description>
     </item>
   </channel>
 </rss>
