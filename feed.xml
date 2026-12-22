@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 15:01:47 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 16:08:53 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>UK concedes hackers may offer taxpayers&#x27; personal data for sale on the dark web after cyberattack</title>
+      <link>https://n.instantnews24.net/n/5171</link>
+      <guid isPermaLink="false">instantnews-5171</guid>
+      <pubDate>Tue, 22 Dec 2026 16:08:53 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>UK concedes hackers may offer taxpayers&#x27; personal data for sale on the dark web after cyberattack</description>
+    </item>
+    <item>
+      <title>Google: GM is building its new in-car OnStar assistant with Google Cloud and Gemini. AI assistant to debut on 2027 Cadillac Lyriq - Blog. $GOOGL $GM</title>
+      <link>https://n.instantnews24.net/n/5170</link>
+      <guid isPermaLink="false">instantnews-5170</guid>
+      <pubDate>Tue, 22 Dec 2026 16:03:31 +0000</pubDate>
+      <category>markets</category>
+      <description>Google: GM is building its new in-car OnStar assistant with Google Cloud and Gemini. AI assistant to debut on 2027 Cadillac Lyriq - Blog. $GOOGL $GM</description>
+    </item>
     <item>
       <title>Over $500 billion wiped from the US stock market in the first 30 minutes of trading today.</title>
       <link>https://n.instantnews24.net/n/5169</link>
@@ -405,22 +421,6 @@ Oil $83.37 (+2.1%) · Gold $3,591 · 10Y 5.01% · BTC $45,144 (+0.4%)
       <pubDate>Tue, 22 Dec 2026 04:51:30 +0000</pubDate>
       <category>geopolitics</category>
       <description>Russian military strikes bridge in Ukraine&#x27;s Zaporizhzhia: Russian newswires cite defense ministry</description>
-    </item>
-    <item>
-      <title>Russian military strikes cargo ship carrying military supplies in Black Sea: Russian newswires cite defence ministry</title>
-      <link>https://n.instantnews24.net/n/5121</link>
-      <guid isPermaLink="false">instantnews-5121</guid>
-      <pubDate>Tue, 22 Dec 2026 04:49:28 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Russian military strikes cargo ship carrying military supplies in Black Sea: Russian newswires cite defence ministry</description>
-    </item>
-    <item>
-      <title>Israeli military: interceptor fired at decoy</title>
-      <link>https://n.instantnews24.net/n/5120</link>
-      <guid isPermaLink="false">instantnews-5120</guid>
-      <pubDate>Tue, 22 Dec 2026 04:18:58 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Israeli military: interceptor fired at decoy</description>
     </item>
   </channel>
 </rss>
