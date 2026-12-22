@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 21:49:46 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 22:04:03 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Trump, Israel&#x27;s new Prime Minister Eisenkot start initial in-person discussions</title>
+      <link>https://n.instantnews24.net/n/5208</link>
+      <guid isPermaLink="false">instantnews-5208</guid>
+      <pubDate>Tue, 22 Dec 2026 22:04:03 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Trump, Israel&#x27;s new Prime Minister Eisenkot start initial in-person discussions</description>
+    </item>
+    <item>
+      <title>IMF: Ukraine&#x27;s economic rebound delayed by a year amid extended conflict</title>
+      <link>https://n.instantnews24.net/n/5207</link>
+      <guid isPermaLink="false">instantnews-5207</guid>
+      <pubDate>Tue, 22 Dec 2026 22:02:01 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>IMF: Ukraine&#x27;s economic rebound delayed by a year amid extended conflict</description>
+    </item>
+    <item>
+      <title>Bitcoin jumps to $48,000 as $ETH climbs above $1,550 $BTC</title>
+      <link>https://n.instantnews24.net/n/5206</link>
+      <guid isPermaLink="false">instantnews-5206</guid>
+      <pubDate>Tue, 22 Dec 2026 21:57:31 +0000</pubDate>
+      <category>crypto</category>
+      <description>Bitcoin jumps to $48,000 as $ETH climbs above $1,550 $BTC</description>
+    </item>
     <item>
       <title>UKMTO: Received time-late report that a tanker was struck by an unknown projectile on the starboard side in the vicinity of Basrah Oil Terminal in Iraq</title>
       <link>https://n.instantnews24.net/n/5205</link>
@@ -398,30 +422,6 @@ Indirect 61.55%</description>
 📉 $NVDA −5.2%
 📉 $ASML −5.0% — Congressional vote on MATCH Act raises concerns over potential restrictions on ASML&#x27;s operations
 Nasdaq futures −1.4% · S&amp;P futures −0.5%</description>
-    </item>
-    <item>
-      <title>China&#x27;s Foreign Minister Wang Yi holds phone talks with EU foreign policy chief</title>
-      <link>https://n.instantnews24.net/n/5158</link>
-      <guid isPermaLink="false">instantnews-5158</guid>
-      <pubDate>Tue, 22 Dec 2026 13:59:29 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China&#x27;s Foreign Minister Wang Yi holds phone talks with EU foreign policy chief</description>
-    </item>
-    <item>
-      <title>China is a partner of Europe, not a rival, supports EU in achieving strategic autonomy</title>
-      <link>https://n.instantnews24.net/n/5157</link>
-      <guid isPermaLink="false">instantnews-5157</guid>
-      <pubDate>Tue, 22 Dec 2026 13:59:29 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China is a partner of Europe, not a rival, supports EU in achieving strategic autonomy</description>
-    </item>
-    <item>
-      <title>China: Accelerate development of tech innovation in market regulation.</title>
-      <link>https://n.instantnews24.net/n/5156</link>
-      <guid isPermaLink="false">instantnews-5156</guid>
-      <pubDate>Tue, 22 Dec 2026 13:52:22 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China: Accelerate development of tech innovation in market regulation.</description>
     </item>
   </channel>
 </rss>
