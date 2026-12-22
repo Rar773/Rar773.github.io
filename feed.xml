@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 07:20:57 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 07:34:10 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>South Korea sees limited impact from new US chip laws.</title>
+      <link>https://n.instantnews24.net/n/5140</link>
+      <guid isPermaLink="false">instantnews-5140</guid>
+      <pubDate>Tue, 22 Dec 2026 07:34:10 +0000</pubDate>
+      <category>other</category>
+      <description>South Korea sees limited impact from new US chip laws.</description>
+    </item>
     <item>
       <title>Israel Army Chief: War isn&#x27;t over, much remains to be done.</title>
       <link>https://n.instantnews24.net/n/5139</link>
@@ -400,14 +408,6 @@
       <pubDate>Mon, 21 Dec 2026 23:51:34 +0000</pubDate>
       <category>markets</category>
       <description>India&#x27;s Acko submits draft prospectus for IPO</description>
-    </item>
-    <item>
-      <title>Iran&#x27;s Revolutionary Guards: Iran targeted Kuwait base and US Patriot missile sites after violation of Iranian airspace - Iranian media</title>
-      <link>https://n.instantnews24.net/n/5090</link>
-      <guid isPermaLink="false">instantnews-5090</guid>
-      <pubDate>Mon, 21 Dec 2026 23:07:51 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Iran&#x27;s Revolutionary Guards: Iran targeted Kuwait base and US Patriot missile sites after violation of Iranian airspace - Iranian media</description>
     </item>
   </channel>
 </rss>
