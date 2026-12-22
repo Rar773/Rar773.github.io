@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 12:03:35 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:00:32 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Iran&#x27;s IRGC claims 4 tankers caught fire in Hormuz today</title>
+      <link>https://n.instantnews24.net/n/5147</link>
+      <guid isPermaLink="false">instantnews-5147</guid>
+      <pubDate>Tue, 22 Dec 2026 13:00:32 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Iran&#x27;s IRGC claims 4 tankers caught fire in Hormuz today</description>
+    </item>
     <item>
       <title>US agencies to prioritize AI rules enforcement, modernization.</title>
       <link>https://n.instantnews24.net/n/5146</link>
@@ -400,14 +408,6 @@
       <pubDate>Tue, 22 Dec 2026 00:30:14 +0000</pubDate>
       <category>geopolitics</category>
       <description>RBA board to adopt forward-looking stance, prepared to modify policy in either direction if required</description>
-    </item>
-    <item>
-      <title>RBA: members had some confidence cash rate would reduce inflation, but assessment remains uncertain</title>
-      <link>https://n.instantnews24.net/n/5097</link>
-      <guid isPermaLink="false">instantnews-5097</guid>
-      <pubDate>Tue, 22 Dec 2026 00:30:14 +0000</pubDate>
-      <category>other</category>
-      <description>RBA: members had some confidence cash rate would reduce inflation, but assessment remains uncertain</description>
     </item>
   </channel>
 </rss>
