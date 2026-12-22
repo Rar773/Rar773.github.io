@@ -6,9 +6,41 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 23:37:10 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 23:54:27 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>BOJ minutes: one member says policy rate now within estimated neutral range, must consider risk future hikes could impact underlying inflation</title>
+      <link>https://n.instantnews24.net/n/5233</link>
+      <guid isPermaLink="false">instantnews-5233</guid>
+      <pubDate>Tue, 22 Dec 2026 23:54:27 +0000</pubDate>
+      <category>fed</category>
+      <description>BOJ minutes: one member says policy rate now within estimated neutral range, must consider risk future hikes could impact underlying inflation</description>
+    </item>
+    <item>
+      <title>🚨 Olj minutes: some members said suitable to hold policy rate steady at this meeting to confirm effect of past rate hikes on economic, price outlook</title>
+      <link>https://n.instantnews24.net/n/5232</link>
+      <guid isPermaLink="false">instantnews-5232</guid>
+      <pubDate>Tue, 22 Dec 2026 23:52:26 +0000</pubDate>
+      <category>fed</category>
+      <description>Olj minutes: some members said suitable to hold policy rate steady at this meeting to confirm effect of past rate hikes on economic, price outlook</description>
+    </item>
+    <item>
+      <title>BOJ minutes: some members see no need for consecutive rate hikes as risk of wage-inflation spiral rising is limited</title>
+      <link>https://n.instantnews24.net/n/5231</link>
+      <guid isPermaLink="false">instantnews-5231</guid>
+      <pubDate>Tue, 22 Dec 2026 23:52:25 +0000</pubDate>
+      <category>fed</category>
+      <description>BOJ minutes: some members see no need for consecutive rate hikes as risk of wage-inflation spiral rising is limited</description>
+    </item>
+    <item>
+      <title>BOJ oct meeting minutes: several members say more time needed to examine economic, price risks and financial conditions</title>
+      <link>https://n.instantnews24.net/n/5230</link>
+      <guid isPermaLink="false">instantnews-5230</guid>
+      <pubDate>Tue, 22 Dec 2026 23:51:25 +0000</pubDate>
+      <category>fed</category>
+      <description>BOJ oct meeting minutes: several members say more time needed to examine economic, price risks and financial conditions</description>
+    </item>
     <item>
       <title>Trump: believes Saudi Arabia is near joining Abraham Accords</title>
       <link>https://n.instantnews24.net/n/5229</link>
@@ -385,44 +417,6 @@ ETH +0.82% in the same 13 min</description>
       <pubDate>Tue, 22 Dec 2026 18:19:15 +0000</pubDate>
       <category>geopolitics</category>
       <description>Mexico aims to keep Taiwan chips from inflating its US surplus.</description>
-    </item>
-    <item>
-      <title>Nakilat: LNG carrier hit by object in Arabian Gulf on Dec. 22; vessel sustained damage, no injuries.</title>
-      <link>https://n.instantnews24.net/n/5183</link>
-      <guid isPermaLink="false">instantnews-5183</guid>
-      <pubDate>Tue, 22 Dec 2026 18:07:11 +0000</pubDate>
-      <category>energy</category>
-      <description>Nakilat: LNG carrier hit by object in Arabian Gulf on Dec. 22; vessel sustained damage, no injuries.</description>
-    </item>
-    <item>
-      <title>US 20 Yr Note Auction</title>
-      <link>https://n.instantnews24.net/n/5182</link>
-      <guid isPermaLink="false">instantnews-5182</guid>
-      <pubDate>Tue, 22 Dec 2026 18:04:10 +0000</pubDate>
-      <category>markets</category>
-      <description>High yield 5.440%, 0.1bp tail (WI 5.439%)
-Bid-to-cover 2.80 (prev. 2.63)
-Sells $13B
-Awarded at high 19.58%
-Primary dealers 6.3%
-Direct 32.2%
-Indirect 61.55%</description>
-    </item>
-    <item>
-      <title>US 20-Year Bond High Yield Actual 5.44% (Forecast -, Previous 5.459%)</title>
-      <link>https://n.instantnews24.net/n/5181</link>
-      <guid isPermaLink="false">instantnews-5181</guid>
-      <pubDate>Tue, 22 Dec 2026 18:02:07 +0000</pubDate>
-      <category>markets</category>
-      <description>US 20-Year Bond High Yield Actual 5.44% (Forecast -, Previous 5.459%)</description>
-    </item>
-    <item>
-      <title>Trump: Very close to closing out Iran</title>
-      <link>https://n.instantnews24.net/n/5180</link>
-      <guid isPermaLink="false">instantnews-5180</guid>
-      <pubDate>Tue, 22 Dec 2026 17:32:37 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Trump: Very close to closing out Iran</description>
     </item>
   </channel>
 </rss>
