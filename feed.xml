@@ -6,9 +6,41 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 13:00:32 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:12:43 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Mastercard SpendingPulse: US holiday retail sales rise 5.7%, fueled by strong tech spending.</title>
+      <link>https://n.instantnews24.net/n/5150</link>
+      <guid isPermaLink="false">instantnews-5150</guid>
+      <pubDate>Tue, 22 Dec 2026 13:12:43 +0000</pubDate>
+      <category>other</category>
+      <description>Mastercard SpendingPulse: US holiday retail sales rise 5.7%, fueled by strong tech spending.</description>
+    </item>
+    <item>
+      <title>Redfin: US home prices slipped 0.1% in November, first monthly decline in more than a year</title>
+      <link>https://n.instantnews24.net/n/5149</link>
+      <guid isPermaLink="false">instantnews-5149</guid>
+      <pubDate>Tue, 22 Dec 2026 13:07:38 +0000</pubDate>
+      <category>other</category>
+      <description>Redfin: US home prices slipped 0.1% in November, first monthly decline in more than a year</description>
+    </item>
+    <item>
+      <title>☀️ PRE-MARKET BRIEF — Tue, Dec 22</title>
+      <link>https://n.instantnews24.net/n/5148</link>
+      <guid isPermaLink="false">instantnews-5148</guid>
+      <pubDate>Tue, 22 Dec 2026 13:05:03 +0000</pubDate>
+      <category>markets</category>
+      <description>Futures: NQ −1.4% · S&amp;P −0.5%
+Oil $83.37 (+2.1%) · Gold $3,591 · 10Y 5.01% · BTC $45,144 (+0.4%)
+📅 US data today (ET):
+10:00 CB Consumer Confidence — fcst 101.6
+💼 Earnings: before the open $PAYX
+📰 Overnight:
+1️⃣ Intel wins China chip commitments from Bytedance, Alibaba, Tencent – bullish $INTC, with read-through to $BABA and AI chip demand sentiment
+2️⃣ Intel plans Q2 2027 Crescent Island AI chip production, 2 million+ China chips committed – supports $INTC long-term AI revenue outlook
+3️⃣ Iran security chief threatens painful revenge after assassinations – geopolitical risk could lift oil and defense shares, pressure broader equities</description>
+    </item>
     <item>
       <title>Iran&#x27;s IRGC claims 4 tankers caught fire in Hormuz today</title>
       <link>https://n.instantnews24.net/n/5147</link>
@@ -384,30 +416,6 @@
       <pubDate>Tue, 22 Dec 2026 01:18:00 +0000</pubDate>
       <category>other</category>
       <description>Japan finmin katayama: fy2027 budget should ensure economic growth, deliver solid macro impact</description>
-    </item>
-    <item>
-      <title>LG Electronics broadens automotive software partnership with Google $GOOGL</title>
-      <link>https://n.instantnews24.net/n/5100</link>
-      <guid isPermaLink="false">instantnews-5100</guid>
-      <pubDate>Tue, 22 Dec 2026 01:02:45 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>LG Electronics broadens automotive software partnership with Google $GOOGL</description>
-    </item>
-    <item>
-      <title>RBA members saw significant risks on both sides of inflation and unemployment forecasts</title>
-      <link>https://n.instantnews24.net/n/5099</link>
-      <guid isPermaLink="false">instantnews-5099</guid>
-      <pubDate>Tue, 22 Dec 2026 00:31:13 +0000</pubDate>
-      <category>other</category>
-      <description>RBA members saw significant risks on both sides of inflation and unemployment forecasts</description>
-    </item>
-    <item>
-      <title>RBA board to adopt forward-looking stance, prepared to modify policy in either direction if required</title>
-      <link>https://n.instantnews24.net/n/5098</link>
-      <guid isPermaLink="false">instantnews-5098</guid>
-      <pubDate>Tue, 22 Dec 2026 00:30:14 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>RBA board to adopt forward-looking stance, prepared to modify policy in either direction if required</description>
     </item>
   </channel>
 </rss>
