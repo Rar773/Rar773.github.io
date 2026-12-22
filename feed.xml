@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 04:18:58 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 04:49:28 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Russian military strikes cargo ship carrying military supplies in Black Sea: Russian newswires cite defence ministry</title>
+      <link>https://n.instantnews24.net/n/5121</link>
+      <guid isPermaLink="false">instantnews-5121</guid>
+      <pubDate>Tue, 22 Dec 2026 04:49:28 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Russian military strikes cargo ship carrying military supplies in Black Sea: Russian newswires cite defence ministry</description>
+    </item>
     <item>
       <title>Israeli military: interceptor fired at decoy</title>
       <link>https://n.instantnews24.net/n/5120</link>
@@ -400,14 +408,6 @@
       <pubDate>Mon, 21 Dec 2026 20:35:21 +0000</pubDate>
       <category>other</category>
       <description>OpenAI launches GPT-6.2 Cyber for exploit finding and patching.</description>
-    </item>
-    <item>
-      <title>Meta launches Muse Network for agent-to-agent collaboration. $META</title>
-      <link>https://n.instantnews24.net/n/5071</link>
-      <guid isPermaLink="false">instantnews-5071</guid>
-      <pubDate>Mon, 21 Dec 2026 20:23:09 +0000</pubDate>
-      <category>markets</category>
-      <description>Meta launches Muse Network for agent-to-agent collaboration. $META</description>
     </item>
   </channel>
 </rss>
