@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 23:36:09 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 23:37:10 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Trump: believes Saudi Arabia is near joining Abraham Accords</title>
+      <link>https://n.instantnews24.net/n/5229</link>
+      <guid isPermaLink="false">instantnews-5229</guid>
+      <pubDate>Tue, 22 Dec 2026 23:37:10 +0000</pubDate>
+      <category>other</category>
+      <description>Trump: believes Saudi Arabia is near joining Abraham Accords</description>
+    </item>
+    <item>
+      <title>GTCR nears agreement to acquire Applied Systems</title>
+      <link>https://n.instantnews24.net/n/5228</link>
+      <guid isPermaLink="false">instantnews-5228</guid>
+      <pubDate>Tue, 22 Dec 2026 23:37:10 +0000</pubDate>
+      <category>other</category>
+      <description>GTCR nears agreement to acquire Applied Systems</description>
+    </item>
     <item>
       <title>Israel&#x27;s Eisenkot thanks Trump for US support of Israel&#x27;s security</title>
       <link>https://n.instantnews24.net/n/5227</link>
@@ -407,22 +423,6 @@ Indirect 61.55%</description>
       <pubDate>Tue, 22 Dec 2026 17:32:37 +0000</pubDate>
       <category>geopolitics</category>
       <description>Trump: Very close to closing out Iran</description>
-    </item>
-    <item>
-      <title>Meta can&#x27;t use Section 230 against ad deception suit. $META</title>
-      <link>https://n.instantnews24.net/n/5179</link>
-      <guid isPermaLink="false">instantnews-5179</guid>
-      <pubDate>Tue, 22 Dec 2026 17:17:22 +0000</pubDate>
-      <category>markets</category>
-      <description>Meta can&#x27;t use Section 230 against ad deception suit. $META</description>
-    </item>
-    <item>
-      <title>S&amp;P: Nvidia faces potential export-control violations. $NVDA</title>
-      <link>https://n.instantnews24.net/n/5178</link>
-      <guid isPermaLink="false">instantnews-5178</guid>
-      <pubDate>Tue, 22 Dec 2026 17:05:25 +0000</pubDate>
-      <category>markets</category>
-      <description>S&amp;P: Nvidia faces potential export-control violations. $NVDA</description>
     </item>
   </channel>
 </rss>
