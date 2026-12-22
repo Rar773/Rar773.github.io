@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:31:13 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 01:02:45 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>LG Electronics broadens automotive software partnership with Google $GOOGL</title>
+      <link>https://n.instantnews24.net/n/5100</link>
+      <guid isPermaLink="false">instantnews-5100</guid>
+      <pubDate>Tue, 22 Dec 2026 01:02:45 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>LG Electronics broadens automotive software partnership with Google $GOOGL</description>
+    </item>
     <item>
       <title>RBA members saw significant risks on both sides of inflation and unemployment forecasts</title>
       <link>https://n.instantnews24.net/n/5099</link>
@@ -414,14 +422,6 @@
       <pubDate>Mon, 21 Dec 2026 16:32:17 +0000</pubDate>
       <category>markets</category>
       <description>US 6-Month Bill High Yield Actual 4.5% (Forecast -, Previous 4.435%)</description>
-    </item>
-    <item>
-      <title>US 3-Month Bill High Yield Actual 4.345% (Forecast -, Previous 4.280%)</title>
-      <link>https://n.instantnews24.net/n/5050</link>
-      <guid isPermaLink="false">instantnews-5050</guid>
-      <pubDate>Mon, 21 Dec 2026 16:32:17 +0000</pubDate>
-      <category>markets</category>
-      <description>US 3-Month Bill High Yield Actual 4.345% (Forecast -, Previous 4.280%)</description>
     </item>
   </channel>
 </rss>
