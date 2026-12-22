@@ -6,9 +6,20 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 21:28:34 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:35:08 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>📈 Bitcoin jumps 1.6% in 13 minutes $BTC</title>
+      <link>https://n.instantnews24.net/n/5204</link>
+      <guid isPermaLink="false">instantnews-5204</guid>
+      <pubDate>Tue, 22 Dec 2026 21:35:08 +0000</pubDate>
+      <category>crypto</category>
+      <description>From $47,100 at 4:19 PM ET to $47,856 at 4:32 PM ET.
+Possible driver: Anthropic published a public repository of cryptography research notes, including one reviewing a proposed upgrade to protect Bitcoin against quantum computer attacks.
+The trigger is not confirmed.
+ETH +0.82% in the same 13 min</description>
+    </item>
     <item>
       <title>UKMTO gets a report of an incident involving a bulk carrier and forces.</title>
       <link>https://n.instantnews24.net/n/5203</link>
@@ -411,14 +422,6 @@ Nasdaq futures −1.4% · S&amp;P futures −0.5%</description>
       <pubDate>Tue, 22 Dec 2026 13:42:12 +0000</pubDate>
       <category>geopolitics</category>
       <description>Adviser to Iran&#x27;s Supreme Leader: &#x27;Terrorist&#x27; attack on Iranian nationals and interests in Iraq will not go unanswered - State Media</description>
-    </item>
-    <item>
-      <title>China Semiconductor Association urges China to review tariff on US chip products.</title>
-      <link>https://n.instantnews24.net/n/5154</link>
-      <guid isPermaLink="false">instantnews-5154</guid>
-      <pubDate>Tue, 22 Dec 2026 13:37:07 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China Semiconductor Association urges China to review tariff on US chip products.</description>
     </item>
   </channel>
 </rss>
