@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 18:04:10 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 18:07:11 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Nakilat: LNG carrier hit by object in Arabian Gulf on Dec. 22; vessel sustained damage, no injuries.</title>
+      <link>https://n.instantnews24.net/n/5183</link>
+      <guid isPermaLink="false">instantnews-5183</guid>
+      <pubDate>Tue, 22 Dec 2026 18:07:11 +0000</pubDate>
+      <category>energy</category>
+      <description>Nakilat: LNG carrier hit by object in Arabian Gulf on Dec. 22; vessel sustained damage, no injuries.</description>
+    </item>
     <item>
       <title>US 20 Yr Note Auction</title>
       <link>https://n.instantnews24.net/n/5182</link>
@@ -419,14 +427,6 @@ Oil $83.37 (+2.1%) · Gold $3,591 · 10Y 5.01% · BTC $45,144 (+0.4%)
       <pubDate>Tue, 22 Dec 2026 05:50:28 +0000</pubDate>
       <category>geopolitics</category>
       <description>China&#x27;s Xi presides over Politburo Standing Committee meeting on earthquake aid</description>
-    </item>
-    <item>
-      <title>China commerce ministry: U.S. export restrictions will disrupt stable operation of global semiconductor and AI industries</title>
-      <link>https://n.instantnews24.net/n/5133</link>
-      <guid isPermaLink="false">instantnews-5133</guid>
-      <pubDate>Tue, 22 Dec 2026 05:24:02 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China commerce ministry: U.S. export restrictions will disrupt stable operation of global semiconductor and AI industries</description>
     </item>
   </channel>
 </rss>
