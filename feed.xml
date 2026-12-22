@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 16:35:33 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 16:48:25 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Danish researchers build AI that predicts a patient&#x27;s 30-day risk of dying from a single facial photo</title>
+      <link>https://n.instantnews24.net/n/5176</link>
+      <guid isPermaLink="false">instantnews-5176</guid>
+      <pubDate>Tue, 22 Dec 2026 16:48:25 +0000</pubDate>
+      <category>other</category>
+      <description>The study analyzed 27,660 photos of emergency room patients, and the AI outperformed standard hospital risk assessments. Researchers say more testing is needed before the technology can be used in clinical settings.</description>
+    </item>
+    <item>
+      <title>Senator Rochester asks FBI to seize Nvidia&#x27;s Huang&#x27;s devices. $NVDA</title>
+      <link>https://n.instantnews24.net/n/5175</link>
+      <guid isPermaLink="false">instantnews-5175</guid>
+      <pubDate>Tue, 22 Dec 2026 16:46:44 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Senator Rochester asks FBI to seize Nvidia&#x27;s Huang&#x27;s devices. $NVDA</description>
+    </item>
     <item>
       <title>BofA&#x27;s Moynihan: Labor market in good shape despite effects of AI.</title>
       <link>https://n.instantnews24.net/n/5174</link>
@@ -405,22 +421,6 @@ Oil $83.37 (+2.1%) · Gold $3,591 · 10Y 5.01% · BTC $45,144 (+0.4%)
       <pubDate>Tue, 22 Dec 2026 05:02:41 +0000</pubDate>
       <category>other</category>
       <description>Anthropic anticipates self-improving AI by next summer</description>
-    </item>
-    <item>
-      <title>November electrified vehicle market share reaches 77% of new registrations in EU, Britain, EFTA: ACEA</title>
-      <link>https://n.instantnews24.net/n/5126</link>
-      <guid isPermaLink="false">instantnews-5126</guid>
-      <pubDate>Tue, 22 Dec 2026 05:00:39 +0000</pubDate>
-      <category>other</category>
-      <description>November electrified vehicle market share reaches 77% of new registrations in EU, Britain, EFTA: ACEA</description>
-    </item>
-    <item>
-      <title>Passenger car registrations in EU, Britain and EFTA rise 7.3% yoy in November, up 6.1% ytd: ACEA</title>
-      <link>https://n.instantnews24.net/n/5125</link>
-      <guid isPermaLink="false">instantnews-5125</guid>
-      <pubDate>Tue, 22 Dec 2026 05:00:39 +0000</pubDate>
-      <category>other</category>
-      <description>Passenger car registrations in EU, Britain and EFTA rise 7.3% yoy in November, up 6.1% ytd: ACEA</description>
     </item>
   </channel>
 </rss>
