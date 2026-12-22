@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 06:49:26 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 06:56:33 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Bytedance, Alibaba, Tencent committed to buy Intel chips. $INTC $BABA</title>
+      <link>https://n.instantnews24.net/n/5137</link>
+      <guid isPermaLink="false">instantnews-5137</guid>
+      <pubDate>Tue, 22 Dec 2026 06:56:33 +0000</pubDate>
+      <category>markets</category>
+      <description>Bytedance, Alibaba, Tencent committed to buy Intel chips. $INTC $BABA</description>
+    </item>
     <item>
       <title>🚨 Iran&#x27;s Security Chief Rezaei on X: Iran&#x27;s enemies have resorted to hasty assassinations, a painful revenge awaits them.</title>
       <link>https://n.instantnews24.net/n/5136</link>
@@ -400,14 +408,6 @@
       <pubDate>Mon, 21 Dec 2026 22:42:26 +0000</pubDate>
       <category>other</category>
       <description>Senegalese government party: IMF has approved loan program to disburse $365 million</description>
-    </item>
-    <item>
-      <title>Iraq&#x27;s Iran-backed Kataib Hezbollah blames US for attack in southern Iraq: statement</title>
-      <link>https://n.instantnews24.net/n/5087</link>
-      <guid isPermaLink="false">instantnews-5087</guid>
-      <pubDate>Mon, 21 Dec 2026 22:34:19 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Iraq&#x27;s Iran-backed Kataib Hezbollah blames US for attack in southern Iraq: statement</description>
     </item>
   </channel>
 </rss>
