@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 17:05:25 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 17:17:22 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Meta can&#x27;t use Section 230 against ad deception suit. $META</title>
+      <link>https://n.instantnews24.net/n/5179</link>
+      <guid isPermaLink="false">instantnews-5179</guid>
+      <pubDate>Tue, 22 Dec 2026 17:17:22 +0000</pubDate>
+      <category>markets</category>
+      <description>Meta can&#x27;t use Section 230 against ad deception suit. $META</description>
+    </item>
     <item>
       <title>S&amp;P: Nvidia faces potential export-control violations. $NVDA</title>
       <link>https://n.instantnews24.net/n/5178</link>
@@ -413,14 +421,6 @@ Oil $83.37 (+2.1%) · Gold $3,591 · 10Y 5.01% · BTC $45,144 (+0.4%)
       <pubDate>Tue, 22 Dec 2026 05:23:01 +0000</pubDate>
       <category>geopolitics</category>
       <description>China&#x27;s commerce ministry on US export controls: urges US to immediately end &#x27;wrong practices&#x27; and cooperate with China to implement leaders&#x27; consensus</description>
-    </item>
-    <item>
-      <title>China summons chipmakers over risks from new US export curbs</title>
-      <link>https://n.instantnews24.net/n/5129</link>
-      <guid isPermaLink="false">instantnews-5129</guid>
-      <pubDate>Tue, 22 Dec 2026 05:14:53 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China summons chipmakers over risks from new US export curbs</description>
     </item>
   </channel>
 </rss>
