@@ -6,9 +6,49 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 23:24:58 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 23:36:09 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Israel&#x27;s Eisenkot thanks Trump for US support of Israel&#x27;s security</title>
+      <link>https://n.instantnews24.net/n/5227</link>
+      <guid isPermaLink="false">instantnews-5227</guid>
+      <pubDate>Tue, 22 Dec 2026 23:36:09 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Israel&#x27;s Eisenkot thanks Trump for US support of Israel&#x27;s security</description>
+    </item>
+    <item>
+      <title>Israel&#x27;s Eisenkot: had a very productive meeting, covered many issues</title>
+      <link>https://n.instantnews24.net/n/5226</link>
+      <guid isPermaLink="false">instantnews-5226</guid>
+      <pubDate>Tue, 22 Dec 2026 23:36:09 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Israel&#x27;s Eisenkot: had a very productive meeting, covered many issues</description>
+    </item>
+    <item>
+      <title>Drone launched by Yemen&#x27;s Houthis towards west of Saudi Arabia intercepted and destroyed</title>
+      <link>https://n.instantnews24.net/n/5225</link>
+      <guid isPermaLink="false">instantnews-5225</guid>
+      <pubDate>Tue, 22 Dec 2026 23:34:07 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Drone launched by Yemen&#x27;s Houthis towards west of Saudi Arabia intercepted and destroyed</description>
+    </item>
+    <item>
+      <title>Trump: talked iran, hezbollah with Israel&#x27;s Eisenkot</title>
+      <link>https://n.instantnews24.net/n/5224</link>
+      <guid isPermaLink="false">instantnews-5224</guid>
+      <pubDate>Tue, 22 Dec 2026 23:34:07 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Trump: talked iran, hezbollah with Israel&#x27;s Eisenkot</description>
+    </item>
+    <item>
+      <title>Australia&#x27;s ACCC sees Australian east coast facing 4 PJ deficit to 18 PJ excess for Q2</title>
+      <link>https://n.instantnews24.net/n/5223</link>
+      <guid isPermaLink="false">instantnews-5223</guid>
+      <pubDate>Tue, 22 Dec 2026 23:32:05 +0000</pubDate>
+      <category>other</category>
+      <description>Australia&#x27;s ACCC sees Australian east coast facing 4 PJ deficit to 18 PJ excess for Q2</description>
+    </item>
     <item>
       <title>Argentina privatizes state-owned water firm Aysa: economy minister</title>
       <link>https://n.instantnews24.net/n/5222</link>
@@ -383,46 +423,6 @@ Indirect 61.55%</description>
       <pubDate>Tue, 22 Dec 2026 17:05:25 +0000</pubDate>
       <category>markets</category>
       <description>S&amp;P: Nvidia faces potential export-control violations. $NVDA</description>
-    </item>
-    <item>
-      <title>S&amp;P downgrades Nvidia to &#x27;AA-&#x27;; outlook negative $NVDA</title>
-      <link>https://n.instantnews24.net/n/5177</link>
-      <guid isPermaLink="false">instantnews-5177</guid>
-      <pubDate>Tue, 22 Dec 2026 17:04:25 +0000</pubDate>
-      <category>markets</category>
-      <description>S&amp;P downgrades Nvidia to &#x27;AA-&#x27;; outlook negative $NVDA</description>
-    </item>
-    <item>
-      <title>Danish researchers build AI that predicts a patient&#x27;s 30-day risk of dying from a single facial photo</title>
-      <link>https://n.instantnews24.net/n/5176</link>
-      <guid isPermaLink="false">instantnews-5176</guid>
-      <pubDate>Tue, 22 Dec 2026 16:48:25 +0000</pubDate>
-      <category>other</category>
-      <description>The study analyzed 27,660 photos of emergency room patients, and the AI outperformed standard hospital risk assessments. Researchers say more testing is needed before the technology can be used in clinical settings.</description>
-    </item>
-    <item>
-      <title>Senator Rochester asks FBI to seize Nvidia&#x27;s Huang&#x27;s devices. $NVDA</title>
-      <link>https://n.instantnews24.net/n/5175</link>
-      <guid isPermaLink="false">instantnews-5175</guid>
-      <pubDate>Tue, 22 Dec 2026 16:46:44 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Senator Rochester asks FBI to seize Nvidia&#x27;s Huang&#x27;s devices. $NVDA</description>
-    </item>
-    <item>
-      <title>BofA&#x27;s Moynihan: Labor market in good shape despite effects of AI.</title>
-      <link>https://n.instantnews24.net/n/5174</link>
-      <guid isPermaLink="false">instantnews-5174</guid>
-      <pubDate>Tue, 22 Dec 2026 16:35:33 +0000</pubDate>
-      <category>other</category>
-      <description>BofA&#x27;s Moynihan: Labor market in good shape despite effects of AI.</description>
-    </item>
-    <item>
-      <title>BofA&#x27;s Moynihan: Constructive growth puts economy in a good place.</title>
-      <link>https://n.instantnews24.net/n/5173</link>
-      <guid isPermaLink="false">instantnews-5173</guid>
-      <pubDate>Tue, 22 Dec 2026 16:34:32 +0000</pubDate>
-      <category>other</category>
-      <description>BofA&#x27;s Moynihan: Constructive growth puts economy in a good place.</description>
     </item>
   </channel>
 </rss>
