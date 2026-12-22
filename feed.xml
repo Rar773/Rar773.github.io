@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 16:48:25 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 17:05:25 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>S&amp;P: Nvidia faces potential export-control violations. $NVDA</title>
+      <link>https://n.instantnews24.net/n/5178</link>
+      <guid isPermaLink="false">instantnews-5178</guid>
+      <pubDate>Tue, 22 Dec 2026 17:05:25 +0000</pubDate>
+      <category>markets</category>
+      <description>S&amp;P: Nvidia faces potential export-control violations. $NVDA</description>
+    </item>
+    <item>
+      <title>S&amp;P downgrades Nvidia to &#x27;AA-&#x27;; outlook negative $NVDA</title>
+      <link>https://n.instantnews24.net/n/5177</link>
+      <guid isPermaLink="false">instantnews-5177</guid>
+      <pubDate>Tue, 22 Dec 2026 17:04:25 +0000</pubDate>
+      <category>markets</category>
+      <description>S&amp;P downgrades Nvidia to &#x27;AA-&#x27;; outlook negative $NVDA</description>
+    </item>
     <item>
       <title>Danish researchers build AI that predicts a patient&#x27;s 30-day risk of dying from a single facial photo</title>
       <link>https://n.instantnews24.net/n/5176</link>
@@ -405,22 +421,6 @@ Oil $83.37 (+2.1%) · Gold $3,591 · 10Y 5.01% · BTC $45,144 (+0.4%)
       <pubDate>Tue, 22 Dec 2026 05:14:53 +0000</pubDate>
       <category>geopolitics</category>
       <description>China summons chipmakers over risks from new US export curbs</description>
-    </item>
-    <item>
-      <title>Anthropic: systems to self-build and upgrade without human input in next six months</title>
-      <link>https://n.instantnews24.net/n/5128</link>
-      <guid isPermaLink="false">instantnews-5128</guid>
-      <pubDate>Tue, 22 Dec 2026 05:02:41 +0000</pubDate>
-      <category>other</category>
-      <description>Anthropic: systems to self-build and upgrade without human input in next six months</description>
-    </item>
-    <item>
-      <title>Anthropic anticipates self-improving AI by next summer</title>
-      <link>https://n.instantnews24.net/n/5127</link>
-      <guid isPermaLink="false">instantnews-5127</guid>
-      <pubDate>Tue, 22 Dec 2026 05:02:41 +0000</pubDate>
-      <category>other</category>
-      <description>Anthropic anticipates self-improving AI by next summer</description>
     </item>
   </channel>
 </rss>
