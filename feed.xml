@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:01:44 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:02:46 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Anthropic: waiting period fulfilled its main objectives</title>
+      <link>https://n.instantnews24.net/n/5095</link>
+      <guid isPermaLink="false">instantnews-5095</guid>
+      <pubDate>Tue, 22 Dec 2026 00:02:46 +0000</pubDate>
+      <category>other</category>
+      <description>Anthropic: waiting period fulfilled its main objectives</description>
+    </item>
+    <item>
+      <title>Anthropic: preliminary results indicate 0.3% of new model usage focused on capabilities research we aimed to pause</title>
+      <link>https://n.instantnews24.net/n/5094</link>
+      <guid isPermaLink="false">instantnews-5094</guid>
+      <pubDate>Tue, 22 Dec 2026 00:02:46 +0000</pubDate>
+      <category>other</category>
+      <description>Anthropic: preliminary results indicate 0.3% of new model usage focused on capabilities research we aimed to pause</description>
+    </item>
     <item>
       <title>Anthropic recently finished initial waiting period</title>
       <link>https://n.instantnews24.net/n/5093</link>
@@ -406,22 +422,6 @@
       <pubDate>Mon, 21 Dec 2026 15:41:27 +0000</pubDate>
       <category>energy</category>
       <description>Stocks of Crude oil in the US Strategic Petroleum Reserve fell to 259.4 mln barrels last week, the lowest level on record.</description>
-    </item>
-    <item>
-      <title>Anthropic shares suffer biggest one-day decline since IPO, sinking 11%</title>
-      <link>https://n.instantnews24.net/n/5045</link>
-      <guid isPermaLink="false">instantnews-5045</guid>
-      <pubDate>Mon, 21 Dec 2026 15:30:06 +0000</pubDate>
-      <category>markets</category>
-      <description>Anthropic shares suffer biggest one-day decline since IPO, sinking 11%</description>
-    </item>
-    <item>
-      <title>🇺🇸 US workers&#x27; share of GDP in pay has dropped below half for the first time since the Great Depression.</title>
-      <link>https://n.instantnews24.net/n/5044</link>
-      <guid isPermaLink="false">instantnews-5044</guid>
-      <pubDate>Mon, 21 Dec 2026 15:29:03 +0000</pubDate>
-      <category>other</category>
-      <description>🇺🇸 US workers&#x27; share of GDP in pay has dropped below half for the first time since the Great Depression.</description>
     </item>
   </channel>
 </rss>
