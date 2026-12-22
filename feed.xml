@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 08:14:50 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:34:09 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>ECB&#x27;s Kazaks: Another hike needed as things stand, but price path key.</title>
+      <link>https://n.instantnews24.net/n/5143</link>
+      <guid isPermaLink="false">instantnews-5143</guid>
+      <pubDate>Tue, 22 Dec 2026 08:34:09 +0000</pubDate>
+      <category>fed</category>
+      <description>ECB&#x27;s Kazaks: Another hike needed as things stand, but price path key.</description>
+    </item>
     <item>
       <title>Iraqi Security Media Cell: Oil tanker attacked by unknown projectile in Basra port - State News Agency</title>
       <link>https://n.instantnews24.net/n/5142</link>
@@ -400,14 +408,6 @@
       <pubDate>Tue, 22 Dec 2026 00:02:46 +0000</pubDate>
       <category>other</category>
       <description>Anthropic: preliminary results indicate 0.3% of new model usage focused on capabilities research we aimed to pause</description>
-    </item>
-    <item>
-      <title>Anthropic recently finished initial waiting period</title>
-      <link>https://n.instantnews24.net/n/5093</link>
-      <guid isPermaLink="false">instantnews-5093</guid>
-      <pubDate>Tue, 22 Dec 2026 00:01:44 +0000</pubDate>
-      <category>other</category>
-      <description>Anthropic recently finished initial waiting period</description>
     </item>
   </channel>
 </rss>
