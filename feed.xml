@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 05:50:28 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 06:32:09 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Intel plans Q2 2027 mass production of Crescent Island AI chip, wins China commitments for over 2 million chips, can supply 500,000+ annually $INTC</title>
+      <link>https://n.instantnews24.net/n/5135</link>
+      <guid isPermaLink="false">instantnews-5135</guid>
+      <pubDate>Tue, 22 Dec 2026 06:32:09 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Intel plans Q2 2027 mass production of Crescent Island AI chip, wins China commitments for over 2 million chips, can supply 500,000+ annually $INTC</description>
+    </item>
     <item>
       <title>🚨 China&#x27;s Xi presides over Politburo Standing Committee meeting on earthquake aid</title>
       <link>https://n.instantnews24.net/n/5134</link>
@@ -400,14 +408,6 @@
       <pubDate>Mon, 21 Dec 2026 22:30:14 +0000</pubDate>
       <category>geopolitics</category>
       <description>Saudi-led coalition: intercepts and destroys two drones launched by Yemen&#x27;s Houthis toward Riyadh province</description>
-    </item>
-    <item>
-      <title>Iraq’s Iran-backed Kataib Hezbollah: Four killed in assault on vehicle in Dhi Qar governorate in southern Iraq</title>
-      <link>https://n.instantnews24.net/n/5085</link>
-      <guid isPermaLink="false">instantnews-5085</guid>
-      <pubDate>Mon, 21 Dec 2026 22:29:13 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Iraq’s Iran-backed Kataib Hezbollah: Four killed in assault on vehicle in Dhi Qar governorate in southern Iraq</description>
     </item>
   </channel>
 </rss>
