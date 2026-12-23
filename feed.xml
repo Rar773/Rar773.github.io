@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 21:07:24 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:25:41 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Trump: China has agreed to more purchases of farm products</title>
+      <link>https://n.instantnews24.net/n/5340</link>
+      <guid isPermaLink="false">instantnews-5340</guid>
+      <pubDate>Wed, 23 Dec 2026 21:25:41 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Trump: China has agreed to more purchases of farm products</description>
+    </item>
+    <item>
+      <title>Trump: Iran is at the ‘end of the line’.</title>
+      <link>https://n.instantnews24.net/n/5339</link>
+      <guid isPermaLink="false">instantnews-5339</guid>
+      <pubDate>Wed, 23 Dec 2026 21:23:40 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Trump: Iran is at the ‘end of the line’.</description>
+    </item>
     <item>
       <title>North Korea: Will consider measures to respond to Japan&#x27;s neo-militarism</title>
       <link>https://n.instantnews24.net/n/5338</link>
@@ -401,22 +417,6 @@ US to sell $70 bln of 5-Year Notes on December 28, to settle on December 31</des
       <pubDate>Wed, 23 Dec 2026 15:33:55 +0000</pubDate>
       <category>markets</category>
       <description>EIA Crude Cushing Inventories Actual 1.218M (Forecast -, Previous -0.257M)</description>
-    </item>
-    <item>
-      <title>EIA Distillate Inventories Actual 1.661M (Forecast 1M, Previous 0.637M)</title>
-      <link>https://n.instantnews24.net/n/5290</link>
-      <guid isPermaLink="false">instantnews-5290</guid>
-      <pubDate>Wed, 23 Dec 2026 15:30:52 +0000</pubDate>
-      <category>markets</category>
-      <description>EIA Distillate Inventories Actual 1.661M (Forecast 1M, Previous 0.637M)</description>
-    </item>
-    <item>
-      <title>EIA Crude Oil Inventories Actual 0.828M (Forecast -1M, Previous -2.074M)</title>
-      <link>https://n.instantnews24.net/n/5289</link>
-      <guid isPermaLink="false">instantnews-5289</guid>
-      <pubDate>Wed, 23 Dec 2026 15:30:52 +0000</pubDate>
-      <category>markets</category>
-      <description>EIA Crude Oil Inventories Actual 0.828M (Forecast -1M, Previous -2.074M)</description>
     </item>
   </channel>
 </rss>
