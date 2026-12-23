@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 16:01:24 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 16:27:48 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Canada Foreign Ministry: A drone strike launched on Tuesday by Russia damaged a building housing Government of Canada accommodations in Kyiv.</title>
+      <link>https://n.instantnews24.net/n/5295</link>
+      <guid isPermaLink="false">instantnews-5295</guid>
+      <pubDate>Wed, 23 Dec 2026 16:27:48 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Canada Foreign Ministry: A drone strike launched on Tuesday by Russia damaged a building housing Government of Canada accommodations in Kyiv.</description>
+    </item>
+    <item>
+      <title>Third oil tanker attacked off Iraq&#x27;s Basra port - Security and port sources</title>
+      <link>https://n.instantnews24.net/n/5294</link>
+      <guid isPermaLink="false">instantnews-5294</guid>
+      <pubDate>Wed, 23 Dec 2026 16:26:47 +0000</pubDate>
+      <category>energy</category>
+      <description>Third oil tanker attacked off Iraq&#x27;s Basra port - Security and port sources</description>
+    </item>
     <item>
       <title>US Treasury Auction Schedule</title>
       <link>https://n.instantnews24.net/n/5293</link>
@@ -410,22 +426,6 @@ Oil $82.08 (−2.7%) · Gold $3,613 · 10Y 5.01% · BTC $47,238 (−1.5%)
       <pubDate>Wed, 23 Dec 2026 08:20:42 +0000</pubDate>
       <category>other</category>
       <description>Japan said to use 3.9% rate to calculate debt-servicing costs.</description>
-    </item>
-    <item>
-      <title>🚨 Iran claims two oil tankers hit mines near Hormuz - Press TV.</title>
-      <link>https://n.instantnews24.net/n/5245</link>
-      <guid isPermaLink="false">instantnews-5245</guid>
-      <pubDate>Wed, 23 Dec 2026 07:42:03 +0000</pubDate>
-      <category>energy</category>
-      <description>Iran claims two oil tankers hit mines near Hormuz - Press TV.</description>
-    </item>
-    <item>
-      <title>Japan to reduce 2-year JGB issuance from January.</title>
-      <link>https://n.instantnews24.net/n/5244</link>
-      <guid isPermaLink="false">instantnews-5244</guid>
-      <pubDate>Wed, 23 Dec 2026 07:39:00 +0000</pubDate>
-      <category>other</category>
-      <description>Japan to reduce 2-year JGB issuance from January.</description>
     </item>
   </channel>
 </rss>
