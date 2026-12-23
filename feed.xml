@@ -6,9 +6,49 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 08:20:42 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 08:36:57 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Possible Chinese retaliatory measures include a total ban on exports of rare earths</title>
+      <link>https://n.instantnews24.net/n/5251</link>
+      <guid isPermaLink="false">instantnews-5251</guid>
+      <pubDate>Wed, 23 Dec 2026 08:36:57 +0000</pubDate>
+      <category>other</category>
+      <description>Possible Chinese retaliatory measures include a total ban on exports of rare earths</description>
+    </item>
+    <item>
+      <title>China has floated asserting jurisdiction over foreign-made chipmaking equipment containing Chinese rare earths</title>
+      <link>https://n.instantnews24.net/n/5250</link>
+      <guid isPermaLink="false">instantnews-5250</guid>
+      <pubDate>Wed, 23 Dec 2026 08:36:57 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China has floated asserting jurisdiction over foreign-made chipmaking equipment containing Chinese rare earths</description>
+    </item>
+    <item>
+      <title>China weighs rare earth export curbs in retaliation for us chip legislation</title>
+      <link>https://n.instantnews24.net/n/5249</link>
+      <guid isPermaLink="false">instantnews-5249</guid>
+      <pubDate>Wed, 23 Dec 2026 08:36:57 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China weighs rare earth export curbs in retaliation for us chip legislation</description>
+    </item>
+    <item>
+      <title>ECB&#x27;s Simkus: Timing of further tightening to depend on data.</title>
+      <link>https://n.instantnews24.net/n/5248</link>
+      <guid isPermaLink="false">instantnews-5248</guid>
+      <pubDate>Wed, 23 Dec 2026 08:34:56 +0000</pubDate>
+      <category>fed</category>
+      <description>ECB&#x27;s Simkus: Timing of further tightening to depend on data.</description>
+    </item>
+    <item>
+      <title>ECB&#x27;s Simkus: I don&#x27;t think this is the end of rate hikes.</title>
+      <link>https://n.instantnews24.net/n/5247</link>
+      <guid isPermaLink="false">instantnews-5247</guid>
+      <pubDate>Wed, 23 Dec 2026 08:33:55 +0000</pubDate>
+      <category>fed</category>
+      <description>ECB&#x27;s Simkus: I don&#x27;t think this is the end of rate hikes.</description>
+    </item>
     <item>
       <title>Japan said to use 3.9% rate to calculate debt-servicing costs.</title>
       <link>https://n.instantnews24.net/n/5246</link>
@@ -381,46 +421,6 @@ ETH +0.82% in the same 13 min</description>
       <pubDate>Tue, 22 Dec 2026 21:14:15 +0000</pubDate>
       <category>geopolitics</category>
       <description>Kyiv Mayor: Under Russian ballistic missile attack</description>
-    </item>
-    <item>
-      <title>Nvidia chips went to Iran via China and Southeast Asia $NVDA</title>
-      <link>https://n.instantnews24.net/n/5201</link>
-      <guid isPermaLink="false">instantnews-5201</guid>
-      <pubDate>Tue, 22 Dec 2026 21:04:33 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Nvidia chips went to Iran via China and Southeast Asia $NVDA</description>
-    </item>
-    <item>
-      <title>Nvidia chips found this year in Iranian drones $NVDA</title>
-      <link>https://n.instantnews24.net/n/5200</link>
-      <guid isPermaLink="false">instantnews-5200</guid>
-      <pubDate>Tue, 22 Dec 2026 21:01:30 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Nvidia chips found this year in Iranian drones $NVDA</description>
-    </item>
-    <item>
-      <title>Zcash &quot;runs perhaps the most sophisticated cryptography ever deployed,&quot; new AI research from Anthropic says</title>
-      <link>https://n.instantnews24.net/n/5199</link>
-      <guid isPermaLink="false">instantnews-5199</guid>
-      <pubDate>Tue, 22 Dec 2026 20:54:23 +0000</pubDate>
-      <category>other</category>
-      <description>$ZEC has climbed 20% today to $729.</description>
-    </item>
-    <item>
-      <title>Crypto market sees $100,000,000 in shorts liquidated over the past 30 minutes.</title>
-      <link>https://n.instantnews24.net/n/5198</link>
-      <guid isPermaLink="false">instantnews-5198</guid>
-      <pubDate>Tue, 22 Dec 2026 20:49:36 +0000</pubDate>
-      <category>crypto</category>
-      <description>Crypto market sees $100,000,000 in shorts liquidated over the past 30 minutes.</description>
-    </item>
-    <item>
-      <title>Anthropic releases AI research on upgrading cryptography for Bitcoin and other cryptocurrencies, including possible ways to defend them against quantum attacks. $BTC</title>
-      <link>https://n.instantnews24.net/n/5197</link>
-      <guid isPermaLink="false">instantnews-5197</guid>
-      <pubDate>Tue, 22 Dec 2026 20:37:04 +0000</pubDate>
-      <category>crypto</category>
-      <description>Anthropic releases AI research on upgrading cryptography for Bitcoin and other cryptocurrencies, including possible ways to defend them against quantum attacks. $BTC</description>
     </item>
   </channel>
 </rss>
