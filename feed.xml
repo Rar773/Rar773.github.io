@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 07:39:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 07:42:03 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Iran claims two oil tankers hit mines near Hormuz - Press TV.</title>
+      <link>https://n.instantnews24.net/n/5245</link>
+      <guid isPermaLink="false">instantnews-5245</guid>
+      <pubDate>Wed, 23 Dec 2026 07:42:03 +0000</pubDate>
+      <category>energy</category>
+      <description>Iran claims two oil tankers hit mines near Hormuz - Press TV.</description>
+    </item>
     <item>
       <title>Japan to reduce 2-year JGB issuance from January.</title>
       <link>https://n.instantnews24.net/n/5244</link>
@@ -413,14 +421,6 @@ ETH +0.82% in the same 13 min</description>
       <pubDate>Tue, 22 Dec 2026 20:13:43 +0000</pubDate>
       <category>other</category>
       <description>Lawmakers ask financial services for post-quantum cryptography</description>
-    </item>
-    <item>
-      <title>Starship rocket successfully caught at launch tower by Elon Musk&#x27;s SpaceX $SPCX.</title>
-      <link>https://n.instantnews24.net/n/5195</link>
-      <guid isPermaLink="false">instantnews-5195</guid>
-      <pubDate>Tue, 22 Dec 2026 19:47:44 +0000</pubDate>
-      <category>markets</category>
-      <description>Starship rocket successfully caught at launch tower by Elon Musk&#x27;s SpaceX $SPCX.</description>
     </item>
   </channel>
 </rss>
