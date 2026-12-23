@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 23:40:55 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 23:51:04 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>fy2027 japan government bond sales to reach 168.5 trillion yen, steady with fy2026 initial budget</title>
+      <link>https://n.instantnews24.net/n/5349</link>
+      <guid isPermaLink="false">instantnews-5349</guid>
+      <pubDate>Wed, 23 Dec 2026 23:51:04 +0000</pubDate>
+      <category>markets</category>
+      <description>fy2027 japan government bond sales to reach 168.5 trillion yen, steady with fy2026 initial budget</description>
+    </item>
+    <item>
+      <title>Trump: Federal Reserve is a bigger problem for the US than China</title>
+      <link>https://n.instantnews24.net/n/5348</link>
+      <guid isPermaLink="false">instantnews-5348</guid>
+      <pubDate>Wed, 23 Dec 2026 23:45:24 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>&quot;The biggest problem we have isn&#x27;t China, it&#x27;s the Fed,&quot; the President says.</description>
+    </item>
     <item>
       <title>Trump: expect Ukraine and Russia to fully uphold their commitments during ceasefire</title>
       <link>https://n.instantnews24.net/n/5347</link>
@@ -398,22 +414,6 @@ Awards 28.36% of bids at high</description>
       <pubDate>Wed, 23 Dec 2026 16:53:15 +0000</pubDate>
       <category>crypto</category>
       <description>XRP Ledger aims to fully transition to quantum-resistant security in 2027.</description>
-    </item>
-    <item>
-      <title>US plans for possible Cuba strikes</title>
-      <link>https://n.instantnews24.net/n/5299</link>
-      <guid isPermaLink="false">instantnews-5299</guid>
-      <pubDate>Wed, 23 Dec 2026 16:42:02 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>US plans for possible Cuba strikes</description>
-    </item>
-    <item>
-      <title>Specific change ASML is seeking concerns the company&#x27;s ability to service its hundred-million-dollar machines $ASML $NVDA</title>
-      <link>https://n.instantnews24.net/n/5298</link>
-      <guid isPermaLink="false">instantnews-5298</guid>
-      <pubDate>Wed, 23 Dec 2026 16:37:58 +0000</pubDate>
-      <category>markets</category>
-      <description>Specific change ASML is seeking concerns the company&#x27;s ability to service its hundred-million-dollar machines $ASML $NVDA</description>
     </item>
   </channel>
 </rss>
