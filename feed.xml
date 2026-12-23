@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:47:19 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 01:23:39 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Apple $AAPL warns an iPhone security flaw may have been exploited by hackers in an &quot;extremely sophisticated attack.</title>
+      <link>https://n.instantnews24.net/n/5237</link>
+      <guid isPermaLink="false">instantnews-5237</guid>
+      <pubDate>Wed, 23 Dec 2026 01:23:39 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Apple $AAPL warns an iPhone security flaw may have been exploited by hackers in an &quot;extremely sophisticated attack.</description>
+    </item>
     <item>
       <title>ASIC: corporate site and Moneysmart to stay accessible</title>
       <link>https://n.instantnews24.net/n/5236</link>
@@ -413,14 +421,6 @@ ETH +0.82% in the same 13 min</description>
       <pubDate>Tue, 22 Dec 2026 19:05:23 +0000</pubDate>
       <category>other</category>
       <description>Anthropic&#x27;s safeguards deemed inadequate for detecting rogue AI agents.</description>
-    </item>
-    <item>
-      <title>METR warns Anthropic&#x27;s AI infeasible for humans to monitor.</title>
-      <link>https://n.instantnews24.net/n/5187</link>
-      <guid isPermaLink="false">instantnews-5187</guid>
-      <pubDate>Tue, 22 Dec 2026 19:03:08 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>METR warns Anthropic&#x27;s AI infeasible for humans to monitor.</description>
     </item>
   </channel>
 </rss>
