@@ -6,9 +6,26 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 12:52:09 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 13:05:05 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>☀️ PRE-MARKET BRIEF — Wed, Dec 23</title>
+      <link>https://n.instantnews24.net/n/5258</link>
+      <guid isPermaLink="false">instantnews-5258</guid>
+      <pubDate>Wed, 23 Dec 2026 13:05:05 +0000</pubDate>
+      <category>markets</category>
+      <description>Futures: NQ +0.0% · S&amp;P +0.1%
+Oil $82.08 (−2.7%) · Gold $3,613 · 10Y 5.01% · BTC $47,238 (−1.5%)
+📅 US data today (ET):
+08:30 Core PCE Price Index m/m — fcst 0.2% 🔴
+08:30 Final GDP q/q — fcst 4.3% 🔴
+08:30 Final GDP Price Index q/q — fcst 1.9%
+📰 Overnight:
+1️⃣ Tankers reportedly hit mines near Hormuz, Iran claims via Press TV - supply-disruption fears could push oil and energy shares up, broader stock indexes down.
+2️⃣ SpaceX projected at 35% of Nvidia&#x27;s expected $700 billion 2027 sales - supports NVDA and AI chip shares, though customer concentration adds risk.
+3️⃣ US mortgage applications fall 6% with 30-year rate at 7.30% - signals weaker housing demand, a negative for homebuilder and mortgage lender shares.</description>
+    </item>
     <item>
       <title>Democrats ask watchdog to probe US statistics integrity - NPR</title>
       <link>https://n.instantnews24.net/n/5257</link>
@@ -410,14 +427,6 @@ Liquidations of leveraged cryptocurrency positions total $180,000,000 over the p
       <pubDate>Tue, 22 Dec 2026 22:05:04 +0000</pubDate>
       <category>other</category>
       <description>Trump: &#x27;we&#x27;ll see&#x27; when asked if he will approve AI chips export control bill</description>
-    </item>
-    <item>
-      <title>Trump, Israel&#x27;s new Prime Minister Eisenkot start initial in-person discussions</title>
-      <link>https://n.instantnews24.net/n/5208</link>
-      <guid isPermaLink="false">instantnews-5208</guid>
-      <pubDate>Tue, 22 Dec 2026 22:04:03 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Trump, Israel&#x27;s new Prime Minister Eisenkot start initial in-person discussions</description>
     </item>
   </channel>
 </rss>
