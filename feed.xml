@@ -6,9 +6,21 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 23:54:27 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:01:24 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🕯️ Bitcoin&#x27;s daily candle is closed: +6.6% $BTC</title>
+      <link>https://n.instantnews24.net/n/5234</link>
+      <guid isPermaLink="false">instantnews-5234</guid>
+      <pubDate>Wed, 23 Dec 2026 00:01:24 +0000</pubDate>
+      <category>crypto</category>
+      <description>Close: $47,976
+High: $49,500 · Low: $44,587
+Since the move started at 3:25 PM ET: +5.3%, from $45,561
+Most likely driver: Anthropic published 222 cryptography research notes written by Claude, including a review of a proposed upgrade to protect Bitcoin against quantum attacks.
+Does the move hold tomorrow? 👇</description>
+    </item>
     <item>
       <title>BOJ minutes: one member says policy rate now within estimated neutral range, must consider risk future hikes could impact underlying inflation</title>
       <link>https://n.instantnews24.net/n/5233</link>
@@ -409,14 +421,6 @@ ETH +0.82% in the same 13 min</description>
       <pubDate>Tue, 22 Dec 2026 18:26:01 +0000</pubDate>
       <category>geopolitics</category>
       <description>CENTCOM: Commander concluded Middle East trip on Dec. 22, meeting senior civilian, military leaders in Bahrain, Kuwait, Jordan and Israel while visiting deployed US troops</description>
-    </item>
-    <item>
-      <title>Mexico aims to keep Taiwan chips from inflating its US surplus.</title>
-      <link>https://n.instantnews24.net/n/5184</link>
-      <guid isPermaLink="false">instantnews-5184</guid>
-      <pubDate>Tue, 22 Dec 2026 18:19:15 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Mexico aims to keep Taiwan chips from inflating its US surplus.</description>
     </item>
   </channel>
 </rss>
