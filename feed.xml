@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 18:54:12 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 18:56:14 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Senior Israeli official: Parties intend to formulate a joint action plan and move forward from there</title>
+      <link>https://n.instantnews24.net/n/5322</link>
+      <guid isPermaLink="false">instantnews-5322</guid>
+      <pubDate>Wed, 23 Dec 2026 18:56:14 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Senior Israeli official: Parties intend to formulate a joint action plan and move forward from there</description>
+    </item>
+    <item>
+      <title>National Security Advisor Allon will arrive in Washington in the coming weeks for talks with his counterparts</title>
+      <link>https://n.instantnews24.net/n/5321</link>
+      <guid isPermaLink="false">instantnews-5321</guid>
+      <pubDate>Wed, 23 Dec 2026 18:55:13 +0000</pubDate>
+      <category>other</category>
+      <description>National Security Advisor Allon will arrive in Washington in the coming weeks for talks with his counterparts</description>
+    </item>
     <item>
       <title>Israel and US agree after meeting to resume discussions at the Israeli-American Strategic Forum on Iran</title>
       <link>https://n.instantnews24.net/n/5320</link>
@@ -403,22 +419,6 @@ Officials called on people to refuel their cars and hold some emergency cash at 
       <pubDate>Wed, 23 Dec 2026 13:30:47 +0000</pubDate>
       <category>markets</category>
       <description>US Core Durable Goods Actual -0.2% (Forecast 0.4%, Previous 0.5%)</description>
-    </item>
-    <item>
-      <title>US Initial Jobless Claims Actual 181k (Forecast 180k, Previous 181k)</title>
-      <link>https://n.instantnews24.net/n/5272</link>
-      <guid isPermaLink="false">instantnews-5272</guid>
-      <pubDate>Wed, 23 Dec 2026 13:30:47 +0000</pubDate>
-      <category>markets</category>
-      <description>US Initial Jobless Claims Actual 181k (Forecast 180k, Previous 181k)</description>
-    </item>
-    <item>
-      <title>US GDP Price Index Actual 2.1% (Forecast 1.9%, Previous 1.9%)</title>
-      <link>https://n.instantnews24.net/n/5271</link>
-      <guid isPermaLink="false">instantnews-5271</guid>
-      <pubDate>Wed, 23 Dec 2026 13:30:47 +0000</pubDate>
-      <category>markets</category>
-      <description>US GDP Price Index Actual 2.1% (Forecast 1.9%, Previous 1.9%)</description>
     </item>
   </channel>
 </rss>
