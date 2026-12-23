@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 22:47:01 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 23:40:55 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Trump: expect Ukraine and Russia to fully uphold their commitments during ceasefire</title>
+      <link>https://n.instantnews24.net/n/5347</link>
+      <guid isPermaLink="false">instantnews-5347</guid>
+      <pubDate>Wed, 23 Dec 2026 23:40:55 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Trump: expect Ukraine and Russia to fully uphold their commitments during ceasefire</description>
+    </item>
+    <item>
+      <title>Centcom: Ukraine and Russia likely to fully honor ceasefire commitments</title>
+      <link>https://n.instantnews24.net/n/5346</link>
+      <guid isPermaLink="false">instantnews-5346</guid>
+      <pubDate>Wed, 23 Dec 2026 23:34:49 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Centcom: Ukraine and Russia likely to fully honor ceasefire commitments</description>
+    </item>
     <item>
       <title>SK Hynix: To invest 13.4 trln won in AI fund. investment to be made in cash.</title>
       <link>https://n.instantnews24.net/n/5345</link>
@@ -398,22 +414,6 @@ Awards 28.36% of bids at high</description>
       <pubDate>Wed, 23 Dec 2026 16:37:58 +0000</pubDate>
       <category>markets</category>
       <description>Specific change ASML is seeking concerns the company&#x27;s ability to service its hundred-million-dollar machines $ASML $NVDA</description>
-    </item>
-    <item>
-      <title>ASML plans lobbying push against US AI chip bill that targeted Nvidia $NVDA $ASML</title>
-      <link>https://n.instantnews24.net/n/5297</link>
-      <guid isPermaLink="false">instantnews-5297</guid>
-      <pubDate>Wed, 23 Dec 2026 16:36:57 +0000</pubDate>
-      <category>markets</category>
-      <description>ASML plans lobbying push against US AI chip bill that targeted Nvidia $NVDA $ASML</description>
-    </item>
-    <item>
-      <title>UKMTO: Received a report of an incident south of Basra, Iraq. CSO reports that the tanker has been struck by an unknown projectile.</title>
-      <link>https://n.instantnews24.net/n/5296</link>
-      <guid isPermaLink="false">instantnews-5296</guid>
-      <pubDate>Wed, 23 Dec 2026 16:32:53 +0000</pubDate>
-      <category>other</category>
-      <description>UKMTO: Received a report of an incident south of Basra, Iraq. CSO reports that the tanker has been struck by an unknown projectile.</description>
     </item>
   </channel>
 </rss>
