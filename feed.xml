@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 18:56:14 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 19:13:32 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>SpaceX acknowledges deliberately capping speed of Starlink-based communications in Ukraine; slowdowns came in two phases during this fall $SPCX</title>
+      <link>https://n.instantnews24.net/n/5323</link>
+      <guid isPermaLink="false">instantnews-5323</guid>
+      <pubDate>Wed, 23 Dec 2026 19:13:32 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>SpaceX acknowledges deliberately capping speed of Starlink-based communications in Ukraine; slowdowns came in two phases during this fall $SPCX</description>
+    </item>
     <item>
       <title>Senior Israeli official: Parties intend to formulate a joint action plan and move forward from there</title>
       <link>https://n.instantnews24.net/n/5322</link>
@@ -411,14 +419,6 @@ Officials called on people to refuel their cars and hold some emergency cash at 
       <pubDate>Wed, 23 Dec 2026 13:32:49 +0000</pubDate>
       <category>markets</category>
       <description>US GDP QoQ Final Actual 4.3% (Forecast 4.3%, Previous 4.3%)</description>
-    </item>
-    <item>
-      <title>US Core Durable Goods Actual -0.2% (Forecast 0.4%, Previous 0.5%)</title>
-      <link>https://n.instantnews24.net/n/5273</link>
-      <guid isPermaLink="false">instantnews-5273</guid>
-      <pubDate>Wed, 23 Dec 2026 13:30:47 +0000</pubDate>
-      <category>markets</category>
-      <description>US Core Durable Goods Actual -0.2% (Forecast 0.4%, Previous 0.5%)</description>
     </item>
   </channel>
 </rss>
