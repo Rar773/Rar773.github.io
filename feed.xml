@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 01:23:39 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 02:37:09 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Elon Musk says of AI at Anthropic that it &quot;doesn&#x27;t sound like the humans are fully in control.</title>
+      <link>https://n.instantnews24.net/n/5238</link>
+      <guid isPermaLink="false">instantnews-5238</guid>
+      <pubDate>Wed, 23 Dec 2026 02:37:09 +0000</pubDate>
+      <category>other</category>
+      <description>Elon Musk says of AI at Anthropic that it &quot;doesn&#x27;t sound like the humans are fully in control.</description>
+    </item>
     <item>
       <title>Apple $AAPL warns an iPhone security flaw may have been exploited by hackers in an &quot;extremely sophisticated attack.</title>
       <link>https://n.instantnews24.net/n/5237</link>
@@ -413,14 +421,6 @@ ETH +0.82% in the same 13 min</description>
       <pubDate>Tue, 22 Dec 2026 19:17:41 +0000</pubDate>
       <category>other</category>
       <description>Neuralink&#x27;s brain chip designed to restore vision to completely blind people is ready for its first human implant, awaiting FDA approval, Elon Musk says.</description>
-    </item>
-    <item>
-      <title>Anthropic&#x27;s safeguards deemed inadequate for detecting rogue AI agents.</title>
-      <link>https://n.instantnews24.net/n/5188</link>
-      <guid isPermaLink="false">instantnews-5188</guid>
-      <pubDate>Tue, 22 Dec 2026 19:05:23 +0000</pubDate>
-      <category>other</category>
-      <description>Anthropic&#x27;s safeguards deemed inadequate for detecting rogue AI agents.</description>
     </item>
   </channel>
 </rss>
