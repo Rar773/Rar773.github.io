@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 18:34:53 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 18:54:12 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Israel and US agree after meeting to resume discussions at the Israeli-American Strategic Forum on Iran</title>
+      <link>https://n.instantnews24.net/n/5320</link>
+      <guid isPermaLink="false">instantnews-5320</guid>
+      <pubDate>Wed, 23 Dec 2026 18:54:12 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Israel and US agree after meeting to resume discussions at the Israeli-American Strategic Forum on Iran</description>
+    </item>
+    <item>
+      <title>Trump on attack on Iran: &quot;There is nothing urgent&quot;</title>
+      <link>https://n.instantnews24.net/n/5319</link>
+      <guid isPermaLink="false">instantnews-5319</guid>
+      <pubDate>Wed, 23 Dec 2026 18:52:10 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Trump on attack on Iran: &quot;There is nothing urgent&quot;</description>
+    </item>
+    <item>
+      <title>Trump to Israel&#x27;s N12 News: Israel&#x27;s PM Eisenkot is the same as Bibi when it comes to Iran.</title>
+      <link>https://n.instantnews24.net/n/5318</link>
+      <guid isPermaLink="false">instantnews-5318</guid>
+      <pubDate>Wed, 23 Dec 2026 18:51:09 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Trump to Israel&#x27;s N12 News: Israel&#x27;s PM Eisenkot is the same as Bibi when it comes to Iran.</description>
+    </item>
     <item>
       <title>US money-market fund assets up $54.1b for week ended Dec. 22 - iMoneyNet</title>
       <link>https://n.instantnews24.net/n/5317</link>
@@ -395,30 +419,6 @@ Officials called on people to refuel their cars and hold some emergency cash at 
       <pubDate>Wed, 23 Dec 2026 13:30:47 +0000</pubDate>
       <category>markets</category>
       <description>US GDP Price Index Actual 2.1% (Forecast 1.9%, Previous 1.9%)</description>
-    </item>
-    <item>
-      <title>US PCE Price Index MoM Actual 0.1% (Forecast 0%, Previous 0.3%)</title>
-      <link>https://n.instantnews24.net/n/5270</link>
-      <guid isPermaLink="false">instantnews-5270</guid>
-      <pubDate>Wed, 23 Dec 2026 13:30:47 +0000</pubDate>
-      <category>markets</category>
-      <description>US PCE Price Index MoM Actual 0.1% (Forecast 0%, Previous 0.3%)</description>
-    </item>
-    <item>
-      <title>US PCE Price Index YoY Actual 3.8% (Forecast 3.7%, Previous 3.8%)</title>
-      <link>https://n.instantnews24.net/n/5269</link>
-      <guid isPermaLink="false">instantnews-5269</guid>
-      <pubDate>Wed, 23 Dec 2026 13:30:47 +0000</pubDate>
-      <category>markets</category>
-      <description>US PCE Price Index YoY Actual 3.8% (Forecast 3.7%, Previous 3.8%)</description>
-    </item>
-    <item>
-      <title>US Consumer Spending MoM Actual 0.4% (Forecast 0.3%, Previous 0.3%)</title>
-      <link>https://n.instantnews24.net/n/5268</link>
-      <guid isPermaLink="false">instantnews-5268</guid>
-      <pubDate>Wed, 23 Dec 2026 13:30:47 +0000</pubDate>
-      <category>markets</category>
-      <description>US Consumer Spending MoM Actual 0.4% (Forecast 0.3%, Previous 0.3%)</description>
     </item>
   </channel>
 </rss>
