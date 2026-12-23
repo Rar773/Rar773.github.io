@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 14:17:40 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 14:18:41 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Iran army claims vessel carrying gas hit mine in Hormuz</title>
+      <link>https://n.instantnews24.net/n/5280</link>
+      <guid isPermaLink="false">instantnews-5280</guid>
+      <pubDate>Wed, 23 Dec 2026 14:18:41 +0000</pubDate>
+      <category>energy</category>
+      <description>Iran army claims vessel carrying gas hit mine in Hormuz</description>
+    </item>
     <item>
       <title>Finland Air Force: Declines to comment on country of origin of object shot down in Finnish airspace.</title>
       <link>https://n.instantnews24.net/n/5279</link>
@@ -417,14 +425,6 @@ Does the move hold tomorrow? 👇</description>
       <pubDate>Tue, 22 Dec 2026 23:52:25 +0000</pubDate>
       <category>fed</category>
       <description>BOJ minutes: some members see no need for consecutive rate hikes as risk of wage-inflation spiral rising is limited</description>
-    </item>
-    <item>
-      <title>BOJ oct meeting minutes: several members say more time needed to examine economic, price risks and financial conditions</title>
-      <link>https://n.instantnews24.net/n/5230</link>
-      <guid isPermaLink="false">instantnews-5230</guid>
-      <pubDate>Tue, 22 Dec 2026 23:51:25 +0000</pubDate>
-      <category>fed</category>
-      <description>BOJ oct meeting minutes: several members say more time needed to examine economic, price risks and financial conditions</description>
     </item>
   </channel>
 </rss>
