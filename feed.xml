@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 16:27:48 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 16:37:58 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Specific change ASML is seeking concerns the company&#x27;s ability to service its hundred-million-dollar machines $ASML $NVDA</title>
+      <link>https://n.instantnews24.net/n/5298</link>
+      <guid isPermaLink="false">instantnews-5298</guid>
+      <pubDate>Wed, 23 Dec 2026 16:37:58 +0000</pubDate>
+      <category>markets</category>
+      <description>Specific change ASML is seeking concerns the company&#x27;s ability to service its hundred-million-dollar machines $ASML $NVDA</description>
+    </item>
+    <item>
+      <title>ASML plans lobbying push against US AI chip bill that targeted Nvidia $NVDA $ASML</title>
+      <link>https://n.instantnews24.net/n/5297</link>
+      <guid isPermaLink="false">instantnews-5297</guid>
+      <pubDate>Wed, 23 Dec 2026 16:36:57 +0000</pubDate>
+      <category>markets</category>
+      <description>ASML plans lobbying push against US AI chip bill that targeted Nvidia $NVDA $ASML</description>
+    </item>
+    <item>
+      <title>UKMTO: Received a report of an incident south of Basra, Iraq. CSO reports that the tanker has been struck by an unknown projectile.</title>
+      <link>https://n.instantnews24.net/n/5296</link>
+      <guid isPermaLink="false">instantnews-5296</guid>
+      <pubDate>Wed, 23 Dec 2026 16:32:53 +0000</pubDate>
+      <category>other</category>
+      <description>UKMTO: Received a report of an incident south of Basra, Iraq. CSO reports that the tanker has been struck by an unknown projectile.</description>
+    </item>
     <item>
       <title>Canada Foreign Ministry: A drone strike launched on Tuesday by Russia damaged a building housing Government of Canada accommodations in Kyiv.</title>
       <link>https://n.instantnews24.net/n/5295</link>
@@ -402,30 +426,6 @@ Oil $82.08 (−2.7%) · Gold $3,613 · 10Y 5.01% · BTC $47,238 (−1.5%)
       <pubDate>Wed, 23 Dec 2026 08:36:57 +0000</pubDate>
       <category>geopolitics</category>
       <description>China weighs rare earth export curbs in retaliation for us chip legislation</description>
-    </item>
-    <item>
-      <title>ECB&#x27;s Simkus: Timing of further tightening to depend on data.</title>
-      <link>https://n.instantnews24.net/n/5248</link>
-      <guid isPermaLink="false">instantnews-5248</guid>
-      <pubDate>Wed, 23 Dec 2026 08:34:56 +0000</pubDate>
-      <category>fed</category>
-      <description>ECB&#x27;s Simkus: Timing of further tightening to depend on data.</description>
-    </item>
-    <item>
-      <title>ECB&#x27;s Simkus: I don&#x27;t think this is the end of rate hikes.</title>
-      <link>https://n.instantnews24.net/n/5247</link>
-      <guid isPermaLink="false">instantnews-5247</guid>
-      <pubDate>Wed, 23 Dec 2026 08:33:55 +0000</pubDate>
-      <category>fed</category>
-      <description>ECB&#x27;s Simkus: I don&#x27;t think this is the end of rate hikes.</description>
-    </item>
-    <item>
-      <title>Japan said to use 3.9% rate to calculate debt-servicing costs.</title>
-      <link>https://n.instantnews24.net/n/5246</link>
-      <guid isPermaLink="false">instantnews-5246</guid>
-      <pubDate>Wed, 23 Dec 2026 08:20:42 +0000</pubDate>
-      <category>other</category>
-      <description>Japan said to use 3.9% rate to calculate debt-servicing costs.</description>
     </item>
   </channel>
 </rss>
