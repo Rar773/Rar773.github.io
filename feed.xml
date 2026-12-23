@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 19:31:49 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 19:44:01 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Brent crude futures settle at $90.65/bbl, down $3.25, 3.46%</title>
+      <link>https://n.instantnews24.net/n/5329</link>
+      <guid isPermaLink="false">instantnews-5329</guid>
+      <pubDate>Wed, 23 Dec 2026 19:44:01 +0000</pubDate>
+      <category>energy</category>
+      <description>Brent crude futures settle at $90.65/bbl, down $3.25, 3.46%</description>
+    </item>
+    <item>
+      <title>🚨 Afghanistan&#x27;s Ministry of Defence: Forces carried out airstrikes against Pakistani intelligence, groups in Pakistan&#x27;s Khyber Pakhtunkhwa province</title>
+      <link>https://n.instantnews24.net/n/5328</link>
+      <guid isPermaLink="false">instantnews-5328</guid>
+      <pubDate>Wed, 23 Dec 2026 19:38:56 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Afghanistan&#x27;s Ministry of Defence: Forces carried out airstrikes against Pakistani intelligence, groups in Pakistan&#x27;s Khyber Pakhtunkhwa province</description>
+    </item>
     <item>
       <title>NYMEX WTI crude futures settle at $81.29 a barrel, down $3.05, 3.62%</title>
       <link>https://n.instantnews24.net/n/5327</link>
@@ -403,22 +419,6 @@ Officials called on people to refuel their cars and hold some emergency cash at 
       <pubDate>Wed, 23 Dec 2026 14:18:41 +0000</pubDate>
       <category>energy</category>
       <description>Iran army claims vessel carrying gas hit mine in Hormuz</description>
-    </item>
-    <item>
-      <title>Finland Air Force: Declines to comment on country of origin of object shot down in Finnish airspace.</title>
-      <link>https://n.instantnews24.net/n/5279</link>
-      <guid isPermaLink="false">instantnews-5279</guid>
-      <pubDate>Wed, 23 Dec 2026 14:17:40 +0000</pubDate>
-      <category>markets</category>
-      <description>Finland Air Force: Declines to comment on country of origin of object shot down in Finnish airspace.</description>
-    </item>
-    <item>
-      <title>US short-term interest-rate futures little changed after economic data, traders keep bets on January Fed rate hike.</title>
-      <link>https://n.instantnews24.net/n/5278</link>
-      <guid isPermaLink="false">instantnews-5278</guid>
-      <pubDate>Wed, 23 Dec 2026 13:32:49 +0000</pubDate>
-      <category>fed</category>
-      <description>US short-term interest-rate futures little changed after economic data, traders keep bets on January Fed rate hike.</description>
     </item>
   </channel>
 </rss>
