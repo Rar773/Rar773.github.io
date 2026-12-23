@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 21:25:41 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:38:54 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Trump on China Agreement: We will have some positive &quot;increases&quot;.</title>
+      <link>https://n.instantnews24.net/n/5341</link>
+      <guid isPermaLink="false">instantnews-5341</guid>
+      <pubDate>Wed, 23 Dec 2026 21:38:54 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Trump on China Agreement: We will have some positive &quot;increases&quot;.</description>
+    </item>
     <item>
       <title>Trump: China has agreed to more purchases of farm products</title>
       <link>https://n.instantnews24.net/n/5340</link>
@@ -409,14 +417,6 @@ US to sell $70 bln of 5-Year Notes on December 28, to settle on December 31</des
       <pubDate>Wed, 23 Dec 2026 16:01:23 +0000</pubDate>
       <category>markets</category>
       <description>US to sell $70 bln 5-Year Notes on December 28, to settle on December 31; 5-Year Notes auction on Dec 28 could lead to unscheduled reopening of 7-Year Notes if high yield at auction is between 4.500%-4.624%</description>
-    </item>
-    <item>
-      <title>EIA Crude Cushing Inventories Actual 1.218M (Forecast -, Previous -0.257M)</title>
-      <link>https://n.instantnews24.net/n/5291</link>
-      <guid isPermaLink="false">instantnews-5291</guid>
-      <pubDate>Wed, 23 Dec 2026 15:33:55 +0000</pubDate>
-      <category>markets</category>
-      <description>EIA Crude Cushing Inventories Actual 1.218M (Forecast -, Previous -0.257M)</description>
     </item>
   </channel>
 </rss>
