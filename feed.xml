@@ -6,9 +6,49 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 20:58:15 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:07:24 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>North Korea: Will consider measures to respond to Japan&#x27;s neo-militarism</title>
+      <link>https://n.instantnews24.net/n/5338</link>
+      <guid isPermaLink="false">instantnews-5338</guid>
+      <pubDate>Wed, 23 Dec 2026 21:07:24 +0000</pubDate>
+      <category>other</category>
+      <description>North Korea: Will consider measures to respond to Japan&#x27;s neo-militarism</description>
+    </item>
+    <item>
+      <title>Micron reports a 9.6% passive stake in Wolfspeed as of Dec 18, 2026 - SEC Filing. $MU</title>
+      <link>https://n.instantnews24.net/n/5337</link>
+      <guid isPermaLink="false">instantnews-5337</guid>
+      <pubDate>Wed, 23 Dec 2026 21:04:20 +0000</pubDate>
+      <category>markets</category>
+      <description>Micron reports a 9.6% passive stake in Wolfspeed as of Dec 18, 2026 - SEC Filing. $MU</description>
+    </item>
+    <item>
+      <title>OpenAI CEO Sam Altman urges US government to cap how far AI can surpass human intelligence, saying models are now &quot;smarter than people</title>
+      <link>https://n.instantnews24.net/n/5336</link>
+      <guid isPermaLink="false">instantnews-5336</guid>
+      <pubDate>Wed, 23 Dec 2026 21:03:05 +0000</pubDate>
+      <category>other</category>
+      <description>OpenAI CEO Sam Altman urges US government to cap how far AI can surpass human intelligence, saying models are now &quot;smarter than people</description>
+    </item>
+    <item>
+      <title>Russia and Ukraine start a 48-hour holiday truce</title>
+      <link>https://n.instantnews24.net/n/5335</link>
+      <guid isPermaLink="false">instantnews-5335</guid>
+      <pubDate>Wed, 23 Dec 2026 21:02:19 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Russia and Ukraine start a 48-hour holiday truce</description>
+    </item>
+    <item>
+      <title>OpenAI&#x27;s Altman: Eventually, agency will have to place limits on AI.</title>
+      <link>https://n.instantnews24.net/n/5334</link>
+      <guid isPermaLink="false">instantnews-5334</guid>
+      <pubDate>Wed, 23 Dec 2026 21:01:17 +0000</pubDate>
+      <category>other</category>
+      <description>OpenAI&#x27;s Altman: Eventually, agency will have to place limits on AI.</description>
+    </item>
     <item>
       <title>OpenAI&#x27;s Sam Altman: OpenAI&#x27;s commitment to safety does not depend on whether or how governments regulate AI</title>
       <link>https://n.instantnews24.net/n/5333</link>
@@ -377,46 +417,6 @@ US to sell $70 bln of 5-Year Notes on December 28, to settle on December 31</des
       <pubDate>Wed, 23 Dec 2026 15:30:52 +0000</pubDate>
       <category>markets</category>
       <description>EIA Crude Oil Inventories Actual 0.828M (Forecast -1M, Previous -2.074M)</description>
-    </item>
-    <item>
-      <title>Kuwait: Thwarted planned attack on vital institutions - KUNA</title>
-      <link>https://n.instantnews24.net/n/5288</link>
-      <guid isPermaLink="false">instantnews-5288</guid>
-      <pubDate>Wed, 23 Dec 2026 15:30:52 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Kuwait: Thwarted planned attack on vital institutions - KUNA</description>
-    </item>
-    <item>
-      <title>EIA Gasoline Inventories Actual 0.877M (Forecast 2M, Previous 3.109M)</title>
-      <link>https://n.instantnews24.net/n/5287</link>
-      <guid isPermaLink="false">instantnews-5287</guid>
-      <pubDate>Wed, 23 Dec 2026 15:30:52 +0000</pubDate>
-      <category>markets</category>
-      <description>EIA Gasoline Inventories Actual 0.877M (Forecast 2M, Previous 3.109M)</description>
-    </item>
-    <item>
-      <title>SpaceX $SPCX jumps 5.50% in first 30 minutes of trading today, reclaiming $155 after Elon Musk&#x27;s company lands its first-ever Starship rocket double catch.</title>
-      <link>https://n.instantnews24.net/n/5286</link>
-      <guid isPermaLink="false">instantnews-5286</guid>
-      <pubDate>Wed, 23 Dec 2026 15:07:46 +0000</pubDate>
-      <category>markets</category>
-      <description>SpaceX $SPCX jumps 5.50% in first 30 minutes of trading today, reclaiming $155 after Elon Musk&#x27;s company lands its first-ever Starship rocket double catch.</description>
-    </item>
-    <item>
-      <title>French presidential election first round set for April 11 - Elysee</title>
-      <link>https://n.instantnews24.net/n/5285</link>
-      <guid isPermaLink="false">instantnews-5285</guid>
-      <pubDate>Wed, 23 Dec 2026 15:03:25 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Second round on April 25</description>
-    </item>
-    <item>
-      <title>US New Home Sales Change MoM Actual -11.1% (Forecast -7.3%, Previous 14.2%)</title>
-      <link>https://n.instantnews24.net/n/5284</link>
-      <guid isPermaLink="false">instantnews-5284</guid>
-      <pubDate>Wed, 23 Dec 2026 15:00:22 +0000</pubDate>
-      <category>markets</category>
-      <description>US New Home Sales Change MoM Actual -11.1% (Forecast -7.3%, Previous 14.2%)</description>
     </item>
   </channel>
 </rss>
