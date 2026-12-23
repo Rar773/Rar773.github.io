@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 19:13:32 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 19:24:42 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Zelenskiy: Ukraine has proposed to Trump administration extending Ukraine-Russia ceasefire beyond January 8</title>
+      <link>https://n.instantnews24.net/n/5324</link>
+      <guid isPermaLink="false">instantnews-5324</guid>
+      <pubDate>Wed, 23 Dec 2026 19:24:42 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Zelenskiy: Ukraine has proposed to Trump administration extending Ukraine-Russia ceasefire beyond January 8</description>
+    </item>
     <item>
       <title>SpaceX acknowledges deliberately capping speed of Starlink-based communications in Ukraine; slowdowns came in two phases during this fall $SPCX</title>
       <link>https://n.instantnews24.net/n/5323</link>
@@ -411,14 +419,6 @@ Officials called on people to refuel their cars and hold some emergency cash at 
       <pubDate>Wed, 23 Dec 2026 13:32:49 +0000</pubDate>
       <category>markets</category>
       <description>US GDP Deflator SA Final Actual 2.0% (Forecast -, Previous 1.8%)</description>
-    </item>
-    <item>
-      <title>US GDP QoQ Final Actual 4.3% (Forecast 4.3%, Previous 4.3%)</title>
-      <link>https://n.instantnews24.net/n/5274</link>
-      <guid isPermaLink="false">instantnews-5274</guid>
-      <pubDate>Wed, 23 Dec 2026 13:32:49 +0000</pubDate>
-      <category>markets</category>
-      <description>US GDP QoQ Final Actual 4.3% (Forecast 4.3%, Previous 4.3%)</description>
     </item>
   </channel>
 </rss>
