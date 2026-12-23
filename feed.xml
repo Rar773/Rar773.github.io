@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 18:05:25 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 18:19:38 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Oil export operations through Iraq&#x27;s southern terminals continue despite attacks on tankers - Oil and Port Sources</title>
+      <link>https://n.instantnews24.net/n/5313</link>
+      <guid isPermaLink="false">instantnews-5313</guid>
+      <pubDate>Wed, 23 Dec 2026 18:19:38 +0000</pubDate>
+      <category>energy</category>
+      <description>Oil export operations through Iraq&#x27;s southern terminals continue despite attacks on tankers - Oil and Port Sources</description>
+    </item>
     <item>
       <title>US 5Yr Note Auction</title>
       <link>https://n.instantnews24.net/n/5312</link>
@@ -411,14 +419,6 @@ Officials called on people to refuel their cars and hold some emergency cash at 
       <pubDate>Wed, 23 Dec 2026 13:30:47 +0000</pubDate>
       <category>markets</category>
       <description>US Continued Jobless Claims Actual 1.652M (Forecast 1.68M, Previous 1.683M)</description>
-    </item>
-    <item>
-      <title>US Personal Income MoM Actual 0.3% (Forecast 0.3%, Previous 0.7%)</title>
-      <link>https://n.instantnews24.net/n/5263</link>
-      <guid isPermaLink="false">instantnews-5263</guid>
-      <pubDate>Wed, 23 Dec 2026 13:30:47 +0000</pubDate>
-      <category>markets</category>
-      <description>US Personal Income MoM Actual 0.3% (Forecast 0.3%, Previous 0.7%)</description>
     </item>
   </channel>
 </rss>
