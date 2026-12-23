@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 04:41:08 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 06:19:46 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Japan government expects food sales tax cut to lower consumer inflation by 1.5 percentage points in fy2027.</title>
+      <link>https://n.instantnews24.net/n/5240</link>
+      <guid isPermaLink="false">instantnews-5240</guid>
+      <pubDate>Wed, 23 Dec 2026 06:19:46 +0000</pubDate>
+      <category>other</category>
+      <description>Japan government expects food sales tax cut to lower consumer inflation by 1.5 percentage points in fy2027.</description>
+    </item>
     <item>
       <title>Cash runs out at some Canadian bank branches days after government urged citizens to hold an emergency cash reserve in case of an AI cyberattack</title>
       <link>https://n.instantnews24.net/n/5239</link>
@@ -413,14 +421,6 @@ ETH +0.82% in the same 13 min</description>
       <pubDate>Tue, 22 Dec 2026 19:23:54 +0000</pubDate>
       <category>other</category>
       <description>OpenAI issues update on approach to safety cases, requires safety cases for all research inference jobs.</description>
-    </item>
-    <item>
-      <title>Trump to Axios&#x27; Ravid about Israel&#x27;s PM Eisankot Meeting: &quot;I feel good about the meeting. There is a lot of good spirit - Phone Interview.</title>
-      <link>https://n.instantnews24.net/n/5190</link>
-      <guid isPermaLink="false">instantnews-5190</guid>
-      <pubDate>Tue, 22 Dec 2026 19:20:51 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Trump to Axios&#x27; Ravid about Israel&#x27;s PM Eisankot Meeting: &quot;I feel good about the meeting. There is a lot of good spirit - Phone Interview.</description>
     </item>
   </channel>
 </rss>
