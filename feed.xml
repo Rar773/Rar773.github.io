@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 16:42:02 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 17:00:20 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>EIA Natural Gas Change BCF Actual -101B (Forecast -101B, Previous -55B)</title>
+      <link>https://n.instantnews24.net/n/5301</link>
+      <guid isPermaLink="false">instantnews-5301</guid>
+      <pubDate>Wed, 23 Dec 2026 17:00:20 +0000</pubDate>
+      <category>markets</category>
+      <description>EIA Natural Gas Change BCF Actual -101B (Forecast -101B, Previous -55B)</description>
+    </item>
+    <item>
+      <title>Ripple, XRP Ledger Foundation complete successful test of quantum-resistant digital signatures $XRP</title>
+      <link>https://n.instantnews24.net/n/5300</link>
+      <guid isPermaLink="false">instantnews-5300</guid>
+      <pubDate>Wed, 23 Dec 2026 16:53:15 +0000</pubDate>
+      <category>crypto</category>
+      <description>XRP Ledger aims to fully transition to quantum-resistant security in 2027.</description>
+    </item>
     <item>
       <title>US plans for possible Cuba strikes</title>
       <link>https://n.instantnews24.net/n/5299</link>
@@ -410,22 +426,6 @@ Oil $82.08 (−2.7%) · Gold $3,613 · 10Y 5.01% · BTC $47,238 (−1.5%)
       <pubDate>Wed, 23 Dec 2026 09:16:36 +0000</pubDate>
       <category>geopolitics</category>
       <description>Trump: US should only be shielding Blackwell, and future elite chips; should sell China everything else</description>
-    </item>
-    <item>
-      <title>Possible Chinese retaliatory measures include a total ban on exports of rare earths</title>
-      <link>https://n.instantnews24.net/n/5251</link>
-      <guid isPermaLink="false">instantnews-5251</guid>
-      <pubDate>Wed, 23 Dec 2026 08:36:57 +0000</pubDate>
-      <category>other</category>
-      <description>Possible Chinese retaliatory measures include a total ban on exports of rare earths</description>
-    </item>
-    <item>
-      <title>China has floated asserting jurisdiction over foreign-made chipmaking equipment containing Chinese rare earths</title>
-      <link>https://n.instantnews24.net/n/5250</link>
-      <guid isPermaLink="false">instantnews-5250</guid>
-      <pubDate>Wed, 23 Dec 2026 08:36:57 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China has floated asserting jurisdiction over foreign-made chipmaking equipment containing Chinese rare earths</description>
     </item>
   </channel>
 </rss>
