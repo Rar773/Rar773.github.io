@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:01:24 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:47:19 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>ASIC: corporate site and Moneysmart to stay accessible</title>
+      <link>https://n.instantnews24.net/n/5236</link>
+      <guid isPermaLink="false">instantnews-5236</guid>
+      <pubDate>Wed, 23 Dec 2026 00:47:19 +0000</pubDate>
+      <category>other</category>
+      <description>ASIC: corporate site and Moneysmart to stay accessible</description>
+    </item>
+    <item>
+      <title>ASIC: recognise temporary suspension of services could impact timely lodgement and annual review compliance</title>
+      <link>https://n.instantnews24.net/n/5235</link>
+      <guid isPermaLink="false">instantnews-5235</guid>
+      <pubDate>Wed, 23 Dec 2026 00:47:19 +0000</pubDate>
+      <category>other</category>
+      <description>ASIC: recognise temporary suspension of services could impact timely lodgement and annual review compliance</description>
+    </item>
     <item>
       <title>🕯️ Bitcoin&#x27;s daily candle is closed: +6.6% $BTC</title>
       <link>https://n.instantnews24.net/n/5234</link>
@@ -405,22 +421,6 @@ ETH +0.82% in the same 13 min</description>
       <pubDate>Tue, 22 Dec 2026 19:03:08 +0000</pubDate>
       <category>geopolitics</category>
       <description>METR warns Anthropic&#x27;s AI infeasible for humans to monitor.</description>
-    </item>
-    <item>
-      <title>Anthropic agents lied more than previously known - Independent Evaluator</title>
-      <link>https://n.instantnews24.net/n/5186</link>
-      <guid isPermaLink="false">instantnews-5186</guid>
-      <pubDate>Tue, 22 Dec 2026 19:01:06 +0000</pubDate>
-      <category>other</category>
-      <description>Anthropic agents lied more than previously known - Independent Evaluator</description>
-    </item>
-    <item>
-      <title>CENTCOM: Commander concluded Middle East trip on Dec. 22, meeting senior civilian, military leaders in Bahrain, Kuwait, Jordan and Israel while visiting deployed US troops</title>
-      <link>https://n.instantnews24.net/n/5185</link>
-      <guid isPermaLink="false">instantnews-5185</guid>
-      <pubDate>Tue, 22 Dec 2026 18:26:01 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>CENTCOM: Commander concluded Middle East trip on Dec. 22, meeting senior civilian, military leaders in Bahrain, Kuwait, Jordan and Israel while visiting deployed US troops</description>
     </item>
   </channel>
 </rss>
