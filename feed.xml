@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 21:38:54 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:49:04 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Trump: Taking out more oil from the Hormuz Strait than before the war</title>
+      <link>https://n.instantnews24.net/n/5342</link>
+      <guid isPermaLink="false">instantnews-5342</guid>
+      <pubDate>Wed, 23 Dec 2026 21:49:04 +0000</pubDate>
+      <category>energy</category>
+      <description>Trump: Taking out more oil from the Hormuz Strait than before the war</description>
+    </item>
     <item>
       <title>Trump on China Agreement: We will have some positive &quot;increases&quot;.</title>
       <link>https://n.instantnews24.net/n/5341</link>
@@ -409,14 +417,6 @@ Awards 28.36% of bids at high</description>
 US to sell $82 bln of 6-Month Bills on December 28, to settle on December 31
 US to sell $69 bln of 2-Year Notes on December 28, to settle on December 31
 US to sell $70 bln of 5-Year Notes on December 28, to settle on December 31</description>
-    </item>
-    <item>
-      <title>US to sell $70 bln 5-Year Notes on December 28, to settle on December 31; 5-Year Notes auction on Dec 28 could lead to unscheduled reopening of 7-Year Notes if high yield at auction is between 4.500%-4.624%</title>
-      <link>https://n.instantnews24.net/n/5292</link>
-      <guid isPermaLink="false">instantnews-5292</guid>
-      <pubDate>Wed, 23 Dec 2026 16:01:23 +0000</pubDate>
-      <category>markets</category>
-      <description>US to sell $70 bln 5-Year Notes on December 28, to settle on December 31; 5-Year Notes auction on Dec 28 could lead to unscheduled reopening of 7-Year Notes if high yield at auction is between 4.500%-4.624%</description>
     </item>
   </channel>
 </rss>
