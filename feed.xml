@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 06:19:46 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 07:01:27 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Japan to cap long-term and super-long bond issuance at current levels in fiscal 2027</title>
+      <link>https://n.instantnews24.net/n/5241</link>
+      <guid isPermaLink="false">instantnews-5241</guid>
+      <pubDate>Wed, 23 Dec 2026 07:01:27 +0000</pubDate>
+      <category>markets</category>
+      <description>Japan to cap long-term and super-long bond issuance at current levels in fiscal 2027</description>
+    </item>
     <item>
       <title>Japan government expects food sales tax cut to lower consumer inflation by 1.5 percentage points in fy2027.</title>
       <link>https://n.instantnews24.net/n/5240</link>
@@ -413,14 +421,6 @@ ETH +0.82% in the same 13 min</description>
       <pubDate>Tue, 22 Dec 2026 19:32:02 +0000</pubDate>
       <category>energy</category>
       <description>NYMEX WTI crude Feb. futures settle at $84.34 a barrel, up $2.67, 3.27%.</description>
-    </item>
-    <item>
-      <title>OpenAI issues update on approach to safety cases, requires safety cases for all research inference jobs.</title>
-      <link>https://n.instantnews24.net/n/5191</link>
-      <guid isPermaLink="false">instantnews-5191</guid>
-      <pubDate>Tue, 22 Dec 2026 19:23:54 +0000</pubDate>
-      <category>other</category>
-      <description>OpenAI issues update on approach to safety cases, requires safety cases for all research inference jobs.</description>
     </item>
   </channel>
 </rss>
