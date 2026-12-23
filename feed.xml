@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 10:55:47 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:00:18 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>US MBA Mortgage Applications Actual -6% (Forecast -, Previous -0.9%)</title>
+      <link>https://n.instantnews24.net/n/5255</link>
+      <guid isPermaLink="false">instantnews-5255</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:18 +0000</pubDate>
+      <category>markets</category>
+      <description>US MBA Mortgage Applications Actual -6% (Forecast -, Previous -0.9%)</description>
+    </item>
     <item>
       <title>SpaceX $SPCX, led by Elon Musk, projected to make up 35% of Nvidia&#x27;s expected $700 billion in 2027 sales. $NVDA</title>
       <link>https://n.instantnews24.net/n/5254</link>
@@ -410,14 +418,6 @@ Liquidations of leveraged cryptocurrency positions total $180,000,000 over the p
       <pubDate>Tue, 22 Dec 2026 21:57:31 +0000</pubDate>
       <category>crypto</category>
       <description>Bitcoin jumps to $48,000 as $ETH climbs above $1,550 $BTC</description>
-    </item>
-    <item>
-      <title>UKMTO: Received time-late report that a tanker was struck by an unknown projectile on the starboard side in the vicinity of Basrah Oil Terminal in Iraq</title>
-      <link>https://n.instantnews24.net/n/5205</link>
-      <guid isPermaLink="false">instantnews-5205</guid>
-      <pubDate>Tue, 22 Dec 2026 21:49:46 +0000</pubDate>
-      <category>energy</category>
-      <description>UKMTO: Received time-late report that a tanker was struck by an unknown projectile on the starboard side in the vicinity of Basrah Oil Terminal in Iraq</description>
     </item>
   </channel>
 </rss>
