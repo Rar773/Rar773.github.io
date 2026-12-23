@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 21:49:04 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 22:05:20 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Veritone offers 70.38 million shares of common stock by selling shareholders: SEC filing</title>
+      <link>https://n.instantnews24.net/n/5344</link>
+      <guid isPermaLink="false">instantnews-5344</guid>
+      <pubDate>Wed, 23 Dec 2026 22:05:20 +0000</pubDate>
+      <category>markets</category>
+      <description>Veritone offers 70.38 million shares of common stock by selling shareholders: SEC filing</description>
+    </item>
+    <item>
+      <title>Trump signs US agriculture bill into law</title>
+      <link>https://n.instantnews24.net/n/5343</link>
+      <guid isPermaLink="false">instantnews-5343</guid>
+      <pubDate>Wed, 23 Dec 2026 22:03:18 +0000</pubDate>
+      <category>other</category>
+      <description>Trump signs US agriculture bill into law</description>
+    </item>
     <item>
       <title>Trump: Taking out more oil from the Hormuz Strait than before the war</title>
       <link>https://n.instantnews24.net/n/5342</link>
@@ -398,25 +414,6 @@ Awards 28.36% of bids at high</description>
       <pubDate>Wed, 23 Dec 2026 16:27:48 +0000</pubDate>
       <category>geopolitics</category>
       <description>Canada Foreign Ministry: A drone strike launched on Tuesday by Russia damaged a building housing Government of Canada accommodations in Kyiv.</description>
-    </item>
-    <item>
-      <title>Third oil tanker attacked off Iraq&#x27;s Basra port - Security and port sources</title>
-      <link>https://n.instantnews24.net/n/5294</link>
-      <guid isPermaLink="false">instantnews-5294</guid>
-      <pubDate>Wed, 23 Dec 2026 16:26:47 +0000</pubDate>
-      <category>energy</category>
-      <description>Third oil tanker attacked off Iraq&#x27;s Basra port - Security and port sources</description>
-    </item>
-    <item>
-      <title>US Treasury Auction Schedule</title>
-      <link>https://n.instantnews24.net/n/5293</link>
-      <guid isPermaLink="false">instantnews-5293</guid>
-      <pubDate>Wed, 23 Dec 2026 16:01:24 +0000</pubDate>
-      <category>markets</category>
-      <description>US to sell $95 bln of 3-Month Bills on December 28, to settle on December 31
-US to sell $82 bln of 6-Month Bills on December 28, to settle on December 31
-US to sell $69 bln of 2-Year Notes on December 28, to settle on December 31
-US to sell $70 bln of 5-Year Notes on December 28, to settle on December 31</description>
     </item>
   </channel>
 </rss>
