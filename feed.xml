@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 22:05:20 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 22:47:01 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>SK Hynix: To invest 13.4 trln won in AI fund. investment to be made in cash.</title>
+      <link>https://n.instantnews24.net/n/5345</link>
+      <guid isPermaLink="false">instantnews-5345</guid>
+      <pubDate>Wed, 23 Dec 2026 22:47:01 +0000</pubDate>
+      <category>other</category>
+      <description>SK Hynix: To invest 13.4 trln won in AI fund. investment to be made in cash.</description>
+    </item>
     <item>
       <title>Veritone offers 70.38 million shares of common stock by selling shareholders: SEC filing</title>
       <link>https://n.instantnews24.net/n/5344</link>
@@ -406,14 +414,6 @@ Awards 28.36% of bids at high</description>
       <pubDate>Wed, 23 Dec 2026 16:32:53 +0000</pubDate>
       <category>other</category>
       <description>UKMTO: Received a report of an incident south of Basra, Iraq. CSO reports that the tanker has been struck by an unknown projectile.</description>
-    </item>
-    <item>
-      <title>Canada Foreign Ministry: A drone strike launched on Tuesday by Russia damaged a building housing Government of Canada accommodations in Kyiv.</title>
-      <link>https://n.instantnews24.net/n/5295</link>
-      <guid isPermaLink="false">instantnews-5295</guid>
-      <pubDate>Wed, 23 Dec 2026 16:27:48 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Canada Foreign Ministry: A drone strike launched on Tuesday by Russia damaged a building housing Government of Canada accommodations in Kyiv.</description>
     </item>
   </channel>
 </rss>
