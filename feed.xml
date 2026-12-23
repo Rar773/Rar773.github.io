@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 12:05:23 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:52:09 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Democrats ask watchdog to probe US statistics integrity - NPR</title>
+      <link>https://n.instantnews24.net/n/5257</link>
+      <guid isPermaLink="false">instantnews-5257</guid>
+      <pubDate>Wed, 23 Dec 2026 12:52:09 +0000</pubDate>
+      <category>other</category>
+      <description>Democrats ask watchdog to probe US statistics integrity - NPR</description>
+    </item>
     <item>
       <title>US MBA 30-Yr Mortgage Rate Actual 7.30% (Forecast -, Previous 7.32%)</title>
       <link>https://n.instantnews24.net/n/5256</link>
@@ -410,14 +418,6 @@ Liquidations of leveraged cryptocurrency positions total $180,000,000 over the p
       <pubDate>Tue, 22 Dec 2026 22:04:03 +0000</pubDate>
       <category>geopolitics</category>
       <description>Trump, Israel&#x27;s new Prime Minister Eisenkot start initial in-person discussions</description>
-    </item>
-    <item>
-      <title>IMF: Ukraine&#x27;s economic rebound delayed by a year amid extended conflict</title>
-      <link>https://n.instantnews24.net/n/5207</link>
-      <guid isPermaLink="false">instantnews-5207</guid>
-      <pubDate>Tue, 22 Dec 2026 22:02:01 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>IMF: Ukraine&#x27;s economic rebound delayed by a year amid extended conflict</description>
     </item>
   </channel>
 </rss>
