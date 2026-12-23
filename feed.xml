@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 16:37:58 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 16:42:02 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>US plans for possible Cuba strikes</title>
+      <link>https://n.instantnews24.net/n/5299</link>
+      <guid isPermaLink="false">instantnews-5299</guid>
+      <pubDate>Wed, 23 Dec 2026 16:42:02 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>US plans for possible Cuba strikes</description>
+    </item>
     <item>
       <title>Specific change ASML is seeking concerns the company&#x27;s ability to service its hundred-million-dollar machines $ASML $NVDA</title>
       <link>https://n.instantnews24.net/n/5298</link>
@@ -418,14 +426,6 @@ Oil $82.08 (−2.7%) · Gold $3,613 · 10Y 5.01% · BTC $47,238 (−1.5%)
       <pubDate>Wed, 23 Dec 2026 08:36:57 +0000</pubDate>
       <category>geopolitics</category>
       <description>China has floated asserting jurisdiction over foreign-made chipmaking equipment containing Chinese rare earths</description>
-    </item>
-    <item>
-      <title>China weighs rare earth export curbs in retaliation for us chip legislation</title>
-      <link>https://n.instantnews24.net/n/5249</link>
-      <guid isPermaLink="false">instantnews-5249</guid>
-      <pubDate>Wed, 23 Dec 2026 08:36:57 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China weighs rare earth export curbs in retaliation for us chip legislation</description>
     </item>
   </channel>
 </rss>
