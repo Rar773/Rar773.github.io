@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 19:24:42 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 19:31:49 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>NYMEX WTI crude futures settle at $81.29 a barrel, down $3.05, 3.62%</title>
+      <link>https://n.instantnews24.net/n/5327</link>
+      <guid isPermaLink="false">instantnews-5327</guid>
+      <pubDate>Wed, 23 Dec 2026 19:31:49 +0000</pubDate>
+      <category>energy</category>
+      <description>NYMEX WTI crude futures settle at $81.29 a barrel, down $3.05, 3.62%</description>
+    </item>
+    <item>
+      <title>China weighs total ban on rare earth exports to the US after Congress passes bill limiting Chinese access to advanced AI chips</title>
+      <link>https://n.instantnews24.net/n/5326</link>
+      <guid isPermaLink="false">instantnews-5326</guid>
+      <pubDate>Wed, 23 Dec 2026 19:29:28 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China weighs total ban on rare earth exports to the US after Congress passes bill limiting Chinese access to advanced AI chips</description>
+    </item>
+    <item>
+      <title>Trump: Asked Russia not to attack Ukraine; asked Russians not to escalate before Christmas</title>
+      <link>https://n.instantnews24.net/n/5325</link>
+      <guid isPermaLink="false">instantnews-5325</guid>
+      <pubDate>Wed, 23 Dec 2026 19:26:44 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Trump: Asked Russia not to attack Ukraine; asked Russians not to escalate before Christmas</description>
+    </item>
     <item>
       <title>Zelenskiy: Ukraine has proposed to Trump administration extending Ukraine-Russia ceasefire beyond January 8</title>
       <link>https://n.instantnews24.net/n/5324</link>
@@ -395,30 +419,6 @@ Officials called on people to refuel their cars and hold some emergency cash at 
       <pubDate>Wed, 23 Dec 2026 13:32:49 +0000</pubDate>
       <category>fed</category>
       <description>US short-term interest-rate futures little changed after economic data, traders keep bets on January Fed rate hike.</description>
-    </item>
-    <item>
-      <title>US PCE Prices Final Actual 2.2% (Forecast -, Previous 2.1%)</title>
-      <link>https://n.instantnews24.net/n/5277</link>
-      <guid isPermaLink="false">instantnews-5277</guid>
-      <pubDate>Wed, 23 Dec 2026 13:32:49 +0000</pubDate>
-      <category>markets</category>
-      <description>US PCE Prices Final Actual 2.2% (Forecast -, Previous 2.1%)</description>
-    </item>
-    <item>
-      <title>US Core PCE Prices Final Actual 2.6% (Forecast 2.5%, Previous 2.5%)</title>
-      <link>https://n.instantnews24.net/n/5276</link>
-      <guid isPermaLink="false">instantnews-5276</guid>
-      <pubDate>Wed, 23 Dec 2026 13:32:49 +0000</pubDate>
-      <category>markets</category>
-      <description>US Core PCE Prices Final Actual 2.6% (Forecast 2.5%, Previous 2.5%)</description>
-    </item>
-    <item>
-      <title>US GDP Deflator SA Final Actual 2.0% (Forecast -, Previous 1.8%)</title>
-      <link>https://n.instantnews24.net/n/5275</link>
-      <guid isPermaLink="false">instantnews-5275</guid>
-      <pubDate>Wed, 23 Dec 2026 13:32:49 +0000</pubDate>
-      <category>markets</category>
-      <description>US GDP Deflator SA Final Actual 2.0% (Forecast -, Previous 1.8%)</description>
     </item>
   </channel>
 </rss>
