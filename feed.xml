@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 17:45:02 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 18:01:21 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>WI 5 Yr tips yield about 2.725% before $24 billion auction</title>
+      <link>https://n.instantnews24.net/n/5310</link>
+      <guid isPermaLink="false">instantnews-5310</guid>
+      <pubDate>Wed, 23 Dec 2026 18:01:21 +0000</pubDate>
+      <category>markets</category>
+      <description>WI 5 Yr tips yield about 2.725% before $24 billion auction</description>
+    </item>
+    <item>
+      <title>Libya&#x27;s NOC Chairman: Hamada oil field operations resumed.</title>
+      <link>https://n.instantnews24.net/n/5309</link>
+      <guid isPermaLink="false">instantnews-5309</guid>
+      <pubDate>Wed, 23 Dec 2026 18:00:19 +0000</pubDate>
+      <category>energy</category>
+      <description>Libya&#x27;s NOC Chairman: Hamada oil field operations resumed.</description>
+    </item>
     <item>
       <title>UAE royal Sheikh Tahnoon has left World Liberty Financial $WLFI, President Trump&#x27;s crypto venture.</title>
       <link>https://n.instantnews24.net/n/5308</link>
@@ -397,26 +413,6 @@ Officials called on people to refuel their cars and hold some emergency cash at 
       <pubDate>Wed, 23 Dec 2026 13:30:47 +0000</pubDate>
       <category>other</category>
       <description>IDF Chief hints at possible near-term &#x27;decisive&#x27; missions.</description>
-    </item>
-    <item>
-      <title>US PCE inflation (November): core 0.2% m/m, 3.4% y/y</title>
-      <link>https://n.instantnews24.net/n/5260</link>
-      <guid isPermaLink="false">instantnews-5260</guid>
-      <pubDate>Wed, 23 Dec 2026 13:30:17 +0000</pubDate>
-      <category>markets</category>
-      <description>Core PCE m/m: 0.2% (forecast 0.2%, previous 0.3%)
-Core PCE y/y: 3.4% (previous 3.3%)
-PCE m/m: 0.1% (previous 0.3%)
-PCE y/y: 3.8% (previous 3.8%)
-= Core in line with forecast</description>
-    </item>
-    <item>
-      <title>Two oil tankers attacked off Basra port - Iraq&#x27;s State News Agency citing Security Information Service</title>
-      <link>https://n.instantnews24.net/n/5259</link>
-      <guid isPermaLink="false">instantnews-5259</guid>
-      <pubDate>Wed, 23 Dec 2026 13:25:42 +0000</pubDate>
-      <category>energy</category>
-      <description>Two oil tankers attacked off Basra port - Iraq&#x27;s State News Agency citing Security Information Service</description>
     </item>
   </channel>
 </rss>
