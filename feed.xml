@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 12:00:18 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:05:23 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>US MBA 30-Yr Mortgage Rate Actual 7.30% (Forecast -, Previous 7.32%)</title>
+      <link>https://n.instantnews24.net/n/5256</link>
+      <guid isPermaLink="false">instantnews-5256</guid>
+      <pubDate>Wed, 23 Dec 2026 12:05:23 +0000</pubDate>
+      <category>markets</category>
+      <description>US MBA 30-Yr Mortgage Rate Actual 7.30% (Forecast -, Previous 7.32%)</description>
+    </item>
     <item>
       <title>US MBA Mortgage Applications Actual -6% (Forecast -, Previous -0.9%)</title>
       <link>https://n.instantnews24.net/n/5255</link>
@@ -410,14 +418,6 @@ Liquidations of leveraged cryptocurrency positions total $180,000,000 over the p
       <pubDate>Tue, 22 Dec 2026 22:02:01 +0000</pubDate>
       <category>geopolitics</category>
       <description>IMF: Ukraine&#x27;s economic rebound delayed by a year amid extended conflict</description>
-    </item>
-    <item>
-      <title>Bitcoin jumps to $48,000 as $ETH climbs above $1,550 $BTC</title>
-      <link>https://n.instantnews24.net/n/5206</link>
-      <guid isPermaLink="false">instantnews-5206</guid>
-      <pubDate>Tue, 22 Dec 2026 21:57:31 +0000</pubDate>
-      <category>crypto</category>
-      <description>Bitcoin jumps to $48,000 as $ETH climbs above $1,550 $BTC</description>
     </item>
   </channel>
 </rss>
