@@ -6,9 +6,49 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 15:07:46 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 15:33:55 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>EIA Crude Cushing Inventories Actual 1.218M (Forecast -, Previous -0.257M)</title>
+      <link>https://n.instantnews24.net/n/5291</link>
+      <guid isPermaLink="false">instantnews-5291</guid>
+      <pubDate>Wed, 23 Dec 2026 15:33:55 +0000</pubDate>
+      <category>markets</category>
+      <description>EIA Crude Cushing Inventories Actual 1.218M (Forecast -, Previous -0.257M)</description>
+    </item>
+    <item>
+      <title>EIA Distillate Inventories Actual 1.661M (Forecast 1M, Previous 0.637M)</title>
+      <link>https://n.instantnews24.net/n/5290</link>
+      <guid isPermaLink="false">instantnews-5290</guid>
+      <pubDate>Wed, 23 Dec 2026 15:30:52 +0000</pubDate>
+      <category>markets</category>
+      <description>EIA Distillate Inventories Actual 1.661M (Forecast 1M, Previous 0.637M)</description>
+    </item>
+    <item>
+      <title>EIA Crude Oil Inventories Actual 0.828M (Forecast -1M, Previous -2.074M)</title>
+      <link>https://n.instantnews24.net/n/5289</link>
+      <guid isPermaLink="false">instantnews-5289</guid>
+      <pubDate>Wed, 23 Dec 2026 15:30:52 +0000</pubDate>
+      <category>markets</category>
+      <description>EIA Crude Oil Inventories Actual 0.828M (Forecast -1M, Previous -2.074M)</description>
+    </item>
+    <item>
+      <title>Kuwait: Thwarted planned attack on vital institutions - KUNA</title>
+      <link>https://n.instantnews24.net/n/5288</link>
+      <guid isPermaLink="false">instantnews-5288</guid>
+      <pubDate>Wed, 23 Dec 2026 15:30:52 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Kuwait: Thwarted planned attack on vital institutions - KUNA</description>
+    </item>
+    <item>
+      <title>EIA Gasoline Inventories Actual 0.877M (Forecast 2M, Previous 3.109M)</title>
+      <link>https://n.instantnews24.net/n/5287</link>
+      <guid isPermaLink="false">instantnews-5287</guid>
+      <pubDate>Wed, 23 Dec 2026 15:30:52 +0000</pubDate>
+      <category>markets</category>
+      <description>EIA Gasoline Inventories Actual 0.877M (Forecast 2M, Previous 3.109M)</description>
+    </item>
     <item>
       <title>SpaceX $SPCX jumps 5.50% in first 30 minutes of trading today, reclaiming $155 after Elon Musk&#x27;s company lands its first-ever Starship rocket double catch.</title>
       <link>https://n.instantnews24.net/n/5286</link>
@@ -383,46 +423,6 @@ Oil $82.08 (−2.7%) · Gold $3,613 · 10Y 5.01% · BTC $47,238 (−1.5%)
       <pubDate>Wed, 23 Dec 2026 07:33:55 +0000</pubDate>
       <category>other</category>
       <description>Japan&#x27;s debt-servicing costs said to hit record ¥34.7 trillion.</description>
-    </item>
-    <item>
-      <title>Japan to cap long-term and super-long bond issuance at current levels in fiscal 2027</title>
-      <link>https://n.instantnews24.net/n/5241</link>
-      <guid isPermaLink="false">instantnews-5241</guid>
-      <pubDate>Wed, 23 Dec 2026 07:01:27 +0000</pubDate>
-      <category>markets</category>
-      <description>Japan to cap long-term and super-long bond issuance at current levels in fiscal 2027</description>
-    </item>
-    <item>
-      <title>Japan government expects food sales tax cut to lower consumer inflation by 1.5 percentage points in fy2027.</title>
-      <link>https://n.instantnews24.net/n/5240</link>
-      <guid isPermaLink="false">instantnews-5240</guid>
-      <pubDate>Wed, 23 Dec 2026 06:19:46 +0000</pubDate>
-      <category>other</category>
-      <description>Japan government expects food sales tax cut to lower consumer inflation by 1.5 percentage points in fy2027.</description>
-    </item>
-    <item>
-      <title>Cash runs out at some Canadian bank branches days after government urged citizens to hold an emergency cash reserve in case of an AI cyberattack</title>
-      <link>https://n.instantnews24.net/n/5239</link>
-      <guid isPermaLink="false">instantnews-5239</guid>
-      <pubDate>Wed, 23 Dec 2026 04:41:08 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Cash runs out at some Canadian bank branches days after government urged citizens to hold an emergency cash reserve in case of an AI cyberattack</description>
-    </item>
-    <item>
-      <title>Elon Musk says of AI at Anthropic that it &quot;doesn&#x27;t sound like the humans are fully in control.</title>
-      <link>https://n.instantnews24.net/n/5238</link>
-      <guid isPermaLink="false">instantnews-5238</guid>
-      <pubDate>Wed, 23 Dec 2026 02:37:09 +0000</pubDate>
-      <category>other</category>
-      <description>Elon Musk says of AI at Anthropic that it &quot;doesn&#x27;t sound like the humans are fully in control.</description>
-    </item>
-    <item>
-      <title>Apple $AAPL warns an iPhone security flaw may have been exploited by hackers in an &quot;extremely sophisticated attack.</title>
-      <link>https://n.instantnews24.net/n/5237</link>
-      <guid isPermaLink="false">instantnews-5237</guid>
-      <pubDate>Wed, 23 Dec 2026 01:23:39 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Apple $AAPL warns an iPhone security flaw may have been exploited by hackers in an &quot;extremely sophisticated attack.</description>
     </item>
   </channel>
 </rss>
