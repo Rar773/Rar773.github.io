@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 17:18:38 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 17:28:58 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🇺🇸 OCC, the US federal banking regulator, weighs loosening financial requirements for crypto stablecoin issuers.</title>
+      <link>https://n.instantnews24.net/n/5307</link>
+      <guid isPermaLink="false">instantnews-5307</guid>
+      <pubDate>Wed, 23 Dec 2026 17:28:58 +0000</pubDate>
+      <category>crypto</category>
+      <description>🇺🇸 OCC, the US federal banking regulator, weighs loosening financial requirements for crypto stablecoin issuers.</description>
+    </item>
+    <item>
+      <title>Iraqi investigative committee: Established that the attacks on tankers were not launched from within Iraqi territory - State News Agency.</title>
+      <link>https://n.instantnews24.net/n/5306</link>
+      <guid isPermaLink="false">instantnews-5306</guid>
+      <pubDate>Wed, 23 Dec 2026 17:28:48 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Iraqi investigative committee: Established that the attacks on tankers were not launched from within Iraqi territory - State News Agency.</description>
+    </item>
     <item>
       <title>Fitch Ratings: North America credit outlook balances AI-led growth and higher rates.</title>
       <link>https://n.instantnews24.net/n/5305</link>
@@ -410,22 +426,6 @@ Oil $82.08 (−2.7%) · Gold $3,613 · 10Y 5.01% · BTC $47,238 (−1.5%)
 1️⃣ Tankers reportedly hit mines near Hormuz, Iran claims via Press TV - supply-disruption fears could push oil and energy shares up, broader stock indexes down.
 2️⃣ SpaceX projected at 35% of Nvidia&#x27;s expected $700 billion 2027 sales - supports NVDA and AI chip shares, though customer concentration adds risk.
 3️⃣ US mortgage applications fall 6% with 30-year rate at 7.30% - signals weaker housing demand, a negative for homebuilder and mortgage lender shares.</description>
-    </item>
-    <item>
-      <title>Democrats ask watchdog to probe US statistics integrity - NPR</title>
-      <link>https://n.instantnews24.net/n/5257</link>
-      <guid isPermaLink="false">instantnews-5257</guid>
-      <pubDate>Wed, 23 Dec 2026 12:52:09 +0000</pubDate>
-      <category>other</category>
-      <description>Democrats ask watchdog to probe US statistics integrity - NPR</description>
-    </item>
-    <item>
-      <title>US MBA 30-Yr Mortgage Rate Actual 7.30% (Forecast -, Previous 7.32%)</title>
-      <link>https://n.instantnews24.net/n/5256</link>
-      <guid isPermaLink="false">instantnews-5256</guid>
-      <pubDate>Wed, 23 Dec 2026 12:05:23 +0000</pubDate>
-      <category>markets</category>
-      <description>US MBA 30-Yr Mortgage Rate Actual 7.30% (Forecast -, Previous 7.32%)</description>
     </item>
   </channel>
 </rss>
