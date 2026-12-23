@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 19:44:01 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 20:14:14 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>US Treasury formally completes rules governing state oversight of crypto stablecoin issuers under the GENIUS Act.</title>
+      <link>https://n.instantnews24.net/n/5330</link>
+      <guid isPermaLink="false">instantnews-5330</guid>
+      <pubDate>Wed, 23 Dec 2026 20:14:14 +0000</pubDate>
+      <category>crypto</category>
+      <description>US Treasury formally completes rules governing state oversight of crypto stablecoin issuers under the GENIUS Act.</description>
+    </item>
     <item>
       <title>Brent crude futures settle at $90.65/bbl, down $3.25, 3.46%</title>
       <link>https://n.instantnews24.net/n/5329</link>
@@ -411,14 +419,6 @@ Officials called on people to refuel their cars and hold some emergency cash at 
       <pubDate>Wed, 23 Dec 2026 14:45:26 +0000</pubDate>
       <category>geopolitics</category>
       <description>🇺🇸 AI cyberattacks rank as the top threat to financial markets in 2027, in Wall Street&#x27;s view.</description>
-    </item>
-    <item>
-      <title>Iran army claims vessel carrying gas hit mine in Hormuz</title>
-      <link>https://n.instantnews24.net/n/5280</link>
-      <guid isPermaLink="false">instantnews-5280</guid>
-      <pubDate>Wed, 23 Dec 2026 14:18:41 +0000</pubDate>
-      <category>energy</category>
-      <description>Iran army claims vessel carrying gas hit mine in Hormuz</description>
     </item>
   </channel>
 </rss>
