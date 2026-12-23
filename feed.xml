@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 18:19:38 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 18:31:50 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>BoC Meeting Minutes: Governing Council members no longer expected inflation to continue rising in 2026.</title>
+      <link>https://n.instantnews24.net/n/5316</link>
+      <guid isPermaLink="false">instantnews-5316</guid>
+      <pubDate>Wed, 23 Dec 2026 18:31:50 +0000</pubDate>
+      <category>other</category>
+      <description>BoC Meeting Minutes: Governing Council members no longer expected inflation to continue rising in 2026.</description>
+    </item>
+    <item>
+      <title>US Treasury issues final rule on state stablecoin regimes</title>
+      <link>https://n.instantnews24.net/n/5315</link>
+      <guid isPermaLink="false">instantnews-5315</guid>
+      <pubDate>Wed, 23 Dec 2026 18:30:49 +0000</pubDate>
+      <category>crypto</category>
+      <description>US Treasury issues final rule on state stablecoin regimes</description>
+    </item>
+    <item>
+      <title>Ukraine&#x27;s President Zelensky formally signs crypto market regulation bill into law.</title>
+      <link>https://n.instantnews24.net/n/5314</link>
+      <guid isPermaLink="false">instantnews-5314</guid>
+      <pubDate>Wed, 23 Dec 2026 18:28:12 +0000</pubDate>
+      <category>crypto</category>
+      <description>Ukraine&#x27;s President Zelensky formally signs crypto market regulation bill into law.</description>
+    </item>
     <item>
       <title>Oil export operations through Iraq&#x27;s southern terminals continue despite attacks on tankers - Oil and Port Sources</title>
       <link>https://n.instantnews24.net/n/5313</link>
@@ -395,30 +419,6 @@ Officials called on people to refuel their cars and hold some emergency cash at 
       <pubDate>Wed, 23 Dec 2026 13:30:47 +0000</pubDate>
       <category>markets</category>
       <description>US Durable Goods Actual -1.6% (Forecast -0.7%, Previous 0.2%)</description>
-    </item>
-    <item>
-      <title>US Core PCE Price Index MoM Actual 0.2% (Forecast 0.2%, Previous 0.3%)</title>
-      <link>https://n.instantnews24.net/n/5266</link>
-      <guid isPermaLink="false">instantnews-5266</guid>
-      <pubDate>Wed, 23 Dec 2026 13:30:47 +0000</pubDate>
-      <category>markets</category>
-      <description>US Core PCE Price Index MoM Actual 0.2% (Forecast 0.2%, Previous 0.3%)</description>
-    </item>
-    <item>
-      <title>US Core PCE Price Index YoY Actual 3.413079% (Forecast 3.3%, Previous 3.3%)</title>
-      <link>https://n.instantnews24.net/n/5265</link>
-      <guid isPermaLink="false">instantnews-5265</guid>
-      <pubDate>Wed, 23 Dec 2026 13:30:47 +0000</pubDate>
-      <category>markets</category>
-      <description>US Core PCE Price Index YoY Actual 3.413079% (Forecast 3.3%, Previous 3.3%)</description>
-    </item>
-    <item>
-      <title>US Continued Jobless Claims Actual 1.652M (Forecast 1.68M, Previous 1.683M)</title>
-      <link>https://n.instantnews24.net/n/5264</link>
-      <guid isPermaLink="false">instantnews-5264</guid>
-      <pubDate>Wed, 23 Dec 2026 13:30:47 +0000</pubDate>
-      <category>markets</category>
-      <description>US Continued Jobless Claims Actual 1.652M (Forecast 1.68M, Previous 1.683M)</description>
     </item>
   </channel>
 </rss>
