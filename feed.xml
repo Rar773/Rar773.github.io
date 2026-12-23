@@ -6,9 +6,31 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 18:01:21 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 18:05:25 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>US 5Yr Note Auction</title>
+      <link>https://n.instantnews24.net/n/5312</link>
+      <guid isPermaLink="false">instantnews-5312</guid>
+      <pubDate>Wed, 23 Dec 2026 18:05:25 +0000</pubDate>
+      <category>markets</category>
+      <description>High Yield 2.712%
+Bid-to-Cover 2.62
+Sells $24 bln
+Primary dealers take 4.68%
+Direct 23.02%
+Indirect 72.31%
+Awards 28.36% of bids at high</description>
+    </item>
+    <item>
+      <title>US 5-Year TIPS High Yield Actual 2.71% (Forecast -, Previous 2.367%)</title>
+      <link>https://n.instantnews24.net/n/5311</link>
+      <guid isPermaLink="false">instantnews-5311</guid>
+      <pubDate>Wed, 23 Dec 2026 18:04:23 +0000</pubDate>
+      <category>markets</category>
+      <description>US 5-Year TIPS High Yield Actual 2.71% (Forecast -, Previous 2.367%)</description>
+    </item>
     <item>
       <title>WI 5 Yr tips yield about 2.725% before $24 billion auction</title>
       <link>https://n.instantnews24.net/n/5310</link>
@@ -397,22 +419,6 @@ Officials called on people to refuel their cars and hold some emergency cash at 
       <pubDate>Wed, 23 Dec 2026 13:30:47 +0000</pubDate>
       <category>markets</category>
       <description>US Personal Income MoM Actual 0.3% (Forecast 0.3%, Previous 0.7%)</description>
-    </item>
-    <item>
-      <title>US Real Personal Consumption MoM Actual 0.3% (Forecast 0.3%, Previous 0.0%)</title>
-      <link>https://n.instantnews24.net/n/5262</link>
-      <guid isPermaLink="false">instantnews-5262</guid>
-      <pubDate>Wed, 23 Dec 2026 13:30:47 +0000</pubDate>
-      <category>markets</category>
-      <description>US Real Personal Consumption MoM Actual 0.3% (Forecast 0.3%, Previous 0.0%)</description>
-    </item>
-    <item>
-      <title>IDF Chief hints at possible near-term &#x27;decisive&#x27; missions.</title>
-      <link>https://n.instantnews24.net/n/5261</link>
-      <guid isPermaLink="false">instantnews-5261</guid>
-      <pubDate>Wed, 23 Dec 2026 13:30:47 +0000</pubDate>
-      <category>other</category>
-      <description>IDF Chief hints at possible near-term &#x27;decisive&#x27; missions.</description>
     </item>
   </channel>
 </rss>
