@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 16:35:59 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 17:01:21 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>US 30-yr fixed rate mortgage averages 7.21% in Dec 24 week vs 7.15% prior week - Freddie Mac</title>
+      <link>https://n.instantnews24.net/n/5412</link>
+      <guid isPermaLink="false">instantnews-5412</guid>
+      <pubDate>Thu, 24 Dec 2026 17:01:21 +0000</pubDate>
+      <category>other</category>
+      <description>US 30-yr fixed rate mortgage averages 7.21% in Dec 24 week vs 7.15% prior week - Freddie Mac</description>
+    </item>
     <item>
       <title>Rubio and South Korea&#x27;s FM talked goal of denuclearized North Korea.</title>
       <link>https://n.instantnews24.net/n/5411</link>
@@ -403,14 +411,6 @@ Oil $80.81 (−0.6%) · Gold $3,654 · 10Y 5.03% · BTC $48,654 (+3.5%)
       <pubDate>Thu, 24 Dec 2026 01:49:00 +0000</pubDate>
       <category>geopolitics</category>
       <description>Saudi-led coalition says it intercepted ballistic missile launched by Yemen&#x27;s Houthis toward kingdom&#x27;s eastern province</description>
-    </item>
-    <item>
-      <title>Anthropic shares tumble 11% in a day, a significant daily drop since the U.S.-based company&#x27;s IPO</title>
-      <link>https://n.instantnews24.net/n/5362</link>
-      <guid isPermaLink="false">instantnews-5362</guid>
-      <pubDate>Thu, 24 Dec 2026 01:31:37 +0000</pubDate>
-      <category>markets</category>
-      <description>Anthropic shares tumble 11% in a day, a significant daily drop since the U.S.-based company&#x27;s IPO</description>
     </item>
   </channel>
 </rss>
