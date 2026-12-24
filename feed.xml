@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 01:31:37 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 01:49:00 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Saudi-led coalition says it intercepted ballistic missile launched by Yemen&#x27;s Houthis toward kingdom&#x27;s eastern province</title>
+      <link>https://n.instantnews24.net/n/5363</link>
+      <guid isPermaLink="false">instantnews-5363</guid>
+      <pubDate>Thu, 24 Dec 2026 01:49:00 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Saudi-led coalition says it intercepted ballistic missile launched by Yemen&#x27;s Houthis toward kingdom&#x27;s eastern province</description>
+    </item>
     <item>
       <title>Anthropic shares tumble 11% in a day, a significant daily drop since the U.S.-based company&#x27;s IPO</title>
       <link>https://n.instantnews24.net/n/5362</link>
@@ -400,14 +408,6 @@
       <pubDate>Wed, 23 Dec 2026 18:28:12 +0000</pubDate>
       <category>crypto</category>
       <description>Ukraine&#x27;s President Zelensky formally signs crypto market regulation bill into law.</description>
-    </item>
-    <item>
-      <title>Oil export operations through Iraq&#x27;s southern terminals continue despite attacks on tankers - Oil and Port Sources</title>
-      <link>https://n.instantnews24.net/n/5313</link>
-      <guid isPermaLink="false">instantnews-5313</guid>
-      <pubDate>Wed, 23 Dec 2026 18:19:38 +0000</pubDate>
-      <category>energy</category>
-      <description>Oil export operations through Iraq&#x27;s southern terminals continue despite attacks on tankers - Oil and Port Sources</description>
     </item>
   </channel>
 </rss>
