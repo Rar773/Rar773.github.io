@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 02:11:22 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 03:43:54 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>BoJ governor Ueda: Japan&#x27;s economy has rebounded moderately</title>
+      <link>https://n.instantnews24.net/n/5376</link>
+      <guid isPermaLink="false">instantnews-5376</guid>
+      <pubDate>Thu, 24 Dec 2026 03:43:54 +0000</pubDate>
+      <category>fed</category>
+      <description>BoJ governor Ueda: Japan&#x27;s economy has rebounded moderately</description>
+    </item>
     <item>
       <title>OpenAI is also enhancing controls and detection to better tackle deliberate insider misuse</title>
       <link>https://n.instantnews24.net/n/5375</link>
@@ -400,14 +408,6 @@
       <pubDate>Wed, 23 Dec 2026 19:31:49 +0000</pubDate>
       <category>energy</category>
       <description>NYMEX WTI crude futures settle at $81.29 a barrel, down $3.05, 3.62%</description>
-    </item>
-    <item>
-      <title>China weighs total ban on rare earth exports to the US after Congress passes bill limiting Chinese access to advanced AI chips</title>
-      <link>https://n.instantnews24.net/n/5326</link>
-      <guid isPermaLink="false">instantnews-5326</guid>
-      <pubDate>Wed, 23 Dec 2026 19:29:28 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China weighs total ban on rare earth exports to the US after Congress passes bill limiting Chinese access to advanced AI chips</description>
     </item>
   </channel>
 </rss>
