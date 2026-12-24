@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 18:27:42 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 18:33:48 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Total money market funds rose by $13.45b for week ended Dec. 23rd - ICI</title>
+      <link>https://n.instantnews24.net/n/5424</link>
+      <guid isPermaLink="false">instantnews-5424</guid>
+      <pubDate>Thu, 24 Dec 2026 18:33:48 +0000</pubDate>
+      <category>other</category>
+      <description>Total money market funds rose by $13.45b for week ended Dec. 23rd - ICI</description>
+    </item>
+    <item>
+      <title>NYMEX WTI crude February futures settle at $80.93 a barrel, down 36 cents, 0.44%</title>
+      <link>https://n.instantnews24.net/n/5423</link>
+      <guid isPermaLink="false">instantnews-5423</guid>
+      <pubDate>Thu, 24 Dec 2026 18:31:46 +0000</pubDate>
+      <category>energy</category>
+      <description>NYMEX WTI crude February futures settle at $80.93 a barrel, down 36 cents, 0.44%</description>
+    </item>
+    <item>
+      <title>US money-market fund assets rise to $8.08 trillion - ICI</title>
+      <link>https://n.instantnews24.net/n/5422</link>
+      <guid isPermaLink="false">instantnews-5422</guid>
+      <pubDate>Thu, 24 Dec 2026 18:28:43 +0000</pubDate>
+      <category>other</category>
+      <description>US money-market fund assets rise to $8.08 trillion - ICI</description>
+    </item>
     <item>
       <title>New York Gov. Hochul: legislation requires data centers with energy capacity of 20MW and up to procure at least 70% of energy from renewable</title>
       <link>https://n.instantnews24.net/n/5421</link>
@@ -388,30 +412,6 @@ Oil $80.81 (−0.6%) · Gold $3,654 · 10Y 5.03% · BTC $48,654 (+3.5%)
       <pubDate>Thu, 24 Dec 2026 02:11:22 +0000</pubDate>
       <category>other</category>
       <description>OpenAI is also enhancing controls and detection to better tackle deliberate insider misuse</description>
-    </item>
-    <item>
-      <title>OpenAI: no proof EIM-1 event impacted anyone beyond OpenAI, no sign it bypassed containment on its own</title>
-      <link>https://n.instantnews24.net/n/5374</link>
-      <guid isPermaLink="false">instantnews-5374</guid>
-      <pubDate>Thu, 24 Dec 2026 02:10:22 +0000</pubDate>
-      <category>other</category>
-      <description>OpenAI: no proof EIM-1 event impacted anyone beyond OpenAI, no sign it bypassed containment on its own</description>
-    </item>
-    <item>
-      <title>OpenAI: this is an internal security incident, no evidence of impact beyond OpenAI</title>
-      <link>https://n.instantnews24.net/n/5373</link>
-      <guid isPermaLink="false">instantnews-5373</guid>
-      <pubDate>Thu, 24 Dec 2026 02:10:22 +0000</pubDate>
-      <category>other</category>
-      <description>OpenAI: this is an internal security incident, no evidence of impact beyond OpenAI</description>
-    </item>
-    <item>
-      <title>China Jan-Nov outbound direct investment in dollar terms declines 3.4% y/y to $152.84 billion: commerce ministry</title>
-      <link>https://n.instantnews24.net/n/5372</link>
-      <guid isPermaLink="false">instantnews-5372</guid>
-      <pubDate>Thu, 24 Dec 2026 02:08:20 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China Jan-Nov outbound direct investment in dollar terms declines 3.4% y/y to $152.84 billion: commerce ministry</description>
     </item>
   </channel>
 </rss>
