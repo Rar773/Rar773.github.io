@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 19:55:08 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 20:01:58 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>WalletConnect, a crypto wallet connection platform, hit by cyberattack that exposed users&#x27; personal information</title>
+      <link>https://n.instantnews24.net/n/5431</link>
+      <guid isPermaLink="false">instantnews-5431</guid>
+      <pubDate>Thu, 24 Dec 2026 20:01:58 +0000</pubDate>
+      <category>crypto</category>
+      <description>The company says there is no indication that any wallet connection or transaction was compromised.</description>
+    </item>
     <item>
       <title>China repeats call for US to stop &#x27;politicizing and weaponizing&#x27; trade and tech issues and halt the legislation process - Chinese Embassy in Washington</title>
       <link>https://n.instantnews24.net/n/5430</link>
@@ -404,14 +412,6 @@ Oil $80.81 (−0.6%) · Gold $3,654 · 10Y 5.03% · BTC $48,654 (+3.5%)
       <pubDate>Thu, 24 Dec 2026 05:07:48 +0000</pubDate>
       <category>other</category>
       <description>S.Korea President Lee: autonomy of public institution&#x27;s work not defined by location</description>
-    </item>
-    <item>
-      <title>US eyes $45 billion gain from EU ban on Russian LNG</title>
-      <link>https://n.instantnews24.net/n/5381</link>
-      <guid isPermaLink="false">instantnews-5381</guid>
-      <pubDate>Thu, 24 Dec 2026 05:02:43 +0000</pubDate>
-      <category>energy</category>
-      <description>US eyes $45 billion gain from EU ban on Russian LNG</description>
     </item>
   </channel>
 </rss>
