@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 04:23:33 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 04:33:42 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>China extends trade truce with US until July 10: China commerce ministry</title>
+      <link>https://n.instantnews24.net/n/5380</link>
+      <guid isPermaLink="false">instantnews-5380</guid>
+      <pubDate>Thu, 24 Dec 2026 04:33:42 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China extends trade truce with US until July 10: China commerce ministry</description>
+    </item>
     <item>
       <title>China&#x27;s housing ministry: to boost affordable housing supply via property acquisitions, renovations, redevelopment and new construction -state media</title>
       <link>https://n.instantnews24.net/n/5379</link>
@@ -400,14 +408,6 @@
       <pubDate>Wed, 23 Dec 2026 20:52:09 +0000</pubDate>
       <category>geopolitics</category>
       <description>US Treasury&#x27;s Bessent: US and China have agreed to a six-month extension of the Busan agreement to July 10th, 2027.</description>
-    </item>
-    <item>
-      <title>US Treasury formally completes rules governing state oversight of crypto stablecoin issuers under the GENIUS Act.</title>
-      <link>https://n.instantnews24.net/n/5330</link>
-      <guid isPermaLink="false">instantnews-5330</guid>
-      <pubDate>Wed, 23 Dec 2026 20:14:14 +0000</pubDate>
-      <category>crypto</category>
-      <description>US Treasury formally completes rules governing state oversight of crypto stablecoin issuers under the GENIUS Act.</description>
     </item>
   </channel>
 </rss>
