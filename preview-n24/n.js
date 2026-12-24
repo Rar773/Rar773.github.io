@@ -40,6 +40,8 @@ const Live = (() => {
     for (const t of ['news', 'imbalance']) es.addEventListener(t, e => { let n = {}; try { n = JSON.parse(e.data); } catch {} fire({ ...n, type: t }); });
   }
   document.addEventListener('visibilitychange', () => { clearTimeout(sleep); if (document.hidden) sleep = setTimeout(() => { if (es) es.close(); es = null; say(false); }, 12e4); else if (subs.size) { open(); fire(null); } });
+  // a page kept by the browser for the Back button lets go of the line and takes it again when it returns
+  addEventListener('pagehide', () => { if (es) es.close(); es = null; up = false; }); addEventListener('pageshow', e => { if (e.persisted && subs.size) { open(); fire(null); } });
   return { on(f) { subs.add(f); open(); }, state(f) { ups.add(f); f(up); }, get up() { return up; } };
 })();
 function every(fn, ms) { let last = Date.now(); setInterval(() => { if (document.hidden || Date.now() - last < ms - 60) return; last = Date.now(); fn(); }, Math.min(ms, 5e3)); }
@@ -64,6 +66,10 @@ function setTheme(t, from) {
   vt.ready.then(() => root.animate({ clipPath: [`circle(0 at ${x}px ${y}px)`, `circle(${far}px at ${x}px ${y}px)`] }, { duration: 520, easing: 'cubic-bezier(.3,.6,.3,1)', pseudoElement: '::view-transition-new(root)' })).catch(() => {});
   vt.finished.finally(() => root.classList.remove('theming'));
 }
+// a page change that is interrupted (a quick second tap, a turned phone) is not an error
+for (const t of ['pageswap', 'pagereveal']) addEventListener(t, e => { const v = e.viewTransition; if (!v) return; v.ready.catch(() => {}); v.finished.catch(() => {}); if (t === 'pagereveal') comeBack(); });
+// back from a story: its headline glides to its place in the list
+function comeBack() { let u = ''; try { u = navigation.activation.from.url; } catch { return; } const id = (u.match(/story\.html\?id=(\d+)/) || [])[1]; if (!id || $('#h')) return; const a = $$(`a[href="${storyUrl(id)}"]`).find(x => { const r = x.getBoundingClientRect(); return r.height && r.bottom > 0 && r.top < innerHeight; }); for (const e of $$('[data-vt]')) { e.style.viewTransitionName = ''; e.removeAttribute('data-vt'); } if (a) { a.style.viewTransitionName = 'headline'; a.dataset.vt = 1; } }
 sys.addEventListener('change', () => { if (store.get('in_theme', 'auto') === 'auto') setTheme(sys.matches ? 'light' : 'dark'); });
 window.addEventListener('storage', e => { if (e.key === 'in_theme') { const v = store.get('in_theme', 'auto'); setTheme(v === 'auto' ? (sys.matches ? 'light' : 'dark') : v); } });
 
@@ -89,7 +95,7 @@ function flash(el, v) { const old = Number(el.dataset.v); el.dataset.v = v; if (
 function paintStrip(m) {
   const s = $('.strip'); if (!s) return; const ix = k => (m.indices || []).find(x => x.sym === k), co = k => (m.coins || []).find(x => x.sym === k);
   const put = (k, val, ch, raw) => { const c = $(`[data-mk="${k}"]`, s); if (!c) return; $('b', c).textContent = val; const l = c.lastElementChild; l.textContent = ch[0]; l.className = ch[1]; if (raw) flash(c, raw); };
-  for (const [k, x] of [['nq', ix('NQ')], ['sp', ix('S&P')]]) if (x) put(k, Math.round(x.price).toLocaleString('en-US'), [chg(x.change24h), dir(x.change24h)], x.price);
+  for (const [k, x] of [['nq', ix('NQ')], ['sp', ix('S&P')]]) x ? put(k, Math.round(x.price).toLocaleString('en-US'), [chg(x.change24h), dir(x.change24h)], x.price) : $(`[data-mk="${k}"] b`, s).textContent === '\u00a0' && put(k, '–', ['', '']);
   for (const [k, sym] of [['btc', 'BTC'], ['eth', 'ETH'], ['sol', 'SOL']]) { const x = co(sym); if (x) put(k, usd(x.price), [chg(x.change24h), dir(x.change24h)], x.price); }
   if (m.fearGreed) put('mood', m.fearGreed.value + ' / 100', [MOOD(m.fearGreed.value), m.fearGreed.value < 45 ? 'down' : m.fearGreed.value > 55 ? 'up' : '']);
 }
@@ -193,5 +199,6 @@ document.addEventListener('click', e => {
   if (to === (sys.matches ? 'light' : 'dark')) store.del('in_theme'); else store.set('in_theme', to); setTheme(to, t);
 });
 document.addEventListener('keydown', e => { if (e.key === '/' && !/INPUT|TEXTAREA/.test(document.activeElement.tagName) && !$('dialog[open]')) { e.preventDefault(); openSearch(); } });
+try { sessionStorage.setItem('n:in', 1); } catch {}
 paintTheme(theme() || 'dark');
 if ($('.strip')) { loadMarkets(); every(loadMarkets, 6e4); }
