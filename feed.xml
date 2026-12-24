@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 11:49:44 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 12:21:03 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Zelenskiy: Ukraine will ask US to ensure appropriate communications with Russia to guarantee full ceasefire</title>
+      <link>https://n.instantnews24.net/n/5395</link>
+      <guid isPermaLink="false">instantnews-5395</guid>
+      <pubDate>Thu, 24 Dec 2026 12:21:03 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Zelenskiy: Ukraine will ask US to ensure appropriate communications with Russia to guarantee full ceasefire</description>
+    </item>
     <item>
       <title>Rubio urges Trump to play long game on Cuba</title>
       <link>https://n.instantnews24.net/n/5394</link>
@@ -400,14 +408,6 @@
       <pubDate>Wed, 23 Dec 2026 23:34:49 +0000</pubDate>
       <category>geopolitics</category>
       <description>Centcom: Ukraine and Russia likely to fully honor ceasefire commitments</description>
-    </item>
-    <item>
-      <title>SK Hynix: To invest 13.4 trln won in AI fund. investment to be made in cash.</title>
-      <link>https://n.instantnews24.net/n/5345</link>
-      <guid isPermaLink="false">instantnews-5345</guid>
-      <pubDate>Wed, 23 Dec 2026 22:47:01 +0000</pubDate>
-      <category>other</category>
-      <description>SK Hynix: To invest 13.4 trln won in AI fund. investment to be made in cash.</description>
     </item>
   </channel>
 </rss>
