@@ -10,7 +10,7 @@ onMarkets(m => {
 });
 let type = 'MOC';
 function orders(j) {
-  const r = (j.data || [])[0], c = $('#orders'); if (!r) { c.hidden = true; return; } c.hidden = false; $('#oh').textContent = ordersTitle(r); $('#ob').innerHTML = ordersHtml(r); $('#on').textContent = r.type === 'MOO' ? 'Orders waiting for the opening price, minutes before the bell.' : 'Orders waiting for the closing price, minutes before the bell.'; grow($('#ob'));
+  const r = (j.data || [])[0], c = $('#orders'); if (!r) { c.hidden = true; return; } c.hidden = false; $('#oh').textContent = ordersTitle(r); $('#ob').innerHTML = ordersHtml(r); $('#on').textContent = r.type === 'MOO' ? 'Orders for the opening price, shown right at the bell.' : 'Orders waiting for the closing price, minutes before the bell.'; grow($('#ob'));
   const h = (j.data || []).slice(0, 5).reverse(); $('#hist').innerHTML = h.length > 2 ? `<h3 style="font-size:16px;font-weight:600">S&amp;P 500, the last ${h.length} ${r.type === 'MOO' ? 'opens' : 'closes'}</h3>${h.map(x => { const v = Number(x.sp500), hi = Math.max(...h.map(y => Math.abs(Number(y.sp500))), 1), d = new Date(x.created_at); return `<div class="bar" style="grid-template-columns:44px minmax(0,1fr) 72px"><span style="color:var(--ink3)">${WD[d.getDay()]}</span><span class="trk" style="--z:-9px"><i style="left:0;width:${Math.max(1.5, 100 * Math.abs(v) / hi)}%;transform-origin:left;background:var(--${dir(v)})"></i></span><b class="${dir(v)}">${v < 0 ? '−' : '+'}$${Math.abs(v) >= 1000 ? (Math.abs(v) / 1000).toFixed(1) + 'B' : Math.abs(v) + 'M'}</b></div>`; }).join('')}` : '';
 }
 const load = () => show(`/api/imbalances?type=${type}&limit=5`, orders, () => { $('#orders').hidden = true; });

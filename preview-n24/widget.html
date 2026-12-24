@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>InstantNews live widget</title>
+<meta name="robots" content="noindex">
+<!-- For other websites: /widget.html?type=news|alerts|calendar&theme=auto|light|dark&limit=8 (the code is on /embed.html) -->
+<script>(function(){var t=new URLSearchParams(location.search).get('theme')||'dark';if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';document.documentElement.dataset.theme=t})()</script>
+<style>
+:root{color-scheme:dark;--bg:#0b0b0d;--card:#17171b;--line:#2b2b32;--ink:#f5f5f7;--ink3:#9b9ba6;--redtext:#ff6b6b;--logored:#ff3b3b;--red:#d3202b;--up:#5be08f}
+:root[data-theme=light]{color-scheme:light;--bg:#fbfbfa;--card:#f0f0ee;--line:#dcdcd8;--ink:#141417;--ink3:#62626c;--redtext:#bd1a24;--logored:#d3202b;--up:#0f6b38}
+@font-face{font-family:"DM Sans";src:url(/preview-n24/app/fonts/dm-sans.woff2) format("woff2");font-weight:100 1000;font-display:swap}
+@font-face{font-family:"Bebas Neue";src:url(/preview-n24/app/fonts/bebas.woff2) format("woff2");font-display:swap}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{background:var(--bg);color:var(--ink);font:15px/1.45 "DM Sans",-apple-system,"Segoe UI",Roboto,Arial,sans-serif;display:flex;flex-direction:column;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+header{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px;border-bottom:1px solid var(--line)}
+header a{display:flex;align-items:center;gap:8px;min-height:28px}
+header i{width:26px;height:26px;border-radius:7px;background:var(--red);color:#fff;display:grid;place-items:center}
+header b{font:400 20px/1 "Bebas Neue","Arial Narrow",sans-serif;letter-spacing:.04em;padding-top:2px}header b span{color:var(--logored)}
+header p{display:flex;align-items:center;gap:7px;font-size:13px;color:var(--ink3)}header p::before{content:"";width:7px;height:7px;border-radius:4px;background:var(--up)}
+ul{list-style:none;flex:1;overflow-y:auto}
+li+li{border-top:1px solid var(--line)}
+li a{display:grid;grid-template-columns:52px minmax(0,1fr);gap:4px;padding:11px 14px}
+li a:hover b{text-decoration:underline}
+time{font-size:13px;line-height:21px;color:var(--ink3);font-variant-numeric:tabular-nums}
+li b{font-weight:500;font-size:15px;line-height:21px;display:block}
+li small{display:block;font-size:13px;line-height:18px;color:var(--ink3);margin-top:2px}li small.big{color:var(--redtext);font-weight:600}
+.empty{padding:18px 14px;color:var(--ink3)}
+footer{display:flex;justify-content:space-between;gap:10px;padding:9px 14px;border-top:1px solid var(--line);font-size:13px;color:var(--ink3)}footer a{color:var(--ink);font-weight:600}
+:focus-visible{outline:2px solid var(--redtext);outline-offset:-2px}
+</style>
+</head>
+<body>
+<header><a href="https://instantnews24.net/?utm_source=widget" target="_blank" rel="noopener" aria-label="InstantNews"><i><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 2L4.5 13.5h6L9.5 22l9-12h-6z"/></svg></i><b aria-hidden="true">INSTANT<span>NEWS</span></b></a><p id="l">Live</p></header>
+<ul id="u"><li class="empty">Loading</li></ul>
+<footer><span id="n">News for markets, in plain words</span><a href="https://t.me/FastestNewsFeed" target="_blank" rel="noopener">Telegram</a></footer>
+<script>
+const API='https://bot-production-77f512be.up.railway.app',S='https://instantnews24.net',P=new URLSearchParams(location.search),type=['news','alerts','calendar'].includes(P.get('type'))?P.get('type'):'news',n=Math.min(Math.max(parseInt(P.get('limit'))||8,3),20),u=document.getElementById('u'),$=i=>document.getElementById(i);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),pad=x=>String(x).padStart(2,'0'),hm=d=>pad(d.getHours())+':'+pad(d.getMinutes()),same=(a,b)=>a.toDateString()===b.toDateString(),WD=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],MO=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const when=d=>same(d,new Date())?hm(d):Math.abs(d-new Date())<6*864e5?WD[d.getDay()]:MO[d.getMonth()]+' '+d.getDate(),go='target="_blank" rel="noopener"';
+$('l').textContent=type==='calendar'?'US numbers':type==='alerts'?'Big news':'Live';if(type==='calendar')$('n').textContent='Times are yours';
+async function load(){try{
+if(type==='calendar'){const j=await fetch(API+'/api/coming').then(r=>r.json()),l=(j.data||[]).filter(e=>Date.parse(e.at)>Date.now()-36e5).slice(0,n);u.innerHTML=l.length?l.map(e=>{const d=new Date(e.allDay?e.day+'T12:00:00':e.at);return `<li><a href="${S}/calendar.html?utm_source=widget" ${go}><time>${when(d)}</time><div><b>${esc(e.title)}</b><small>${e.allDay||same(d,new Date())?esc(e.text):MO[d.getMonth()]+' '+d.getDate()+', '+hm(d)}</small></div></a></li>`}).join(''):'<li class="empty">Nothing big in the next days.</li>'}
+else{const j=await fetch(API+'/api/feed?limit='+Math.max(5,n)+(type==='alerts'?'&f=big':'')).then(r=>r.json()),l=(j.data||[]).slice(0,n);u.innerHTML=l.length?l.map(i=>`<li><a href="${S}/news.html?id=${i.id}&utm_source=widget" ${go}><time>${when(new Date(i.at))}</time><div><b>${esc(i.title)}</b>${i.big?'<small class="big">Big news</small>':i.note?`<small>${esc(i.note)}</small>`:''}</div></a></li>`).join(''):'<li class="empty">No headlines yet.</li>'}
+}catch{if(!u.querySelector('a'))u.innerHTML='<li class="empty">Not loading right now. We keep trying.</li>'}}
+load();setInterval(()=>{if(!document.hidden)load()},6e4);document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});
+</script>
+</body>
+</html>

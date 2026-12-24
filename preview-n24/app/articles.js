@@ -1,0 +1,6 @@
+// The list of longer stories: the newest are already in the page, this brings it up to date and loads older ones
+const grid = $('#list'), more = $('#more'); let last = 0;
+const add = (rows, first) => { if (first) grid.innerHTML = rows.map((a, i) => picHtml(a, i === 0)).join(''); else grid.insertAdjacentHTML('beforeend', rows.map(a => picHtml(a)).join('')); if (rows.length) last = rows[rows.length - 1].id; more.hidden = rows.length < 12; };
+if (!grid.children.length) grid.innerHTML = Array.from({ length: 6 }, (_, i) => `<div class="pic${i ? '' : ' big'}" aria-hidden="true"><span class="sk ph"></span><span class="in"><span class="sk" style="width:40%;height:16px"></span><span class="sk" style="width:94%;height:22px"></span><span class="sk" style="width:70%;height:22px"></span></span></div>`).join('');
+show('/api/articles?limit=13', j => add(j.data || [], true), () => { if (!$('a', grid)) grid.innerHTML = '<p class="empty">The articles are not loading. Try again in a moment.</p>'; });
+more.onclick = async () => { more.disabled = true; try { add((await get('/api/articles?limit=12&before=' + last)).data, false); } catch { toast('Could not load more. Try again.'); } more.disabled = false; };
