@@ -9,6 +9,8 @@ const IC = {
   share: '<path d="M12 15V4M8 7.5L12 3.5l4 4"/><path d="M6 11.5H5V20h14v-8.5h-1"/>', link: '<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>', plus: '<path d="M12 5.5v13M5.5 12h13"/>', x: '<path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/>', check: '<path d="M5 12.5l4.5 4.5L19 7.5"/>', cal: '<path d="M4 6h16v14H4z"/><path d="M4 10.5h16M8.5 3.5v4M15.5 3.5v4"/>', up: '<path d="M12 19V5.5M6 11l6-6 6 6"/>', heart: '<path d="M12 20S4 15.200 4 9.400A4.300 4.300 0 0 1 12 7.200a4.300 4.300 0 0 1 8 2.200C20 15.200 12 20 12 20z"/>', open: '<path d="M13.500 5H19v5.500M19 5l-8.500 8.500M10 6H5v13h13v-5"/>', tg: '<path d="M20.5 4.5L3.5 11.2l5.2 1.9 2 6 3-3.6 4.6 3.4z"/><path d="M8.7 13.1l9-6.2"/>'
 };
 const ico = (n, s = 22) => `<svg class="i" width="${s}" height="${s}" viewBox="0 0 24 24" aria-hidden="true">${IC[n]}</svg>`;
+// the day in New York as 2026-12-24, in every browser (some write the "en-CA" date with slashes)
+const nyDay = (d = new Date()) => new Date(d).toLocaleDateString('en-US', { timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit' }).replace(/^(\d+)\/(\d+)\/(\d+).*$/, '$3-$1-$2');
 const WD = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'], MO = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const usd = v => v >= 1000 ? '$' + Math.round(v).toLocaleString('en-US') : v >= 1 ? '$' + v.toFixed(2) : '$' + v.toFixed(4);
 const chg = v => v == null || isNaN(v) ? '' : (v < 0 ? '−' : '+') + Math.abs(v).toFixed(Math.abs(v) < 0.1 ? 2 : 1) + '%';
@@ -35,14 +37,14 @@ function ordersHtml(r) {
   return `<div class="bars wait">${v.map(([n, x]) => `<div class="bar"><span>${esc(n)}</span><span class="trk" style="--z:calc(${z}% - 1px)"><i style="${x < 0 ? `right:${100 - z}%;width:${z * -x / lo}%;transform-origin:right;background:var(--down)` : `left:${z}%;width:${(100 - z) * x / hi}%;transform-origin:left;background:var(--up)`}"></i></span><b class="${dir(x)}">${m(x)}</b></div>`).join('')}</div>`;
 }
 function ordersTitle(r) {
-  const v = [r.sp500, r.nasdaq, r.dow30, r.mag7].map(Number).filter(x => isFinite(x)), up = v.filter(x => x > 0).length, d = new Date(r.created_at), et = d.toLocaleDateString('en-US', { timeZone: 'America/New_York', weekday: 'long' }), today = d.toLocaleDateString('en-CA', { timeZone: 'America/New_York' }) === new Date().toLocaleDateString('en-CA', { timeZone: 'America/New_York' });
+  const v = [r.sp500, r.nasdaq, r.dow30, r.mag7].map(Number).filter(x => isFinite(x)), up = v.filter(x => x > 0).length, d = new Date(r.created_at), et = d.toLocaleDateString('en-US', { timeZone: 'America/New_York', weekday: 'long' }), today = nyDay(d) === nyDay();
   return `${today ? 'Today' : et}'s ${r.type === 'MOO' ? 'open' : 'close'}: ${up >= v.length * .7 ? 'more buyers than sellers' : up <= v.length * .3 ? 'more sellers than buyers' : 'buyers and sellers in balance'}`;
 }
 // the text that came with the orders: it begins with the same numbers as the bars, and may end in the middle of a sentence
 const orderWords = r => { let s = String(r.claude_analysis || '').split(/\n\s*\n/).slice(1).join(' ').trim(); if (s && !/[.!?]$/.test(s)) { const e = Math.max(s.lastIndexOf('. '), s.lastIndexOf('! '), s.lastIndexOf('? ')); s = e > 80 ? s.slice(0, e + 1) : s; } return clear(s) || orderSimple(r); };
 function orderSimple(r) { const v = [['S&P 500', r.sp500], ['Nasdaq 100', r.nasdaq], ['Dow 30', r.dow30], ['Big 7 tech', r.mag7]].map(([n, x]) => [n, Number(x) || 0]), up = v.filter(x => x[1] > 0), dn = v.filter(x => x[1] < 0), hi = Math.max(...v.map(x => Math.abs(x[1]))), at = r.type === 'MOO' ? 'the opening price' : 'the closing price'; return (!dn.length ? `Buyers were ahead everywhere at ${at}. ` : !up.length ? `Sellers were ahead everywhere at ${at}. ` : `Buyers were ahead in ${up.map(x => x[0]).join(' and ')}, sellers in ${dn.map(x => x[0]).join(' and ')}. `) + (hi >= 1000 ? 'More than a billion dollars is enough to move the price.' : hi < 100 ? 'The amounts are small and hardly move anything.' : 'The amounts are ordinary.'); }
 // ---- one article, from the way back to its sources
-const nyDate = (iso, o = { month: 'long', day: 'numeric', year: 'numeric' }) => new Date(iso).toLocaleDateString('en-US', { timeZone: 'America/New_York', ...o }), nyDay = iso => new Date(iso).toLocaleDateString('en-CA', { timeZone: 'America/New_York' });
+const nyDate = (iso, o = { month: 'long', day: 'numeric', year: 'numeric' }) => new Date(iso).toLocaleDateString('en-US', { timeZone: 'America/New_York', ...o });
 const crumbHtml = (h, t) => `<a class="crumb" href="${BASE}${h}"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5.5L8.5 12l6.5 6.5"/></svg>${t}</a>`;
 const refs = t => esc(t).replace(/\s*\[\[([\d,]+)\]\]/g, (_, l) => '<sup>' + l.split(',').map(n => `<a href="#src-${n}" aria-label="Source ${n}">${n}</a>`).join(' ') + '</sup>'), host = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
 function articleHtml(a) {

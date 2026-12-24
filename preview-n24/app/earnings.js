@@ -1,5 +1,5 @@
 // Company results: who reports next, what is expected, and how it went. The same rows are built into the page by tools/n24/build.mjs
-const pages = new Set($('#tp') ? JSON.parse($('#tp').textContent) : []), box = $('#er'), ny = () => new Date().toLocaleDateString('en-CA', { timeZone: 'America/New_York' });
+const pages = new Set($('#tp') ? JSON.parse($('#tp').textContent) : []), box = $('#er'), ny = () => nyDay();
 // companies report before the opening bell (9:30 in New York) or after the closing bell (16:00)
 const bell = (day, h) => { const g = new Date(day + 'T' + h + ':00-05:00'), d = Number(g.toLocaleTimeString('en-GB', { timeZone: 'America/New_York', hour: '2-digit' }).slice(0, 2)) - Number(h.slice(0, 2)); return new Date(+g - d * 36e5); };
 const time = e => e.time === 'bmo' ? `<small>before</small>${hm(bell(e.date, '09:30'))}` : e.time === 'amc' ? `<small>after</small>${hm(bell(e.date, '16:00'))}` : '<small>time</small>open';
