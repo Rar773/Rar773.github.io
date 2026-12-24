@@ -122,7 +122,7 @@ h2.s{font-size:19px}
 .row{display:grid;grid-template-columns:53px minmax(0,1fr);gap:8px;padding:15px 0;border-top:1px solid var(--line)}
 .row time,.past time{white-space:nowrap}.row time{font-size:15px;line-height:24px;color:var(--ink3);font-variant-numeric:tabular-nums}
 .row h3{font-size:17px;line-height:24px;font-weight:500;text-wrap:pretty}
-.row h3 a{color:var(--ink);text-decoration:none}
+.row h3 a{color:var(--ink);text-decoration:none;padding-block:2px}
 .meta{display:flex;flex-wrap:wrap;align-items:center;gap:1px 12px;font-size:14px;line-height:24px;color:var(--ink3);margin-top:1px}
 .meta .bn{color:var(--redtext);font-weight:600}
 .meta .tk{color:var(--ink2);text-decoration:none;font-variant-numeric:tabular-nums}
