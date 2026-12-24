@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 18:33:48 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 18:42:57 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>ICE Brent crude futures settle at $90.80/bbl, up 15 cents, 0.17%</title>
+      <link>https://n.instantnews24.net/n/5426</link>
+      <guid isPermaLink="false">instantnews-5426</guid>
+      <pubDate>Thu, 24 Dec 2026 18:42:57 +0000</pubDate>
+      <category>energy</category>
+      <description>ICE Brent crude futures settle at $90.80/bbl, up 15 cents, 0.17%</description>
+    </item>
+    <item>
+      <title>Trump: Will figure out Cuba plan within a few weeks</title>
+      <link>https://n.instantnews24.net/n/5425</link>
+      <guid isPermaLink="false">instantnews-5425</guid>
+      <pubDate>Thu, 24 Dec 2026 18:42:57 +0000</pubDate>
+      <category>other</category>
+      <description>Trump: Will figure out Cuba plan within a few weeks</description>
+    </item>
     <item>
       <title>Total money market funds rose by $13.45b for week ended Dec. 23rd - ICI</title>
       <link>https://n.instantnews24.net/n/5424</link>
@@ -396,22 +412,6 @@ Oil $80.81 (−0.6%) · Gold $3,654 · 10Y 5.03% · BTC $48,654 (+3.5%)
       <pubDate>Thu, 24 Dec 2026 03:59:08 +0000</pubDate>
       <category>fed</category>
       <description>BoJ sees developments around al as key factor in timing and pace of monetary adjustment</description>
-    </item>
-    <item>
-      <title>BoJ governor Ueda: Japan&#x27;s economy has rebounded moderately</title>
-      <link>https://n.instantnews24.net/n/5376</link>
-      <guid isPermaLink="false">instantnews-5376</guid>
-      <pubDate>Thu, 24 Dec 2026 03:43:54 +0000</pubDate>
-      <category>fed</category>
-      <description>BoJ governor Ueda: Japan&#x27;s economy has rebounded moderately</description>
-    </item>
-    <item>
-      <title>OpenAI is also enhancing controls and detection to better tackle deliberate insider misuse</title>
-      <link>https://n.instantnews24.net/n/5375</link>
-      <guid isPermaLink="false">instantnews-5375</guid>
-      <pubDate>Thu, 24 Dec 2026 02:11:22 +0000</pubDate>
-      <category>other</category>
-      <description>OpenAI is also enhancing controls and detection to better tackle deliberate insider misuse</description>
     </item>
   </channel>
 </rss>
