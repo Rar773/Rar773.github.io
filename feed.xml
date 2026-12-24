@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 15:40:26 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 15:47:54 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Cyberattack hits &#x27;Praemium&#x27;, a major wealth management firm in Australia.</title>
+      <link>https://n.instantnews24.net/n/5407</link>
+      <guid isPermaLink="false">instantnews-5407</guid>
+      <pubDate>Thu, 24 Dec 2026 15:47:54 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Cyberattack hits &#x27;Praemium&#x27;, a major wealth management firm in Australia.</description>
+    </item>
     <item>
       <title>Anthropic $ANT climbs to a fresh all-time high of $160</title>
       <link>https://n.instantnews24.net/n/5406</link>
@@ -403,14 +411,6 @@ Oil $80.81 (−0.6%) · Gold $3,654 · 10Y 5.03% · BTC $48,654 (+3.5%)
       <pubDate>Thu, 24 Dec 2026 01:31:35 +0000</pubDate>
       <category>other</category>
       <description>Further details are available in the official announcement.</description>
-    </item>
-    <item>
-      <title>China sets yuan mid-point at strongest level since July 11, 2022, according to PBOC</title>
-      <link>https://n.instantnews24.net/n/5357</link>
-      <guid isPermaLink="false">instantnews-5357</guid>
-      <pubDate>Thu, 24 Dec 2026 01:22:34 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China sets yuan mid-point at strongest level since July 11, 2022, according to PBOC</description>
     </item>
   </channel>
 </rss>
