@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 07:09:04 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:02:20 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>South Korea to issue 15.5t won of treasury bonds in January.</title>
+      <link>https://n.instantnews24.net/n/5390</link>
+      <guid isPermaLink="false">instantnews-5390</guid>
+      <pubDate>Thu, 24 Dec 2026 08:02:20 +0000</pubDate>
+      <category>markets</category>
+      <description>South Korea to issue 15.5t won of treasury bonds in January.</description>
+    </item>
+    <item>
+      <title>UKMTO gets report of incident in vicinity of Shinas, Oman.</title>
+      <link>https://n.instantnews24.net/n/5389</link>
+      <guid isPermaLink="false">instantnews-5389</guid>
+      <pubDate>Thu, 24 Dec 2026 08:00:18 +0000</pubDate>
+      <category>other</category>
+      <description>UKMTO gets report of incident in vicinity of Shinas, Oman.</description>
+    </item>
     <item>
       <title>China Foreign Ministry, on US trade truce extension, chips legislation: Hope US, China will meet each other halfway.</title>
       <link>https://n.instantnews24.net/n/5388</link>
@@ -392,22 +408,6 @@
       <pubDate>Wed, 23 Dec 2026 21:38:54 +0000</pubDate>
       <category>geopolitics</category>
       <description>Trump on China Agreement: We will have some positive &quot;increases&quot;.</description>
-    </item>
-    <item>
-      <title>Trump: China has agreed to more purchases of farm products</title>
-      <link>https://n.instantnews24.net/n/5340</link>
-      <guid isPermaLink="false">instantnews-5340</guid>
-      <pubDate>Wed, 23 Dec 2026 21:25:41 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Trump: China has agreed to more purchases of farm products</description>
-    </item>
-    <item>
-      <title>Trump: Iran is at the ‘end of the line’.</title>
-      <link>https://n.instantnews24.net/n/5339</link>
-      <guid isPermaLink="false">instantnews-5339</guid>
-      <pubDate>Wed, 23 Dec 2026 21:23:40 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Trump: Iran is at the ‘end of the line’.</description>
     </item>
   </channel>
 </rss>
