@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 04:33:42 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:07:48 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>S.Korea President Lee: autonomy of public institution&#x27;s work not defined by location</title>
+      <link>https://n.instantnews24.net/n/5382</link>
+      <guid isPermaLink="false">instantnews-5382</guid>
+      <pubDate>Thu, 24 Dec 2026 05:07:48 +0000</pubDate>
+      <category>other</category>
+      <description>S.Korea President Lee: autonomy of public institution&#x27;s work not defined by location</description>
+    </item>
+    <item>
+      <title>US eyes $45 billion gain from EU ban on Russian LNG</title>
+      <link>https://n.instantnews24.net/n/5381</link>
+      <guid isPermaLink="false">instantnews-5381</guid>
+      <pubDate>Thu, 24 Dec 2026 05:02:43 +0000</pubDate>
+      <category>energy</category>
+      <description>US eyes $45 billion gain from EU ban on Russian LNG</description>
+    </item>
     <item>
       <title>China extends trade truce with US until July 10: China commerce ministry</title>
       <link>https://n.instantnews24.net/n/5380</link>
@@ -392,22 +408,6 @@
       <pubDate>Wed, 23 Dec 2026 20:58:15 +0000</pubDate>
       <category>other</category>
       <description>OpenAI&#x27;s Sam Altman: OpenAI&#x27;s commitment to safety does not depend on whether or how governments regulate AI</description>
-    </item>
-    <item>
-      <title>US Treasury Secretary Bessent: Extending truce avoids unneeded disruption to the economy.</title>
-      <link>https://n.instantnews24.net/n/5332</link>
-      <guid isPermaLink="false">instantnews-5332</guid>
-      <pubDate>Wed, 23 Dec 2026 20:54:10 +0000</pubDate>
-      <category>markets</category>
-      <description>US Treasury Secretary Bessent: Extending truce avoids unneeded disruption to the economy.</description>
-    </item>
-    <item>
-      <title>US Treasury&#x27;s Bessent: US and China have agreed to a six-month extension of the Busan agreement to July 10th, 2027.</title>
-      <link>https://n.instantnews24.net/n/5331</link>
-      <guid isPermaLink="false">instantnews-5331</guid>
-      <pubDate>Wed, 23 Dec 2026 20:52:09 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>US Treasury&#x27;s Bessent: US and China have agreed to a six-month extension of the Busan agreement to July 10th, 2027.</description>
     </item>
   </channel>
 </rss>
