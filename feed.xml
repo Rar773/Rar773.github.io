@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 16:15:35 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 16:35:59 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Rubio and South Korea&#x27;s FM talked goal of denuclearized North Korea.</title>
+      <link>https://n.instantnews24.net/n/5411</link>
+      <guid isPermaLink="false">instantnews-5411</guid>
+      <pubDate>Thu, 24 Dec 2026 16:35:59 +0000</pubDate>
+      <category>other</category>
+      <description>Rubio and South Korea&#x27;s FM talked goal of denuclearized North Korea.</description>
+    </item>
+    <item>
+      <title>Rubio and South Korea&#x27;s FM discussed trilateral cooperation with Japan.</title>
+      <link>https://n.instantnews24.net/n/5410</link>
+      <guid isPermaLink="false">instantnews-5410</guid>
+      <pubDate>Thu, 24 Dec 2026 16:34:56 +0000</pubDate>
+      <category>other</category>
+      <description>Rubio and South Korea&#x27;s FM discussed trilateral cooperation with Japan.</description>
+    </item>
     <item>
       <title>Putin: Have not received a proposal for an extended holiday ceasefire. Taking control of the rest of Donetsk is a tough task for Russia</title>
       <link>https://n.instantnews24.net/n/5409</link>
@@ -395,22 +411,6 @@ Oil $80.81 (−0.6%) · Gold $3,654 · 10Y 5.03% · BTC $48,654 (+3.5%)
       <pubDate>Thu, 24 Dec 2026 01:31:37 +0000</pubDate>
       <category>markets</category>
       <description>Anthropic shares tumble 11% in a day, a significant daily drop since the U.S.-based company&#x27;s IPO</description>
-    </item>
-    <item>
-      <title>Anthropic shares successfully join the Nasdaq 100 index, even after a recent 7% decline in value</title>
-      <link>https://n.instantnews24.net/n/5361</link>
-      <guid isPermaLink="false">instantnews-5361</guid>
-      <pubDate>Thu, 24 Dec 2026 01:31:37 +0000</pubDate>
-      <category>markets</category>
-      <description>Anthropic shares successfully join the Nasdaq 100 index, even after a recent 7% decline in value</description>
-    </item>
-    <item>
-      <title>Leading crypto exchanges limit interactions with KuCoin over the EU&#x27;s 22nd sanctions package against Russia</title>
-      <link>https://n.instantnews24.net/n/5360</link>
-      <guid isPermaLink="false">instantnews-5360</guid>
-      <pubDate>Thu, 24 Dec 2026 01:31:35 +0000</pubDate>
-      <category>crypto</category>
-      <description>Leading crypto exchanges limit interactions with KuCoin over the EU&#x27;s 22nd sanctions package against Russia</description>
     </item>
   </channel>
 </rss>
