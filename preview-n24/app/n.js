@@ -255,7 +255,7 @@ document.addEventListener('click', e => {
 });
 document.addEventListener('keydown', e => { if (e.key === '/' && !/INPUT|TEXTAREA/.test(document.activeElement.tagName) && !$('dialog[open]')) { e.preventDefault(); openSearch(); } });
 // how often each page is opened: the path, and the domain the reader came from. No cookies, nothing about the reader.
-if (COUNT) try { const p = location.pathname.replace(/\.html$/, '') || '/', utm = (new URLSearchParams(location.search).get('utm_source') || '').slice(0, 40); let from = utm ? (utm.includes('.') ? utm : utm + '.utm') : ''; if (!from && document.referrer) { const h = new URL(document.referrer).hostname; if (h !== location.hostname) from = h; } const url = API + '/api/hit?p=' + encodeURIComponent(p) + (from ? '&r=' + encodeURIComponent(from) : ''); navigator.sendBeacon ? navigator.sendBeacon(url) : fetch(url, { method: 'POST', keepalive: true }); } catch {}
+if (COUNT && location.hostname === 'instantnews24.net') try { const p = location.pathname.replace(/\.html$/, '') || '/', utm = (new URLSearchParams(location.search).get('utm_source') || '').slice(0, 40); let from = utm ? (utm.includes('.') ? utm : utm + '.utm') : ''; if (!from && document.referrer) { const h = new URL(document.referrer).hostname; if (h !== location.hostname) from = h; } const url = API + '/api/hit?p=' + encodeURIComponent(p) + (from ? '&r=' + encodeURIComponent(from) : ''); navigator.sendBeacon ? navigator.sendBeacon(url) : fetch(url, { method: 'POST', keepalive: true }); } catch {}
 localTimes(); try { sessionStorage.setItem('n:in', 1); } catch {}
 paintTheme(theme() || 'dark');
 if ($('.strip')) { loadMarkets(); every(loadMarkets, 6e4); }
