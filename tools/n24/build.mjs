@@ -37,7 +37,7 @@ const frames = {};
 function page(p, on, js, o) {
   const f = frames[on + js] ||= read(`app/frame-${on}-${js}.html`), ld = [].concat(o.ld || []), url = p.replace(/(^|\/)index\.html$/, '$1');
   const crumbs = o.crumbs && { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [...o.crumbs, [o.name || o.title, '/' + url]].map(([name, h], i) => ({ '@type': 'ListItem', position: i + 1, name, item: SITE + h })) };
-  const marks = { TITLE: esc(o.title), DESC: esc(clip(o.desc)), MAIN: o.main, URL: url, FILE: p, IMG: esc(o.img || SITE + '/og-image.png'), HEAD: [o.head || '', ...[...ld, crumbs].filter(Boolean).map(x => `<script type="application/ld+json">${JSON.stringify(x).replace(/</g, '\\u003c')}</script>`)].filter(Boolean).join('\n') };
+  const marks = { TITLE: esc(o.title), DESC: esc(clip(o.desc)), MAIN: o.main, URL: url, FILE: p, IMG: esc(o.img || SITE + '/preview.png'), HEAD: [o.head || '', ...[...ld, crumbs].filter(Boolean).map(x => `<script type="application/ld+json">${JSON.stringify(x).replace(/</g, '\\u003c')}</script>`)].filter(Boolean).join('\n') };
   let h = f.replace(/@@(TITLE|DESC|MAIN|URL|FILE|IMG|HEAD)@@/g, (_, k) => marks[k]);
   if (o.article) { h = h.replace('<meta property="og:type" content="website">', '<meta property="og:type" content="article">'); if (o.photo) h = h.replace(/\n<meta property="og:image:(?:width|height)" content="\d+">/g, ''); }
   if (o.noindex) h = h.replace(/<link rel="canonical"[^>]*>/, '<meta name="robots" content="noindex, follow">');
