@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 05:42:22 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 07:09:04 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>China Foreign Ministry, on US trade truce extension, chips legislation: Hope US, China will meet each other halfway.</title>
+      <link>https://n.instantnews24.net/n/5388</link>
+      <guid isPermaLink="false">instantnews-5388</guid>
+      <pubDate>Thu, 24 Dec 2026 07:09:04 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China Foreign Ministry, on US trade truce extension, chips legislation: Hope US, China will meet each other halfway.</description>
+    </item>
     <item>
       <title>Saudi October imports decline 4.8%: government data</title>
       <link>https://n.instantnews24.net/n/5387</link>
@@ -400,14 +408,6 @@
       <pubDate>Wed, 23 Dec 2026 21:23:40 +0000</pubDate>
       <category>geopolitics</category>
       <description>Trump: Iran is at the ‘end of the line’.</description>
-    </item>
-    <item>
-      <title>North Korea: Will consider measures to respond to Japan&#x27;s neo-militarism</title>
-      <link>https://n.instantnews24.net/n/5338</link>
-      <guid isPermaLink="false">instantnews-5338</guid>
-      <pubDate>Wed, 23 Dec 2026 21:07:24 +0000</pubDate>
-      <category>other</category>
-      <description>North Korea: Will consider measures to respond to Japan&#x27;s neo-militarism</description>
     </item>
   </channel>
 </rss>
