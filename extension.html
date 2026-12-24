@@ -1,216 +1,44 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Live Market News on Your TradingView Chart — InstantNews Browser Extension</title>
-  <meta name="description" content="Free browser extension: breaking market news, US data (actual vs forecast) and HIGH ALERTs in a small panel right on your TradingView chart. Chrome, Edge and Firefox.">
-  <link rel="canonical" href="https://instantnews24.net/extension.html">
-  <meta property="og:url" content="https://instantnews24.net/extension.html">
-  <meta property="og:title" content="Live Market News on Your TradingView Chart — InstantNews Browser Extension">
-  <meta property="og:description" content="Free browser extension: breaking market news, US data (actual vs forecast) and HIGH ALERTs in a small panel right on your TradingView chart. Chrome, Edge and Firefox.">
-  <meta name="twitter:title" content="Live Market News on Your TradingView Chart — InstantNews Browser Extension">
-  <meta name="twitter:description" content="Free browser extension: breaking market news, US data (actual vs forecast) and HIGH ALERTs in a small panel right on your TradingView chart. Chrome, Edge and Firefox.">
-  <!-- HEAD:START -->
-  <meta name="theme-color" content="#0a0a0b">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="InstantNews">
-  <meta property="og:image" content="https://instantnews24.net/og-image.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:site" content="@InstantNews73">
-  <meta name="twitter:image" content="https://instantnews24.net/og-image.png">
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="/assets/site.css?v=202612240845">
-  <script src="/assets/app.js?v=202612240845"></script>
-  <link rel="alternate" type="application/rss+xml" title="InstantNews — Breaking Financial News" href="https://instantnews24.net/feed.xml">
-  <!-- HEAD:END -->
-  <link rel="stylesheet" href="/assets/fonts.css">
-  <link rel="stylesheet" href="/assets/base.css">
-  <style>
-
-    .xshot { width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border); display: block; margin: 16px 0 4px; }
-    .xlist { margin: 12px 0 0 18px; line-height: 1.7; color: var(--text2, #c9c9d1); }
-    .xbtns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
-    .xbtn { display: inline-block; padding: 11px 18px; border-radius: 10px; background: var(--bg3); border: 1px solid var(--border); color: inherit; font-weight: 700; text-decoration: none; }
-    .xbtn.soon { opacity: .55; cursor: default; }
-    .xsteps { margin: 12px 0 0 20px; line-height: 1.7; color: var(--text2, #c9c9d1); } .xsteps li { margin-bottom: 8px; } .xsteps b { color: var(--text, #fff); }
-    .xbtn small { display: block; font: 11px 'DM Mono', monospace; color: var(--gray); font-weight: 400; }
-    .dwrap { max-width: 860px; margin: 0 auto; padding: 32px 24px 80px; }
-    .dcrumb { font: 12px 'DM Mono', monospace; color: var(--gray); margin-bottom: 18px; }
-    .dcrumb a { color: var(--gray); }
-    .dcard { background: var(--bg2); border: 1px solid var(--border); border-radius: 14px; padding: 22px 24px; margin-bottom: 20px; }
-    .dcard h2 { font-family: 'Bebas Neue', sans-serif; font-size: 26px; font-weight: 400; letter-spacing: .03em; }
-    .dcard h2 small { font: 12px 'DM Mono', monospace; color: var(--gray); margin-left: 8px; letter-spacing: 0; }
-    .dgrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 14px 0 16px; }
-    .dgrid div { background: var(--bg3); border: 1px solid var(--border); border-radius: 10px; padding: 12px; }
-    .dgrid span { display: block; font: 11px 'DM Mono', monospace; color: var(--gray); text-transform: uppercase; letter-spacing: .08em; }
-    .dgrid b { font: 600 20px 'DM Mono', monospace; }
-    .pos { color: var(--green2); } .neg { color: var(--red2); }
-    .dtext { font-size: 15px; line-height: 1.75; color: #d6d6d6; white-space: pre-line; }
-    .dnav { display: flex; justify-content: space-between; gap: 12px; margin-top: 26px; font-size: 14px; flex-wrap: wrap; }
-    .dnav a, .dlinks a { color: var(--red2); text-decoration: none; }
-    .dlinks { font-size: 14px; color: var(--gray); line-height: 1.8; margin-top: 18px; }
-    .rel { border-top: 1px solid var(--border); padding: 16px 0; }
-    .rel:first-of-type { border-top: none; padding-top: 4px; }
-    .rel h3 { font-family: 'Playfair Display', Georgia, serif; font-size: 18px; margin-bottom: 6px; }
-    .rel time { font: 11px 'DM Mono', monospace; color: var(--gray2); }
-    .dlist { columns: 2; column-gap: 32px; list-style: none; padding: 0; }
-    .dlist li { padding: 6px 0; break-inside: avoid; font-size: 14px; }
-    .dlist a { color: #d6d6d6; text-decoration: none; } .dlist a:hover { color: var(--red2); }
-    .dnote { font-size: 12.5px; color: var(--gray2); line-height: 1.7; margin-top: 22px; }
-    @media (max-width: 640px) { .dgrid { grid-template-columns: 1fr 1fr; } .dlist { columns: 1; } .dcard { padding: 18px; } }
-    .wgrid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: start; }
-    .wopts { display: flex; gap: 10px; flex-wrap: wrap; margin: 6px 0 14px; }
-    .wopts label { font-size: 13px; color: var(--gray); display: flex; flex-direction: column; gap: 4px; }
-    .wopts select { background: var(--bg3); color: var(--white); border: 1px solid var(--border); border-radius: 8px; padding: 7px 10px; font: 14px 'DM Sans', sans-serif; }
-    .wcode { width: 100%; min-height: 150px; background: var(--bg3); color: #d6d6d6; border: 1px solid var(--border); border-radius: 10px; padding: 12px; font: 12.5px/1.5 'DM Mono', monospace; resize: vertical; }
-    .wcopy { margin-top: 10px; background: var(--red); color: #fff; border: none; border-radius: 8px; padding: 10px 18px; font: 500 14px 'DM Sans', sans-serif; cursor: pointer; }
-    .wprev iframe { width: 100%; height: 440px; border: 0; border-radius: 12px; background: #0d0d0e; }
-    @media (max-width: 760px) { .wgrid { grid-template-columns: 1fr; } }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>News on your TradingView chart: free browser extension | InstantNews</title>
+<meta name="description" content="Live market headlines, news for the symbol on your chart and a countdown to US data, in a small panel on TradingView and other charts. Chrome, Edge and Firefox.">
+<link rel="canonical" href="https://instantnews24.net/extension.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="InstantNews">
+<meta property="og:url" content="https://instantnews24.net/extension.html">
+<meta property="og:title" content="News on your TradingView chart: free browser extension | InstantNews">
+<meta property="og:description" content="Live market headlines, news for the symbol on your chart and a countdown to US data, in a small panel on TradingView and other charts. Chrome, Edge and Firefox.">
+<meta property="og:image" content="https://instantnews24.net/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@InstantNews73">
+<meta name="twitter:title" content="News on your TradingView chart: free browser extension | InstantNews">
+<meta name="twitter:description" content="Live market headlines, news for the symbol on your chart and a countdown to US data, in a small panel on TradingView and other charts. Chrome, Edge and Firefox.">
+<meta name="twitter:image" content="https://instantnews24.net/og-image.png">
+<script>(function(){var t,d=document.documentElement;try{t=JSON.parse(localStorage.getItem('in_theme'))}catch(e){}if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';d.dataset.theme=t;document.write('<meta name="theme-color" content="'+(t==='light'?'#fbfbfa':'#0b0b0d')+'">');try{if(sessionStorage.getItem('n:in')){d.dataset.in='';document.write('<link rel="expect" href="#end" blocking="render">')}}catch(e){}})()</script>
+<style>@view-transition{navigation:auto}</style>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="InstantNews headlines" href="/feed.xml">
+<link rel="preconnect" href="https://bot-production-77f512be.up.railway.app" crossorigin>
+<link rel="preload" href="/app/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/app/n.css?v=202612241132">
+<script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.xml"}},{"not":{"href_matches":"/*.ics"}}]},"eagerness":"moderate"}]}</script>
 </head>
 <body>
-  <!-- NAV:START -->
-  <a class="skip-link" href="#main">Skip to content</a>
-  <div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Menu">
-    <button class="mobile-menu-close" data-menu-close aria-label="Close menu">✕</button>
-    <a href="/">Home</a>
-    <a href="/news.html">News</a>
-    <a href="/articles.html">Articles</a>
-    <a href="/moo-moc.html">Markets</a>
-    <a href="/crypto-options.html">Options</a>
-    <a href="/calendar.html">Calendar</a>
-    <a href="/earnings.html">Earnings</a>
-    <a href="/fed.html">Fed</a>
-    <a href="/tools.html">Tools</a>
-    <a href="/index.html#faq">About</a>
-    <a href="https://x.com/InstantNews73" target="_blank" rel="noopener" class="mobile-cta">Follow on X</a>
-  </div>
-  <nav aria-label="Main">
-    <a href="/" class="logo" aria-label="InstantNews home">
-      <div class="logo-icon" aria-hidden="true">⚡</div>
-      <div class="logo-text">Instant<span>News</span></div>
-    </a>
-    <div class="nav-right">
-      <ul class="nav-links">
-      <li><a href="/">Home</a></li>
-      <li><a href="/news.html">News</a></li>
-      <li><a href="/articles.html">Articles</a></li>
-      <li><a href="/moo-moc.html">Markets</a></li>
-      <li><a href="/crypto-options.html">Options</a></li>
-      <li><a href="/calendar.html">Calendar</a></li>
-      <li><a href="/earnings.html">Earnings</a></li>
-      <li><a href="/fed.html">Fed</a></li>
-      <li><a href="/tools.html">Tools<span class="nav-new" aria-hidden="true"></span></a></li>
-      <li><a href="/index.html#faq">About</a></li>
-        <li><a href="https://x.com/InstantNews73" target="_blank" rel="noopener" class="nav-cta">Follow on X</a></li>
-      </ul>
-      <span class="live-status" id="live-status" title="Headlines published today"><span class="live-dot" aria-hidden="true"></span><span class="live-text">Live</span></span>
-      <button class="hamburger" data-menu-open aria-label="Open menu"><span></span><span></span><span></span></button>
-    </div>
-  </nav>
-  <!-- NAV:END -->
-
-  <main id="main">
-    <div class="page-header">
-      <h1 class="page-title">Browser <span>Extension</span></h1>
-      <div class="page-subtitle">Live market news right on your TradingView chart</div>
-    </div>
-    <div class="dwrap">
-      <section class="dcard">
-        <h2>InstantNews for TradingView</h2>
-        <p class="dtext">Trade the chart and see the news at the same time. Our free extension adds a small live news panel to your TradingView chart — breaking headlines, US economic data with actual vs forecast, and HIGH ALERTs for the events that move markets.</p>
-        <img class="xshot" src="/assets/extension-screenshot.jpg" width="1280" height="800" alt="InstantNews news panel and toolbar popup on top of a Nasdaq futures chart" loading="lazy">
-        <ul class="xlist">
-          <li>Live headlines, updated every 30 seconds</li>
-          <li><b>New:</b> news for the symbol on your chart on top — open $NVDA, BTC, oil or gold and see its latest headlines first</li>
-          <li><b>New:</b> countdown to the next US data release, then actual vs forecast with ▲/▼ right after it</li>
-          <li><b>New:</b> also on TopstepX, Tradovate, Binance, Bybit, Yahoo Finance and Investing.com</li>
-          <li>HIGH ALERTs in red — optional desktop notification and sound</li>
-          <li>Drag, resize or minimize the panel; it remembers where you put it</li>
-          <li>Matches dark and light themes</li>
-          <li>Free, no account, no tracking</li>
-        </ul>
-        <div class="xbtns">
-          <a class="xbtn" href="https://chromewebstore.google.com/detail/eplbhegccflkjoempehoiagdoebajkpi" target="_blank" rel="noopener">Chrome<small>Add to Chrome — free</small></a>
-          <a class="xbtn" href="https://microsoftedge.microsoft.com/addons/detail/hmnhomgfefebcfmnpebpapihhphoncfo" target="_blank" rel="noopener">Microsoft Edge<small>Add to Edge — free</small></a>
-          <a class="xbtn" href="https://addons.mozilla.org/firefox/addon/instantnews-tradingview/" target="_blank" rel="noopener">Firefox<small>Add to Firefox — free</small></a>
-        </div>
-        <p class="dnote">The extension loads our public headlines. To show news for your symbol it reads only the symbol from the page address or tab title — it does not read your charts, orders, account or browsing. Details in our <a href="/privacy.html#extension">privacy policy</a>. Not affiliated with TradingView or any other site it runs on.</p>
-      </section>
-      <section class="dcard" id="how-to">
-        <h2>How to use it</h2>
-        <ol class="xsteps">
-          <li><b>Install it.</b> Click <i>Add to Chrome</i>, <i>Add to Edge</i> or <i>Add to Firefox</i> above and confirm. It is free and needs no account.</li>
-          <li><b>Open a chart</b> on TradingView (tradingview.com/chart), TopstepX, Tradovate, Binance or Bybit (trade page), Yahoo Finance (a quote page) or Investing.com. The InstantNews panel appears on the chart. If the page was already open, reload it (F5) once.</li>
-          <li><b>News for your symbol:</b> when the chart shows a stock or a coin (for example NVDA or BTC), its latest headlines sit on top of the panel under “📌”. On oil and gold futures you get oil and gold news. “all ↗” opens every headline for that ticker on our website.</li>
-          <li><b>US data countdown:</b> the line under the top bar shows the next big US release (“⏰ CPI m/m in 12 min · fcst 0.3%”). Right after the release it shows the actual number vs the forecast with ▲ or ▼. Hover over it for all the numbers.</li>
-          <li><b>Move the panel:</b> hold the left mouse button on the top bar with “⚡ InstantNews” and drag it wherever you want — the middle of the chart or a corner. It stays there next time.</li>
-          <li><b>Resize it:</b> drag the bottom-right corner of the panel.</li>
-          <li><b>Hide it:</b> the <b>—</b> button shrinks the panel to a small “⚡ InstantNews” button (you can drag that too). Click the button to open the panel again; it shows how many new headlines you missed.</li>
-          <li><b>Only the big stuff:</b> <i>Alerts only</i> in the top bar shows just the HIGH ALERTs (in red). Click it again for all headlines.</li>
-          <li><b>Read more:</b> click any headline for the details and a link to the full story.</li>
-          <li><b>News on any website:</b> click the puzzle icon 🧩 in your browser's toolbar and pin InstantNews. A click on the ⚡ icon then shows the latest headlines on any page. This little window is your browser's own pop-up, so it cannot be moved — the panel on the chart can.</li>
-          <li><b>Settings</b> (⚡ icon → <i>Settings</i>): turn the chart panel on or off, the news for your symbol, the US data countdown, desktop notifications for every HIGH ALERT (on by default) and a sound for HIGH ALERTs on the chart.</li>
-        </ol>
-        <p class="dnote">Panel not showing? Check that you are on a chart or trade page, reload it, and that the news panel is switched on in Settings. Update the extension if your browser has not done it yet (Chrome, Edge and Firefox do it on their own within a day or two).</p>
-      </section>
-    </div>
-  </main>
-
-  <!-- FOOTER:START -->
-  <footer class="site-footer">
-    <div>
-      <a href="/" class="logo" aria-label="InstantNews home">
-        <div class="logo-icon" style="width:28px;height:28px;font-size:14px" aria-hidden="true">⚡</div>
-        <div class="logo-text" style="font-size:20px">Instant<span>News</span></div>
-      </a>
-      <p class="footer-about">Breaking financial and geopolitical news, 24/7. We publish market-moving headlines within seconds and add AI context to the numbers that matter.</p>
-    </div>
-    <div>
-      <h4>Explore</h4>
-      <ul>
-        <li><a href="/news.html">Latest news</a></li>
-        <li><a href="/articles.html">News articles</a></li>
-        <li><a href="/data/">Data archive</a></li>
-        <li><a href="/ticker/">Stocks by ticker</a></li>
-        <li><a href="/tools.html">Free tools</a></li>
-        <li><a href="/extension.html">TradingView extension</a></li>
-        <li><a href="/embed.html">Free news widget</a></li>
-        <li><a href="/moo-moc.html">MOO / MOC imbalances</a></li>
-        <li><a href="/moo-moc.html?view=cftc">CFTC positioning</a></li>
-        <li><a href="/calendar.html">Live releases &amp; calendar</a></li>
-        <li><a href="/earnings.html">Earnings calendar</a></li>
-        <li><a href="/fed.html">Fed Watch</a></li>
-        <li><a href="/watchlist.html">My watchlist</a></li>
-        <li><a href="/crypto-options.html">Crypto options</a></li>
-      </ul>
-    </div>
-    <div>
-      <h4>Follow</h4>
-      <ul>
-        <li><a href="https://t.me/FastestNewsFeed" target="_blank" rel="noopener">Telegram @FastestNewsFeed</a></li>
-        <li><a href="https://x.com/InstantNews73" target="_blank" rel="noopener">X @InstantNews73</a></li>
-        <li><a href="/alerts.html">Personal Telegram alerts</a></li>
-        <li><a href="/discord.html">News for your Discord</a></li>
-        <li><a href="/feed.xml">RSS feed</a> · <a href="/calendar.ics">Calendar (.ics)</a></li>
-      </ul>
-    </div>
-    <div>
-      <h4>Legal</h4>
-      <ul>
-        <li><a href="/privacy.html">Privacy policy</a></li>
-        <li><a href="/terms.html">Terms of use</a></li>
-      </ul>
-    </div>
-    <div class="footer-bottom">
-      <span>© <span id="year">2026</span> InstantNews. News and information only — not financial advice.</span>
-      <span>No cookies. No tracking.</span>
-    </div>
-  </footer>
-  <!-- FOOTER:END -->
+<a class="skip" href="#main">Skip to the content</a>
+<div class="wrap">
+<header class="hd"><a class="logo" href="/" aria-label="InstantNews home"><span class="bolt"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 2L4.5 13.5h6L9.5 22l9-12h-6z"/></svg></span><b aria-hidden="true">INSTANT<span>NEWS</span></b></a><nav class="topnav" aria-label="Main"><a href="/">News</a><a href="/calendar.html">Calendar</a><a href="/markets.html">Markets</a><a href="/watchlist.html">My list</a><a href="/more.html" aria-current="page">More</a></nav><div class="hbtns"><button type="button" class="ib" data-theme-btn aria-label="Switch between light and dark"><svg class="sm" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><g class="sun" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.4" fill="currentColor" stroke="none"/><path d="M12 2.8v2M12 19.2v2M2.8 12h2M19.2 12h2M5.5 5.5l1.4 1.4M17.1 17.1l1.4 1.4M5.5 18.5l1.4-1.4M17.1 6.9l1.4-1.4"/></g><g class="moon"><path fill="currentColor" d="M20.2 14.4A8.6 8.6 0 0 1 9.6 3.8a.6.6 0 0 0-.8-.7 9.3 9.3 0 1 0 12.1 12.1.6.6 0 0 0-.7-.8z"/></g></svg></button><button type="button" class="ib" data-search aria-label="Search"><svg class="i" width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></button><a class="ib" href="/watchlist.html#tell" aria-label="Alerts"><svg class="i" width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.5 2h-15z"/><path d="M10 21h4"/></svg></a></div></header>
+<main class="narrow" id="main" style="gap:26px"><div class="intro"><a class="crumb" href="/tools.html"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5.5L8.5 12l6.5 6.5"/></svg>Free tools</a><h1>News on your chart</h1><p class="lede">A small panel with live headlines sits on top of your chart, so you never have to switch windows.</p></div><img class="shot" src="/assets/extension-screenshot.jpg" width="1280" height="800" alt="InstantNews panel with headlines on top of a Nasdaq futures chart"><div class="acts three"><a class="btn go" href="https://chromewebstore.google.com/detail/eplbhegccflkjoempehoiagdoebajkpi" target="_blank" rel="noopener">Add to Chrome</a><a class="btn go" href="https://microsoftedge.microsoft.com/addons/detail/hmnhomgfefebcfmnpebpapihhphoncfo" target="_blank" rel="noopener">Add to Edge</a><a class="btn go" href="https://addons.mozilla.org/firefox/addon/instantnews-tradingview/" target="_blank" rel="noopener">Add to Firefox</a></div><section><h2 class="s">What it does</h2><ul class="ticks"><li><svg class="i" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Shows new headlines on the chart as they come.</span></li><li><svg class="i" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Puts news about the symbol you are looking at on top: Nvidia, Bitcoin, oil, gold and others.</span></li><li><svg class="i" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Counts down to the next US number and then shows it next to what was expected.</span></li><li><svg class="i" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Marks big news in red, with a sound or a desktop notification if you want.</span></li><li><svg class="i" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Moves, resizes and hides with the mouse, and stays where you put it.</span></li><li><svg class="i" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Follows the light or dark look of your chart.</span></li></ul><p class="note" style="margin-top:14px">Works on TradingView, TopstepX, Tradovate, Binance, Bybit, Yahoo Finance and Investing.com. We are not connected with any of them.</p></section><section class="qa" id="how-to"><h2 class="s">How to use it</h2><div><details><summary>Start</summary><p>Add it with one of the buttons above and open a chart. If the chart was already open, reload the page once. The panel appears by itself.</p></details><details><summary>Move, resize or hide the panel</summary><p>Hold its top bar and drag it where you like. Drag the bottom right corner to change its size. The minus button shrinks it to a small button that shows how many headlines you missed.</p></details><details><summary>News for your symbol</summary><p>When the chart shows a stock or a coin, its latest headlines are on top of the panel. On oil and gold you get oil and gold news.</p></details><details><summary>See only big news</summary><p>Press “Alerts only” in the top bar. Press it again to see everything.</p></details><details><summary>Read news on any website</summary><p>Click the puzzle icon in the browser and pin InstantNews. A click on our icon then shows the latest headlines anywhere.</p></details><details><summary>Settings</summary><p>Click our icon and choose Settings: the panel, news for your symbol, the countdown, notifications and sound can each be switched on or off.</p></details><details><summary>The panel is missing</summary><p>Check that you are on a page with a chart, reload it, and see in Settings whether the panel is switched on. Browsers update extensions by themselves within a day or two.</p></details></div></section><p class="note">The extension reads only the symbol from the address or the title of the page. It does not see your orders, your account or your browsing. More in our <a href="/privacy.html#extension">privacy policy</a>.</p></main>
+<footer class="foot"><nav class="fcols" aria-label="All pages"><div><b>News</b><a href="/news.html">All headlines</a><a href="/brief.html">The day in five stories</a><a href="/articles.html">Articles</a><a href="/ticker/">News by ticker</a></div><div><b>Markets</b><a href="/earnings.html">Company results</a><a href="/fed.html">Fed watch</a><a href="/moo-moc.html">Orders at the bell</a><a href="/cftc.html">What big funds hold</a><a href="/crypto-options.html">Crypto options</a><a href="/data/">Past numbers by day</a></div><div><b>Take us with you</b><a href="https://t.me/FastestNewsFeed" target="_blank" rel="noopener">Telegram</a><a href="https://x.com/InstantNews73" target="_blank" rel="noopener">X</a><a href="/alerts.html">Alerts</a><a href="/extension.html">News on your chart</a><a href="/discord.html">Discord</a><a href="/embed.html">Widget for your site</a></div><div><b>InstantNews</b><a href="/about.html">How it works</a><a href="/tools.html">Free tools</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a></div></nav><span>News and information only, not financial advice.</span><span>Coin prices: <a href="https://www.coingecko.com/" target="_blank" rel="noopener">CoinGecko</a>. Crypto mood: <a href="https://alternative.me/crypto/fear-and-greed-index/" target="_blank" rel="noopener">Alternative.me</a>. Futures are delayed.</span><div class="fmin"><a href="/about.html">About</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a></div></footer>
+</div>
+<nav class="tabs" aria-label="Main"><a href="/"><i><svg class="i" width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 12.5h8M8 16h5"/></svg></i>News</a><a href="/calendar.html"><i><svg class="i" width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4z"/><path d="M4 10.5h16M8.5 3.5v4M15.5 3.5v4"/></svg></i>Calendar</a><a href="/markets.html"><i><svg class="i" width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V11M12 20V5M19 20v-6"/></svg></i>Markets</a><a href="/watchlist.html"><i><svg class="i" width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l2.5 5.2 5.7.7-4.2 3.9 1.1 5.6L12 16.6l-5.1 2.8L8 13.8 3.8 9.9l5.7-.7z"/></svg></i>My list</a><a href="/more.html" aria-current="page"><i><svg class="i" width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M5 12h14M5 17h14"/></svg></i>More</a></nav>
+<script src="/app/n.js?v=202612241132"></script>
+<i id="end" hidden></i>
 </body>
 </html>

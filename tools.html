@@ -1,185 +1,44 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Free Tools for Traders — Personal Alerts, Discord, RSS, Widget | InstantNews</title>
-  <meta name="description" content="Free InstantNews tools: personal Telegram alerts for any stock or topic, "why is it moving" alerts, breaking news in your Discord server, ticker pages, a website widget, RSS and an economic calendar.">
-  <link rel="canonical" href="https://instantnews24.net/tools.html">
-  <meta property="og:url" content="https://instantnews24.net/tools.html">
-  <meta property="og:title" content="Free Tools for Traders — Personal Alerts, Discord, RSS, Widget | InstantNews">
-  <meta property="og:description" content="Free InstantNews tools: personal Telegram alerts for any stock or topic, "why is it moving" alerts, breaking news in your Discord server, ticker pages, a website widget, RSS and an economic calendar.">
-  <meta name="twitter:title" content="Free Tools for Traders — Personal Alerts, Discord, RSS, Widget | InstantNews">
-  <meta name="twitter:description" content="Free InstantNews tools: personal Telegram alerts for any stock or topic, "why is it moving" alerts, breaking news in your Discord server, ticker pages, a website widget, RSS and an economic calendar.">
-  <!-- HEAD:START -->
-  <meta name="theme-color" content="#0a0a0b">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="InstantNews">
-  <meta property="og:image" content="https://instantnews24.net/assets/announce-tools.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:site" content="@InstantNews73">
-  <meta name="twitter:image" content="https://instantnews24.net/assets/announce-tools.png">
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="/assets/site.css?v=202612240845">
-  <script src="/assets/app.js?v=202612240845"></script>
-  <link rel="alternate" type="application/rss+xml" title="InstantNews — Breaking Financial News" href="https://instantnews24.net/feed.xml">
-  <!-- HEAD:END -->
-  <link rel="stylesheet" href="/assets/fonts.css">
-  <link rel="stylesheet" href="/assets/base.css">
-  <style>
-    .dwrap { max-width: 860px; margin: 0 auto; padding: 32px 24px 80px; }
-    .dcrumb { font: 12px 'DM Mono', monospace; color: var(--gray); margin-bottom: 18px; }
-    .dcrumb a { color: var(--gray); }
-    .dcard { background: var(--bg2); border: 1px solid var(--border); border-radius: 14px; padding: 22px 24px; margin-bottom: 20px; }
-    .dcard h2 { font-family: 'Bebas Neue', sans-serif; font-size: 26px; font-weight: 400; letter-spacing: .03em; }
-    .dcard h2 small { font: 12px 'DM Mono', monospace; color: var(--gray); margin-left: 8px; letter-spacing: 0; }
-    .dgrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 14px 0 16px; }
-    .dgrid div { background: var(--bg3); border: 1px solid var(--border); border-radius: 10px; padding: 12px; }
-    .dgrid span { display: block; font: 11px 'DM Mono', monospace; color: var(--gray); text-transform: uppercase; letter-spacing: .08em; }
-    .dgrid b { font: 600 20px 'DM Mono', monospace; }
-    .pos { color: var(--green2); } .neg { color: var(--red2); }
-    .dtext { font-size: 15px; line-height: 1.75; color: #d6d6d6; white-space: pre-line; }
-    .dnav { display: flex; justify-content: space-between; gap: 12px; margin-top: 26px; font-size: 14px; flex-wrap: wrap; }
-    .dnav a, .dlinks a { color: var(--red2); text-decoration: none; }
-    .dlinks { font-size: 14px; color: var(--gray); line-height: 1.8; margin-top: 18px; }
-    .rel { border-top: 1px solid var(--border); padding: 16px 0; }
-    .rel:first-of-type { border-top: none; padding-top: 4px; }
-    .rel h3 { font-family: 'Playfair Display', Georgia, serif; font-size: 18px; margin-bottom: 6px; }
-    .rel time { font: 11px 'DM Mono', monospace; color: var(--gray2); }
-    .dlist { columns: 2; column-gap: 32px; list-style: none; padding: 0; }
-    .dlist li { padding: 6px 0; break-inside: avoid; font-size: 14px; }
-    .dlist a { color: #d6d6d6; text-decoration: none; } .dlist a:hover { color: var(--red2); }
-    .dnote { font-size: 12.5px; color: var(--gray2); line-height: 1.7; margin-top: 22px; }
-    @media (max-width: 640px) { .dgrid { grid-template-columns: 1fr 1fr; } .dlist { columns: 1; } .dcard { padding: 18px; } }
-    .wgrid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: start; }
-    .wopts { display: flex; gap: 10px; flex-wrap: wrap; margin: 6px 0 14px; }
-    .wopts label { font-size: 13px; color: var(--gray); display: flex; flex-direction: column; gap: 4px; }
-    .wopts select { background: var(--bg3); color: var(--white); border: 1px solid var(--border); border-radius: 8px; padding: 7px 10px; font: 14px 'DM Sans', sans-serif; }
-    .wcode { width: 100%; min-height: 150px; background: var(--bg3); color: #d6d6d6; border: 1px solid var(--border); border-radius: 10px; padding: 12px; font: 12.5px/1.5 'DM Mono', monospace; resize: vertical; }
-    .wcopy { margin-top: 10px; background: var(--red); color: #fff; border: none; border-radius: 8px; padding: 10px 18px; font: 500 14px 'DM Sans', sans-serif; cursor: pointer; }
-    .wprev iframe { width: 100%; height: 440px; border: 0; border-radius: 12px; background: #0d0d0e; }
-    @media (max-width: 760px) { .wgrid { grid-template-columns: 1fr; } }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Free tools for traders | InstantNews</title>
+<meta name="description" content="News on your TradingView chart, private Telegram alerts, a Discord feed, a news widget for your website and more. Free, no account.">
+<link rel="canonical" href="https://instantnews24.net/tools.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="InstantNews">
+<meta property="og:url" content="https://instantnews24.net/tools.html">
+<meta property="og:title" content="Free tools for traders | InstantNews">
+<meta property="og:description" content="News on your TradingView chart, private Telegram alerts, a Discord feed, a news widget for your website and more. Free, no account.">
+<meta property="og:image" content="https://instantnews24.net/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@InstantNews73">
+<meta name="twitter:title" content="Free tools for traders | InstantNews">
+<meta name="twitter:description" content="News on your TradingView chart, private Telegram alerts, a Discord feed, a news widget for your website and more. Free, no account.">
+<meta name="twitter:image" content="https://instantnews24.net/og-image.png">
+<script>(function(){var t,d=document.documentElement;try{t=JSON.parse(localStorage.getItem('in_theme'))}catch(e){}if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';d.dataset.theme=t;document.write('<meta name="theme-color" content="'+(t==='light'?'#fbfbfa':'#0b0b0d')+'">');try{if(sessionStorage.getItem('n:in')){d.dataset.in='';document.write('<link rel="expect" href="#end" blocking="render">')}}catch(e){}})()</script>
+<style>@view-transition{navigation:auto}</style>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="InstantNews headlines" href="/feed.xml">
+<link rel="preconnect" href="https://bot-production-77f512be.up.railway.app" crossorigin>
+<link rel="preload" href="/app/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/app/n.css?v=202612241132">
+<script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.xml"}},{"not":{"href_matches":"/*.ics"}}]},"eagerness":"moderate"}]}</script>
 </head>
 <body>
-  <!-- NAV:START -->
-  <a class="skip-link" href="#main">Skip to content</a>
-  <div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Menu">
-    <button class="mobile-menu-close" data-menu-close aria-label="Close menu">✕</button>
-    <a href="/">Home</a>
-    <a href="/news.html">News</a>
-    <a href="/articles.html">Articles</a>
-    <a href="/moo-moc.html">Markets</a>
-    <a href="/crypto-options.html">Options</a>
-    <a href="/calendar.html">Calendar</a>
-    <a href="/earnings.html">Earnings</a>
-    <a href="/fed.html">Fed</a>
-    <a href="/tools.html">Tools</a>
-    <a href="/index.html#faq">About</a>
-    <a href="https://x.com/InstantNews73" target="_blank" rel="noopener" class="mobile-cta">Follow on X</a>
-  </div>
-  <nav aria-label="Main">
-    <a href="/" class="logo" aria-label="InstantNews home">
-      <div class="logo-icon" aria-hidden="true">⚡</div>
-      <div class="logo-text">Instant<span>News</span></div>
-    </a>
-    <div class="nav-right">
-      <ul class="nav-links">
-      <li><a href="/">Home</a></li>
-      <li><a href="/news.html">News</a></li>
-      <li><a href="/articles.html">Articles</a></li>
-      <li><a href="/moo-moc.html">Markets</a></li>
-      <li><a href="/crypto-options.html">Options</a></li>
-      <li><a href="/calendar.html">Calendar</a></li>
-      <li><a href="/earnings.html">Earnings</a></li>
-      <li><a href="/fed.html">Fed</a></li>
-      <li><a href="/tools.html" class="active" aria-current="page">Tools<span class="nav-new" aria-hidden="true"></span></a></li>
-      <li><a href="/index.html#faq">About</a></li>
-        <li><a href="https://x.com/InstantNews73" target="_blank" rel="noopener" class="nav-cta">Follow on X</a></li>
-      </ul>
-      <span class="live-status" id="live-status" title="Headlines published today"><span class="live-dot" aria-hidden="true"></span><span class="live-text">Live</span></span>
-      <button class="hamburger" data-menu-open aria-label="Open menu"><span></span><span></span><span></span></button>
-    </div>
-  </nav>
-  <!-- NAV:END -->
-
-  <main id="main">
-    <div class="page-header">
-      <h1 class="page-title">Free <span>Tools</span></h1>
-      <div class="page-subtitle">Our breaking news, wherever you trade</div>
-    </div>
-    <div class="dwrap" style="max-width:1100px">
-    <div class="tools-box">
-      <div class="tools-head"><h2 style="font-family:'Bebas Neue',sans-serif;font-size:30px;font-weight:400;letter-spacing:.03em;margin:0">Pick what you need<span class="tools-new">FREE</span></h2><p>No account, no tracking.</p></div>
-      <div class="tools-grid">
-        <a class="tool-card" href="/extension.html" style="grid-column:1/-1"><span class="tool-ico" aria-hidden="true">⚡</span><span class="tool-tag">Chrome · Edge · Firefox · New</span><h3>News on your TradingView chart</h3><p>Our free browser extension puts live headlines, US data and HIGH ALERTs in a small panel right on your chart — drag it anywhere, no switching tabs.</p><span class="tool-go">Get the extension →</span></a>
-        <a class="tool-card" href="/alerts.html#picker"><span class="tool-ico" aria-hidden="true">🔔</span><span class="tool-tag">Telegram</span><h3>Personal alerts</h3><p>Tap the stocks and topics you want — $NVDA, the Fed, oil — and one click sends them to Telegram. Private alerts, free.</p><span class="tool-go">Pick your alerts →</span></a>
-        <a class="tool-card" href="https://t.me/InstantNewsLiveBot?start=follow_moves" target="_blank" rel="noopener"><span class="tool-ico" aria-hidden="true">📉</span><span class="tool-tag">Telegram · New</span><h3>Why is it moving?</h3><p>We send sharp moves in the Nasdaq, S&amp;P 500 or Bitcoin with the headline behind them. Or ask our bot anytime: <b>/why NVDA</b>.</p><span class="tool-go">Get move alerts →</span></a>
-        <a class="tool-card" href="/discord.html"><span class="tool-ico" aria-hidden="true">💬</span><span class="tool-tag">Discord</span><h3>News in your Discord</h3><p>Run a trading server? We post breaking news and HIGH ALERTs into your channel. Add it in two clicks.</p><span class="tool-go">Add to Discord →</span></a>
-        <a class="tool-card" href="/ticker/"><span class="tool-ico" aria-hidden="true">🏷️</span><span class="tool-tag">Web</span><h3>News by ticker</h3><p>Every stock and coin in the news on its own page — Nvidia, Tesla, Apple, Bitcoin and more.</p><span class="tool-go">Browse tickers →</span></a>
-        <a class="tool-card" href="/embed.html"><span class="tool-ico" aria-hidden="true">🧩</span><span class="tool-tag">Your website</span><h3>Free news widget</h3><p>Live headlines, HIGH ALERTs or the US calendar on your own site or blog. Copy one line of code.</p><span class="tool-go">Get the widget →</span></a>
-        <a class="tool-card" href="/feed.xml"><span class="tool-ico" aria-hidden="true">📡</span><span class="tool-tag">RSS · Calendar</span><h3>RSS &amp; calendar</h3><p>All headlines in your news reader, and US economic releases in your Google or Apple calendar (<span style="white-space:nowrap">calendar.ics</span>).</p><span class="tool-go">Open RSS feed →</span></a>
-        <a class="tool-card" href="/watchlist.html" style="grid-column:1/-1"><span class="tool-ico" aria-hidden="true">★</span><span class="tool-tag">Web · New</span><h3>My watchlist</h3><p>Pick your stocks and coins and see only their headlines, how they are moving and why, and when they report earnings. Saved in your browser — no account.</p><span class="tool-go">Build my list →</span></a>
-        <a class="tool-card" style="grid-column:1/-1" href="/alerts.html#browser"><span class="tool-ico" aria-hidden="true">🚨</span><span class="tool-tag">Browser · Phone · New</span><h3>Alerts without Telegram</h3><p>HIGH ALERTs as notifications on your computer or phone, straight from our website. One click, no account.</p><span class="tool-go">Turn on alerts →</span></a>
-      </div>
-    </div>
-    <p class="dnote" style="margin-top:22px">Everything at once, the second it happens: <a href="https://t.me/FastestNewsFeed" target="_blank" rel="noopener" style="color:var(--red2)">Telegram @FastestNewsFeed</a> · <a href="https://x.com/InstantNews73" target="_blank" rel="noopener" style="color:var(--red2)">X @InstantNews73</a>. News and information only — not financial advice.</p>
-    </div>
-  </main>
-
-  <!-- FOOTER:START -->
-  <footer class="site-footer">
-    <div>
-      <a href="/" class="logo" aria-label="InstantNews home">
-        <div class="logo-icon" style="width:28px;height:28px;font-size:14px" aria-hidden="true">⚡</div>
-        <div class="logo-text" style="font-size:20px">Instant<span>News</span></div>
-      </a>
-      <p class="footer-about">Breaking financial and geopolitical news, 24/7. We publish market-moving headlines within seconds and add AI context to the numbers that matter.</p>
-    </div>
-    <div>
-      <h4>Explore</h4>
-      <ul>
-        <li><a href="/news.html">Latest news</a></li>
-        <li><a href="/articles.html">News articles</a></li>
-        <li><a href="/data/">Data archive</a></li>
-        <li><a href="/ticker/">Stocks by ticker</a></li>
-        <li><a href="/tools.html">Free tools</a></li>
-        <li><a href="/extension.html">TradingView extension</a></li>
-        <li><a href="/embed.html">Free news widget</a></li>
-        <li><a href="/moo-moc.html">MOO / MOC imbalances</a></li>
-        <li><a href="/moo-moc.html?view=cftc">CFTC positioning</a></li>
-        <li><a href="/calendar.html">Live releases &amp; calendar</a></li>
-        <li><a href="/earnings.html">Earnings calendar</a></li>
-        <li><a href="/fed.html">Fed Watch</a></li>
-        <li><a href="/watchlist.html">My watchlist</a></li>
-        <li><a href="/crypto-options.html">Crypto options</a></li>
-      </ul>
-    </div>
-    <div>
-      <h4>Follow</h4>
-      <ul>
-        <li><a href="https://t.me/FastestNewsFeed" target="_blank" rel="noopener">Telegram @FastestNewsFeed</a></li>
-        <li><a href="https://x.com/InstantNews73" target="_blank" rel="noopener">X @InstantNews73</a></li>
-        <li><a href="/alerts.html">Personal Telegram alerts</a></li>
-        <li><a href="/discord.html">News for your Discord</a></li>
-        <li><a href="/feed.xml">RSS feed</a> · <a href="/calendar.ics">Calendar (.ics)</a></li>
-      </ul>
-    </div>
-    <div>
-      <h4>Legal</h4>
-      <ul>
-        <li><a href="/privacy.html">Privacy policy</a></li>
-        <li><a href="/terms.html">Terms of use</a></li>
-      </ul>
-    </div>
-    <div class="footer-bottom">
-      <span>© <span id="year">2026</span> InstantNews. News and information only — not financial advice.</span>
-      <span>No cookies. No tracking.</span>
-    </div>
-  </footer>
-  <!-- FOOTER:END -->
+<a class="skip" href="#main">Skip to the content</a>
+<div class="wrap">
+<header class="hd"><a class="logo" href="/" aria-label="InstantNews home"><span class="bolt"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 2L4.5 13.5h6L9.5 22l9-12h-6z"/></svg></span><b aria-hidden="true">INSTANT<span>NEWS</span></b></a><nav class="topnav" aria-label="Main"><a href="/">News</a><a href="/calendar.html">Calendar</a><a href="/markets.html">Markets</a><a href="/watchlist.html">My list</a><a href="/more.html" aria-current="page">More</a></nav><div class="hbtns"><button type="button" class="ib" data-theme-btn aria-label="Switch between light and dark"><svg class="sm" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><g class="sun" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.4" fill="currentColor" stroke="none"/><path d="M12 2.8v2M12 19.2v2M2.8 12h2M19.2 12h2M5.5 5.5l1.4 1.4M17.1 17.1l1.4 1.4M5.5 18.5l1.4-1.4M17.1 6.9l1.4-1.4"/></g><g class="moon"><path fill="currentColor" d="M20.2 14.4A8.6 8.6 0 0 1 9.6 3.8a.6.6 0 0 0-.8-.7 9.3 9.3 0 1 0 12.1 12.1.6.6 0 0 0-.7-.8z"/></g></svg></button><button type="button" class="ib" data-search aria-label="Search"><svg class="i" width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></button><a class="ib" href="/watchlist.html#tell" aria-label="Alerts"><svg class="i" width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.5 2h-15z"/><path d="M10 21h4"/></svg></a></div></header>
+<main class="duo" id="main" style="gap:26px 40px;min-height:0"><div class="intro full"><a class="crumb" href="/more.html"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5.5L8.5 12l6.5 6.5"/></svg>More</a><h1>Free tools</h1><p class="lede">Our news where you need it. No account needed.</p></div><section class="card hero full"><div><h2>News on your chart</h2><p class="note">Our browser extension puts live headlines and the next US numbers in a small panel on TradingView and other charts.</p><a class="btn go" href="/extension.html">See the extension</a></div><img src="/assets/extension-screenshot.jpg" width="1280" height="800" alt="A news panel on top of a chart" loading="lazy"></section><section><h2 class="s">Alerts</h2><div class="lst"><a class="lrow" href="/watchlist.html"><svg class="i" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l2.5 5.2 5.7.7-4.2 3.9 1.1 5.6L12 16.6l-5.1 2.8L8 13.8 3.8 9.9l5.7-.7z"/></svg><span><b>My list</b><small>Pick tickers and topics, see only their news</small></span><svg class="i" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5.5l6.5 6.5L9 18.5"/></svg></a><a class="lrow" href="/alerts.html"><svg class="i" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.5 2h-15z"/><path d="M10 21h4"/></svg><span><b>Alerts on Telegram or here</b><small>Everything, your picks or only big news</small></span><svg class="i" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5.5l6.5 6.5L9 18.5"/></svg></a><a class="lrow" href="https://t.me/InstantNewsLiveBot?start=follow_moves" target="_blank" rel="noopener"><svg class="i" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V11M12 20V5M19 20v-6"/></svg><span><b>Why is it moving?</b><small>Sharp moves of the Nasdaq, S&amp;P 500 or Bitcoin with the reason</small></span><svg class="i" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5.5l6.5 6.5L9 18.5"/></svg></a></div></section><section><h2 class="s">For your own site or community</h2><div class="lst"><a class="lrow" href="/discord.html"><svg class="i" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5h16v11H10l-4.5 4v-4H4z"/></svg><span><b>Discord</b><small>Headlines in a channel of your server</small></span><svg class="i" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5.5l6.5 6.5L9 18.5"/></svg></a><a class="lrow" href="/embed.html"><svg class="i" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 8L4.5 12l4 4M15.5 8l4 4-4 4"/></svg><span><b>Widget for your website</b><small>Live headlines with one line of code</small></span><svg class="i" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5.5l6.5 6.5L9 18.5"/></svg></a><a class="lrow" href="/alerts.html#feeds"><svg class="i" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5a14 14 0 0 1 14 14M5 11.5A7.5 7.5 0 0 1 12.5 19M6.2 17.8v.1"/></svg><span><b>RSS and calendar feeds</b><small>For news readers and calendars</small></span><svg class="i" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5.5l6.5 6.5L9 18.5"/></svg></a><a class="lrow" href="/ticker/"><svg class="i" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4.5h8l8 8-7.5 7.5-8.5-8.5z"/><path d="M8.3 8.7v.1"/></svg><span><b>News by ticker</b><small>One page for every stock and coin</small></span><svg class="i" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5.5l6.5 6.5L9 18.5"/></svg></a></div></section></main>
+<footer class="foot"><nav class="fcols" aria-label="All pages"><div><b>News</b><a href="/news.html">All headlines</a><a href="/brief.html">The day in five stories</a><a href="/articles.html">Articles</a><a href="/ticker/">News by ticker</a></div><div><b>Markets</b><a href="/earnings.html">Company results</a><a href="/fed.html">Fed watch</a><a href="/moo-moc.html">Orders at the bell</a><a href="/cftc.html">What big funds hold</a><a href="/crypto-options.html">Crypto options</a><a href="/data/">Past numbers by day</a></div><div><b>Take us with you</b><a href="https://t.me/FastestNewsFeed" target="_blank" rel="noopener">Telegram</a><a href="https://x.com/InstantNews73" target="_blank" rel="noopener">X</a><a href="/alerts.html">Alerts</a><a href="/extension.html">News on your chart</a><a href="/discord.html">Discord</a><a href="/embed.html">Widget for your site</a></div><div><b>InstantNews</b><a href="/about.html">How it works</a><a href="/tools.html">Free tools</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a></div></nav><span>News and information only, not financial advice.</span><span>Coin prices: <a href="https://www.coingecko.com/" target="_blank" rel="noopener">CoinGecko</a>. Crypto mood: <a href="https://alternative.me/crypto/fear-and-greed-index/" target="_blank" rel="noopener">Alternative.me</a>. Futures are delayed.</span><div class="fmin"><a href="/about.html">About</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a></div></footer>
+</div>
+<nav class="tabs" aria-label="Main"><a href="/"><i><svg class="i" width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 12.5h8M8 16h5"/></svg></i>News</a><a href="/calendar.html"><i><svg class="i" width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4z"/><path d="M4 10.5h16M8.5 3.5v4M15.5 3.5v4"/></svg></i>Calendar</a><a href="/markets.html"><i><svg class="i" width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V11M12 20V5M19 20v-6"/></svg></i>Markets</a><a href="/watchlist.html"><i><svg class="i" width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l2.5 5.2 5.7.7-4.2 3.9 1.1 5.6L12 16.6l-5.1 2.8L8 13.8 3.8 9.9l5.7-.7z"/></svg></i>My list</a><a href="/more.html" aria-current="page"><i><svg class="i" width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M5 12h14M5 17h14"/></svg></i>More</a></nav>
+<script src="/app/n.js?v=202612241132"></script>
+<i id="end" hidden></i>
 </body>
 </html>

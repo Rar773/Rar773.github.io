@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths-ignore: ["articles/**", "data/**", "ticker/**", "sitemap.xml", "articles.html", "feed.xml", "alerts.xml", "calendar.ics"]
+    paths-ignore: ["articles/**", "data/**", "ticker/**", "sitemap.xml", "feed.xml", "alerts.xml", "calendar.ics"]
 permissions:
   contents: write
   pages: write
@@ -30,16 +30,10 @@ jobs:
           end=$((SECONDS + 330*60))
           while :; do
             git pull -q --rebase origin main || true
-            if python3 tools/build_articles.py && python3 tools/build_data.py; then
-              # 10 Dec: ticker pages and feeds — a failure there must not stop the articles from going out
-              python3 tools/build_tickers.py || echo "::warning::ticker pages failed"
+            if OUT=. BASE= LIVE=1 node tools/n24/build.mjs; then
+              # a failure in the feeds must not stop the articles from going out
               python3 tools/build_feeds.py || echo "::warning::feeds failed"
-              python3 tools/build_earnings.py || echo "::warning::earnings page failed"
-              python3 tools/build_fed.py || echo "::warning::fed page failed"
-              python3 tools/build_watchlist.py || echo "::warning::watchlist page failed"
-              # 24 Dec: the hidden preview of the new look gets the same fresh data
-              if [ -f preview-n24/app/frame-news-article.html ]; then OUT=preview-n24 BASE=/preview-n24 node tools/n24/build.mjs || echo "::warning::preview pages failed"; fi
-              git add -A -- $(ls -d articles articles.html data ticker sitemap.xml feed.xml alerts.xml calendar.ics earnings.html fed.html watchlist.html preview-n24 2>/dev/null)
+              git add -A -- $(ls -d articles articles.html data ticker sitemap.xml feed.xml alerts.xml calendar.ics earnings.html 2>/dev/null)
               if git diff --cached --quiet; then echo "no change $(date -u +%T)"; else
                 git -c user.name=instantnews-articles -c user.email=articles-bot@users.noreply.github.com commit -qm "articles: build $(date -u +%FT%TZ)"
                 git pull -q --rebase origin main && git push -q && echo "published $(date -u +%T)"
