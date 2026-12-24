@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 13:05:17 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 13:38:06 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Gazprom: Far Eastern gas route to China will start working in a month</title>
+      <link>https://n.instantnews24.net/n/5398</link>
+      <guid isPermaLink="false">instantnews-5398</guid>
+      <pubDate>Thu, 24 Dec 2026 13:38:06 +0000</pubDate>
+      <category>energy</category>
+      <description>Gazprom: Far Eastern gas route to China will start working in a month</description>
+    </item>
+    <item>
+      <title>Russia&#x27;s Gazprom: Supplied 39.5 billion cubic metres of gas to China via power of Siberia in 2026</title>
+      <link>https://n.instantnews24.net/n/5397</link>
+      <guid isPermaLink="false">instantnews-5397</guid>
+      <pubDate>Thu, 24 Dec 2026 13:37:05 +0000</pubDate>
+      <category>energy</category>
+      <description>Russia&#x27;s Gazprom: Supplied 39.5 billion cubic metres of gas to China via power of Siberia in 2026</description>
+    </item>
     <item>
       <title>☀️ PRE-MARKET BRIEF — Thu, Dec 24</title>
       <link>https://n.instantnews24.net/n/5396</link>
@@ -395,22 +411,6 @@ Oil $80.81 (−0.6%) · Gold $3,654 · 10Y 5.03% · BTC $48,654 (+3.5%)
       <pubDate>Wed, 23 Dec 2026 23:51:04 +0000</pubDate>
       <category>markets</category>
       <description>FY2027 japan government bond sales to reach 168.5 trillion yen, steady with FY2026 initial budget</description>
-    </item>
-    <item>
-      <title>Trump: Federal Reserve is a bigger problem for the US than China</title>
-      <link>https://n.instantnews24.net/n/5348</link>
-      <guid isPermaLink="false">instantnews-5348</guid>
-      <pubDate>Wed, 23 Dec 2026 23:45:24 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>&quot;The biggest problem we have isn&#x27;t China, it&#x27;s the Fed,&quot; the President says.</description>
-    </item>
-    <item>
-      <title>Trump: expect Ukraine and Russia to fully uphold their commitments during ceasefire</title>
-      <link>https://n.instantnews24.net/n/5347</link>
-      <guid isPermaLink="false">instantnews-5347</guid>
-      <pubDate>Wed, 23 Dec 2026 23:40:55 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Trump: expect Ukraine and Russia to fully uphold their commitments during ceasefire</description>
     </item>
   </channel>
 </rss>
