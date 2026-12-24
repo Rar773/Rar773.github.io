@@ -8,7 +8,7 @@ function draw() {
 }
 function next() {
   const e = list.find(x => !x.allDay && Date.parse(x.at) > Date.now() && (x.big || x.kind === 'hours') && x.kind !== 'options'), n = $('#next'); if (!e) { n.hidden = true; return; } n.hidden = false; const d = new Date(e.at);
-  n.innerHTML = `<p class="kick">Next up, ${dayName(d).toLowerCase()} at ${hm(d)} your time</p><h2>${esc(e.title)}</h2><p class="cd" id="cd" role="timer" aria-live="off"></p>`; next.at = +d; tick();
+  n.innerHTML = `<p class="kick">Next up, ${dayName(d).replace(/^(Today|Tomorrow)$/, m => m.toLowerCase())} at ${hm(d)} your time</p><h2>${esc(e.title)}</h2><p class="cd" id="cd" role="timer" aria-live="off"></p>`; next.at = +d; tick();
 }
 function tick() { const c = $('#cd'); if (!c || !next.at) return; const ms = next.at - Date.now(); if (ms <= 0) { c.innerHTML = 'Happening now'; if (ms < -6e4) next(); return; } const t = cdText(ms).split(/ days? /); c.innerHTML = t.length > 1 ? `${t[0]} <small>${t[0] === '1' ? 'day' : 'days'}</small> ${t[1]}` : t[0]; }
 setInterval(tick, 1000);
