@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 08:02:20 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 09:17:20 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>ECB&#x27;s Stournaras: ECB likely to pause rate hikes at its next meeting.</title>
+      <link>https://n.instantnews24.net/n/5392</link>
+      <guid isPermaLink="false">instantnews-5392</guid>
+      <pubDate>Thu, 24 Dec 2026 09:17:20 +0000</pubDate>
+      <category>fed</category>
+      <description>ECB&#x27;s Stournaras: ECB likely to pause rate hikes at its next meeting.</description>
+    </item>
+    <item>
+      <title>ECB&#x27;s Stournaras: Smooth adjustment needed to avoid hurting the real economy.</title>
+      <link>https://n.instantnews24.net/n/5391</link>
+      <guid isPermaLink="false">instantnews-5391</guid>
+      <pubDate>Thu, 24 Dec 2026 09:17:20 +0000</pubDate>
+      <category>fed</category>
+      <description>ECB&#x27;s Stournaras: Smooth adjustment needed to avoid hurting the real economy.</description>
+    </item>
     <item>
       <title>South Korea to issue 15.5t won of treasury bonds in January.</title>
       <link>https://n.instantnews24.net/n/5390</link>
@@ -392,22 +408,6 @@
       <pubDate>Wed, 23 Dec 2026 22:03:18 +0000</pubDate>
       <category>other</category>
       <description>Trump signs US agriculture bill into law</description>
-    </item>
-    <item>
-      <title>Trump: Taking out more oil from the Hormuz Strait than before the war</title>
-      <link>https://n.instantnews24.net/n/5342</link>
-      <guid isPermaLink="false">instantnews-5342</guid>
-      <pubDate>Wed, 23 Dec 2026 21:49:04 +0000</pubDate>
-      <category>energy</category>
-      <description>Trump: Taking out more oil from the Hormuz Strait than before the war</description>
-    </item>
-    <item>
-      <title>Trump on China Agreement: We will have some positive &quot;increases&quot;.</title>
-      <link>https://n.instantnews24.net/n/5341</link>
-      <guid isPermaLink="false">instantnews-5341</guid>
-      <pubDate>Wed, 23 Dec 2026 21:38:54 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Trump on China Agreement: We will have some positive &quot;increases&quot;.</description>
     </item>
   </channel>
 </rss>
