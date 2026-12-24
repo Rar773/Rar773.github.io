@@ -6,9 +6,49 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 01:22:34 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 01:31:37 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Anthropic shares tumble 11% in a day, a significant daily drop since the U.S.-based company&#x27;s IPO</title>
+      <link>https://n.instantnews24.net/n/5362</link>
+      <guid isPermaLink="false">instantnews-5362</guid>
+      <pubDate>Thu, 24 Dec 2026 01:31:37 +0000</pubDate>
+      <category>markets</category>
+      <description>Anthropic shares tumble 11% in a day, a significant daily drop since the U.S.-based company&#x27;s IPO</description>
+    </item>
+    <item>
+      <title>Anthropic shares successfully join the Nasdaq 100 index, even after a recent 7% decline in value</title>
+      <link>https://n.instantnews24.net/n/5361</link>
+      <guid isPermaLink="false">instantnews-5361</guid>
+      <pubDate>Thu, 24 Dec 2026 01:31:37 +0000</pubDate>
+      <category>markets</category>
+      <description>Anthropic shares successfully join the Nasdaq 100 index, even after a recent 7% decline in value</description>
+    </item>
+    <item>
+      <title>Leading crypto exchanges limit interactions with KuCoin over the EU&#x27;s 22nd sanctions package against Russia</title>
+      <link>https://n.instantnews24.net/n/5360</link>
+      <guid isPermaLink="false">instantnews-5360</guid>
+      <pubDate>Thu, 24 Dec 2026 01:31:35 +0000</pubDate>
+      <category>crypto</category>
+      <description>Leading crypto exchanges limit interactions with KuCoin over the EU&#x27;s 22nd sanctions package against Russia</description>
+    </item>
+    <item>
+      <title>U.S. Strategic Petroleum Reserve falls to historic low of 259.4 million barrels</title>
+      <link>https://n.instantnews24.net/n/5359</link>
+      <guid isPermaLink="false">instantnews-5359</guid>
+      <pubDate>Thu, 24 Dec 2026 01:31:35 +0000</pubDate>
+      <category>other</category>
+      <description>U.S. Strategic Petroleum Reserve falls to historic low of 259.4 million barrels</description>
+    </item>
+    <item>
+      <title>Litecoin reveals plans to move to post-quantum algorithms</title>
+      <link>https://n.instantnews24.net/n/5358</link>
+      <guid isPermaLink="false">instantnews-5358</guid>
+      <pubDate>Thu, 24 Dec 2026 01:31:35 +0000</pubDate>
+      <category>other</category>
+      <description>Further details are available in the official announcement.</description>
+    </item>
     <item>
       <title>China sets yuan mid-point at strongest level since July 11, 2022, according to PBOC</title>
       <link>https://n.instantnews24.net/n/5357</link>
@@ -368,52 +408,6 @@
       <pubDate>Wed, 23 Dec 2026 18:19:38 +0000</pubDate>
       <category>energy</category>
       <description>Oil export operations through Iraq&#x27;s southern terminals continue despite attacks on tankers - Oil and Port Sources</description>
-    </item>
-    <item>
-      <title>US 5Yr Note Auction</title>
-      <link>https://n.instantnews24.net/n/5312</link>
-      <guid isPermaLink="false">instantnews-5312</guid>
-      <pubDate>Wed, 23 Dec 2026 18:05:25 +0000</pubDate>
-      <category>markets</category>
-      <description>High Yield 2.712%
-Bid-to-Cover 2.62
-Sells $24 bln
-Primary dealers take 4.68%
-Direct 23.02%
-Indirect 72.31%
-Awards 28.36% of bids at high</description>
-    </item>
-    <item>
-      <title>US 5-Year TIPS High Yield Actual 2.71% (Forecast -, Previous 2.367%)</title>
-      <link>https://n.instantnews24.net/n/5311</link>
-      <guid isPermaLink="false">instantnews-5311</guid>
-      <pubDate>Wed, 23 Dec 2026 18:04:23 +0000</pubDate>
-      <category>markets</category>
-      <description>US 5-Year TIPS High Yield Actual 2.71% (Forecast -, Previous 2.367%)</description>
-    </item>
-    <item>
-      <title>WI 5 Yr tips yield about 2.725% before $24 billion auction</title>
-      <link>https://n.instantnews24.net/n/5310</link>
-      <guid isPermaLink="false">instantnews-5310</guid>
-      <pubDate>Wed, 23 Dec 2026 18:01:21 +0000</pubDate>
-      <category>markets</category>
-      <description>WI 5 Yr tips yield about 2.725% before $24 billion auction</description>
-    </item>
-    <item>
-      <title>Libya&#x27;s NOC Chairman: Hamada oil field operations resumed.</title>
-      <link>https://n.instantnews24.net/n/5309</link>
-      <guid isPermaLink="false">instantnews-5309</guid>
-      <pubDate>Wed, 23 Dec 2026 18:00:19 +0000</pubDate>
-      <category>energy</category>
-      <description>Libya&#x27;s NOC Chairman: Hamada oil field operations resumed.</description>
-    </item>
-    <item>
-      <title>UAE royal Sheikh Tahnoon has left World Liberty Financial $WLFI, President Trump&#x27;s crypto venture.</title>
-      <link>https://n.instantnews24.net/n/5308</link>
-      <guid isPermaLink="false">instantnews-5308</guid>
-      <pubDate>Wed, 23 Dec 2026 17:45:02 +0000</pubDate>
-      <category>crypto</category>
-      <description>His 49% stake, initially bought for $500,000,000, was donated to a US charitable trust.</description>
     </item>
   </channel>
 </rss>
