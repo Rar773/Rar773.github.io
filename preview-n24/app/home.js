@@ -1,4 +1,5 @@
 // Home: what matters today, the live list, the phone
+if (location.hash === '#faq') location.replace(BASE + '/about.html'); // the questions lived here before
 const now0 = new Date(); $('#date').textContent = longDay(now0);
 
 // ---- one line about what is coming (short session, holiday, the next big number)
