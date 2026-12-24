@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 17:07:27 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 17:31:54 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>White House: Trump signed a presidential memorandum directing his administration to identify presidential authorities available to defend American white-collar jobs from offshoring</title>
+      <link>https://n.instantnews24.net/n/5414</link>
+      <guid isPermaLink="false">instantnews-5414</guid>
+      <pubDate>Thu, 24 Dec 2026 17:31:54 +0000</pubDate>
+      <category>other</category>
+      <description>White House: Trump signed a presidential memorandum directing his administration to identify presidential authorities available to defend American white-collar jobs from offshoring</description>
+    </item>
     <item>
       <title>Kuwait Army: Responding to hostile drone attacks</title>
       <link>https://n.instantnews24.net/n/5413</link>
@@ -403,14 +411,6 @@ Oil $80.81 (−0.6%) · Gold $3,654 · 10Y 5.03% · BTC $48,654 (+3.5%)
       <pubDate>Thu, 24 Dec 2026 01:57:08 +0000</pubDate>
       <category>geopolitics</category>
       <description>Taiwan stocks climb over 2%</description>
-    </item>
-    <item>
-      <title>Saudi-led coalition: shrapnel from intercepted missile caused no injuries</title>
-      <link>https://n.instantnews24.net/n/5364</link>
-      <guid isPermaLink="false">instantnews-5364</guid>
-      <pubDate>Thu, 24 Dec 2026 01:50:02 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Saudi-led coalition: shrapnel from intercepted missile caused no injuries</description>
     </item>
   </channel>
 </rss>
