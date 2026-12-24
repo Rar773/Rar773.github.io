@@ -142,7 +142,7 @@
   <!-- FOOTER:END -->
   <script>
     // an article built a few minutes from now: show it through the loader meanwhile
-    (function () { var m = location.pathname.match(/^\/articles\/([a-z0-9-]{1,90})\.html$/); if (m) location.replace('/article.html?s=' + m[1]); })();
+    (function () { var m = location.pathname.match(/^(\/preview-n24)?\/articles\/([a-z0-9-]{1,90})\.html$/); if (m) location.replace((m[1] || '') + '/article.html?s=' + m[2]); })();
   </script>
 </body>
 </html>
