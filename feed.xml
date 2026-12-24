@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 09:17:20 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 10:37:21 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>South Korea&#x27;s NPS extends strategic FX hedging with BoK through 2027.</title>
+      <link>https://n.instantnews24.net/n/5393</link>
+      <guid isPermaLink="false">instantnews-5393</guid>
+      <pubDate>Thu, 24 Dec 2026 10:37:21 +0000</pubDate>
+      <category>other</category>
+      <description>South Korea&#x27;s NPS extends strategic FX hedging with BoK through 2027.</description>
+    </item>
     <item>
       <title>ECB&#x27;s Stournaras: ECB likely to pause rate hikes at its next meeting.</title>
       <link>https://n.instantnews24.net/n/5392</link>
@@ -400,14 +408,6 @@
       <pubDate>Wed, 23 Dec 2026 22:05:20 +0000</pubDate>
       <category>markets</category>
       <description>Veritone offers 70.38 million shares of common stock by selling shareholders: SEC filing</description>
-    </item>
-    <item>
-      <title>Trump signs US agriculture bill into law</title>
-      <link>https://n.instantnews24.net/n/5343</link>
-      <guid isPermaLink="false">instantnews-5343</guid>
-      <pubDate>Wed, 23 Dec 2026 22:03:18 +0000</pubDate>
-      <category>other</category>
-      <description>Trump signs US agriculture bill into law</description>
     </item>
   </channel>
 </rss>
