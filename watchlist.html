@@ -1,299 +1,46 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My Watchlist — News, Moves &amp; Earnings for Your Stocks | InstantNews</title>
-  <meta name="description" content="Build a free watchlist of stocks and crypto: only their breaking headlines, today&#x27;s price move with the reason, and upcoming earnings. No account needed.">
-  <link rel="canonical" href="https://instantnews24.net/watchlist.html">
-  <meta property="og:url" content="https://instantnews24.net/watchlist.html">
-  <meta property="og:title" content="My Watchlist — News, Moves &amp; Earnings for Your Stocks | InstantNews">
-  <meta property="og:description" content="Build a free watchlist of stocks and crypto: only their breaking headlines, today&#x27;s price move with the reason, and upcoming earnings. No account needed.">
-  <meta name="twitter:title" content="My Watchlist — News, Moves &amp; Earnings for Your Stocks | InstantNews">
-  <meta name="twitter:description" content="Build a free watchlist of stocks and crypto: only their breaking headlines, today&#x27;s price move with the reason, and upcoming earnings. No account needed.">
-  <!-- HEAD:START -->
-  <meta name="theme-color" content="#0a0a0b">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="InstantNews">
-  <meta property="og:image" content="https://instantnews24.net/og-image.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:site" content="@InstantNews73">
-  <meta name="twitter:image" content="https://instantnews24.net/og-image.png">
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="/assets/site.css?v=202612240845">
-  <script src="/assets/app.js?v=202612240845"></script>
-  <link rel="alternate" type="application/rss+xml" title="InstantNews — Breaking Financial News" href="https://instantnews24.net/feed.xml">
-  <!-- HEAD:END -->
-  <link rel="stylesheet" href="/assets/fonts.css">
-  <link rel="stylesheet" href="/assets/base.css">
-  <style>
-    .dwrap { max-width: 860px; margin: 0 auto; padding: 32px 24px 80px; }
-    .dcrumb { font: 12px 'DM Mono', monospace; color: var(--gray); margin-bottom: 18px; }
-    .dcrumb a { color: var(--gray); }
-    .dcard { background: var(--bg2); border: 1px solid var(--border); border-radius: 14px; padding: 22px 24px; margin-bottom: 20px; }
-    .dcard h2 { font-family: 'Bebas Neue', sans-serif; font-size: 26px; font-weight: 400; letter-spacing: .03em; }
-    .dcard h2 small { font: 12px 'DM Mono', monospace; color: var(--gray); margin-left: 8px; letter-spacing: 0; }
-    .dgrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 14px 0 16px; }
-    .dgrid div { background: var(--bg3); border: 1px solid var(--border); border-radius: 10px; padding: 12px; }
-    .dgrid span { display: block; font: 11px 'DM Mono', monospace; color: var(--gray); text-transform: uppercase; letter-spacing: .08em; }
-    .dgrid b { font: 600 20px 'DM Mono', monospace; }
-    .pos { color: var(--green2); } .neg { color: var(--red2); }
-    .dtext { font-size: 15px; line-height: 1.75; color: #d6d6d6; white-space: pre-line; }
-    .dnav { display: flex; justify-content: space-between; gap: 12px; margin-top: 26px; font-size: 14px; flex-wrap: wrap; }
-    .dnav a, .dlinks a { color: var(--red2); text-decoration: none; }
-    .dlinks { font-size: 14px; color: var(--gray); line-height: 1.8; margin-top: 18px; }
-    .rel { border-top: 1px solid var(--border); padding: 16px 0; }
-    .rel:first-of-type { border-top: none; padding-top: 4px; }
-    .rel h3 { font-family: 'Playfair Display', Georgia, serif; font-size: 18px; margin-bottom: 6px; }
-    .rel time { font: 11px 'DM Mono', monospace; color: var(--gray2); }
-    .dlist { columns: 2; column-gap: 32px; list-style: none; padding: 0; }
-    .dlist li { padding: 6px 0; break-inside: avoid; font-size: 14px; }
-    .dlist a { color: #d6d6d6; text-decoration: none; } .dlist a:hover { color: var(--red2); }
-    .dnote { font-size: 12.5px; color: var(--gray2); line-height: 1.7; margin-top: 22px; }
-    @media (max-width: 640px) { .dgrid { grid-template-columns: 1fr 1fr; } .dlist { columns: 1; } .dcard { padding: 18px; } }
-  </style>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need an account?", "acceptedAnswer": {"@type": "Answer", "text": "No. Your list is saved in this browser only, so it is there when you come back. Nothing is sent to us except the ticker symbols needed to load their prices and news."}}, {"@type": "Question", "name": "What can I add?", "acceptedAnswer": {"@type": "Answer", "text": "Any US-listed stock by its ticker (NVDA, TSLA, MU…), the well-known ones by name (Nvidia, Tesla), and the big coins: BTC, ETH, SOL, XRP and DOGE. Up to 20 at a time."}}, {"@type": "Question", "name": "How fresh is it?", "acceptedAnswer": {"@type": "Answer", "text": "Prices refresh every minute and can be delayed by a few minutes. Headlines are our own live feed — the same ones we publish on Telegram and X within seconds."}}, {"@type": "Question", "name": "What is “Why it is moving”?", "acceptedAnswer": {"@type": "Answer", "text": "When a stock on your list moves 3% or more on the day, we add a short explanation built from our own headlines about it. If our headlines do not explain the move, we show nothing rather than guess."}}, {"@type": "Question", "name": "Can I get these as alerts?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — “Alerts for my list on Telegram” sends your whole list to our Telegram bot in one click, and you get every headline about those names as a private message. Free."}}]}</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>My list: news and alerts for your stocks | InstantNews</title>
+<meta name="description" content="Follow only the tickers and topics you pick: their headlines, price moves and alerts on Telegram or on this device. Free, no account.">
+<link rel="canonical" href="https://instantnews24.net/watchlist.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="InstantNews">
+<meta property="og:url" content="https://instantnews24.net/watchlist.html">
+<meta property="og:title" content="My list: news and alerts for your stocks | InstantNews">
+<meta property="og:description" content="Follow only the tickers and topics you pick: their headlines, price moves and alerts on Telegram or on this device. Free, no account.">
+<meta property="og:image" content="https://instantnews24.net/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@InstantNews73">
+<meta name="twitter:title" content="My list: news and alerts for your stocks | InstantNews">
+<meta name="twitter:description" content="Follow only the tickers and topics you pick: their headlines, price moves and alerts on Telegram or on this device. Free, no account.">
+<meta name="twitter:image" content="https://instantnews24.net/og-image.png">
+<script>(function(){var t,d=document.documentElement;try{t=JSON.parse(localStorage.getItem('in_theme'))}catch(e){}if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';d.dataset.theme=t;document.write('<meta name="theme-color" content="'+(t==='light'?'#fbfbfa':'#0b0b0d')+'">');try{if(sessionStorage.getItem('n:in')){d.dataset.in='';document.write('<link rel="expect" href="#end" blocking="render">')}}catch(e){}})()</script>
+<style>@view-transition{navigation:auto}</style>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="InstantNews headlines" href="/feed.xml">
+<link rel="preconnect" href="https://bot-production-77f512be.up.railway.app" crossorigin>
+<link rel="preload" href="/app/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/app/n.css?v=202612241132">
+<script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.xml"}},{"not":{"href_matches":"/*.ics"}}]},"eagerness":"moderate"}]}</script>
 </head>
 <body>
-  <!-- NAV:START -->
-  <a class="skip-link" href="#main">Skip to content</a>
-  <div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Menu">
-    <button class="mobile-menu-close" data-menu-close aria-label="Close menu">✕</button>
-    <a href="/">Home</a>
-    <a href="/news.html">News</a>
-    <a href="/articles.html">Articles</a>
-    <a href="/moo-moc.html">Markets</a>
-    <a href="/crypto-options.html">Options</a>
-    <a href="/calendar.html">Calendar</a>
-    <a href="/earnings.html">Earnings</a>
-    <a href="/fed.html">Fed</a>
-    <a href="/tools.html">Tools</a>
-    <a href="/index.html#faq">About</a>
-    <a href="https://x.com/InstantNews73" target="_blank" rel="noopener" class="mobile-cta">Follow on X</a>
-  </div>
-  <nav aria-label="Main">
-    <a href="/" class="logo" aria-label="InstantNews home">
-      <div class="logo-icon" aria-hidden="true">⚡</div>
-      <div class="logo-text">Instant<span>News</span></div>
-    </a>
-    <div class="nav-right">
-      <ul class="nav-links">
-      <li><a href="/">Home</a></li>
-      <li><a href="/news.html">News</a></li>
-      <li><a href="/articles.html">Articles</a></li>
-      <li><a href="/moo-moc.html">Markets</a></li>
-      <li><a href="/crypto-options.html">Options</a></li>
-      <li><a href="/calendar.html">Calendar</a></li>
-      <li><a href="/earnings.html">Earnings</a></li>
-      <li><a href="/fed.html">Fed</a></li>
-      <li><a href="/tools.html">Tools<span class="nav-new" aria-hidden="true"></span></a></li>
-      <li><a href="/index.html#faq">About</a></li>
-        <li><a href="https://x.com/InstantNews73" target="_blank" rel="noopener" class="nav-cta">Follow on X</a></li>
-      </ul>
-      <span class="live-status" id="live-status" title="Headlines published today"><span class="live-dot" aria-hidden="true"></span><span class="live-text">Live</span></span>
-      <button class="hamburger" data-menu-open aria-label="Open menu"><span></span><span></span><span></span></button>
-    </div>
-  </nav>
-  <!-- NAV:END -->
-
-  <main id="main">
-    <div class="page-header">
-      <h1 class="page-title">My <span>Watchlist</span></h1>
-      <div class="page-subtitle">Only the stocks and coins you follow — their news, their moves and why. Free, no account.</div>
-    </div>
-    <div class="dwrap">
-      <section class="dcard"><h2>Build your list</h2>
-        <p class="dtext">Add the stocks and coins you follow. You will see only their headlines, how they are moving, why — and when they report earnings.</p>
-        <form class="wl-add" id="wl-form" autocomplete="off"><label class="sr-only" for="wl-in" style="position:absolute;left:-9999px">Ticker or company name</label><input id="wl-in" maxlength="30" placeholder="Ticker or name — e.g. NVDA, Tesla, BTC" inputmode="text"><button type="submit">Add</button></form>
-        <div class="wl-sug" id="wl-sug"><span>Popular:</span><button type="button" data-add="NVDA">NVDA</button><button type="button" data-add="TSLA">TSLA</button><button type="button" data-add="AAPL">AAPL</button><button type="button" data-add="MSFT">MSFT</button><button type="button" data-add="AMZN">AMZN</button><button type="button" data-add="META">META</button><button type="button" data-add="BTC">BTC</button><button type="button" data-add="ETH">ETH</button></div>
-        <div class="wl-msg" id="wl-msg" role="status" aria-live="polite"></div>
-      </section>
-      <div class="wl-bar" id="wl-bar" hidden><span id="wl-count"></span><button type="button" class="wl-tg" id="wl-tg">🔔 Alerts for my list on Telegram</button></div>
-      <div id="wl"><div class="wl-empty">Your list is empty.<br>Add a stock or coin above — for example NVDA, TSLA or BTC.</div></div>
-      <noscript><p class="dtext">The watchlist needs JavaScript. You can still browse <a href="/ticker/">news by ticker</a>.</p></noscript>
-      <p class="dlinks">More: <a href="/ticker/">all tickers</a> · <a href="/earnings.html">earnings calendar</a> · <a href="/calendar.html">economic calendar</a> · <a href="/alerts.html">personal Telegram alerts</a></p>
-      <p class="dnote">Prices can be delayed by a few minutes. News and information only — not financial advice.</p>
-      <section class="faq" aria-labelledby="faq-h">
-        <h2 id="faq-h">Questions &amp; answers</h2>
-        <details><summary>Do I need an account?</summary><p>No. Your list is saved in this browser only, so it is there when you come back. Nothing is sent to us except the ticker symbols needed to load their prices and news.</p></details>
-        <details><summary>What can I add?</summary><p>Any US-listed stock by its ticker (NVDA, TSLA, MU…), the well-known ones by name (Nvidia, Tesla), and the big coins: BTC, ETH, SOL, XRP and DOGE. Up to 20 at a time.</p></details>
-        <details><summary>How fresh is it?</summary><p>Prices refresh every minute and can be delayed by a few minutes. Headlines are our own live feed — the same ones we publish on Telegram and X within seconds.</p></details>
-        <details><summary>What is “Why it is moving”?</summary><p>When a stock on your list moves 3% or more on the day, we add a short explanation built from our own headlines about it. If our headlines do not explain the move, we show nothing rather than guess.</p></details>
-        <details><summary>Can I get these as alerts?</summary><p>Yes — “Alerts for my list on Telegram” sends your whole list to our Telegram bot in one click, and you get every headline about those names as a private message. Free.</p></details>
-      </section>
-  <style>
-    .wl-add { display: flex; gap: 8px; margin: 14px 0 10px; }
-    .wl-add input { flex: 1; min-width: 0; background: var(--bg3); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; color: var(--white); font: 15px 'DM Sans', sans-serif; }
-    .wl-add input:focus { outline: 2px solid rgba(255,45,45,.5); outline-offset: 1px; }
-    .wl-add button, .wl-tg { background: var(--red); color: #fff; border: 0; border-radius: 10px; padding: 12px 18px; font: 700 14px 'DM Sans', sans-serif; cursor: pointer; white-space: nowrap; }
-    .wl-sug { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 13px; color: var(--gray); }
-    .wl-sug button { background: none; border: 1px solid var(--border); border-radius: 100px; color: var(--white); padding: 6px 12px; font: 13px 'DM Mono', monospace; cursor: pointer; }
-    .wl-sug button:hover { border-color: rgba(255,45,45,.5); }
-    .wl-msg { font-size: 13px; margin-top: 8px; min-height: 18px; color: var(--red2); }
-    .wl-bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; margin: 4px 0 18px; font-size: 13px; color: var(--gray); }
-    .wl-tg { background: #229ed9; padding: 10px 16px; }
-    .wl-tg[disabled] { opacity: .5; cursor: default; }
-    .wl-card { background: var(--bg2); border: 1px solid var(--border); border-radius: 14px; padding: 18px 20px; margin-bottom: 14px; }
-    .wl-head { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
-    .wl-sym { font: 600 22px 'DM Mono', monospace; color: var(--white); text-decoration: none; }
-    a.wl-sym:hover { color: var(--red2); }
-    .wl-name { color: var(--gray); font-size: 14px; flex: 1; min-width: 80px; }
-    .wl-px { font: 16px 'DM Mono', monospace; color: var(--white); }
-    .wl-chg { font: 600 15px 'DM Mono', monospace; } .wl-chg.up { color: var(--green2); } .wl-chg.down { color: var(--red2); }
-    .wl-x { margin-left: auto; background: none; border: 1px solid var(--border); color: var(--gray); border-radius: 8px; width: 32px; height: 32px; cursor: pointer; font-size: 16px; line-height: 1; }
-    .wl-x:hover { color: var(--white); border-color: rgba(255,45,45,.5); }
-    .wl-why { margin: 12px 0 0; font-size: 14px; line-height: 1.6; color: #d6d6d6; border-left: 2px solid var(--red); padding-left: 12px; }
-    .wl-why b { color: var(--white); }
-    .wl-earn { margin: 10px 0 0; font: 13px 'DM Mono', monospace; color: var(--amber); }
-    .wl-news { list-style: none; margin: 12px 0 0; padding: 0; }
-    .wl-news li { padding: 8px 0; border-top: 1px solid var(--border); font-size: 14px; line-height: 1.5; }
-    .wl-news a { color: #e6e6e6; text-decoration: none; } .wl-news a:hover { color: var(--red2); }
-    .wl-news time { display: block; font: 11px 'DM Mono', monospace; color: var(--gray); margin-top: 2px; }
-    .wl-news .none { color: var(--gray); }
-    .wl-links { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 12px; font-size: 13px; }
-    .wl-links a { color: var(--red2); text-decoration: none; }
-    .wl-empty { text-align: center; color: var(--gray); padding: 34px 10px; border: 1px dashed var(--border); border-radius: 14px; font-size: 15px; line-height: 1.7; }
-    .faq { margin-top: 40px; } .faq h2 { font-family: 'Bebas Neue', sans-serif; font-size: 30px; font-weight: 400; letter-spacing: .03em; margin-bottom: 8px; }
-    .faq details { border-bottom: 1px solid var(--border); padding: 16px 0; }
-    .faq summary { cursor: pointer; font-weight: 500; font-size: 15px; list-style: none; display: flex; justify-content: space-between; gap: 12px; }
-    .faq summary::after { content: '+'; color: var(--red); font-family: 'DM Mono', monospace; }
-    .faq details[open] summary::after { content: '−'; }
-    .faq p { color: #aaa; font-size: 14px; line-height: 1.8; margin-top: 10px; }
-    @media (max-width: 640px) { .wl-card { padding: 16px; } .wl-sym { font-size: 19px; } .wl-add button { padding: 12px 14px; } }
-  </style>
-  <script>
-    (function () {
-      const NAMES = {"NVDA": "Nvidia", "AAPL": "Apple", "TSLA": "Tesla", "MSFT": "Microsoft", "AMZN": "Amazon", "META": "Meta Platforms", "GOOGL": "Alphabet (Google)", "GOOG": "Alphabet (Google)", "AMD": "AMD", "NFLX": "Netflix", "INTC": "Intel", "AVGO": "Broadcom", "TSM": "TSMC", "ORCL": "Oracle", "IBM": "IBM", "PLTR": "Palantir", "COIN": "Coinbase", "MSTR": "Strategy (MicroStrategy)", "JPM": "JPMorgan Chase", "GS": "Goldman Sachs", "BA": "Boeing", "DIS": "Disney", "WMT": "Walmart", "XOM": "Exxon Mobil", "CVX": "Chevron", "UNH": "UnitedHealth", "LLY": "Eli Lilly", "NVO": "Novo Nordisk", "BABA": "Alibaba", "SMCI": "Super Micro Computer", "ARM": "Arm Holdings", "ANT": "Anthropic", "C": "Citigroup", "CRWV": "CoreWeave", "WLFI": "World Liberty Financial", "SPY": "SPDR S&P 500 ETF", "QQQ": "Invesco QQQ (Nasdaq 100)", "BTC": "Bitcoin", "ETH": "Ethereum", "SOL": "Solana", "XRP": "XRP", "DOGE": "Dogecoin", "SPCX": "SpaceX", "BAC": "Bank of America", "CRM": "Salesforce", "GM": "General Motors", "MU": "Micron"}, PAGES = new Set(["AAPL", "AMD", "AMZN", "ANT", "BAC", "BTC", "C", "CRM", "CRWV", "CVX", "ETH", "GM", "GOOGL", "GS", "IBM", "INTC", "JPM", "META", "MSFT", "MU", "NVDA", "ORCL", "SMCI", "SPCX", "SPY", "TSLA", "TSM", "WLFI", "XOM", "XRP"]), CRYPTO = new Set(['BTC', 'ETH', 'SOL', 'XRP', 'DOGE']);
-      const KEY = 'in_watchlist', MAX = 20, SHARE = 'https://n.instantnews24.net', BOT = 'https://t.me/InstantNewsLiveBot';
-      const byName = {}; for (const [t, n] of Object.entries(NAMES)) { byName[n.toLowerCase()] = t; byName[n.toLowerCase().replace(/ \(.*$/, '')] = t; }
-      Object.assign(byName, { google: 'GOOGL', facebook: 'META', meta: 'META', bitcoin: 'BTC', ethereum: 'ETH', micron: 'MU', nike: 'NKE', microstrategy: 'MSTR' });
-      let mem = [];
-      const load = () => { try { const v = JSON.parse(localStorage.getItem(KEY) || '[]'); return Array.isArray(v) ? v.filter(x => /^[A-Z]{1,5}$/.test(x)).slice(0, MAX) : []; } catch (e) { return mem; } };
-      const save = l => { mem = l; try { localStorage.setItem(KEY, JSON.stringify(l)); } catch (e) {} };
-      const box = document.getElementById('wl'), msg = document.getElementById('wl-msg'), bar = document.getElementById('wl-bar');
-      const state = { quotes: {}, why: {}, earn: {}, news: {} };
-      const fmtPx = p => p >= 1000 ? p.toLocaleString('en-US', { maximumFractionDigits: 0 }) : p >= 1 ? p.toFixed(2) : p.toFixed(4);
-      const etToday = () => new Date().toLocaleDateString('en-US', { timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit' }).replace(/^(\d+)\/(\d+)\/(\d+).*$/, '$3-$1-$2');
-      const day = d => new Date(d + 'T12:00:00Z').toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', timeZone: 'UTC' });
-      function resolve(raw) {
-        const v = raw.trim().replace(/^\$/, ''); if (!v) return null;
-        if (byName[v.toLowerCase()]) return byName[v.toLowerCase()];
-        return /^[A-Za-z]{1,5}$/.test(v) ? v.toUpperCase() : null;
-      }
-      function add(raw) {
-        const t = resolve(raw), l = load();
-        if (!t) { msg.textContent = 'Type a ticker like NVDA or a name like Tesla.'; return false; }
-        if (l.includes(t)) { msg.textContent = '$' + t + ' is already on your list.'; return false; }
-        if (l.length >= MAX) { msg.textContent = 'Your list is full (' + MAX + '). Remove one first.'; return false; }
-        save([t, ...l]); msg.textContent = ''; paint(); refresh(true); return true;
-      }
-      function card(t) {
-        const q = state.quotes[t], w = state.why[t], e = state.earn[t], n = state.news[t], nm = NAMES[t] || (e && e.name) || '';
-        const chg = q && q.chg != null ? '<span class="wl-chg ' + (q.chg >= 0 ? 'up' : 'down') + '">' + (q.chg >= 0 ? '+' : '−') + Math.abs(q.chg).toFixed(2) + '%</span>' : '';
-        const earn = e ? '<p class="wl-earn">💼 ' + (e.date >= etToday() ? 'Reports ' + esc(day(e.date)) + (e.time === 'bmo' ? ' · before the open' : e.time === 'amc' ? ' · after the close' : '') + (e.epsForecast ? ' · EPS est. ' + esc(e.epsForecast) : '')
-          : 'Reported ' + esc(day(e.date)) + (e.move ? ' · stock ' + (e.move.pct > 0 ? '+' : '−') + Math.abs(e.move.pct).toFixed(1) + '% (' + esc(e.move.label) + ')' : '')) + ' · <a href="/earnings.html" style="color:inherit">calendar</a></p>' : '';
-        const news = n === undefined ? '<li class="none">Loading headlines…</li>' : n.length ? n.map(x => '<li><a href="' + SHARE + '/n/' + x.id + '">' + (x.high_alert ? '🚨 ' : '') + esc(x.headline) + '</a><time datetime="' + esc(x.created_at) + '">' + timeAgo(x.created_at) + '</time></li>').join('')
-          : '<li class="none">No headlines from us about $' + t + ' yet.</li>';
-        return '<article class="wl-card" data-t="' + t + '"><div class="wl-head">' +
-          (PAGES.has(t) ? '<a class="wl-sym" href="/ticker/' + t + '.html">$' + t + '</a>' : '<span class="wl-sym">$' + t + '</span>') +
-          '<span class="wl-name">' + esc(nm) + '</span>' + (q ? '<span class="wl-px">$' + fmtPx(q.price) + '</span>' : '') + chg +
-          '<button class="wl-x" type="button" data-rm="' + t + '" aria-label="Remove ' + t + ' from my list" title="Remove">×</button></div>' +
-          (w ? '<p class="wl-why"><b>Why it is moving:</b> ' + esc(w.text) + '</p>' : '') + earn +
-          '<ul class="wl-news">' + news + '</ul>' +
-          '<div class="wl-links"><a href="' + BOT + '?start=follow_' + t + '" target="_blank" rel="noopener">🔔 Telegram alerts for $' + t + '</a>' + (PAGES.has(t) ? '<a href="/ticker/' + t + '.html">All $' + t + ' news →</a>' : '') + '</div></article>';
-      }
-      function paint() {
-        const l = load();
-        bar.hidden = !l.length;
-        document.getElementById('wl-count').textContent = l.length + (l.length === 1 ? ' name' : ' names') + ' on your list · saved in this browser';
-        box.innerHTML = l.length ? l.map(card).join('') : '<div class="wl-empty">Your list is empty.<br>Add a stock or coin above — for example NVDA, TSLA or BTC.</div>';
-      }
-      async function refresh(withNews) {
-        const l = load(); if (!l.length) return;
-        api('/api/quotes?t=' + l.join(',')).then(q => { state.quotes = q || {}; paint(); }).catch(() => {});
-        if (!withNews) return;
-        api('/api/ticker-why').then(rows => { const today = etToday(); state.why = {}; for (const r of rows || []) if (r.day === today && !state.why[r.ticker]) state.why[r.ticker] = r; paint(); }).catch(() => {});
-        api('/api/earnings?days=14').then(rows => { state.earn = {}; const today = etToday(); for (const r of rows || []) { const c = state.earn[r.symbol]; if (!c || (c.date < today && r.date >= c.date)) state.earn[r.symbol] = r; } paint(); }).catch(() => {});
-        for (const t of l) { try { state.news[t] = (await api('/api/news?ticker=' + t + '&limit=3')) || []; } catch (e) { if (state.news[t] === undefined) state.news[t] = []; } paint(); }
-      }
-      document.getElementById('wl-form').addEventListener('submit', e => { e.preventDefault(); const i = e.target.querySelector('input'); if (add(i.value)) i.value = ''; });
-      document.getElementById('wl-sug').addEventListener('click', e => { const b = e.target.closest('button[data-add]'); if (b) add(b.dataset.add); });
-      box.addEventListener('click', e => { const b = e.target.closest('[data-rm]'); if (!b) return; save(load().filter(x => x !== b.dataset.rm)); paint(); });
-      document.getElementById('wl-tg').addEventListener('click', async e => {
-        const b = e.currentTarget, l = load(); if (!l.length) return;
-        b.disabled = true; msg.textContent = 'Opening Telegram…';
-        try {
-          const r = await fetch(API + '/api/follow-preset', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ terms: l.map(t => '$' + t) }) });
-          const j = await r.json(); if (!j.success) throw new Error(j.error || 'error');
-          msg.innerHTML = 'If Telegram did not open, <a href="' + j.url + '" target="_blank" rel="noopener" style="color:var(--red2)">tap here</a>, then press <b>Start</b>.';
-          location.href = j.url;
-        } catch (err) { msg.textContent = 'Could not reach our server — please try again in a minute.'; }
-        b.disabled = false;
-      });
-      const q = new URLSearchParams(location.search).get('add');
-      if (q) { add(q); history.replaceState(null, '', location.pathname); }
-      paint(); refresh(true);
-      setInterval(() => { if (!document.hidden) refresh(false); }, 60000);
-      setInterval(() => { if (!document.hidden) refresh(true); }, 180000);
-    })();
-  </script>
-
-    </div>
-  </main>
-
-  <!-- FOOTER:START -->
-  <footer class="site-footer">
-    <div>
-      <a href="/" class="logo" aria-label="InstantNews home">
-        <div class="logo-icon" style="width:28px;height:28px;font-size:14px" aria-hidden="true">⚡</div>
-        <div class="logo-text" style="font-size:20px">Instant<span>News</span></div>
-      </a>
-      <p class="footer-about">Breaking financial and geopolitical news, 24/7. We publish market-moving headlines within seconds and add AI context to the numbers that matter.</p>
-    </div>
-    <div>
-      <h4>Explore</h4>
-      <ul>
-        <li><a href="/news.html">Latest news</a></li>
-        <li><a href="/articles.html">News articles</a></li>
-        <li><a href="/data/">Data archive</a></li>
-        <li><a href="/ticker/">Stocks by ticker</a></li>
-        <li><a href="/tools.html">Free tools</a></li>
-        <li><a href="/extension.html">TradingView extension</a></li>
-        <li><a href="/embed.html">Free news widget</a></li>
-        <li><a href="/moo-moc.html">MOO / MOC imbalances</a></li>
-        <li><a href="/moo-moc.html?view=cftc">CFTC positioning</a></li>
-        <li><a href="/calendar.html">Live releases &amp; calendar</a></li>
-        <li><a href="/earnings.html">Earnings calendar</a></li>
-        <li><a href="/fed.html">Fed Watch</a></li>
-        <li><a href="/watchlist.html">My watchlist</a></li>
-        <li><a href="/crypto-options.html">Crypto options</a></li>
-      </ul>
-    </div>
-    <div>
-      <h4>Follow</h4>
-      <ul>
-        <li><a href="https://t.me/FastestNewsFeed" target="_blank" rel="noopener">Telegram @FastestNewsFeed</a></li>
-        <li><a href="https://x.com/InstantNews73" target="_blank" rel="noopener">X @InstantNews73</a></li>
-        <li><a href="/alerts.html">Personal Telegram alerts</a></li>
-        <li><a href="/discord.html">News for your Discord</a></li>
-        <li><a href="/feed.xml">RSS feed</a> · <a href="/calendar.ics">Calendar (.ics)</a></li>
-      </ul>
-    </div>
-    <div>
-      <h4>Legal</h4>
-      <ul>
-        <li><a href="/privacy.html">Privacy policy</a></li>
-        <li><a href="/terms.html">Terms of use</a></li>
-      </ul>
-    </div>
-    <div class="footer-bottom">
-      <span>© <span id="year">2026</span> InstantNews. News and information only — not financial advice.</span>
-      <span>No cookies. No tracking.</span>
-    </div>
-  </footer>
-  <!-- FOOTER:END -->
+<a class="skip" href="#main">Skip to the content</a>
+<div class="wrap">
+<header class="hd"><a class="logo" href="/" aria-label="InstantNews home"><span class="bolt"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 2L4.5 13.5h6L9.5 22l9-12h-6z"/></svg></span><b aria-hidden="true">INSTANT<span>NEWS</span></b></a><nav class="topnav" aria-label="Main"><a href="/">News</a><a href="/calendar.html">Calendar</a><a href="/markets.html">Markets</a><a href="/watchlist.html" aria-current="page">My list</a><a href="/more.html">More</a></nav><div class="hbtns"><button type="button" class="ib" data-theme-btn aria-label="Switch between light and dark"><svg class="sm" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><g class="sun" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.4" fill="currentColor" stroke="none"/><path d="M12 2.8v2M12 19.2v2M2.8 12h2M19.2 12h2M5.5 5.5l1.4 1.4M17.1 17.1l1.4 1.4M5.5 18.5l1.4-1.4M17.1 6.9l1.4-1.4"/></g><g class="moon"><path fill="currentColor" d="M20.2 14.4A8.6 8.6 0 0 1 9.6 3.8a.6.6 0 0 0-.8-.7 9.3 9.3 0 1 0 12.1 12.1.6.6 0 0 0-.7-.8z"/></g></svg></button><button type="button" class="ib" data-search aria-label="Search"><svg class="i" width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></button><a class="ib" href="/watchlist.html#tell" aria-label="Alerts"><svg class="i" width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.5 2h-15z"/><path d="M10 21h4"/></svg></a></div></header>
+<main class="narrow" id="main" style="gap:24px"><div class="intro"><h1>Only what you follow</h1><p class="lede">Pick your tickers and topics once. We show them first and can alert you.</p></div><div style="display:flex;flex-direction:column;gap:14px"><div class="chips wrap" id="picks" aria-label="What you follow" hidden></div><p class="note" id="none">You follow nothing yet. Tap a few below.</p><form id="add" autocomplete="off"><label class="field"><svg class="i" width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><input type="text" maxlength="40" placeholder="Add a ticker or topic" aria-label="Add a ticker or topic" enterkeyhint="done"><button type="submit">Add</button></label></form></div><section style="display:flex;flex-direction:column;gap:10px"><h2 class="s">People also pick</h2><div class="chips wrap" id="ideas"><button type="button" class="chip" data-add="$NVDA"><svg class="i" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5.5v13M5.5 12h13"/></svg>Nvidia</button><button type="button" class="chip" data-add="$TSLA"><svg class="i" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5.5v13M5.5 12h13"/></svg>Tesla</button><button type="button" class="chip" data-add="$BTC"><svg class="i" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5.5v13M5.5 12h13"/></svg>Bitcoin</button><button type="button" class="chip" data-add="$ETH"><svg class="i" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5.5v13M5.5 12h13"/></svg>Ether</button><button type="button" class="chip" data-add="$AAPL"><svg class="i" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5.5v13M5.5 12h13"/></svg>Apple</button><button type="button" class="chip" data-add="fed"><svg class="i" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5.5v13M5.5 12h13"/></svg>Fed</button><button type="button" class="chip" data-add="data"><svg class="i" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5.5v13M5.5 12h13"/></svg>US data</button></div></section><section id="tell"><h2 class="s">How should we tell you?</h2><div class="card" style="margin-top:12px;gap:12px"><h3 style="font-size:17px;font-weight:600">On Telegram, only your picks</h3><p class="note" id="sendnote">Private messages from our bot, seconds after it breaks.</p><button type="button" class="btn go" id="send"><svg class="i" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 4.5L3.5 11.2l5.2 1.9 2 6 3-3.6 4.6 3.4z"/><path d="M8.7 13.1l9-6.2"/></svg>Send my picks to Telegram</button></div><label class="sw" style="border:0;margin-top:6px"><span><b>On this device</b><small id="pushnote">Big news, at most a few times a day</small></span><input type="checkbox" role="switch" id="push"></label><div class="box" id="pickbox"><div><label class="sw"><span><b>Also my picks</b><small>Every headline about what you follow, not only the big ones</small></span><input type="checkbox" role="switch" id="pushpicks"></label></div></div><a class="link" href="/alerts.html">More ways to get the news</a></section><section><h2 class="s">Latest on your list</h2><div class="lst" id="news"></div></section></main>
+<footer class="foot"><nav class="fcols" aria-label="All pages"><div><b>News</b><a href="/news.html">All headlines</a><a href="/brief.html">The day in five stories</a><a href="/articles.html">Articles</a><a href="/ticker/">News by ticker</a></div><div><b>Markets</b><a href="/earnings.html">Company results</a><a href="/fed.html">Fed watch</a><a href="/moo-moc.html">Orders at the bell</a><a href="/cftc.html">What big funds hold</a><a href="/crypto-options.html">Crypto options</a><a href="/data/">Past numbers by day</a></div><div><b>Take us with you</b><a href="https://t.me/FastestNewsFeed" target="_blank" rel="noopener">Telegram</a><a href="https://x.com/InstantNews73" target="_blank" rel="noopener">X</a><a href="/alerts.html">Alerts</a><a href="/extension.html">News on your chart</a><a href="/discord.html">Discord</a><a href="/embed.html">Widget for your site</a></div><div><b>InstantNews</b><a href="/about.html">How it works</a><a href="/tools.html">Free tools</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a></div></nav><span>News and information only, not financial advice.</span><span>Coin prices: <a href="https://www.coingecko.com/" target="_blank" rel="noopener">CoinGecko</a>. Crypto mood: <a href="https://alternative.me/crypto/fear-and-greed-index/" target="_blank" rel="noopener">Alternative.me</a>. Futures are delayed.</span><div class="fmin"><a href="/about.html">About</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a></div></footer>
+</div>
+<nav class="tabs" aria-label="Main"><a href="/"><i><svg class="i" width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 12.5h8M8 16h5"/></svg></i>News</a><a href="/calendar.html"><i><svg class="i" width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4z"/><path d="M4 10.5h16M8.5 3.5v4M15.5 3.5v4"/></svg></i>Calendar</a><a href="/markets.html"><i><svg class="i" width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V11M12 20V5M19 20v-6"/></svg></i>Markets</a><a href="/watchlist.html" aria-current="page"><i><svg class="i" width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l2.5 5.2 5.7.7-4.2 3.9 1.1 5.6L12 16.6l-5.1 2.8L8 13.8 3.8 9.9l5.7-.7z"/></svg></i>My list</a><a href="/more.html"><i><svg class="i" width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M5 12h14M5 17h14"/></svg></i>More</a></nav>
+<script src="/app/n.js?v=202612241132"></script>
+<script src="/app/device.js?v=202612241132"></script>
+<script src="/app/list.js?v=202612241132"></script>
+<i id="end" hidden></i>
 </body>
 </html>
