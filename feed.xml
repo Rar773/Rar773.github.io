@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 00:25:39 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:28:42 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Saudi civil defence issues warning of possible threat in eastern province</title>
+      <link>https://n.instantnews24.net/n/5352</link>
+      <guid isPermaLink="false">instantnews-5352</guid>
+      <pubDate>Thu, 24 Dec 2026 00:28:42 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Saudi civil defence issues warning of possible threat in eastern province</description>
+    </item>
     <item>
       <title>Bahrain interior ministry issues warning of possible threat</title>
       <link>https://n.instantnews24.net/n/5351</link>
@@ -406,14 +414,6 @@ Awards 28.36% of bids at high</description>
       <pubDate>Wed, 23 Dec 2026 17:15:35 +0000</pubDate>
       <category>geopolitics</category>
       <description>US Senator Blumenthal sends letters to CEOs of Meta, Google, OpenAI and SpaceX, warning against whistleblower retaliation. $META $GOOGL $SPCX</description>
-    </item>
-    <item>
-      <title>Iraq&#x27;s Deputy Oil Minister for Gas: Iraq exported 3.8m b/d of crude oil in November. Attacks on oil tankers at Iraq&#x27;s ports affect oil revenues.</title>
-      <link>https://n.instantnews24.net/n/5302</link>
-      <guid isPermaLink="false">instantnews-5302</guid>
-      <pubDate>Wed, 23 Dec 2026 17:14:34 +0000</pubDate>
-      <category>energy</category>
-      <description>Iraq&#x27;s Deputy Oil Minister for Gas: Iraq exported 3.8m b/d of crude oil in November. Attacks on oil tankers at Iraq&#x27;s ports affect oil revenues.</description>
     </item>
   </channel>
 </rss>
