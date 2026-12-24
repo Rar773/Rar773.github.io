@@ -47,7 +47,7 @@
     if (P.get('theme') === 'light') document.documentElement.classList.add('light');
     const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
     const ago = iso => { const m = Math.floor((Date.now() - new Date(iso)) / 60000); return m < 1 ? 'just now' : m < 60 ? m + 'm ago' : m < 1440 ? Math.floor(m / 60) + 'h ago' : new Date(iso).toLocaleDateString('en-US', { month: 'short', day: 'numeric' }); };
-    const et = iso => new Date(iso).toLocaleString('en-US', { timeZone: 'America/New_York', weekday: 'short', hour: 'numeric', minute: '2-digit' }) + ' ET';
+    const et = iso => new Date(iso).toLocaleString('en-US', { timeZone: 'America/New_York', weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }) + ' ET';
     document.getElementById('lbl').textContent = type === 'calendar' ? 'US data' : type === 'alerts' ? 'High alerts' : 'Live';
     async function load() {
       const ul = document.getElementById('list');
@@ -64,7 +64,7 @@
         }
       } catch { if (!ul.querySelector('a')) ul.innerHTML = '<li class="empty">Could not load — retrying…</li>'; }
     }
-    load(); setInterval(load, 60000);
+    load(); setInterval(() => { if (!document.hidden) load(); }, 60000);
   </script>
 </body>
 </html>

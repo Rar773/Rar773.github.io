@@ -37,6 +37,31 @@ async function api(path) {
   return j.data;
 }
 
+// 24 Dec: new headlines are pushed to open pages the moment they go out (server-sent events). While that connection is up, the old
+// "ask every 20-30 seconds" runs only as a slow safety check. A tab in the background asks for nothing and catches up when shown again.
+const Live = (() => {
+  const subs = new Set(); let es = null, up = false, sleep = 0, wait = 0;
+  const fire = n => { clearTimeout(wait); wait = setTimeout(() => subs.forEach(f => { try { f(n); } catch {} }), 200); };
+  function open() {
+    if (es || !('EventSource' in window)) return;
+    es = new EventSource(API + '/api/stream');
+    es.onopen = () => { up = true; };
+    es.onerror = () => { up = false; if (es && es.readyState === 2) { es = null; setTimeout(() => { if (!document.hidden && subs.size) open(); }, 15000); } };
+    for (const type of ['news', 'imbalance']) es.addEventListener(type, e => { let n = {}; try { n = JSON.parse(e.data); } catch {} if (type === 'imbalance') n.kind = 'imbalance'; fire(n); });
+  }
+  document.addEventListener('visibilitychange', () => {
+    clearTimeout(sleep);
+    if (document.hidden) sleep = setTimeout(() => { if (es) es.close(); es = null; up = false; }, 120000);
+    else if (subs.size) { open(); fire(null); }
+  });
+  return { on(f) { subs.add(f); open(); }, get up() { return up; } };
+})();
+// like setInterval, but silent in a hidden tab; `slow` is the pace while the push connection is up
+function every(fn, ms, slow) {
+  let last = Date.now();
+  setInterval(() => { if (document.hidden || Date.now() - last < (slow && Live.up ? slow : ms) - 60) return; last = Date.now(); fn(); }, Math.min(ms, 5000));
+}
+
 const CATEGORY = { markets: 'Markets', fed: 'Central Banks', geopolitics: 'Geopolitics', energy: 'Energy', crypto: 'Crypto', other: 'News' };
 const catLabel = c => CATEGORY[c] || 'News';
 
@@ -174,8 +199,8 @@ document.addEventListener('DOMContentLoaded', () => {
   setupPush();
   setupPushCards();
   loadStatus();
-  setInterval(loadStatus, 60000);
-  loadMarkets(); setInterval(loadMarkets, 60000);
+  every(loadStatus, 60000);
+  loadMarkets(); every(loadMarkets, 60000);
   countView();
   const y = document.getElementById('year');
   if (y) y.textContent = new Date().getFullYear();

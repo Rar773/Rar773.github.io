@@ -24,6 +24,17 @@ def get(path):
     return j["data"]
 
 
+def clip(text, n=158):
+    """Search results show about 155 characters: end at a whole sentence when one fits, else at a whole word."""
+    t = re.sub(r"\s+", " ", str(text or "")).strip()
+    if len(t) <= n:
+        return t
+    ends = [m.end() for m in re.finditer(r"[.!?](?= )", t[:n + 1]) if m.end() >= 80]
+    if ends:
+        return t[:ends[-1]]
+    return re.sub(r"[\s,;:–—-]+\S*$", "", t[:n]) + "…"
+
+
 def to_et(iso):
     t = datetime.datetime.fromisoformat(iso.replace("Z", "+00:00"))
     y = t.year
@@ -106,13 +117,13 @@ def page(path, title, desc, h1, sub, body, ld=None):
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{esc(title)}</title>
-  <meta name="description" content="{esc(desc)}">
+  <meta name="description" content="{esc(clip(desc))}">
   <link rel="canonical" href="{url}">
   <meta property="og:url" content="{url}">
   <meta property="og:title" content="{esc(title)}">
-  <meta property="og:description" content="{esc(desc)}">
+  <meta property="og:description" content="{esc(clip(desc))}">
   <meta name="twitter:title" content="{esc(title)}">
-  <meta name="twitter:description" content="{esc(desc)}">
+  <meta name="twitter:description" content="{esc(clip(desc))}">
 {head}
   <link rel="stylesheet" href="/assets/fonts.css">
   <link rel="stylesheet" href="/assets/base.css">

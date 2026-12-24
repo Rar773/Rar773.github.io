@@ -14,7 +14,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, .tab:focus-visible {
 .nav-links a.active { color: var(--white); }
 button.hamburger { background: none; border: none; }
 @media (max-width: 900px) { .nav-right .live-status { display: inline-flex; } }
-@media (max-width: 380px) { .live-status .live-text { display: none; } }
+/* 24 Dec: on 390-430 px phones "124 news today" pushed the menu button off the screen; the dot alone is enough there */
+@media (max-width: 460px) { .live-status .live-text { display: none; } .nav-right { gap: 12px; } }
 
 /* footer */
 .site-footer { border-top: 1px solid var(--border); padding: 48px 60px 32px; display: grid; text-align: left; align-items: start; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 32px; }
