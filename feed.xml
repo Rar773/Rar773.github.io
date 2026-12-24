@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 13:38:06 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 14:04:40 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Nvidia and SpaceX have joined the industry group frontier model forum as new members $NVDA $SPCX</title>
+      <link>https://n.instantnews24.net/n/5400</link>
+      <guid isPermaLink="false">instantnews-5400</guid>
+      <pubDate>Thu, 24 Dec 2026 14:04:40 +0000</pubDate>
+      <category>markets</category>
+      <description>Nvidia and SpaceX have joined the industry group frontier model forum as new members $NVDA $SPCX</description>
+    </item>
+    <item>
+      <title>Frontier Model Forum is developing an AI incident reporting framework</title>
+      <link>https://n.instantnews24.net/n/5399</link>
+      <guid isPermaLink="false">instantnews-5399</guid>
+      <pubDate>Thu, 24 Dec 2026 14:04:40 +0000</pubDate>
+      <category>other</category>
+      <description>Frontier Model Forum is developing an AI incident reporting framework</description>
+    </item>
     <item>
       <title>Gazprom: Far Eastern gas route to China will start working in a month</title>
       <link>https://n.instantnews24.net/n/5398</link>
@@ -395,22 +411,6 @@ Oil $80.81 (−0.6%) · Gold $3,654 · 10Y 5.03% · BTC $48,654 (+3.5%)
       <pubDate>Thu, 24 Dec 2026 00:25:39 +0000</pubDate>
       <category>geopolitics</category>
       <description>Bahrain interior ministry issues warning of possible threat</description>
-    </item>
-    <item>
-      <title>China PBOC likely to fix yuan midpoint at 6.7036 per dollar: estimate</title>
-      <link>https://n.instantnews24.net/n/5350</link>
-      <guid isPermaLink="false">instantnews-5350</guid>
-      <pubDate>Thu, 24 Dec 2026 00:22:35 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China PBOC likely to fix yuan midpoint at 6.7036 per dollar: estimate</description>
-    </item>
-    <item>
-      <title>FY2027 japan government bond sales to reach 168.5 trillion yen, steady with FY2026 initial budget</title>
-      <link>https://n.instantnews24.net/n/5349</link>
-      <guid isPermaLink="false">instantnews-5349</guid>
-      <pubDate>Wed, 23 Dec 2026 23:51:04 +0000</pubDate>
-      <category>markets</category>
-      <description>FY2027 japan government bond sales to reach 168.5 trillion yen, steady with FY2026 initial budget</description>
     </item>
   </channel>
 </rss>
