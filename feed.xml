@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 05:07:48 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:34:14 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Japan PM Takaichi: tax receipts for fy2027 projected at 99.8 trillion yen</title>
+      <link>https://n.instantnews24.net/n/5383</link>
+      <guid isPermaLink="false">instantnews-5383</guid>
+      <pubDate>Thu, 24 Dec 2026 05:34:14 +0000</pubDate>
+      <category>other</category>
+      <description>Japan PM Takaichi: tax receipts for fy2027 projected at 99.8 trillion yen</description>
+    </item>
     <item>
       <title>S.Korea President Lee: autonomy of public institution&#x27;s work not defined by location</title>
       <link>https://n.instantnews24.net/n/5382</link>
@@ -400,14 +408,6 @@
       <pubDate>Wed, 23 Dec 2026 21:01:17 +0000</pubDate>
       <category>other</category>
       <description>OpenAI&#x27;s Altman: Eventually, agency will have to place limits on AI.</description>
-    </item>
-    <item>
-      <title>OpenAI&#x27;s Sam Altman: OpenAI&#x27;s commitment to safety does not depend on whether or how governments regulate AI</title>
-      <link>https://n.instantnews24.net/n/5333</link>
-      <guid isPermaLink="false">instantnews-5333</guid>
-      <pubDate>Wed, 23 Dec 2026 20:58:15 +0000</pubDate>
-      <category>other</category>
-      <description>OpenAI&#x27;s Sam Altman: OpenAI&#x27;s commitment to safety does not depend on whether or how governments regulate AI</description>
     </item>
   </channel>
 </rss>
