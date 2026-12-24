@@ -6,9 +6,41 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 05:34:14 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:42:22 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Saudi October imports decline 4.8%: government data</title>
+      <link>https://n.instantnews24.net/n/5387</link>
+      <guid isPermaLink="false">instantnews-5387</guid>
+      <pubDate>Thu, 24 Dec 2026 05:42:22 +0000</pubDate>
+      <category>other</category>
+      <description>Saudi October imports decline 4.8%: government data</description>
+    </item>
+    <item>
+      <title>Saudi oil exports in October rose 48.9%: government data</title>
+      <link>https://n.instantnews24.net/n/5386</link>
+      <guid isPermaLink="false">instantnews-5386</guid>
+      <pubDate>Thu, 24 Dec 2026 05:41:21 +0000</pubDate>
+      <category>energy</category>
+      <description>Saudi oil exports in October rose 48.9%: government data</description>
+    </item>
+    <item>
+      <title>Saudi Oct non-oil exports, including re-exports, decline 12.0%: govt data</title>
+      <link>https://n.instantnews24.net/n/5385</link>
+      <guid isPermaLink="false">instantnews-5385</guid>
+      <pubDate>Thu, 24 Dec 2026 05:41:21 +0000</pubDate>
+      <category>energy</category>
+      <description>Saudi Oct non-oil exports, including re-exports, decline 12.0%: govt data</description>
+    </item>
+    <item>
+      <title>Saudi oct merchandise exports rise 28.9%: govt data</title>
+      <link>https://n.instantnews24.net/n/5384</link>
+      <guid isPermaLink="false">instantnews-5384</guid>
+      <pubDate>Thu, 24 Dec 2026 05:41:21 +0000</pubDate>
+      <category>other</category>
+      <description>Saudi oct merchandise exports rise 28.9%: govt data</description>
+    </item>
     <item>
       <title>Japan PM Takaichi: tax receipts for fy2027 projected at 99.8 trillion yen</title>
       <link>https://n.instantnews24.net/n/5383</link>
@@ -376,38 +408,6 @@
       <pubDate>Wed, 23 Dec 2026 21:07:24 +0000</pubDate>
       <category>other</category>
       <description>North Korea: Will consider measures to respond to Japan&#x27;s neo-militarism</description>
-    </item>
-    <item>
-      <title>Micron reports a 9.6% passive stake in Wolfspeed as of Dec 18, 2026 - SEC Filing. $MU</title>
-      <link>https://n.instantnews24.net/n/5337</link>
-      <guid isPermaLink="false">instantnews-5337</guid>
-      <pubDate>Wed, 23 Dec 2026 21:04:20 +0000</pubDate>
-      <category>markets</category>
-      <description>Micron reports a 9.6% passive stake in Wolfspeed as of Dec 18, 2026 - SEC Filing. $MU</description>
-    </item>
-    <item>
-      <title>OpenAI CEO Sam Altman urges US government to cap how far AI can surpass human intelligence, saying models are now &quot;smarter than people</title>
-      <link>https://n.instantnews24.net/n/5336</link>
-      <guid isPermaLink="false">instantnews-5336</guid>
-      <pubDate>Wed, 23 Dec 2026 21:03:05 +0000</pubDate>
-      <category>other</category>
-      <description>OpenAI CEO Sam Altman urges US government to cap how far AI can surpass human intelligence, saying models are now &quot;smarter than people</description>
-    </item>
-    <item>
-      <title>Russia and Ukraine start a 48-hour holiday truce</title>
-      <link>https://n.instantnews24.net/n/5335</link>
-      <guid isPermaLink="false">instantnews-5335</guid>
-      <pubDate>Wed, 23 Dec 2026 21:02:19 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Russia and Ukraine start a 48-hour holiday truce</description>
-    </item>
-    <item>
-      <title>OpenAI&#x27;s Altman: Eventually, agency will have to place limits on AI.</title>
-      <link>https://n.instantnews24.net/n/5334</link>
-      <guid isPermaLink="false">instantnews-5334</guid>
-      <pubDate>Wed, 23 Dec 2026 21:01:17 +0000</pubDate>
-      <category>other</category>
-      <description>OpenAI&#x27;s Altman: Eventually, agency will have to place limits on AI.</description>
     </item>
   </channel>
 </rss>
