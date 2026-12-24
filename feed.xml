@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 01:49:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 02:00:11 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Yemen&#x27;s Houthis: Attack on power station in Saudi capital Riyadh</title>
+      <link>https://n.instantnews24.net/n/5366</link>
+      <guid isPermaLink="false">instantnews-5366</guid>
+      <pubDate>Thu, 24 Dec 2026 02:00:11 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Yemen&#x27;s Houthis: Attack on power station in Saudi capital Riyadh</description>
+    </item>
+    <item>
+      <title>Taiwan stocks climb over 2%</title>
+      <link>https://n.instantnews24.net/n/5365</link>
+      <guid isPermaLink="false">instantnews-5365</guid>
+      <pubDate>Thu, 24 Dec 2026 01:57:08 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Taiwan stocks climb over 2%</description>
+    </item>
+    <item>
+      <title>Saudi-led coalition: shrapnel from intercepted missile caused no injuries</title>
+      <link>https://n.instantnews24.net/n/5364</link>
+      <guid isPermaLink="false">instantnews-5364</guid>
+      <pubDate>Thu, 24 Dec 2026 01:50:02 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Saudi-led coalition: shrapnel from intercepted missile caused no injuries</description>
+    </item>
     <item>
       <title>Saudi-led coalition says it intercepted ballistic missile launched by Yemen&#x27;s Houthis toward kingdom&#x27;s eastern province</title>
       <link>https://n.instantnews24.net/n/5363</link>
@@ -384,30 +408,6 @@
       <pubDate>Wed, 23 Dec 2026 18:34:53 +0000</pubDate>
       <category>other</category>
       <description>US money-market fund assets up $54.1b for week ended Dec. 22 - iMoneyNet</description>
-    </item>
-    <item>
-      <title>BoC Meeting Minutes: Governing Council members no longer expected inflation to continue rising in 2026.</title>
-      <link>https://n.instantnews24.net/n/5316</link>
-      <guid isPermaLink="false">instantnews-5316</guid>
-      <pubDate>Wed, 23 Dec 2026 18:31:50 +0000</pubDate>
-      <category>other</category>
-      <description>BoC Meeting Minutes: Governing Council members no longer expected inflation to continue rising in 2026.</description>
-    </item>
-    <item>
-      <title>US Treasury issues final rule on state stablecoin regimes</title>
-      <link>https://n.instantnews24.net/n/5315</link>
-      <guid isPermaLink="false">instantnews-5315</guid>
-      <pubDate>Wed, 23 Dec 2026 18:30:49 +0000</pubDate>
-      <category>crypto</category>
-      <description>US Treasury issues final rule on state stablecoin regimes</description>
-    </item>
-    <item>
-      <title>Ukraine&#x27;s President Zelensky formally signs crypto market regulation bill into law.</title>
-      <link>https://n.instantnews24.net/n/5314</link>
-      <guid isPermaLink="false">instantnews-5314</guid>
-      <pubDate>Wed, 23 Dec 2026 18:28:12 +0000</pubDate>
-      <category>crypto</category>
-      <description>Ukraine&#x27;s President Zelensky formally signs crypto market regulation bill into law.</description>
     </item>
   </channel>
 </rss>
