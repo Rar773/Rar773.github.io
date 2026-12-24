@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 18:54:08 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 19:31:45 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>US Treasury Secretary Bessent: The Strait of Hormuz is open for all except Iran.</title>
+      <link>https://n.instantnews24.net/n/5429</link>
+      <guid isPermaLink="false">instantnews-5429</guid>
+      <pubDate>Thu, 24 Dec 2026 19:31:45 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>US Treasury Secretary Bessent: The Strait of Hormuz is open for all except Iran.</description>
+    </item>
+    <item>
+      <title>US Treasury Secretary Bessent: Iran is lying about tankers hitting mines in Hormuz</title>
+      <link>https://n.instantnews24.net/n/5428</link>
+      <guid isPermaLink="false">instantnews-5428</guid>
+      <pubDate>Thu, 24 Dec 2026 19:30:44 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>US Treasury Secretary Bessent: Iran is lying about tankers hitting mines in Hormuz</description>
+    </item>
     <item>
       <title>Trump: We&#x27;ll figure out if Cuba is making weapons</title>
       <link>https://n.instantnews24.net/n/5427</link>
@@ -396,22 +412,6 @@ Oil $80.81 (−0.6%) · Gold $3,654 · 10Y 5.03% · BTC $48,654 (+3.5%)
       <pubDate>Thu, 24 Dec 2026 04:33:42 +0000</pubDate>
       <category>geopolitics</category>
       <description>China extends trade truce with US until July 10: China commerce ministry</description>
-    </item>
-    <item>
-      <title>China&#x27;s housing ministry: to boost affordable housing supply via property acquisitions, renovations, redevelopment and new construction -state media</title>
-      <link>https://n.instantnews24.net/n/5379</link>
-      <guid isPermaLink="false">instantnews-5379</guid>
-      <pubDate>Thu, 24 Dec 2026 04:23:33 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China&#x27;s housing ministry: to boost affordable housing supply via property acquisitions, renovations, redevelopment and new construction -state media</description>
-    </item>
-    <item>
-      <title>China&#x27;s housing ministry: introduce system connecting land supply with real estate stock - state media</title>
-      <link>https://n.instantnews24.net/n/5378</link>
-      <guid isPermaLink="false">instantnews-5378</guid>
-      <pubDate>Thu, 24 Dec 2026 04:22:31 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China&#x27;s housing ministry: introduce system connecting land supply with real estate stock - state media</description>
     </item>
   </channel>
 </rss>
