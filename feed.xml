@@ -6,9 +6,18 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 17:46:09 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 17:51:15 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Trump to &quot;soon&quot; sign bill curbing AI chip exports to China</title>
+      <link>https://n.instantnews24.net/n/5419</link>
+      <guid isPermaLink="false">instantnews-5419</guid>
+      <pubDate>Thu, 24 Dec 2026 17:51:15 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>President Donald Trump says he will &quot;soon&quot; sign legislation restricting exports of AI chips to China.
+Beijing is weighing a complete ban on rare earth exports to the US in response, warning of &quot;resolute countermeasures&quot; if the United States enacts legislation limiting its access to advanced AI chips.</description>
+    </item>
     <item>
       <title>Trump: Will sign bill despite problems it may cause</title>
       <link>https://n.instantnews24.net/n/5418</link>
@@ -403,14 +412,6 @@ Oil $80.81 (−0.6%) · Gold $3,654 · 10Y 5.03% · BTC $48,654 (+3.5%)
       <pubDate>Thu, 24 Dec 2026 02:02:14 +0000</pubDate>
       <category>geopolitics</category>
       <description>No immediate Saudi response on Houthis&#x27; statement</description>
-    </item>
-    <item>
-      <title>China ministry of transport launches second special maritime traffic enforcement round in waters east of Taiwan</title>
-      <link>https://n.instantnews24.net/n/5369</link>
-      <guid isPermaLink="false">instantnews-5369</guid>
-      <pubDate>Thu, 24 Dec 2026 02:02:14 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China ministry of transport launches second special maritime traffic enforcement round in waters east of Taiwan</description>
     </item>
   </channel>
 </rss>
