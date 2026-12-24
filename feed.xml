@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 15:47:54 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 16:15:35 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Putin: Have not received a proposal for an extended holiday ceasefire. Taking control of the rest of Donetsk is a tough task for Russia</title>
+      <link>https://n.instantnews24.net/n/5409</link>
+      <guid isPermaLink="false">instantnews-5409</guid>
+      <pubDate>Thu, 24 Dec 2026 16:15:35 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Putin: Have not received a proposal for an extended holiday ceasefire. Taking control of the rest of Donetsk is a tough task for Russia</description>
+    </item>
+    <item>
+      <title>Putin: Ceasefire is being respected as a whole</title>
+      <link>https://n.instantnews24.net/n/5408</link>
+      <guid isPermaLink="false">instantnews-5408</guid>
+      <pubDate>Thu, 24 Dec 2026 16:10:29 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Putin: Ceasefire is being respected as a whole</description>
+    </item>
     <item>
       <title>Cyberattack hits &#x27;Praemium&#x27;, a major wealth management firm in Australia.</title>
       <link>https://n.instantnews24.net/n/5407</link>
@@ -395,22 +411,6 @@ Oil $80.81 (−0.6%) · Gold $3,654 · 10Y 5.03% · BTC $48,654 (+3.5%)
       <pubDate>Thu, 24 Dec 2026 01:31:35 +0000</pubDate>
       <category>crypto</category>
       <description>Leading crypto exchanges limit interactions with KuCoin over the EU&#x27;s 22nd sanctions package against Russia</description>
-    </item>
-    <item>
-      <title>U.S. Strategic Petroleum Reserve falls to historic low of 259.4 million barrels</title>
-      <link>https://n.instantnews24.net/n/5359</link>
-      <guid isPermaLink="false">instantnews-5359</guid>
-      <pubDate>Thu, 24 Dec 2026 01:31:35 +0000</pubDate>
-      <category>other</category>
-      <description>U.S. Strategic Petroleum Reserve falls to historic low of 259.4 million barrels</description>
-    </item>
-    <item>
-      <title>Litecoin reveals plans to move to post-quantum algorithms</title>
-      <link>https://n.instantnews24.net/n/5358</link>
-      <guid isPermaLink="false">instantnews-5358</guid>
-      <pubDate>Thu, 24 Dec 2026 01:31:35 +0000</pubDate>
-      <category>other</category>
-      <description>Further details are available in the official announcement.</description>
     </item>
   </channel>
 </rss>
