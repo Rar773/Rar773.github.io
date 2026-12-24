@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 01:14:26 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 01:22:34 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>China sets yuan mid-point at strongest level since July 11, 2022, according to PBOC</title>
+      <link>https://n.instantnews24.net/n/5357</link>
+      <guid isPermaLink="false">instantnews-5357</guid>
+      <pubDate>Thu, 24 Dec 2026 01:22:34 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China sets yuan mid-point at strongest level since July 11, 2022, according to PBOC</description>
+    </item>
+    <item>
+      <title>China cbank pumps 58.5 bln yuan via overnight reverse repos at 1.25%, statement says</title>
+      <link>https://n.instantnews24.net/n/5356</link>
+      <guid isPermaLink="false">instantnews-5356</guid>
+      <pubDate>Thu, 24 Dec 2026 01:22:34 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China cbank pumps 58.5 bln yuan via overnight reverse repos at 1.25%, statement says</description>
+    </item>
     <item>
       <title>Japan to more than double retail JGB sales to $95.8 billion</title>
       <link>https://n.instantnews24.net/n/5355</link>
@@ -398,22 +414,6 @@ Awards 28.36% of bids at high</description>
       <pubDate>Wed, 23 Dec 2026 17:45:02 +0000</pubDate>
       <category>crypto</category>
       <description>His 49% stake, initially bought for $500,000,000, was donated to a US charitable trust.</description>
-    </item>
-    <item>
-      <title>🇺🇸 OCC, the US federal banking regulator, weighs loosening financial requirements for crypto stablecoin issuers.</title>
-      <link>https://n.instantnews24.net/n/5307</link>
-      <guid isPermaLink="false">instantnews-5307</guid>
-      <pubDate>Wed, 23 Dec 2026 17:28:58 +0000</pubDate>
-      <category>crypto</category>
-      <description>🇺🇸 OCC, the US federal banking regulator, weighs loosening financial requirements for crypto stablecoin issuers.</description>
-    </item>
-    <item>
-      <title>Iraqi investigative committee: Established that the attacks on tankers were not launched from within Iraqi territory - State News Agency.</title>
-      <link>https://n.instantnews24.net/n/5306</link>
-      <guid isPermaLink="false">instantnews-5306</guid>
-      <pubDate>Wed, 23 Dec 2026 17:28:48 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Iraqi investigative committee: Established that the attacks on tankers were not launched from within Iraqi territory - State News Agency.</description>
     </item>
   </channel>
 </rss>
