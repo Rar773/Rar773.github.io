@@ -1020,7 +1020,7 @@
       const el = document.getElementById('home-earn');
       try {
         const rows = await api('/api/earnings?days=7');
-        const today = new Date().toLocaleDateString('en-CA', { timeZone: 'America/New_York' });
+        const today = new Date().toLocaleDateString('en-US', { timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit' }).replace(/^(\d+)\/(\d+)\/(\d+).*$/, '$3-$1-$2');
         const day = d => { const x = new Date(d + 'T12:00:00Z'); return d === today ? 'Today' : x.toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', timeZone: 'UTC' }); };
         const when = { bmo: 'before open', amc: 'after close', tbd: '' };
         const isDone = e => e.date <= today && ((e.result && e.result.eps) || e.move);
