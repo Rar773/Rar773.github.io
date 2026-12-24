@@ -123,7 +123,7 @@ h2.s{font-size:19px}
 .row time,.past time{white-space:nowrap}.row time{font-size:15px;line-height:24px;color:var(--ink3);font-variant-numeric:tabular-nums}
 .row h3{font-size:17px;line-height:24px;font-weight:500;text-wrap:pretty}
 .row h3 a{color:var(--ink);text-decoration:none}
-.meta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;font-size:14px;line-height:20px;color:var(--ink3);margin-top:3px}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:1px 12px;font-size:14px;line-height:24px;color:var(--ink3);margin-top:1px}
 .meta .bn{color:var(--redtext);font-weight:600}
 .meta .tk{color:var(--ink2);text-decoration:none;font-variant-numeric:tabular-nums}
 .meta .mr{border:0;background:none;padding:8px 0;margin:-8px 0;color:var(--ink2);text-decoration:underline;text-underline-offset:3px;font-size:14px;line-height:20px}
@@ -202,7 +202,7 @@ h2.s{font-size:19px}
 .past a{color:var(--ink);text-decoration:none;font-size:16px;line-height:24px;font-weight:500}
 .past .now span{font-size:16px;line-height:24px;font-weight:600}
 section:empty,.bars:empty,#body:empty{display:none}
-.acts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.acts .btn{padding-inline:8px;white-space:nowrap}
+.acts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.acts .btn{padding-inline:8px;white-space:nowrap}@media (max-width:359px){.acts{grid-template-columns:minmax(0,1fr)}}
 .quote{display:flex;align-items:baseline;justify-content:space-between;gap:12px;font-size:17px;font-weight:600;text-decoration:none}
 .quote+.quote{border-top:1px solid var(--line);padding-top:12px}
 .dl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;padding:11px 0;border-top:1px solid var(--line);font-size:16px;line-height:22px}
@@ -303,7 +303,7 @@ ol.num{margin:0;padding:0 0 14px 22px;font-size:16px;line-height:1.5;color:var(-
 .five li{display:grid;grid-template-columns:30px minmax(0,1fr);gap:8px;padding:16px 0;border-top:1px solid var(--line);counter-increment:f}
 .five li::before{content:counter(f);font-size:21px;line-height:26px;font-weight:700;color:var(--redtext);font-variant-numeric:tabular-nums}
 .five li:first-child{border-top:0}.five h3{font-size:18px;line-height:25px;font-weight:600;margin-bottom:4px;text-wrap:pretty}.five h3 a{text-decoration:none}.five h3 a:hover{text-decoration:underline}
-.mini{list-style:none;margin:0;padding:0}.mini li{padding:10px 0;border-top:1px solid var(--line);font-size:16px;line-height:22px}.mini li:first-child{border-top:0;padding-top:0}.mini a{text-decoration:none}.mini a:hover{text-decoration:underline}
+.mini li a{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.mini{list-style:none;margin:0;padding:0}.mini li{padding:10px 0;border-top:1px solid var(--line);font-size:16px;line-height:22px}.mini li:first-child{border-top:0;padding-top:0}.mini a{text-decoration:none}.mini a:hover{text-decoration:underline}
 /* orders day by day, tables */
 .say p{font-size:17px;line-height:1.55;color:var(--ink2);text-wrap:pretty}
 .cols{display:flex;gap:0;height:170px;align-items:stretch;position:relative;touch-action:pan-y;cursor:pointer}
@@ -319,6 +319,8 @@ ol.num{margin:0;padding:0 0 14px 22px;font-size:16px;line-height:1.5;color:var(-
 .scale{position:relative;height:8px;border-radius:4px;margin:12px 0 10px;background:linear-gradient(90deg,var(--down) 0 20%,var(--card2) 20% 80%,var(--up) 80%)}
 .scale i{position:absolute;top:-5px;width:6px;height:18px;margin-left:-3px;border-radius:3px;background:var(--ink);box-shadow:0 0 0 3px var(--bg)}
 .lt2{font-size:15px;line-height:21px;color:var(--ink2)}.lt2 b{color:var(--ink);font-weight:600}
+/* room for texts that arrive a moment later, so that nothing jumps */
+#weeks{min-height:44px}.room{min-height:var(--r1,0)}@media (min-width:700px){.room{min-height:var(--r2,0)}}
 /* the week ahead */
 .part{padding:18px 0 0}.part p,#week .card p{margin-top:6px;font-size:17px;line-height:1.55;color:var(--ink2);text-wrap:pretty}#week .card{gap:0}
 .when li{padding:10px 0;border-top:1px solid var(--line);font-size:16px;line-height:22px}.when li:first-child{border-top:0}.when b{display:block;font-weight:600}.when span{color:var(--ink2)}.when small{display:block;font-size:14px;color:var(--ink3)}

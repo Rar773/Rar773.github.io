@@ -125,7 +125,7 @@ async function days() {
   const cut = Object.keys(eco).sort()[0]; if (cut && existsSync(file(`data/us-economic/${cut}.html`)) && Object.keys(eco).length > 20) delete eco[cut];
   const have = k => existsSync(file('data/' + k)) ? readdirSync(file('data/' + k)).filter(f => /^\d{4}-\d\d-\d\d\.html$/.test(f)).map(f => f.slice(0, 10)) : [];
   // numbers only: "US core inflation (PCE) in a year: 3.4%"; a forecast of a bank or a sentence is not a number of the day
-  const num = r => { const k = r.title.lastIndexOf(': '), v = k > 0 ? r.title.slice(k + 2) : ''; return /^[−+-]?\$?\d/.test(v) && v.length < 34 && r.title.length < 120 && !/ in a month, .* in a year$| jobs (added|lost)/.test(r.title) ? { ...r, n: r.title.slice(0, k), v } : null; };
+  const num = r => { const k = r.title.lastIndexOf(': '), v = k > 0 ? r.title.slice(k + 2) : ''; return /^[−+-]?\$?\d/.test(v) && v.length < 34 && r.title.length < 120 && !/ jobs (?:added|lost)/.test(v) ? { ...r, n: r.title.slice(0, k), v } : null; };
   const ecoDays = {}; for (const d in eco) { const l = eco[d].map(num).filter(Boolean); if (l.length) ecoDays[d] = { l, say: eco[d].filter(r => r.text && !num(r)) }; }
   const I = [...new Set([...have('imbalance'), ...Object.keys(imb)])].sort(), E = [...new Set([...have('us-economic'), ...Object.keys(ecoDays)])].sort();
   const pn = (l, d, k, live) => { const i = l.indexOf(d), a = l[i - 1], b = l[i + 1]; return `<nav class="pn" aria-label="Other days">${a ? `<a href="${BASE}/data/${k}/${a}.html">Day before<b>${nyDate(dd(a), { weekday: 'short', month: 'short', day: 'numeric' })}</b></a>` : '<span></span>'}${b ? `<a href="${BASE}/data/${k}/${b}.html">Day after<b>${nyDate(dd(b), { weekday: 'short', month: 'short', day: 'numeric' })}</b></a>` : live}</nav>`; };
