@@ -80,12 +80,15 @@ async function loadStatus() {
   } catch { el.classList.add('offline'); el.querySelector('.live-text').textContent = 'Offline'; }
 }
 
-// Cookie-free page counter: sends only the page path, nothing about the visitor
+// Cookie-free page counter: sends the page path and, when you come from another website, that website's domain (e.g. google.com) — nothing about you
 function countView() {
   try {
-    const p = location.pathname.replace(/\.html$/, '') || '/';
-    if (navigator.sendBeacon) navigator.sendBeacon(API + '/api/hit?p=' + encodeURIComponent(p));
-    else fetch(API + '/api/hit?p=' + encodeURIComponent(p), { method: 'POST', keepalive: true });
+    const p = location.pathname.replace(/\.html$/, '') || '/', utm = (new URLSearchParams(location.search).get('utm_source') || '').slice(0, 40);
+    let from = utm ? (utm.includes('.') ? utm : utm + '.utm') : '';
+    if (!from && document.referrer) { const h = new URL(document.referrer).hostname; if (h !== location.hostname) from = h; }
+    const url = API + '/api/hit?p=' + encodeURIComponent(p) + (from ? '&r=' + encodeURIComponent(from) : '');
+    if (navigator.sendBeacon) navigator.sendBeacon(url);
+    else fetch(url, { method: 'POST', keepalive: true });
   } catch {}
 }
 
