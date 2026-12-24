@@ -5,7 +5,7 @@ self.addEventListener('push', e => {
   let d = {};
   try { d = e.data ? e.data.json() : {}; } catch { d = { title: 'InstantNews', body: e.data && e.data.text() }; }
   e.waitUntil(self.registration.showNotification(d.title || 'InstantNews', {
-    body: d.body || '', icon: '/apple-touch-icon.png', badge: '/favicon-96.png', tag: 'in-alert', renotify: true,
+    body: d.body || '', icon: '/apple-touch-icon.png', badge: '/favicon-96.png', tag: d.tag || 'in-alert', renotify: true,
     data: { url: d.url || 'https://instantnews24.net/news.html' }
   }));
 });
