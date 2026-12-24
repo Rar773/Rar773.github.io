@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 03:59:08 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 04:23:33 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>China&#x27;s housing ministry: to boost affordable housing supply via property acquisitions, renovations, redevelopment and new construction -state media</title>
+      <link>https://n.instantnews24.net/n/5379</link>
+      <guid isPermaLink="false">instantnews-5379</guid>
+      <pubDate>Thu, 24 Dec 2026 04:23:33 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China&#x27;s housing ministry: to boost affordable housing supply via property acquisitions, renovations, redevelopment and new construction -state media</description>
+    </item>
+    <item>
+      <title>China&#x27;s housing ministry: introduce system connecting land supply with real estate stock - state media</title>
+      <link>https://n.instantnews24.net/n/5378</link>
+      <guid isPermaLink="false">instantnews-5378</guid>
+      <pubDate>Thu, 24 Dec 2026 04:22:31 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China&#x27;s housing ministry: introduce system connecting land supply with real estate stock - state media</description>
+    </item>
     <item>
       <title>boj sees developments around al as key factor in timing and pace of monetary adjustment</title>
       <link>https://n.instantnews24.net/n/5377</link>
@@ -392,22 +408,6 @@
       <pubDate>Wed, 23 Dec 2026 20:14:14 +0000</pubDate>
       <category>crypto</category>
       <description>US Treasury formally completes rules governing state oversight of crypto stablecoin issuers under the GENIUS Act.</description>
-    </item>
-    <item>
-      <title>Brent crude futures settle at $90.65/bbl, down $3.25, 3.46%</title>
-      <link>https://n.instantnews24.net/n/5329</link>
-      <guid isPermaLink="false">instantnews-5329</guid>
-      <pubDate>Wed, 23 Dec 2026 19:44:01 +0000</pubDate>
-      <category>energy</category>
-      <description>Brent crude futures settle at $90.65/bbl, down $3.25, 3.46%</description>
-    </item>
-    <item>
-      <title>🚨 Afghanistan&#x27;s Ministry of Defence: Forces carried out airstrikes against Pakistani intelligence, groups in Pakistan&#x27;s Khyber Pakhtunkhwa province</title>
-      <link>https://n.instantnews24.net/n/5328</link>
-      <guid isPermaLink="false">instantnews-5328</guid>
-      <pubDate>Wed, 23 Dec 2026 19:38:56 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Afghanistan&#x27;s Ministry of Defence: Forces carried out airstrikes against Pakistani intelligence, groups in Pakistan&#x27;s Khyber Pakhtunkhwa province</description>
     </item>
   </channel>
 </rss>
