@@ -64,7 +64,7 @@ svg.i{flex:none;display:block;fill:none;stroke:currentColor;stroke-width:2;strok
 .tabs a[aria-current] svg{view-transition-name:tabicon}
 
 /* text blocks */
-main{display:flex;flex-direction:column;gap:20px;padding:20px 16px 24px;flex:1 0 auto;min-width:0;width:100%}
+main{display:flex;flex-direction:column;gap:20px;padding:20px 16px 24px;flex:1 0 auto;min-width:0;width:100%;min-height:100vh}
 h1{font-size:30px;line-height:1.12;font-weight:700;letter-spacing:-.02em;text-wrap:balance}
 h2{font-size:22px;line-height:1.2;font-weight:700;letter-spacing:-.01em;text-wrap:balance}
 h2.s{font-size:19px}
@@ -184,7 +184,8 @@ h2.s{font-size:19px}
 
 /* one story */
 .back{display:flex;align-items:center;gap:4px;color:var(--ink);text-decoration:none;font-size:17px;font-weight:600;min-height:44px;padding:0 8px;margin-left:-8px}
-.story{gap:24px}
+.story{gap:24px}#art{display:flex;flex-direction:column;gap:14px}#wait{display:flex;flex-direction:column;gap:24px}#follow,#past{display:flex;flex-direction:column;gap:12px}#past{gap:14px}
+.story.load>:not(#wait):not(#art),.story.load:not(.known)>#art,.story.known #wait .tt{display:none}#wait{order:1}
 .story h1{font-size:31px;view-transition-name:headline}
 .story .big{font-size:18px;color:var(--ink2);text-wrap:pretty;white-space:pre-line}
 .story .where{height:220px;margin:0 -16px -6px}
@@ -224,6 +225,7 @@ section:empty,.bars:empty,#body:empty{display:none}
 
 /* markets */
 .sum{font-size:18px;line-height:1.5;color:var(--ink2);text-wrap:pretty}
+.sum .sk{min-height:0}#sum{min-height:81px}#ob{min-height:116px}#prices{min-height:376px}@media (max-width:479px){#oh{min-height:48px}}@media (min-width:480px){#sum{min-height:54px}}@media (min-width:900px){#sum{min-height:27px}.sum .nar{display:none}}
 .sum b{color:var(--ink);font-weight:600}
 .fear{position:relative;height:12px;border-radius:6px;background:linear-gradient(90deg,var(--down) 0 25%,var(--amber) 25% 45%,var(--mid) 45% 55%,var(--lime) 55% 75%,var(--up) 75%)}
 .fear i{position:absolute;top:-5px;left:0;width:6px;height:22px;margin-left:-3px;border-radius:3px;background:var(--ink);box-shadow:0 0 0 3px var(--card);transform:translateX(var(--x,0));transition:transform 1.4s cubic-bezier(.3,1.2,.4,1)}

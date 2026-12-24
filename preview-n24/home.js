@@ -18,11 +18,12 @@ setInterval(() => { for (const e of $$('[data-cd]')) e.textContent = cdText(Date
 
 // ---- the three main stories
 let TOP = [], globeOf = 0;
+const geo = x => (x.places || []).length ? ' data-g' : '';
 const why = w => w ? `<p class="why"><b>Why it matters:</b> ${esc(w)}</p>` : '';
 function paintTop(j) {
   const [a, ...rest] = j.data || []; if (!a) return; const key = JSON.stringify(j.data.map(x => [x.id, x.title, x.why])); if (key === paintTop.key) return; paintTop.key = key; TOP = j.data;
   const kick = x => `<p class="kick"><b>${esc(x.topic)}</b>, ${when(x.at)}</p>`;
-  $('#top').innerHTML = `<article class="lead" data-k="${esc(a.topic)}" data-at="${a.at}"><div class="where" hidden><canvas></canvas></div><div class="tx">${kick(a)}<h2><a href="${storyUrl(a.id)}">${esc(a.title)}</a></h2>${why(a.why)}</div></article><div class="seconds">${rest.slice(0, 2).map(x => `<article class="second" data-k="${esc(x.topic)}" data-at="${x.at}">${kick(x)}<h3><a href="${storyUrl(x.id)}">${esc(x.title)}</a></h3>${why(x.why)}</article>`).join('')}</div>`;
+  $('#top').innerHTML = `<article class="lead" data-k="${esc(a.topic)}" data-at="${a.at}"${geo(a)}><div class="where" hidden><canvas></canvas></div><div class="tx">${kick(a)}<h2><a href="${storyUrl(a.id)}">${esc(a.title)}</a></h2>${why(a.why)}</div></article><div class="seconds">${rest.slice(0, 2).map(x => `<article class="second" data-k="${esc(x.topic)}" data-at="${x.at}"${geo(x)}>${kick(x)}<h3><a href="${storyUrl(x.id)}">${esc(x.title)}</a></h3>${why(x.why)}</article>`).join('')}</div>`;
   const w = $('#top .where'); if ((a.places || []).some(p => GEO[p])) { w.hidden = false; if (!globe($('canvas', w), a.places, () => $('#top .lead h2 a').click())) w.hidden = true; }
 }
 async function loadTop() { const j = await show('/api/top', paintTop, () => { if (!TOP.length) $('#top').innerHTML = '<p class="empty">The main stories are not loading. The latest headlines are below.</p>'; }); if (j && (j.refreshing || !j.data.length)) setTimeout(loadTop, 9000); }

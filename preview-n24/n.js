@@ -136,13 +136,13 @@ async function setPush(on) {
 // ---- one headline in a list
 const storyUrl = id => 'story.html?id=' + id;
 // the story page can draw its headline before any answer arrives (and the headline glides over from the list)
-function carry(a) { const id = Number(new URL(a.href, location).searchParams.get('id')); if (!id) return; const h = a.closest('[data-k]'); try { sessionStorage.setItem('n:go', JSON.stringify({ id, title: a.textContent, kick: h ? h.dataset.k : '', at: h ? h.dataset.at : '' })); } catch {} for (const e of $$('[data-vt]')) { e.style.viewTransitionName = ''; e.removeAttribute('data-vt'); } a.style.viewTransitionName = 'headline'; a.dataset.vt = 1; }
+function carry(a) { const id = Number(new URL(a.href, location).searchParams.get('id')); if (!id) return; const h = a.closest('[data-k]'); try { sessionStorage.setItem('n:go', JSON.stringify({ id, title: a.textContent, kick: h ? h.dataset.k : '', at: h ? h.dataset.at : '', geo: !!h && 'g' in h.dataset })); } catch {} for (const e of $$('[data-vt]')) { e.style.viewTransitionName = ''; e.removeAttribute('data-vt'); } a.style.viewTransitionName = 'headline'; a.dataset.vt = 1; }
 document.addEventListener('click', e => { const a = e.target.closest && e.target.closest('a[href^="story.html"]'); if (a && !e.metaKey && !e.ctrlKey) carry(a); });
 let QUOTES = {};
 const tag = t => { const c = COINS.has(t) && MKT ? (MKT.coins || []).find(x => x.sym === t) : null, q = c ? { pct: c.change24h } : QUOTES[t]; return `<a class="tk" data-tk="${esc(t)}" href="list.html?add=${esc(t)}" title="Follow ${esc(NAMES[t] || t)}">${esc(NAMES[t] || t)}${q && q.pct != null ? ` <span class="${dir(q.pct)}">${chg(q.pct)}</span>` : ''}</a>`; };
 function rowHtml(i, open, isNew, col) {
   const d = new Date(i.at), more = i.more || [];
-  return `<article class="row${isNew ? ' new' : ''}" data-id="${i.id}" data-k="${esc(i.topic)}" data-at="${i.at}"><time datetime="${i.at}" title="${esc(longDay(d) + ', ' + hm(d))}">${col ? col(d) : hm(d)}</time><div><h3><a href="${storyUrl(i.id)}">${esc(i.title)}</a></h3>` +
+  return `<article class="row${isNew ? ' new' : ''}" data-id="${i.id}" data-k="${esc(i.topic)}" data-at="${i.at}"${i.geo ? ' data-g' : ''}><time datetime="${i.at}" title="${esc(longDay(d) + ', ' + hm(d))}">${col ? col(d) : hm(d)}</time><div><h3><a href="${storyUrl(i.id)}">${esc(i.title)}</a></h3>` +
     `<div class="meta">${i.big ? '<span class="bn">Big news</span>' : ''}<span>${esc(i.topic)}</span>${i.note ? `<span>${esc(i.note)}</span>` : ''}${(i.tickers || []).map(tag).join('')}${more.length ? `<button type="button" class="mr" aria-expanded="${open}">${open ? 'Show less' : more.length + ' more on this'}</button>` : ''}</div>` +
     (more.length ? `<div class="box${open ? ' open' : ''}"><ul>${more.slice(0, 20).map(m => `<li><a href="${storyUrl(m.id)}">${esc(m.title)}</a>${m.note ? `<small>${esc(m.note)}</small>` : ''}</li>`).join('')}</ul></div>` : '') + '</div></article>';
 }
