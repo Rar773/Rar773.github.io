@@ -16,22 +16,33 @@ jobs:
           python3 - <<'PY'
           import json, urllib.request, time, datetime
           API = 'https://bot-production-77f512be.up.railway.app'
-          paths = ['/api/stats', '/api/news?limit=30', '/api/news?limit=20&alert=1', '/api/digest?limit=14', '/api/calendar',
-                   '/api/imbalances?limit=10', '/api/cftc?limit=1', '/api/weekly?limit=1', '/api/releases', '/api/markets', '/api/options']
-          out = {'fetched_at': datetime.datetime.now(datetime.timezone.utc).isoformat(), 'data': {}, 'errors': {}}
-          for p in paths:
+          # 24 Dec 2026: the new website asks for other addresses; the videos film it with exactly these answers
+          F = '/api/feed?limit=60&f='
+          paths = ['/api/stats', '/api/news?limit=30', '/api/news?limit=20&alert=1', '/api/digest?limit=14', '/api/calendar', '/api/releases', '/api/markets', '/api/options',
+                   '/api/imbalances?limit=10', '/api/imbalances?limit=200', '/api/imbalances?type=MOC&limit=1', '/api/imbalances?type=MOC&limit=5', '/api/imbalances?type=MOO&limit=5', '/api/cftc?limit=1', '/api/cftc?limit=5', '/api/weekly?limit=1',
+                   F + 'all', F + 'big', F + 'stocks', F + 'crypto', F + 'fed', F + 'world', F + 'energy', '/api/top', '/api/coming', '/api/five?limit=1', '/api/five?limit=14', '/api/fed', '/api/earnings?days=14',
+                   '/api/articles?limit=3', '/api/articles?limit=5', '/api/articles?limit=13', '/api/ticker-why', '/api/ticker-about', '/api/tickers?min=3', '/api/discord/oauth']
+          out = {'fetched_at': datetime.datetime.now(datetime.timezone.utc).isoformat(), 'data': {}, 'full': {}, 'errors': {}}
+          def fetch(p):
               for attempt in range(3):
                   try:
-                      req = urllib.request.Request(API + p, headers={'User-Agent': 'promo-data/1', 'Origin': 'https://instantnews24.net'})
+                      req = urllib.request.Request(API + p, headers={'User-Agent': 'InstantNews/2.0 (+https://instantnews24.net)', 'Origin': 'https://instantnews24.net'})
                       j = json.load(urllib.request.urlopen(req, timeout=40))
                       out['data'][p] = j.get('data', j)
-                      break
+                      rest = {k: v for k, v in j.items() if k not in ('data', 'success')}
+                      if rest:
+                          out['full'][p] = rest
+                      out['errors'].pop(p, None)
+                      return
                   except Exception as e:
                       out['errors'][p] = str(e)
-                      time.sleep(5)
-              else:
-                  continue
-              out['errors'].pop(p, None)
+                      time.sleep(3)
+          for p in paths:
+              fetch(p)
+          tick = [t['ticker'] for t in out['data'].get('/api/tickers?min=3', [])][:14]
+          top = [x['id'] for x in out['data'].get('/api/top', [])][:3]
+          for p in ([f'/api/feed?limit=40&ticker={t}' for t in tick] + ['/api/quotes?t=' + ','.join(tick)] + [f'/api/story?id={i}' for i in top]):
+              fetch(p)
           json.dump(out, open('out/data.json', 'w'))
           print('ok', len(out['data']), 'errors', out['errors'])
           PY
