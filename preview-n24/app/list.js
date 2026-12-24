@@ -6,7 +6,7 @@ function paint() {
   ideas.innerHTML = IDEAS.filter(x => !Picks.has(x)).slice(0, 7).map(x => `<button type="button" class="chip" data-add="${esc(x)}">${ico('plus', 17)}${esc(Picks.label(x))}</button>`).join('');
   $('#send').disabled = !l.length; $('#sendnote').textContent = l.length ? `Private messages from our bot about ${l.length === 1 ? 'your pick' : 'your ' + l.length + ' picks'}. In Telegram, just press Start.` : 'Pick something first, then one tap opens our Telegram bot.';
 }
-async function quotes() { const t = Picks.get().filter(x => x[0] === '$').map(x => x.slice(1)).filter(x => !COINS.has(x)); if (!t.length) return; try { QT = (await get('/api/quotes?t=' + t.join(','))).data || {}; paint(); } catch {} }
+async function quotes() { const t = Picks.get().filter(x => x[0] === '$').map(x => x.slice(1)).filter(x => !COINS.has(x)); if (!t.length) return; try { QT = await quotesOf(t); paint(); } catch {} }
 let run = 0;
 async function news() {
   const l = Picks.get(), my = ++run, box = $('#news'); if (!l.length) { box.innerHTML = '<p class="empty">Your headlines will be here as soon as you follow something.</p>'; return; } if (!$('.row[data-id]', box)) box.innerHTML = waitRows(4);
@@ -17,15 +17,5 @@ document.addEventListener('picks', changed); onMarkets(paint);
 picks.onclick = e => { const b = e.target.closest('[data-x]'); if (b) Picks.drop(b.dataset.x); }; ideas.onclick = e => { const b = e.target.closest('[data-add]'); if (b) Picks.add(b.dataset.add); };
 $('#add').onsubmit = e => { e.preventDefault(); const v = inp.value.trim(); if (!v) return; const p = Picks.parse(v); if (!p) return toast('Type a ticker, a company or a word, for example Tesla.'); if (Picks.has(p)) toast(Picks.label(p) + ' is already on your list.'); else if (Picks.add(p)) toast(Picks.label(p) + ' is on your list.'); inp.value = ''; };
 $('#send').onclick = e => toTelegram(Picks.get(), e.currentTarget);
-// this phone or computer
-const sw = $('#push'), st = $('#pushnote'), sp = $('#pushpicks'); let syncT = 0;
-const syncSoon = () => { clearTimeout(syncT); syncT = setTimeout(syncPush, 1200); };
-sp.onchange = () => { store.set('in_push_picks', sp.checked); syncSoon(); toast(sp.checked ? (Picks.get().length ? 'You will also get your picks here.' : 'Pick something above and it will reach you here.') : 'Only big news from now on.'); };
-document.addEventListener('picks', () => { if (store.get('in_push_picks', false)) syncSoon(); });
-async function paintPush() { const s = await pushState().catch(() => 'no'); sw.checked = s === 'on'; sw.disabled = false; sp.checked = !!store.get('in_push_picks', false); $('#pickbox').classList.toggle('open', s === 'on'); st.textContent = s === 'denied' ? 'Notifications are blocked. Allow them for this website in the browser settings.' : s === 'no' ? (isIOS ? 'On an iPhone, add InstantNews to the home screen first. Tap to see how.' : 'This browser cannot show notifications. Telegram works everywhere.') : 'Big news, at most a few times a day'; }
-sw.onchange = async () => {
-  const on = sw.checked; if (!pushOk()) { sw.checked = false; if (isIOS) sheet(`<h2 class="s">Alerts on an iPhone</h2><ul class="lines"><li>1. In Safari, tap Share ${''}at the bottom.</li><li>2. Tap “Add to Home Screen”.</li><li>3. Open InstantNews from the home screen and switch this on.</li></ul><p class="note">Apple allows notifications only for websites on the home screen.</p><button type="button" class="btn" data-close>Got it</button>`, 'Alerts on an iPhone'); else toast('This browser cannot show notifications.'); return; }
-  sw.disabled = true; try { const s = await setPush(on); toast(s === 'on' ? 'Big news will reach you here.' : s === 'denied' ? 'Notifications are blocked in the browser settings.' : 'Notifications are off.'); } catch { toast('That did not work. Try again in a moment.'); } paintPush();
-};
 const add = new URLSearchParams(location.search).get('add'); if (add) { const p = Picks.parse(add.length < 6 ? '$' + add.replace(/^\$/, '') : add); if (p && !Picks.has(p) && Picks.add(p)) toast(Picks.label(p) + ' is on your list.'); history.replaceState(null, '', location.pathname + location.hash); }
-changed(); paintPush(); every(news, 6e4); every(quotes, 6e4); Live.on(() => news());
+changed(); every(news, 6e4); every(quotes, 6e4); Live.on(() => news());

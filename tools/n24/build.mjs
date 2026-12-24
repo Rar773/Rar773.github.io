@@ -1,0 +1,166 @@
+#!/usr/bin/env node
+// Builds the pages of the website that are made from data, so that search engines and readers without JavaScript get them whole:
+//   articles/<name>.html and the first stories in articles.html
+//   ticker/<T>.html and ticker/index.html
+//   data/imbalance/<day>.html, data/us-economic/<day>.html and data/index.html
+//   the rows of earnings.html, and with LIVE=1 the addresses in sitemap.xml
+// The frame of every page (app/frame-*.html) and the functions that write the rows (app/n.js, part "shared") come from the
+// published site itself, so these pages always look like the rest. Files are written only when something in them changed.
+//   OUT=<folder of the site>  BASE=<its address, "" for the real one>  LIVE=1  node tools/n24/build.mjs
+// Run by .github/workflows/articles.yml every 10 minutes.
+import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync } from 'node:fs';
+import { dirname, join } from 'node:path';
+
+const OUT = process.env.OUT || '.', BASE = process.env.BASE ?? '', LIVE = process.env.LIVE === '1', API = process.env.API || 'https://bot-production-77f512be.up.railway.app';
+const SITE = 'https://instantnews24.net', SHARE = 'https://n.instantnews24.net/', TG = 'https://t.me/FastestNewsFeed', changed = [], problems = [];
+const file = p => join(OUT, p), read = p => readFileSync(file(p), 'utf8');
+function write(p, text) { const f = file(p); if (existsSync(f) && readFileSync(f, 'utf8') === text) return; mkdirSync(dirname(f), { recursive: true }); writeFileSync(f, text); changed.push(p); }
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+async function get(path) {
+  let err; for (let i = 0; i < 3; i++) try {
+    const r = await fetch(API + path, { headers: { 'user-agent': 'InstantNews/2.0 (+https://instantnews24.net)', origin: SITE }, signal: AbortSignal.timeout(40e3) }), j = await r.json();
+    if (!r.ok || !j.success) throw new Error(`${path}: ${r.status} ${j.error || ''}`); return j;
+  } catch (e) { err = e; await sleep(1500 * (i + 1)); }
+  throw err;
+}
+// a few at a time, the order stays
+async function each(list, fn, n = 4) { const out = []; let k = 0; await Promise.all(Array.from({ length: n }, async () => { while (k < list.length) { const i = k++; out[i] = await fn(list[i], i); } })); return out; }
+
+// ---- the functions the browser uses too; here a time is a plain date that the browser turns into the reader's own time
+const app = read('app/n.js'), shared = app.match(/\/\*shared:start\*\/([\s\S]*?)\/\*shared:end\*\//)[1], V = read('app/frame-news-article.html').match(/n\.css\?v=(\d+)/)[1];
+const NY = 'America/New_York', mark = (iso, w) => `<time datetime="${iso}" data-w="${w}">${new Date(iso).toLocaleDateString('en-US', { timeZone: NY, month: 'short', day: 'numeric' })}</time>`;
+const H = new Function('BASE', 'SHARE', 'when', shared + '\nreturn { esc, ico, chg, dir, NAMES, clear, quo, CAT, artUrl, artImg, picHtml, ordersHtml, ordersTitle, orderWords, nyDate, nyDay, crumbHtml, articleHtml, erRow, storyUrl };')(BASE, SHARE, iso => mark(iso, 'when'));
+const { esc, ico, chg, dir, NAMES, quo, nyDate, nyDay, crumbHtml, storyUrl } = H;
+// search results show about 155 characters: a whole sentence when one fits, otherwise whole words
+function clip(t, n = 156) { t = String(t || '').replace(/\s+/g, ' ').trim(); if (t.length <= n) return t; const ends = [...t.slice(0, n + 1).matchAll(/[.!?](?= )/g)].map(m => m.index + 1).filter(i => i >= 80); return ends.length ? t.slice(0, ends.at(-1)) : t.slice(0, n - 1).replace(/[\s,;:–—-]+\S*$/, '') + '…'; }
+const frames = {};
+function page(p, on, js, o) {
+  const f = frames[on + js] ||= read(`app/frame-${on}-${js}.html`), ld = [].concat(o.ld || []), url = p.replace(/(^|\/)index\.html$/, '$1');
+  const crumbs = o.crumbs && { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [...o.crumbs, [o.name || o.title, '/' + url]].map(([name, h], i) => ({ '@type': 'ListItem', position: i + 1, name, item: SITE + h })) };
+  const marks = { TITLE: esc(o.title), DESC: esc(clip(o.desc)), MAIN: o.main, URL: url, FILE: p, IMG: esc(o.img || SITE + '/og-image.png'), HEAD: [o.head || '', ...[...ld, crumbs].filter(Boolean).map(x => `<script type="application/ld+json">${JSON.stringify(x).replace(/</g, '\\u003c')}</script>`)].filter(Boolean).join('\n') };
+  let h = f.replace(/@@(TITLE|DESC|MAIN|URL|FILE|IMG|HEAD)@@/g, (_, k) => marks[k]);
+  if (o.article) { h = h.replace('<meta property="og:type" content="website">', '<meta property="og:type" content="article">'); if (o.photo) h = h.replace(/\n<meta property="og:image:(?:width|height)" content="\d+">/g, ''); }
+  write(p, h);
+}
+const org = { '@type': 'Organization', name: 'InstantNews', url: SITE, logo: { '@type': 'ImageObject', url: SITE + '/icon-512.png' } };
+const back = (h, t) => crumbHtml(h, t), tgButton = (terms, text) => `<button type="button" class="btn go" data-tgterms="${esc(terms)}">${TGI}${esc(text)}</button>`;
+const TGI = ico('tg', 20), sitemap = {};
+const swap = (text, name, body) => { const a = `<!-- ${name}:START -->`, b = `<!-- ${name}:END -->`, i = text.indexOf(a), j = text.indexOf(b); if (i < 0 || j < 0) throw new Error('mark not found: ' + name); return text.slice(0, i + a.length) + body + text.slice(j); };
+const loc = (u, last, pri, freq) => `  <url><loc>${SITE}/${u}</loc>${last ? `<lastmod>${last.slice(0, 10)}</lastmod>` : ''}${freq ? `<changefreq>${freq}</changefreq>` : ''}<priority>${pri}</priority></url>`;
+
+// ---------------------------------------------------------------- articles
+async function articles() {
+  const list = []; let before = 2147483647; for (;;) { const { data } = await get(`/api/articles?limit=200&before=${before}`); list.push(...data); if (data.length < 200) break; before = data.at(-1).id; }
+  // the newest can still change; older ones are written again only for a new look of the site
+  const todo = list.filter((a, i) => { if (i < 15) return true; const f = file(`articles/${a.slug}.html`); return !existsSync(f) || !readFileSync(f, 'utf8').includes('n.css?v=' + V); });
+  await each(todo, async it => {
+    const a = (await get('/api/articles?s=' + encodeURIComponent(it.slug))).data[0]; if (!a || !/^[a-z0-9-]{1,90}$/.test(a.slug)) return;
+    const title = quo(a.title), url = `${SITE}/articles/${a.slug}.html`, img = a.image_url || `${SHARE}og/a${a.id}.png`, data = { id: a.id, slug: a.slug, title, created_at: a.created_at };
+    page(`articles/${a.slug}.html`, 'news', 'article', { title: title + ' | InstantNews', name: title, desc: a.dek || a.title, img, article: true, photo: !!a.image_url, crumbs: [['News', '/news.html'], ['Longer stories', '/articles.html']],
+      ld: { '@context': 'https://schema.org', '@type': 'NewsArticle', headline: title, description: a.dek || title, image: [img], datePublished: a.created_at, dateModified: a.created_at, mainEntityOfPage: url, articleSection: H.CAT[a.category] || 'News', author: { '@type': 'Organization', name: 'InstantNews', url: SITE }, publisher: org },
+      head: `<meta property="article:published_time" content="${esc(a.created_at)}">`,
+      main: `<main class="narrow art" id="main">${H.articleHtml(a)}</main>\n<script type="application/json" id="article-data">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>` });
+  });
+  write('articles.html', swap(read('articles.html'), 'LIST', list.slice(0, 13).map((a, i) => H.picHtml(a, i === 0)).join('')));
+  sitemap.ARTICLES = [loc('articles.html', '', '0.9', 'hourly'), ...list.map(a => loc(`articles/${a.slug}.html`, a.created_at, '0.7'))];
+  return `${list.length} articles`;
+}
+
+// ---------------------------------------------------------------- stocks and coins
+// a reason must read as a plain statement about the share: no talk about headlines, no second thoughts, no first person
+const BAD = /\bheadlines?\b|\bclosest\b|\bwait\b|\brevised\b|\bframing\b|\blet me\b|\bactually\b|\bmy own\b|\bI(['’]m|['’]ll| am| will| should| need)\b|(n['’]t|\bnot) (state|say|give|mention|specify|provide|explain)|\bno (stated )?(cause|reason|explanation)\b|not (stated|given|specified)/i;
+const COIN = new Set(['BTC', 'ETH', 'SOL', 'XRP', 'DOGE', 'BNB', 'WLFI']);
+// "SpaceX $SPCX is climbing" → "SpaceX is climbing", "NVDA is falling" → "Nvidia is falling"
+const plainWhy = (t, sym, name) => t.replace(new RegExp(`(${name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')})\\s*\\(?\\$?${sym}\\b\\)?`, 'g'), '$1').replace(new RegExp(`\\$${sym}\\b${sym.length > 2 ? `|\\b${sym}\\b` : ''}`, 'g'), name).replace(/\$([A-Z]{1,5})\b/g, (_, x) => NAMES[x] || x);
+let tickerPages = [];
+async function tickers() {
+  const about = {}, why = {};
+  try { for (const a of (await get('/api/ticker-about')).data) if ((a.about || '').trim()) about[a.ticker] = a; } catch (e) { problems.push('about: ' + e.message); }
+  try { for (const w of (await get('/api/ticker-why')).data) if (!BAD.test(w.text || '') && String(w.text || '').split(/\s+/).length <= 60) why[w.ticker] ||= w; } catch (e) { problems.push('why: ' + e.message); }
+  const all = (await get('/api/tickers?min=3')).data.filter(x => /^[A-Z]{1,5}$/.test(x.ticker)).slice(0, 200), today = nyDay(new Date().toISOString());
+  const name = t => NAMES[t] || about[t]?.name || t, long = d => nyDate(d + 'T17:00:00Z', { weekday: 'long', month: 'long', day: 'numeric' }), noun = t => COIN.has(t) ? '' : ' stock';
+  const reason = t => { const w = why[t]; if (!w || (Date.parse(today) - Date.parse(w.day)) / 864e5 > 3) return null; const up = w.pct > 0, n = name(t); return { ...w, up, q: w.day === today ? `Why is ${n}${noun(t)} ${up ? 'up' : 'down'} today?` : `Why did ${n}${noun(t)} ${up ? 'rise' : 'fall'} on ${long(w.day).split(',')[0]}?`, text: plainWhy(w.text, t, n) }; };
+  const row = (i, t) => `<article class="row" data-id="${i.id}"><time datetime="${i.at}" data-w="short">${nyDate(i.at, { month: 'short', day: 'numeric' })}</time><div><h3><a href="${storyUrl(i.id)}">${esc(i.title)}</a></h3><div class="meta">${i.big ? '<span class="bn">Big news</span>' : ''}<span>${esc(i.topic)}</span>${i.note ? `<span>${esc(i.note)}</span>` : ''}${(i.tickers || []).filter(x => x !== t).map(x => `<span>${esc(name(x))}</span>`).join('')}</div></div></article>`;
+  const built = (await each(all, async x => {
+    const t = x.ticker; let rows; try { rows = (await get(`/api/feed?limit=40&ticker=${t}`)).data; } catch (e) { problems.push(`${t}: ${e.message}`); return existsSync(file(`ticker/${t}.html`)) ? { t, n: x.n, last: x.last } : null; }
+    return rows.length ? { t, n: x.n, last: x.last, rows } : null;
+  })).filter(Boolean);
+  for (const { t, rows } of built) {
+    if (!rows) continue; const n = name(t), w = reason(t), ab = about[t], others = built.filter(b => b.t !== t).slice(0, 8), shown = rows.slice(0, 12);
+    const aboutText = (ab?.about || '').trim();
+    page(`ticker/${t}.html`, 'markets', 'ticker', { title: `${n}${n === t ? '' : ` (${t})`} news today and price | InstantNews`, name: n, crumbs: [['Markets', '/markets.html'], ['Stocks and coins in the news', '/ticker/']],
+      desc: w ? `${w.q} ${w.text}` : aboutText ? `${n} news today. ${aboutText}` : `Latest ${n} news in plain words, seconds after it breaks. Newest: ${rows[0].title}`,
+      ld: { '@context': 'https://schema.org', '@type': 'CollectionPage', name: `${n} news`, description: clip(w ? `${w.q} ${w.text}` : aboutText || `Latest ${n} news`), url: `${SITE}/ticker/${t}.html`, about: { '@type': 'Thing', name: n }, publisher: org },
+      main: `<main class="narrow" id="main" data-t="${t}" style="gap:26px"><div class="intro">${back('/ticker/', 'Stocks and coins')}<h1>${esc(n)} news</h1><div class="pxl" id="px"><span class="sk" style="width:170px;height:28px"></span></div></div>
+${w ? `<section class="card" style="gap:8px"><h2 style="font-size:20px">${esc(w.q)}</h2><p class="pxl" style="font-size:20px;height:auto"><span class="${w.up ? 'up' : 'down'}">${chg(w.pct)}</span></p><p class="note" style="font-size:17px">${esc(w.text)}</p></section>\n` : ''}<div class="acts"><button type="button" class="btn quiet" id="fol" aria-pressed="false">${ico('plus', 20)}Follow</button>${tgButton('$' + t, 'Telegram alerts')}</div>
+<section><h2 class="s">Latest headlines</h2><div class="lst rows" id="rows">${shown.map(i => row(i, t)).join('')}</div><button type="button" class="btn quiet" id="more" style="margin-top:12px;width:100%"${rows.length > 12 ? '' : ' hidden'}>Show older headlines</button></section>
+${aboutText ? `<section><h2 class="s">About ${esc(n)}</h2><p class="note" style="font-size:17px;margin-top:8px">${esc(aboutText)}</p></section>\n` : ''}<section><h2 class="s">Also in the news</h2><div class="chips wrap" style="margin-top:12px">${others.map(b => `<a class="chip" href="${BASE}/ticker/${b.t}.html">${esc(name(b.t))}</a>`).join('')}<a class="chip" href="${BASE}/ticker/">All of them</a></div></section></main>` });
+  }
+  const lastDay = Object.values(why).map(w => w.day).sort().at(-1) || '', movers = built.map(b => [b, reason(b.t)]).filter(([, w]) => w && w.day === lastDay).sort((a, b) => Math.abs(b[1].pct) - Math.abs(a[1].pct)).slice(0, 6);
+  const small = b => `${b.n} headlines, last ${nyDate(b.last, { month: 'short', day: 'numeric' })}`;
+  page('ticker/index.html', 'markets', 'tickers', { title: 'Stock and crypto news by ticker | InstantNews', name: 'Stocks and coins in the news', crumbs: [['Markets', '/markets.html']],
+    desc: 'One page for every stock and coin in the news: Nvidia, Tesla, Apple, Bitcoin and more, with the price, the reason for its move and all headlines.',
+    main: `<main class="narrow" id="main" style="gap:26px"><div class="intro">${back('/markets.html', 'Markets')}<h1>Stocks and coins in the news</h1><p class="lede">One page for each, with the reason for its move and every headline.</p></div><form class="field" id="find" role="search">${ico('search', 21)}<input type="search" placeholder="Find a company or coin" aria-label="Find a company or coin" autocomplete="off" enterkeyhint="search" maxlength="30"></form>
+${movers.length ? `<section><h2 class="s">Biggest moves ${lastDay === today ? 'today' : 'on ' + long(lastDay).split(',')[0]}</h2><div class="lst">${movers.map(([b, w]) => `<a class="mv" href="${BASE}/ticker/${b.t}.html"><b><span>${esc(name(b.t))}</span><span class="num ${w.up ? 'up' : 'down'}">${chg(w.pct)}</span></b><span>${esc(w.text)}</span></a>`).join('')}</div></section>\n` : ''}<section id="all"><h2 class="s">All of them</h2><div class="lst tks">${built.map(b => `<div class="tkr" data-t="${b.t}" data-n="${esc(name(b.t))}"><a href="${BASE}/ticker/${b.t}.html"><b>${esc(name(b.t))}${name(b.t) === b.t ? '' : ` <span class="sy">${b.t}</span>`}</b><small>${small(b)}</small></a><span class="num"></span><button type="button" class="ib" aria-pressed="false" aria-label="Follow ${esc(name(b.t))}">${ico('plus', 20)}</button></div>`).join('')}</div><p class="empty" id="nofind" hidden></p></section></main>` });
+  tickerPages = built.map(b => b.t); sitemap.TICKERS = [loc('ticker/', '', '0.6', 'daily'), ...built.map(b => loc(`ticker/${b.t}.html`, b.last, '0.5', 'daily'))];
+  return `${built.length} tickers`;
+}
+
+// ---------------------------------------------------------------- company results
+async function results() {
+  const l = (await get('/api/earnings?days=14')).data || [], t = nyDay(new Date().toISOString()), pages = new Set(tickerPages.length ? tickerPages : existsSync(file('ticker')) ? readdirSync(file('ticker')).filter(f => /^[A-Z]+\.html$/.test(f)).map(f => f.slice(0, -5)) : []);
+  const time = e => e.time === 'bmo' ? '<small>before</small>open' : e.time === 'amc' ? '<small>after</small>close' : '<small>time</small>open', up = l.filter(e => e.date >= t), old = l.filter(e => e.date < t).sort((a, b) => a.date < b.date ? 1 : a.date > b.date ? -1 : (b.marketCap || 0) - (a.marketCap || 0)), by = new Map(); for (const e of up) by.set(e.date, [...(by.get(e.date) || []), e]);
+  const sec = (h, x) => `<section class="dsec"><h2 class="s">${h}</h2><div>${x.map(e => H.erRow(e, time(e), pages.has(e.symbol))).join('')}</div></section>`;
+  const body = (by.size ? [...by].map(([d, x]) => sec(nyDate(d + 'T17:00:00Z', { weekday: 'long', month: 'long', day: 'numeric' }), x)).join('') : '<p class="empty">No large US company reports in the next two weeks.</p>') + (old.length ? sec('Reported in the last days', old) : '');
+  let h = swap(read('earnings.html'), 'ER', body); h = h.replace(/\n?<script type="application\/json" id="tp">.*?<\/script>/, ''); h = h.replace(/<script src="[^"]*\/app\/n\.js/, m => `<script type="application/json" id="tp">${JSON.stringify([...pages].sort())}</script>\n` + m);
+  write('earnings.html', h); return `${l.length} companies`;
+}
+
+// ---------------------------------------------------------------- past days
+async function days() {
+  const imb = {}, eco = {}, dd = d => d + 'T17:00:00Z', long = d => nyDate(dd(d), { month: 'long', day: 'numeric', year: 'numeric' }), wd = d => nyDate(dd(d), { weekday: 'long' }), short = d => nyDate(dd(d), { month: 'short', day: 'numeric' });
+  for (const r of (await get('/api/imbalances?limit=200')).data) (imb[nyDay(r.created_at)] ||= {})[r.type] ||= r;
+  let before = 2147483647; for (let i = 0; i < 8; i++) { const j = await get(`/api/feed?f=data&flat=1&limit=100&before=${before}`); for (const r of j.data) (eco[nyDay(r.at)] ||= []).push(r); if (!j.next) break; before = j.next; }
+  // the oldest day of the window may be cut in the middle: a page that is already there stays
+  const cut = Object.keys(eco).sort()[0]; if (cut && existsSync(file(`data/us-economic/${cut}.html`)) && Object.keys(eco).length > 20) delete eco[cut];
+  const have = k => existsSync(file('data/' + k)) ? readdirSync(file('data/' + k)).filter(f => /^\d{4}-\d\d-\d\d\.html$/.test(f)).map(f => f.slice(0, 10)) : [];
+  // numbers only: "US core inflation (PCE) in a year: 3.4%"; a forecast of a bank or a sentence is not a number of the day
+  const num = r => { const k = r.title.lastIndexOf(': '), v = k > 0 ? r.title.slice(k + 2) : ''; return /^[−+-]?\$?\d/.test(v) && v.length < 34 && r.title.length < 120 && !/ jobs (?:added|lost)/.test(v) ? { ...r, n: r.title.slice(0, k), v } : null; };
+  const ecoDays = {}; for (const d in eco) { const l = eco[d].map(num).filter(Boolean); if (l.length) ecoDays[d] = { l, say: eco[d].filter(r => r.text && !num(r)) }; }
+  const I = [...new Set([...have('imbalance'), ...Object.keys(imb)])].sort(), E = [...new Set([...have('us-economic'), ...Object.keys(ecoDays)])].sort();
+  const pn = (l, d, k, live) => { const i = l.indexOf(d), a = l[i - 1], b = l[i + 1]; return `<nav class="pn" aria-label="Other days">${a ? `<a href="${BASE}/data/${k}/${a}.html">Day before<b>${nyDate(dd(a), { weekday: 'short', month: 'short', day: 'numeric' })}</b></a>` : '<span></span>'}${b ? `<a href="${BASE}/data/${k}/${b}.html">Day after<b>${nyDate(dd(b), { weekday: 'short', month: 'short', day: 'numeric' })}</b></a>` : live}</nav>`; };
+  const crumbs = [['Calendar', '/calendar.html'], ['Past numbers by day', '/data/']], hmNY = iso => new Date(iso).toLocaleTimeString('en-US', { timeZone: NY, hour: 'numeric', minute: '2-digit' }) + ' in New York';
+  const say = v => v == null ? 'no number' : (v < 0 ? '−' : '+') + '$' + (Math.abs(v) >= 1000 ? (Math.abs(v) / 1000).toFixed(1) + ' billion' : Math.abs(v) + ' million');
+  for (const d in imb) {
+    const x = imb[d], m = x.MOC || x.MOO, title = `MOO and MOC imbalance on ${long(d)} | InstantNews`;
+    const card = r => `<section class="card"><h2 style="font-size:20px">${esc(H.ordersTitle(r).replace(/^(Today|\w+day)'s (open|close)/, (_, a, b) => b === 'open' ? 'At the open' : 'At the close'))}</h2><p class="kick"><time datetime="${r.created_at}" data-w="hm">${hmNY(r.created_at)}</time>, ${r.type}</p>${H.ordersHtml(r)}<div class="say"><p>${esc(H.orderWords(r))}</p></div></section>`;
+    page(`data/imbalance/${d}.html`, 'calendar', 'day', { title, name: `Orders at the bell on ${long(d)}`, crumbs, desc: `Market on Open and Market on Close imbalance on ${long(d)}: S&P 500 ${say(m.sp500)}, Nasdaq 100 ${say(m.nasdaq)}, big 7 tech ${say(m.mag7)} at the ${m.type === 'MOC' ? 'close' : 'open'}.`,
+      ld: { '@context': 'https://schema.org', '@type': 'Dataset', name: `MOO and MOC imbalance on ${long(d)}`, description: `Order imbalances for the opening and the closing price of US stocks on ${long(d)}: S&P 500, Nasdaq 100, Dow 30 and the big 7 tech stocks.`, url: `${SITE}/data/imbalance/${d}.html`, temporalCoverage: d, creator: { '@type': 'Organization', name: 'InstantNews', url: SITE }, isAccessibleForFree: true, license: SITE + '/terms.html' },
+      main: `<main class="narrow" id="main" style="gap:24px"><div class="intro">${back('/data/', 'Past numbers')}<h1>Orders at the bell on ${long(d).replace(/, \d{4}$/, '')}</h1><p class="lede">${wd(d)}. How much more people wanted to buy than sell at the opening and the closing price.</p></div>${x.MOO ? card(x.MOO) : ''}${x.MOC ? card(x.MOC) : ''}${pn(I, d, 'imbalance', `<a href="${BASE}/moo-moc.html">Newest<b>Orders now</b></a>`)}<div class="lst">${ecoDays[d] || E.includes(d) ? lrow(`/data/us-economic/${d}.html`, 'US numbers of that day', 'What came out and what was expected', 'cal') : ''}${lrow('/moo-moc.html', 'What are orders at the bell?', 'Explained, with the history of every day', 'clock')}</div></main>` });
+  }
+  for (const d in ecoDays) {
+    const { l, say: lead } = ecoDays[d], us = l.filter(r => !/ in (?!New York)[A-Z][\w ]+(?: \((?!Fed)[^)]*\))?(?: in a (?:month|year))?$|in the (?:UK|eurozone)$|^What companies in/.test(r.n)), other = l.filter(r => !us.includes(r)), key = /inflation|jobs|unemployment|Fed interest|economic growth|retail sales|jobless|confidence|mood|ISM/i, names = [...new Set(us.map(r => r.n))].sort((a, b) => key.test(b) - key.test(a)), sm = s => s.replace(/^(?:New )?US /, '').replace(/ in a (?:month|year)$|, (?:yearly pace|change in a month)$| last week$/, ''), top = [...new Set(names.map(sm))];
+    // by the time they came out; what came within the same quarter of an hour belongs together
+    const groups = []; for (const r of [...us].sort((a, b) => Date.parse(a.at) - Date.parse(b.at) || !!b.big - !!a.big || b.id - a.id)) { const g = groups.at(-1); if (g && Date.parse(r.at) - Date.parse(g[0].at) < 9 * 6e4) g.push(r); else groups.push([r]); }
+    const line = r => `<div class="dl"><span>${esc(r.n.replace(/^US /, ''))}</span><b>${esc(r.v)}</b>${r.note ? `<small>${esc(r.note)}</small>` : ''}</div>`.replace(/<span>([a-z])/, (_, c) => '<span>' + c.toUpperCase());
+    // the numbers everybody waits for go first
+    const RANK = [/^Fed interest/, /jobs report|^US jobs added/, /core inflation.*year/, /inflation \((?:PCE|CPI)\) in a year/, /core inflation/, /inflation \((?:PCE|CPI)\)/, /unemployment rate/, /economic growth/, /producer prices/, /retail sales/, /jobless claims/, /ISM\)$/, /consumer (?:confidence|mood)/, /job openings/, /durable goods orders$/, /crude oil/], rank = r => { const k = RANK.findIndex(x => x.test(r.n)); return k < 0 ? 99 : k; }; for (const g of groups) g.sort((a, b) => rank(a) - rank(b) || a.id - b.id);
+    const round = iso => { const x = new Date(iso); return new Date(Math.floor(+x / 3e5) * 3e5).toISOString(); };
+    page(`data/us-economic/${d}.html`, 'calendar', 'day', { title: clip(`US economic data on ${long(d)}: ${top.slice(0, 3).join(', ') || 'all numbers'}`, 96) + ' | InstantNews', name: `US numbers on ${long(d)}`, crumbs, desc: `All US numbers of ${long(d)} with what was expected and the last time: ${top.slice(0, 7).join(', ') || 'none'}.`,
+      ld: { '@context': 'https://schema.org', '@type': 'Dataset', name: `US economic data on ${long(d)}`, description: `US economic numbers published on ${long(d)}: the result, what was expected and the number before. ${top.slice(0, 6).join(', ')}.`, url: `${SITE}/data/us-economic/${d}.html`, temporalCoverage: d, creator: { '@type': 'Organization', name: 'InstantNews', url: SITE }, isAccessibleForFree: true, license: SITE + '/terms.html' },
+      main: `<main class="narrow" id="main" style="gap:24px"><div class="intro">${back('/data/', 'Past numbers')}<h1>US numbers on ${long(d).replace(/, \d{4}$/, '')}</h1><p class="lede">${wd(d)}. What came out, what was expected and the number before.</p></div>${lead.length ? `<section class="card" style="gap:6px"><h2 style="font-size:20px">In short</h2>${lead.map(r => `<p class="note" style="font-size:17px"><a href="${storyUrl(r.id)}">${esc(r.title)}</a></p>`).join('')}</section>` : ''}<section class="nums">${groups.map(g => { const at = round(g[0].at); return `<h2 class="gt"><time datetime="${at}" data-w="hm">${hmNY(at)}</time></h2>${g.map(line).join('')}`; }).join('')}${other.length ? `<h2 class="gt">Other countries</h2>${other.map(line).join('')}` : ''}</section>${pn(E, d, 'us-economic', `<a href="${BASE}/calendar.html">Next<b>Coming numbers</b></a>`)}<div class="lst">${I.includes(d) ? lrow(`/data/imbalance/${d}.html`, 'Orders at the bell of that day', 'More buyers or more sellers at the open and close', 'clock') : ''}${lrow('/calendar.html', 'What comes next', 'All coming numbers in your own time', 'cal')}</div></main>` });
+  }
+  const all = [...new Set([...I, ...E])].sort().reverse(), months = new Map(); for (const d of all) { const k = nyDate(dd(d), { month: 'long', year: 'numeric' }); months.set(k, [...(months.get(k) || []), d]); }
+  page('data/index.html', 'calendar', 'day', { title: 'US economic data and MOC imbalances by day | InstantNews', name: 'Past numbers by day', crumbs: [['Calendar', '/calendar.html']], desc: 'Every US economic number with what was expected, and every opening and closing order imbalance, day by day since November 2026.',
+    main: `<main class="narrow" id="main" style="gap:20px"><div class="intro">${back('/calendar.html', 'Calendar')}<h1>Past numbers by day</h1><p class="lede">What came out, what was expected, and which way the orders leaned at the bell.</p></div><div>${[...months].map(([k, l]) => `<h2 class="mon">${k}</h2>${l.map(d => `<div class="dayrow"><b style="font-weight:500">${nyDate(dd(d), { weekday: 'short', day: 'numeric' }).replace(/^(\d+) (\w+)$/, '$2 $1')}</b><span>${E.includes(d) ? `<a href="${BASE}/data/us-economic/${d}.html" aria-label="US numbers on ${long(d)}">US numbers</a>` : ''}${I.includes(d) ? `<a href="${BASE}/data/imbalance/${d}.html" aria-label="Orders at the bell on ${long(d)}">Orders</a>` : '<i></i>'}</span></div>`).join('')}`).join('')}</div></main>` });
+  sitemap.DATA = [loc('data/', '', '0.6', 'daily'), ...I.map(d => loc(`data/imbalance/${d}.html`, d, '0.5')), ...E.map(d => loc(`data/us-economic/${d}.html`, d, '0.5'))];
+  return `${I.length} days of orders, ${E.length} days of numbers`;
+}
+const LI = { cal: '<path d="M4 6h16v14H4z"/><path d="M4 10.5h16M8.5 3.5v4M15.5 3.5v4"/>', clock: '<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>' };
+const lrow = (h, t, s, i) => `<a class="lrow" href="${BASE}${h}"><svg class="i" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">${LI[i]}</svg><span><b>${t}</b><small>${s}</small></span>${ico('right', 20)}</a>`;
+
+const said = []; let bad = 0;
+for (const [n, f] of [['articles', articles], ['tickers', tickers], ['results', results], ['days', days]]) try { said.push(await f()); } catch (e) { bad++; problems.push(`${n}: ${e.stack || e}`); }
+if (LIVE && !bad) { let s = read('sitemap.xml'); for (const k in sitemap) s = swap(s, k, '\n' + sitemap[k].join('\n') + '\n  '); write('sitemap.xml', s); }
+console.log(`${said.join(', ')} | changed: ${changed.length ? changed.length > 12 ? changed.length + ' files' : changed.join(', ') : 'nothing'}`); for (const p of problems) console.log('::warning::' + String(p).slice(0, 400));
+process.exit(bad ? 1 : 0);
