@@ -1,228 +1,48 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Stock &amp; Crypto News by Ticker — InstantNews</title>
-  <meta name="description" content="Latest market-moving headlines for every stock and coin in the news: Nvidia, Tesla, Apple, Bitcoin and more — with free Telegram alerts per ticker.">
-  <link rel="canonical" href="https://instantnews24.net/ticker/">
-  <meta property="og:url" content="https://instantnews24.net/ticker/">
-  <meta property="og:title" content="Stock &amp; Crypto News by Ticker — InstantNews">
-  <meta property="og:description" content="Latest market-moving headlines for every stock and coin in the news: Nvidia, Tesla, Apple, Bitcoin and more — with free Telegram alerts per ticker.">
-  <meta name="twitter:title" content="Stock &amp; Crypto News by Ticker — InstantNews">
-  <meta name="twitter:description" content="Latest market-moving headlines for every stock and coin in the news: Nvidia, Tesla, Apple, Bitcoin and more — with free Telegram alerts per ticker.">
-  <!-- HEAD:START -->
-  <meta name="theme-color" content="#0a0a0b">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="InstantNews">
-  <meta property="og:image" content="https://instantnews24.net/og-image.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:site" content="@InstantNews73">
-  <meta name="twitter:image" content="https://instantnews24.net/og-image.png">
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="/assets/site.css?v=202612240845">
-  <script src="/assets/app.js?v=202612240845"></script>
-  <link rel="alternate" type="application/rss+xml" title="InstantNews — Breaking Financial News" href="https://instantnews24.net/feed.xml">
-  <!-- HEAD:END -->
-  <link rel="stylesheet" href="/assets/fonts.css">
-  <link rel="stylesheet" href="/assets/base.css">
-  <style>
-    .dwrap { max-width: 860px; margin: 0 auto; padding: 32px 24px 80px; }
-    .dcrumb { font: 12px 'DM Mono', monospace; color: var(--gray); margin-bottom: 18px; }
-    .dcrumb a { color: var(--gray); }
-    .dcard { background: var(--bg2); border: 1px solid var(--border); border-radius: 14px; padding: 22px 24px; margin-bottom: 20px; }
-    .dcard h2 { font-family: 'Bebas Neue', sans-serif; font-size: 26px; font-weight: 400; letter-spacing: .03em; }
-    .dcard h2 small { font: 12px 'DM Mono', monospace; color: var(--gray); margin-left: 8px; letter-spacing: 0; }
-    .dgrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 14px 0 16px; }
-    .dgrid div { background: var(--bg3); border: 1px solid var(--border); border-radius: 10px; padding: 12px; }
-    .dgrid span { display: block; font: 11px 'DM Mono', monospace; color: var(--gray); text-transform: uppercase; letter-spacing: .08em; }
-    .dgrid b { font: 600 20px 'DM Mono', monospace; }
-    .pos { color: var(--green2); } .neg { color: var(--red2); }
-    .dtext { font-size: 15px; line-height: 1.75; color: #d6d6d6; white-space: pre-line; }
-    .dnav { display: flex; justify-content: space-between; gap: 12px; margin-top: 26px; font-size: 14px; flex-wrap: wrap; }
-    .dnav a, .dlinks a { color: var(--red2); text-decoration: none; }
-    .dlinks { font-size: 14px; color: var(--gray); line-height: 1.8; margin-top: 18px; }
-    .rel { border-top: 1px solid var(--border); padding: 16px 0; }
-    .rel:first-of-type { border-top: none; padding-top: 4px; }
-    .rel h3 { font-family: 'Playfair Display', Georgia, serif; font-size: 18px; margin-bottom: 6px; }
-    .rel time { font: 11px 'DM Mono', monospace; color: var(--gray2); }
-    .dlist { columns: 2; column-gap: 32px; list-style: none; padding: 0; }
-    .dlist li { padding: 6px 0; break-inside: avoid; font-size: 14px; }
-    .dlist a { color: #d6d6d6; text-decoration: none; } .dlist a:hover { color: var(--red2); }
-    .dnote { font-size: 12.5px; color: var(--gray2); line-height: 1.7; margin-top: 22px; }
-    @media (max-width: 640px) { .dgrid { grid-template-columns: 1fr 1fr; } .dlist { columns: 1; } .dcard { padding: 18px; } }
-  </style>
-  <style>
-    .tk-cta { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; background: var(--bg2); border: 1px solid var(--border); border-radius: 14px; padding: 16px 20px; margin-bottom: 20px; }
-    .tk-cta p { margin: 0; font-size: 14px; color: #d6d6d6; }
-    .tk-btn { display: inline-block; padding: 10px 16px; border-radius: 10px; background: #229ed9; color: #fff; font-weight: 700; text-decoration: none; white-space: nowrap; }
-    .tk-alert { color: var(--red2); font: 700 11px 'DM Mono', monospace; letter-spacing: .06em; margin-right: 6px; }
-    .tk-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
-    .tk-grid a { display: block; padding-right: 52px !important; background: var(--bg3); border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; text-decoration: none; color: inherit; }
-    .tk-grid b { display: block; font: 600 16px 'DM Mono', monospace; }
-    .tk-grid span { font-size: 12px; color: var(--gray); }
-    .tk-about h2 { font-size: 17px; margin: 0 0 8px; } .tk-about .dtext { margin: 0; line-height: 1.6; }
-    .tk-upd { margin: 8px 0 0; font-size: 12px; color: var(--gray); }
-    .rel h3 a { color: inherit; text-decoration: none; } .rel h3 a:hover { color: var(--red2); }
-    .tk-why { border-color: rgba(255,45,45,.35); }
-    .tk-why h2 { font-size: 18px; margin: 0 0 6px; }
-    .tk-move { font: 600 15px 'DM Mono', monospace; margin: 0 0 8px; } .tk-move.up { color: var(--green2); } .tk-move.down { color: var(--red2); }
-    .tk-why .dtext { margin: 0; line-height: 1.65; }
-    .tk-watch { display: inline-block; padding: 10px 14px; border-radius: 10px; border: 1px solid var(--border); color: var(--white); font-weight: 600; text-decoration: none; white-space: nowrap; }
-    .tk-watch:hover { border-color: rgba(255,45,45,.5); }
-    .tk-cta .tk-btns { display: flex; flex-wrap: wrap; gap: 8px; }
-    .tk-movers { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
-    .tk-movers a { font: 13px 'DM Mono', monospace; border: 1px solid var(--border); border-radius: 100px; padding: 6px 12px; text-decoration: none; color: var(--white); }
-    .tk-movers a.up b { color: var(--green2); } .tk-movers a.down b { color: var(--red2); }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Stock and crypto news by ticker | InstantNews</title>
+<meta name="description" content="One page for every stock and coin in the news: Nvidia, Tesla, Apple, Bitcoin and more, with the price, the reason for its move and all headlines.">
+<link rel="canonical" href="https://instantnews24.net/ticker/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="InstantNews">
+<meta property="og:url" content="https://instantnews24.net/ticker/">
+<meta property="og:title" content="Stock and crypto news by ticker | InstantNews">
+<meta property="og:description" content="One page for every stock and coin in the news: Nvidia, Tesla, Apple, Bitcoin and more, with the price, the reason for its move and all headlines.">
+<meta property="og:image" content="https://instantnews24.net/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@InstantNews73">
+<meta name="twitter:title" content="Stock and crypto news by ticker | InstantNews">
+<meta name="twitter:description" content="One page for every stock and coin in the news: Nvidia, Tesla, Apple, Bitcoin and more, with the price, the reason for its move and all headlines.">
+<meta name="twitter:image" content="https://instantnews24.net/og-image.png">
+<script>(function(){var t,d=document.documentElement;try{t=JSON.parse(localStorage.getItem('in_theme'))}catch(e){}if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';d.dataset.theme=t;document.write('<meta name="theme-color" content="'+(t==='light'?'#fbfbfa':'#0b0b0d')+'">');try{if(sessionStorage.getItem('n:in')){d.dataset.in='';document.write('<link rel="expect" href="#end" blocking="render">')}}catch(e){}})()</script>
+<style>@view-transition{navigation:auto}</style>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="InstantNews headlines" href="/feed.xml">
+<link rel="preconnect" href="https://bot-production-77f512be.up.railway.app" crossorigin>
+<link rel="preload" href="/app/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/app/n.css?v=202612241132">
+<script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.xml"}},{"not":{"href_matches":"/*.ics"}}]},"eagerness":"moderate"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Markets","item":"https://instantnews24.net/markets.html"},{"@type":"ListItem","position":2,"name":"Stocks and coins in the news","item":"https://instantnews24.net/ticker/"}]}</script>
 </head>
 <body>
-  <!-- NAV:START -->
-  <a class="skip-link" href="#main">Skip to content</a>
-  <div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Menu">
-    <button class="mobile-menu-close" data-menu-close aria-label="Close menu">✕</button>
-    <a href="/">Home</a>
-    <a href="/news.html">News</a>
-    <a href="/articles.html">Articles</a>
-    <a href="/moo-moc.html">Markets</a>
-    <a href="/crypto-options.html">Options</a>
-    <a href="/calendar.html">Calendar</a>
-    <a href="/earnings.html">Earnings</a>
-    <a href="/fed.html">Fed</a>
-    <a href="/tools.html">Tools</a>
-    <a href="/index.html#faq">About</a>
-    <a href="https://x.com/InstantNews73" target="_blank" rel="noopener" class="mobile-cta">Follow on X</a>
-  </div>
-  <nav aria-label="Main">
-    <a href="/" class="logo" aria-label="InstantNews home">
-      <div class="logo-icon" aria-hidden="true">⚡</div>
-      <div class="logo-text">Instant<span>News</span></div>
-    </a>
-    <div class="nav-right">
-      <ul class="nav-links">
-      <li><a href="/">Home</a></li>
-      <li><a href="/news.html">News</a></li>
-      <li><a href="/articles.html">Articles</a></li>
-      <li><a href="/moo-moc.html">Markets</a></li>
-      <li><a href="/crypto-options.html">Options</a></li>
-      <li><a href="/calendar.html">Calendar</a></li>
-      <li><a href="/earnings.html">Earnings</a></li>
-      <li><a href="/fed.html">Fed</a></li>
-      <li><a href="/tools.html">Tools<span class="nav-new" aria-hidden="true"></span></a></li>
-      <li><a href="/index.html#faq">About</a></li>
-        <li><a href="https://x.com/InstantNews73" target="_blank" rel="noopener" class="nav-cta">Follow on X</a></li>
-      </ul>
-      <span class="live-status" id="live-status" title="Headlines published today"><span class="live-dot" aria-hidden="true"></span><span class="live-text">Live</span></span>
-      <button class="hamburger" data-menu-open aria-label="Open menu"><span></span><span></span><span></span></button>
-    </div>
-  </nav>
-  <!-- NAV:END -->
-
-  <main id="main">
-    <div class="page-header">
-      <h1 class="page-title">Ticker <span>News</span></h1>
-      <div class="page-subtitle">Headlines by stock and coin — tap 🔔 for free alerts</div>
-    </div>
-    <div class="dwrap">
-      <section class="dcard"><h2>Biggest movers — December 23, 2026</h2><p class="dtext">Stocks that moved 3% or more, each with the reason from our headlines. Tap one to see why.</p><div class="tk-movers"><a class="up" href="/ticker/SPCX.html">$SPCX <b>+3.1%</b></a></div></section>
-      <section class="dcard" data-picker><h2>Stocks &amp; crypto in the news</h2>
-        <p class="dtext" style="margin-bottom:14px">Open a ticker for its latest headlines — or tap 🔔 on the ones you want alerts for, add your own, and send them all to Telegram in one click. Free.</p>
-        <div class="tk-grid">
-          <div class="tk-card-wrap"><a href="/ticker/NVDA.html"><b>NVDA</b><span>Nvidia · 280 headlines</span></a><button type="button" class="pk-chip" data-term="$NVDA" aria-pressed="false" aria-label="Alerts for NVDA" title="Get NVDA alerts on Telegram">🔔</button></div>
-          <div class="tk-card-wrap"><a href="/ticker/BTC.html"><b>BTC</b><span>Bitcoin · 47 headlines</span></a><button type="button" class="pk-chip" data-term="$BTC" aria-pressed="false" aria-label="Alerts for BTC" title="Get BTC alerts on Telegram">🔔</button></div>
-          <div class="tk-card-wrap"><a href="/ticker/GOOGL.html"><b>GOOGL</b><span>Alphabet (Google) · 45 headlines</span></a><button type="button" class="pk-chip" data-term="$GOOGL" aria-pressed="false" aria-label="Alerts for GOOGL" title="Get GOOGL alerts on Telegram">🔔</button></div>
-          <div class="tk-card-wrap"><a href="/ticker/ANT.html"><b>ANT</b><span>Anthropic · 44 headlines</span></a><button type="button" class="pk-chip" data-term="$ANT" aria-pressed="false" aria-label="Alerts for ANT" title="Get ANT alerts on Telegram">🔔</button></div>
-          <div class="tk-card-wrap"><a href="/ticker/MSFT.html"><b>MSFT</b><span>Microsoft · 42 headlines</span></a><button type="button" class="pk-chip" data-term="$MSFT" aria-pressed="false" aria-label="Alerts for MSFT" title="Get MSFT alerts on Telegram">🔔</button></div>
-          <div class="tk-card-wrap"><a href="/ticker/META.html"><b>META</b><span>Meta Platforms · 29 headlines</span></a><button type="button" class="pk-chip" data-term="$META" aria-pressed="false" aria-label="Alerts for META" title="Get META alerts on Telegram">🔔</button></div>
-          <div class="tk-card-wrap"><a href="/ticker/AMZN.html"><b>AMZN</b><span>Amazon · 26 headlines</span></a><button type="button" class="pk-chip" data-term="$AMZN" aria-pressed="false" aria-label="Alerts for AMZN" title="Get AMZN alerts on Telegram">🔔</button></div>
-          <div class="tk-card-wrap"><a href="/ticker/AAPL.html"><b>AAPL</b><span>Apple · 21 headlines</span></a><button type="button" class="pk-chip" data-term="$AAPL" aria-pressed="false" aria-label="Alerts for AAPL" title="Get AAPL alerts on Telegram">🔔</button></div>
-          <div class="tk-card-wrap"><a href="/ticker/SPCX.html"><b>SPCX</b><span>SpaceX · 20 headlines</span></a><button type="button" class="pk-chip" data-term="$SPCX" aria-pressed="false" aria-label="Alerts for SPCX" title="Get SPCX alerts on Telegram">🔔</button></div>
-          <div class="tk-card-wrap"><a href="/ticker/TSLA.html"><b>TSLA</b><span>Tesla · 18 headlines</span></a><button type="button" class="pk-chip" data-term="$TSLA" aria-pressed="false" aria-label="Alerts for TSLA" title="Get TSLA alerts on Telegram">🔔</button></div>
-          <div class="tk-card-wrap"><a href="/ticker/JPM.html"><b>JPM</b><span>JPMorgan Chase · 11 headlines</span></a><button type="button" class="pk-chip" data-term="$JPM" aria-pressed="false" aria-label="Alerts for JPM" title="Get JPM alerts on Telegram">🔔</button></div>
-          <div class="tk-card-wrap"><a href="/ticker/GS.html"><b>GS</b><span>Goldman Sachs · 11 headlines</span></a><button type="button" class="pk-chip" data-term="$GS" aria-pressed="false" aria-label="Alerts for GS" title="Get GS alerts on Telegram">🔔</button></div>
-          <div class="tk-card-wrap"><a href="/ticker/CRWV.html"><b>CRWV</b><span>CoreWeave · 11 headlines</span></a><button type="button" class="pk-chip" data-term="$CRWV" aria-pressed="false" aria-label="Alerts for CRWV" title="Get CRWV alerts on Telegram">🔔</button></div>
-          <div class="tk-card-wrap"><a href="/ticker/ORCL.html"><b>ORCL</b><span>Oracle · 10 headlines</span></a><button type="button" class="pk-chip" data-term="$ORCL" aria-pressed="false" aria-label="Alerts for ORCL" title="Get ORCL alerts on Telegram">🔔</button></div>
-          <div class="tk-card-wrap"><a href="/ticker/MU.html"><b>MU</b><span>Micron · 9 headlines</span></a><button type="button" class="pk-chip" data-term="$MU" aria-pressed="false" aria-label="Alerts for MU" title="Get MU alerts on Telegram">🔔</button></div>
-          <div class="tk-card-wrap"><a href="/ticker/ETH.html"><b>ETH</b><span>Ethereum · 6 headlines</span></a><button type="button" class="pk-chip" data-term="$ETH" aria-pressed="false" aria-label="Alerts for ETH" title="Get ETH alerts on Telegram">🔔</button></div>
-          <div class="tk-card-wrap"><a href="/ticker/WLFI.html"><b>WLFI</b><span>World Liberty Financial · 6 headlines</span></a><button type="button" class="pk-chip" data-term="$WLFI" aria-pressed="false" aria-label="Alerts for WLFI" title="Get WLFI alerts on Telegram">🔔</button></div>
-          <div class="tk-card-wrap"><a href="/ticker/INTC.html"><b>INTC</b><span>Intel · 6 headlines</span></a><button type="button" class="pk-chip" data-term="$INTC" aria-pressed="false" aria-label="Alerts for INTC" title="Get INTC alerts on Telegram">🔔</button></div>
-          <div class="tk-card-wrap"><a href="/ticker/SPY.html"><b>SPY</b><span>SPDR S&amp;P 500 ETF · 6 headlines</span></a><button type="button" class="pk-chip" data-term="$SPY" aria-pressed="false" aria-label="Alerts for SPY" title="Get SPY alerts on Telegram">🔔</button></div>
-          <div class="tk-card-wrap"><a href="/ticker/XOM.html"><b>XOM</b><span>Exxon Mobil · 5 headlines</span></a><button type="button" class="pk-chip" data-term="$XOM" aria-pressed="false" aria-label="Alerts for XOM" title="Get XOM alerts on Telegram">🔔</button></div>
-          <div class="tk-card-wrap"><a href="/ticker/IBM.html"><b>IBM</b><span>IBM · 5 headlines</span></a><button type="button" class="pk-chip" data-term="$IBM" aria-pressed="false" aria-label="Alerts for IBM" title="Get IBM alerts on Telegram">🔔</button></div>
-          <div class="tk-card-wrap"><a href="/ticker/BAC.html"><b>BAC</b><span>Bank of America · 5 headlines</span></a><button type="button" class="pk-chip" data-term="$BAC" aria-pressed="false" aria-label="Alerts for BAC" title="Get BAC alerts on Telegram">🔔</button></div>
-          <div class="tk-card-wrap"><a href="/ticker/C.html"><b>C</b><span>Citigroup · 5 headlines</span></a><button type="button" class="pk-chip" data-term="$C" aria-pressed="false" aria-label="Alerts for C" title="Get C alerts on Telegram">🔔</button></div>
-          <div class="tk-card-wrap"><a href="/ticker/GM.html"><b>GM</b><span>General Motors · 4 headlines</span></a><button type="button" class="pk-chip" data-term="$GM" aria-pressed="false" aria-label="Alerts for GM" title="Get GM alerts on Telegram">🔔</button></div>
-          <div class="tk-card-wrap"><a href="/ticker/CVX.html"><b>CVX</b><span>Chevron · 3 headlines</span></a><button type="button" class="pk-chip" data-term="$CVX" aria-pressed="false" aria-label="Alerts for CVX" title="Get CVX alerts on Telegram">🔔</button></div>
-          <div class="tk-card-wrap"><a href="/ticker/XRP.html"><b>XRP</b><span>XRP · 3 headlines</span></a><button type="button" class="pk-chip" data-term="$XRP" aria-pressed="false" aria-label="Alerts for XRP" title="Get XRP alerts on Telegram">🔔</button></div>
-          <div class="tk-card-wrap"><a href="/ticker/CRM.html"><b>CRM</b><span>Salesforce · 3 headlines</span></a><button type="button" class="pk-chip" data-term="$CRM" aria-pressed="false" aria-label="Alerts for CRM" title="Get CRM alerts on Telegram">🔔</button></div>
-          <div class="tk-card-wrap"><a href="/ticker/TSM.html"><b>TSM</b><span>TSMC · 3 headlines</span></a><button type="button" class="pk-chip" data-term="$TSM" aria-pressed="false" aria-label="Alerts for TSM" title="Get TSM alerts on Telegram">🔔</button></div>
-          <div class="tk-card-wrap"><a href="/ticker/AMD.html"><b>AMD</b><span>AMD · 3 headlines</span></a><button type="button" class="pk-chip" data-term="$AMD" aria-pressed="false" aria-label="Alerts for AMD" title="Get AMD alerts on Telegram">🔔</button></div>
-          <div class="tk-card-wrap"><a href="/ticker/SMCI.html"><b>SMCI</b><span>Super Micro Computer · 3 headlines</span></a><button type="button" class="pk-chip" data-term="$SMCI" aria-pressed="false" aria-label="Alerts for SMCI" title="Get SMCI alerts on Telegram">🔔</button></div>
-        </div>
-        <div class="pk-group"><div class="pk-label">Add your own ticker or word</div>
-          <form class="pk-add" autocomplete="off"><input maxlength="40" placeholder="e.g. COIN, NFLX, BTC, tariffs" aria-label="Add a ticker or a word"><button type="submit">Add</button></form>
-          <div class="pk-chips pk-extra" style="margin-top:10px"></div></div>
-        <div class="pk-bar pk-sticky"><span class="pk-count">Nothing selected yet</span><button type="button" class="pk-go" disabled>Send to Telegram →</button></div>
-        <div class="pk-msg" role="status" aria-live="polite"></div>
-      </section>
-      <script src="/assets/picker.js" defer></script>
-      <p class="dlinks">More alerts (Fed, US data, HIGH ALERTs): <a href="/alerts.html#picker">alerts page</a> · Live: <a href="/news.html">breaking news</a> · <a href="/calendar.html">economic calendar</a> · <a href="/data/">data archive</a></p>
-    </div>
-  </main>
-
-  <!-- FOOTER:START -->
-  <footer class="site-footer">
-    <div>
-      <a href="/" class="logo" aria-label="InstantNews home">
-        <div class="logo-icon" style="width:28px;height:28px;font-size:14px" aria-hidden="true">⚡</div>
-        <div class="logo-text" style="font-size:20px">Instant<span>News</span></div>
-      </a>
-      <p class="footer-about">Breaking financial and geopolitical news, 24/7. We publish market-moving headlines within seconds and add AI context to the numbers that matter.</p>
-    </div>
-    <div>
-      <h4>Explore</h4>
-      <ul>
-        <li><a href="/news.html">Latest news</a></li>
-        <li><a href="/articles.html">News articles</a></li>
-        <li><a href="/data/">Data archive</a></li>
-        <li><a href="/ticker/">Stocks by ticker</a></li>
-        <li><a href="/tools.html">Free tools</a></li>
-        <li><a href="/extension.html">TradingView extension</a></li>
-        <li><a href="/embed.html">Free news widget</a></li>
-        <li><a href="/moo-moc.html">MOO / MOC imbalances</a></li>
-        <li><a href="/moo-moc.html?view=cftc">CFTC positioning</a></li>
-        <li><a href="/calendar.html">Live releases &amp; calendar</a></li>
-        <li><a href="/earnings.html">Earnings calendar</a></li>
-        <li><a href="/fed.html">Fed Watch</a></li>
-        <li><a href="/watchlist.html">My watchlist</a></li>
-        <li><a href="/crypto-options.html">Crypto options</a></li>
-      </ul>
-    </div>
-    <div>
-      <h4>Follow</h4>
-      <ul>
-        <li><a href="https://t.me/FastestNewsFeed" target="_blank" rel="noopener">Telegram @FastestNewsFeed</a></li>
-        <li><a href="https://x.com/InstantNews73" target="_blank" rel="noopener">X @InstantNews73</a></li>
-        <li><a href="/alerts.html">Personal Telegram alerts</a></li>
-        <li><a href="/discord.html">News for your Discord</a></li>
-        <li><a href="/feed.xml">RSS feed</a> · <a href="/calendar.ics">Calendar (.ics)</a></li>
-      </ul>
-    </div>
-    <div>
-      <h4>Legal</h4>
-      <ul>
-        <li><a href="/privacy.html">Privacy policy</a></li>
-        <li><a href="/terms.html">Terms of use</a></li>
-      </ul>
-    </div>
-    <div class="footer-bottom">
-      <span>© <span id="year">2026</span> InstantNews. News and information only — not financial advice.</span>
-      <span>No cookies. No tracking.</span>
-    </div>
-  </footer>
-  <!-- FOOTER:END -->
+<a class="skip" href="#main">Skip to the content</a>
+<div class="wrap">
+<header class="hd"><a class="logo" href="/" aria-label="InstantNews home"><span class="bolt"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 2L4.5 13.5h6L9.5 22l9-12h-6z"/></svg></span><b aria-hidden="true">INSTANT<span>NEWS</span></b></a><nav class="topnav" aria-label="Main"><a href="/">News</a><a href="/calendar.html">Calendar</a><a href="/markets.html" aria-current="page">Markets</a><a href="/watchlist.html">My list</a><a href="/more.html">More</a></nav><div class="hbtns"><button type="button" class="ib" data-theme-btn aria-label="Switch between light and dark"><svg class="sm" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><g class="sun" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.4" fill="currentColor" stroke="none"/><path d="M12 2.8v2M12 19.2v2M2.8 12h2M19.2 12h2M5.5 5.5l1.4 1.4M17.1 17.1l1.4 1.4M5.5 18.5l1.4-1.4M17.1 6.9l1.4-1.4"/></g><g class="moon"><path fill="currentColor" d="M20.2 14.4A8.6 8.6 0 0 1 9.6 3.8a.6.6 0 0 0-.8-.7 9.3 9.3 0 1 0 12.1 12.1.6.6 0 0 0-.7-.8z"/></g></svg></button><button type="button" class="ib" data-search aria-label="Search"><svg class="i" width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></button><a class="ib" href="/watchlist.html#tell" aria-label="Alerts"><svg class="i" width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.5 2h-15z"/><path d="M10 21h4"/></svg></a></div></header>
+<main class="narrow" id="main" style="gap:26px"><div class="intro"><a class="crumb" href="/markets.html"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5.5L8.5 12l6.5 6.5"/></svg>Markets</a><h1>Stocks and coins in the news</h1><p class="lede">One page for each, with the reason for its move and every headline.</p></div><form class="field" id="find" role="search"><svg class="i" width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><input type="search" placeholder="Find a company or coin" aria-label="Find a company or coin" autocomplete="off" enterkeyhint="search" maxlength="30"></form>
+<section><h2 class="s">Biggest moves on Wednesday</h2><div class="lst"><a class="mv" href="/ticker/SPCX.html"><b><span>SpaceX</span><span class="num up">+3.1%</span></b><span>SpaceX is climbing after Elon Musk&#39;s company landed its first-ever Starship rocket double catch, with the stock reclaiming $155 early in the session.</span></a></div></section>
+<section id="all"><h2 class="s">All of them</h2><div class="lst tks"><div class="tkr" data-t="NVDA" data-n="Nvidia"><a href="/ticker/NVDA.html"><b>Nvidia <span class="sy">NVDA</span></b><small>280 headlines, last Dec 23</small></a><span class="num"></span><button type="button" class="ib" aria-pressed="false" aria-label="Follow Nvidia"><svg class="i" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5.5v13M5.5 12h13"/></svg></button></div><div class="tkr" data-t="BTC" data-n="Bitcoin"><a href="/ticker/BTC.html"><b>Bitcoin <span class="sy">BTC</span></b><small>47 headlines, last Dec 22</small></a><span class="num"></span><button type="button" class="ib" aria-pressed="false" aria-label="Follow Bitcoin"><svg class="i" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5.5v13M5.5 12h13"/></svg></button></div><div class="tkr" data-t="GOOGL" data-n="Google"><a href="/ticker/GOOGL.html"><b>Google <span class="sy">GOOGL</span></b><small>45 headlines, last Dec 22</small></a><span class="num"></span><button type="button" class="ib" aria-pressed="false" aria-label="Follow Google"><svg class="i" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5.5v13M5.5 12h13"/></svg></button></div><div class="tkr" data-t="ANT" data-n="Anthropic"><a href="/ticker/ANT.html"><b>Anthropic <span class="sy">ANT</span></b><small>44 headlines, last Dec 21</small></a><span class="num"></span><button type="button" class="ib" aria-pressed="false" aria-label="Follow Anthropic"><svg class="i" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5.5v13M5.5 12h13"/></svg></button></div><div class="tkr" data-t="MSFT" data-n="Microsoft"><a href="/ticker/MSFT.html"><b>Microsoft <span class="sy">MSFT</span></b><small>42 headlines, last Dec 20</small></a><span class="num"></span><button type="button" class="ib" aria-pressed="false" aria-label="Follow Microsoft"><svg class="i" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5.5v13M5.5 12h13"/></svg></button></div><div class="tkr" data-t="META" data-n="Meta"><a href="/ticker/META.html"><b>Meta <span class="sy">META</span></b><small>29 headlines, last Dec 23</small></a><span class="num"></span><button type="button" class="ib" aria-pressed="false" aria-label="Follow Meta"><svg class="i" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5.5v13M5.5 12h13"/></svg></button></div><div class="tkr" data-t="AMZN" data-n="Amazon"><a href="/ticker/AMZN.html"><b>Amazon <span class="sy">AMZN</span></b><small>26 headlines, last Dec 22</small></a><span class="num"></span><button type="button" class="ib" aria-pressed="false" aria-label="Follow Amazon"><svg class="i" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5.5v13M5.5 12h13"/></svg></button></div><div class="tkr" data-t="AAPL" data-n="Apple"><a href="/ticker/AAPL.html"><b>Apple <span class="sy">AAPL</span></b><small>21 headlines, last Dec 22</small></a><span class="num"></span><button type="button" class="ib" aria-pressed="false" aria-label="Follow Apple"><svg class="i" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5.5v13M5.5 12h13"/></svg></button></div><div class="tkr" data-t="SPCX" data-n="SpaceX"><a href="/ticker/SPCX.html"><b>SpaceX <span class="sy">SPCX</span></b><small>20 headlines, last Dec 23</small></a><span class="num"></span><button type="button" class="ib" aria-pressed="false" aria-label="Follow SpaceX"><svg class="i" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5.5v13M5.5 12h13"/></svg></button></div><div class="tkr" data-t="TSLA" data-n="Tesla"><a href="/ticker/TSLA.html"><b>Tesla <span class="sy">TSLA</span></b><small>18 headlines, last Dec 16</small></a><span class="num"></span><button type="button" class="ib" aria-pressed="false" aria-label="Follow Tesla"><svg class="i" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5.5v13M5.5 12h13"/></svg></button></div><div class="tkr" data-t="JPM" data-n="JPMorgan"><a href="/ticker/JPM.html"><b>JPMorgan <span class="sy">JPM</span></b><small>11 headlines, last Dec 21</small></a><span class="num"></span><button type="button" class="ib" aria-pressed="false" aria-label="Follow JPMorgan"><svg class="i" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5.5v13M5.5 12h13"/></svg></button></div><div class="tkr" data-t="GS" data-n="Goldman Sachs"><a href="/ticker/GS.html"><b>Goldman Sachs <span class="sy">GS</span></b><small>11 headlines, last Dec 21</small></a><span class="num"></span><button type="button" class="ib" aria-pressed="false" aria-label="Follow Goldman Sachs"><svg class="i" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5.5v13M5.5 12h13"/></svg></button></div><div class="tkr" data-t="CRWV" data-n="CoreWeave"><a href="/ticker/CRWV.html"><b>CoreWeave <span class="sy">CRWV</span></b><small>11 headlines, last Dec 7</small></a><span class="num"></span><button type="button" class="ib" aria-pressed="false" aria-label="Follow CoreWeave"><svg class="i" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5.5v13M5.5 12h13"/></svg></button></div><div class="tkr" data-t="ORCL" data-n="Oracle"><a href="/ticker/ORCL.html"><b>Oracle <span class="sy">ORCL</span></b><small>10 headlines, last Dec 21</small></a><span class="num"></span><button type="button" class="ib" aria-pressed="false" aria-label="Follow Oracle"><svg class="i" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5.5v13M5.5 12h13"/></svg></button></div><div class="tkr" data-t="MU" data-n="Micron"><a href="/ticker/MU.html"><b>Micron <span class="sy">MU</span></b><small>9 headlines, last Dec 23</small></a><span class="num"></span><button type="button" class="ib" aria-pressed="false" aria-label="Follow Micron"><svg class="i" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5.5v13M5.5 12h13"/></svg></button></div><div class="tkr" data-t="ETH" data-n="Ether"><a href="/ticker/ETH.html"><b>Ether <span class="sy">ETH</span></b><small>6 headlines, last Dec 22</small></a><span class="num"></span><button type="button" class="ib" aria-pressed="false" aria-label="Follow Ether"><svg class="i" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5.5v13M5.5 12h13"/></svg></button></div><div class="tkr" data-t="WLFI" data-n="World Liberty"><a href="/ticker/WLFI.html"><b>World Liberty <span class="sy">WLFI</span></b><small>6 headlines, last Dec 23</small></a><span class="num"></span><button type="button" class="ib" aria-pressed="false" aria-label="Follow World Liberty"><svg class="i" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5.5v13M5.5 12h13"/></svg></button></div><div class="tkr" data-t="INTC" data-n="Intel"><a href="/ticker/INTC.html"><b>Intel <span class="sy">INTC</span></b><small>6 headlines, last Dec 22</small></a><span class="num"></span><button type="button" class="ib" aria-pressed="false" aria-label="Follow Intel"><svg class="i" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5.5v13M5.5 12h13"/></svg></button></div><div class="tkr" data-t="SPY" data-n="S&amp;P 500"><a href="/ticker/SPY.html"><b>S&amp;P 500 <span class="sy">SPY</span></b><small>6 headlines, last Dec 18</small></a><span class="num"></span><button type="button" class="ib" aria-pressed="false" aria-label="Follow S&amp;P 500"><svg class="i" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5.5v13M5.5 12h13"/></svg></button></div><div class="tkr" data-t="XOM" data-n="Exxon"><a href="/ticker/XOM.html"><b>Exxon <span class="sy">XOM</span></b><small>5 headlines, last Dec 20</small></a><span class="num"></span><button type="button" class="ib" aria-pressed="false" aria-label="Follow Exxon"><svg class="i" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5.5v13M5.5 12h13"/></svg></button></div><div class="tkr" data-t="IBM" data-n="IBM"><a href="/ticker/IBM.html"><b>IBM</b><small>5 headlines, last Dec 10</small></a><span class="num"></span><button type="button" class="ib" aria-pressed="false" aria-label="Follow IBM"><svg class="i" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5.5v13M5.5 12h13"/></svg></button></div><div class="tkr" data-t="BAC" data-n="Bank of America"><a href="/ticker/BAC.html"><b>Bank of America <span class="sy">BAC</span></b><small>5 headlines, last Dec 16</small></a><span class="num"></span><button type="button" class="ib" aria-pressed="false" aria-label="Follow Bank of America"><svg class="i" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5.5v13M5.5 12h13"/></svg></button></div><div class="tkr" data-t="C" data-n="Citigroup"><a href="/ticker/C.html"><b>Citigroup <span class="sy">C</span></b><small>5 headlines, last Dec 8</small></a><span class="num"></span><button type="button" class="ib" aria-pressed="false" aria-label="Follow Citigroup"><svg class="i" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5.5v13M5.5 12h13"/></svg></button></div><div class="tkr" data-t="GM" data-n="General Motors"><a href="/ticker/GM.html"><b>General Motors <span class="sy">GM</span></b><small>4 headlines, last Dec 18</small></a><span class="num"></span><button type="button" class="ib" aria-pressed="false" aria-label="Follow General Motors"><svg class="i" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5.5v13M5.5 12h13"/></svg></button></div><div class="tkr" data-t="CVX" data-n="Chevron"><a href="/ticker/CVX.html"><b>Chevron <span class="sy">CVX</span></b><small>3 headlines, last Dec 16</small></a><span class="num"></span><button type="button" class="ib" aria-pressed="false" aria-label="Follow Chevron"><svg class="i" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5.5v13M5.5 12h13"/></svg></button></div><div class="tkr" data-t="XRP" data-n="XRP"><a href="/ticker/XRP.html"><b>XRP</b><small>3 headlines, last Dec 23</small></a><span class="num"></span><button type="button" class="ib" aria-pressed="false" aria-label="Follow XRP"><svg class="i" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5.5v13M5.5 12h13"/></svg></button></div><div class="tkr" data-t="CRM" data-n="Salesforce"><a href="/ticker/CRM.html"><b>Salesforce <span class="sy">CRM</span></b><small>3 headlines, last Dec 16</small></a><span class="num"></span><button type="button" class="ib" aria-pressed="false" aria-label="Follow Salesforce"><svg class="i" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5.5v13M5.5 12h13"/></svg></button></div><div class="tkr" data-t="TSM" data-n="TSMC"><a href="/ticker/TSM.html"><b>TSMC <span class="sy">TSM</span></b><small>3 headlines, last Dec 16</small></a><span class="num"></span><button type="button" class="ib" aria-pressed="false" aria-label="Follow TSMC"><svg class="i" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5.5v13M5.5 12h13"/></svg></button></div><div class="tkr" data-t="AMD" data-n="AMD"><a href="/ticker/AMD.html"><b>AMD</b><small>3 headlines, last Dec 16</small></a><span class="num"></span><button type="button" class="ib" aria-pressed="false" aria-label="Follow AMD"><svg class="i" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5.5v13M5.5 12h13"/></svg></button></div><div class="tkr" data-t="SMCI" data-n="Super Micro"><a href="/ticker/SMCI.html"><b>Super Micro <span class="sy">SMCI</span></b><small>3 headlines, last Dec 17</small></a><span class="num"></span><button type="button" class="ib" aria-pressed="false" aria-label="Follow Super Micro"><svg class="i" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5.5v13M5.5 12h13"/></svg></button></div></div><p class="empty" id="nofind" hidden></p></section></main>
+<footer class="foot"><nav class="fcols" aria-label="All pages"><div><b>News</b><a href="/news.html">All headlines</a><a href="/brief.html">The day in five stories</a><a href="/articles.html">Articles</a><a href="/ticker/">News by ticker</a></div><div><b>Markets</b><a href="/earnings.html">Company results</a><a href="/fed.html">Fed watch</a><a href="/moo-moc.html">Orders at the bell</a><a href="/cftc.html">What big funds hold</a><a href="/crypto-options.html">Crypto options</a><a href="/data/">Past numbers by day</a></div><div><b>Take us with you</b><a href="https://t.me/FastestNewsFeed" target="_blank" rel="noopener">Telegram</a><a href="https://x.com/InstantNews73" target="_blank" rel="noopener">X</a><a href="/alerts.html">Alerts</a><a href="/extension.html">News on your chart</a><a href="/discord.html">Discord</a><a href="/embed.html">Widget for your site</a></div><div><b>InstantNews</b><a href="/about.html">How it works</a><a href="/tools.html">Free tools</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a></div></nav><span>News and information only, not financial advice.</span><span>Coin prices: <a href="https://www.coingecko.com/" target="_blank" rel="noopener">CoinGecko</a>. Crypto mood: <a href="https://alternative.me/crypto/fear-and-greed-index/" target="_blank" rel="noopener">Alternative.me</a>. Futures are delayed.</span><div class="fmin"><a href="/about.html">About</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a></div></footer>
+</div>
+<nav class="tabs" aria-label="Main"><a href="/"><i><svg class="i" width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 12.5h8M8 16h5"/></svg></i>News</a><a href="/calendar.html"><i><svg class="i" width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4z"/><path d="M4 10.5h16M8.5 3.5v4M15.5 3.5v4"/></svg></i>Calendar</a><a href="/markets.html" aria-current="page"><i><svg class="i" width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V11M12 20V5M19 20v-6"/></svg></i>Markets</a><a href="/watchlist.html"><i><svg class="i" width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l2.5 5.2 5.7.7-4.2 3.9 1.1 5.6L12 16.6l-5.1 2.8L8 13.8 3.8 9.9l5.7-.7z"/></svg></i>My list</a><a href="/more.html"><i><svg class="i" width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M5 12h14M5 17h14"/></svg></i>More</a></nav>
+<script src="/app/n.js?v=202612241132"></script>
+<script src="/app/tickers.js?v=202612241132"></script>
+<i id="end" hidden></i>
 </body>
 </html>
