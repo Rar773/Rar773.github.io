@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 00:28:42 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 01:06:18 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>China commerce ministry: releases report on US compliance with WTO obligations in 2026</title>
+      <link>https://n.instantnews24.net/n/5353</link>
+      <guid isPermaLink="false">instantnews-5353</guid>
+      <pubDate>Thu, 24 Dec 2026 01:06:18 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China commerce ministry: releases report on US compliance with WTO obligations in 2026</description>
+    </item>
     <item>
       <title>Saudi civil defence issues warning of possible threat in eastern province</title>
       <link>https://n.instantnews24.net/n/5352</link>
@@ -406,14 +414,6 @@ Awards 28.36% of bids at high</description>
       <pubDate>Wed, 23 Dec 2026 17:18:38 +0000</pubDate>
       <category>geopolitics</category>
       <description>Senator asks if Nvidia received tax breaks on Megaspeed sales. $NVDA</description>
-    </item>
-    <item>
-      <title>US Senator Blumenthal sends letters to CEOs of Meta, Google, OpenAI and SpaceX, warning against whistleblower retaliation. $META $GOOGL $SPCX</title>
-      <link>https://n.instantnews24.net/n/5303</link>
-      <guid isPermaLink="false">instantnews-5303</guid>
-      <pubDate>Wed, 23 Dec 2026 17:15:35 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>US Senator Blumenthal sends letters to CEOs of Meta, Google, OpenAI and SpaceX, warning against whistleblower retaliation. $META $GOOGL $SPCX</description>
     </item>
   </channel>
 </rss>
