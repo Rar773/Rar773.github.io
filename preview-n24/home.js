@@ -6,10 +6,11 @@ const COMING = '/api/coming';
 function paintComing(j) {
   const list = j.data || [], t = Date.now(); for (const e of list) EVT[e.id] = e;
   const ahead = list.filter(e => e.allDay ? dayNo(new Date(e.day + 'T12:00:00')) >= dayNo(new Date()) : Date.parse(e.at) > t);
-  const hrs = ahead.find(e => e.kind === 'hours' && dayNo(new Date(e.allDay ? e.day + 'T12:00:00' : e.at)) - dayNo(new Date()) <= 1), big = ahead.find(e => e.big && e.kind !== 'options' && Date.parse(e.at) - t < 40 * 36e5), n = hrs && !(big && Date.parse(big.at) - t < 3 * 36e5) ? hrs : big, box = $('#notice');
+  // a short session or a holiday today or tomorrow, a big number within 40 hours, otherwise simply the next big one
+  const hrs = ahead.find(e => e.kind === 'hours' && dayNo(new Date(e.allDay ? e.day + 'T12:00:00' : e.at)) - dayNo(new Date()) <= 1), big = ahead.find(e => e.big && e.kind !== 'options' && e.kind !== 'earnings'), soon = big && Date.parse(big.at) - t, n = hrs && !(big && soon < 3 * 36e5) ? hrs : big || ahead[0], box = $('#notice');
   if (n) {
-    const d = new Date(n.at), day = dayName(n.allDay ? new Date(n.day + 'T12:00:00') : d).toLowerCase();
-    box.innerHTML = ico('clock', 24) + `<span><strong>${n.id.endsWith('-early') ? 'US stocks close early ' + day : n.id.endsWith('-closed') ? 'US stocks are closed ' + day : esc(n.title) + ' ' + day}</strong>${n.id.endsWith('-early') ? `The bell rings at ${hm(d)} your time.` : n.id.endsWith('-closed') ? esc(n.text) : `At ${hm(d)} your time, in <span class="num" data-cd="${n.at}">${cdText(d - t)}</span>.`}</span>` + ico('right', 20); box.hidden = false;
+    const d = new Date(n.at), dd = n.allDay ? new Date(n.day + 'T12:00:00') : d, day = dayName(dd), rel = /^(Today|Tomorrow)$/.test(day), early = n.id.endsWith('-early'), shut = n.id.endsWith('-closed');
+    box.innerHTML = ico('clock', 24) + `<span><strong>${early && rel ? 'US stocks close early ' + day.toLowerCase() : shut && rel ? 'US stocks are closed ' + day.toLowerCase() : rel ? esc(n.title) + ' ' + day.toLowerCase() : 'Next big one: ' + esc(n.title)}</strong>${early && rel ? `The bell rings at ${hm(d)} your time.` : shut ? esc(n.text) : rel ? `At ${hm(d)} your time, in <span class="num" data-cd="${n.at}">${cdText(d - t)}</span>.` : `${day}${n.allDay ? '' : ' at ' + hm(d) + ' your time'}.`}</span>` + ico('right', 20);
   } else box.hidden = true;
   $('#coming').innerHTML = ahead.filter(e => e.kind !== 'earnings' || e.big).slice(0, 5).map(e => { const d = new Date(e.allDay ? e.day + 'T12:00:00' : e.at), n = dayNo(d) - dayNo(new Date()), dn = n === 0 ? 'Today' : n === 1 ? 'Tomorrow' : WD[d.getDay()] + ' ' + d.getDate() + ' ' + MO[d.getMonth()]; return `<a class="cu" href="calendar.html"><b style="font-weight:500">${esc(e.title)}</b><span>${dn}${e.allDay ? '' : (n < 2 ? ' ' : ', ') + hm(d)}</span></a>`; }).join('') || '<p class="note">Nothing big in the next days.</p>';
 }

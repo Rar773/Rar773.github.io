@@ -121,13 +121,16 @@ const pushOk = () => 'serviceWorker' in navigator && 'PushManager' in window && 
 const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
 async function pushState() { if (!pushOk()) return 'no'; if (Notification.permission === 'denied') return 'denied'; const r = await navigator.serviceWorker.getRegistration('/'), s = r && await r.pushManager.getSubscription(); return s ? 'on' : 'off'; }
 const bytes = b => Uint8Array.from(atob((b + '='.repeat((4 - b.length % 4) % 4)).replace(/-/g, '+').replace(/_/g, '/')), c => c.charCodeAt(0));
+const post = (p, b) => fetch(API + p, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(b) });
+const pushTerms = () => store.get('in_push_picks', false) ? Picks.get() : [];
+// the picks changed: this device is told apart only by its own notification address
+async function syncPush() { if (await pushState().catch(() => 'no') !== 'on') return; const r = await navigator.serviceWorker.getRegistration('/'), s = await r.pushManager.getSubscription(); if (s) await post('/api/push/terms', { endpoint: s.endpoint, terms: pushTerms() }).catch(() => {}); }
 async function setPush(on) {
-  const post = (p, b) => fetch(API + p, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(b) });
   const reg = await navigator.serviceWorker.register('/sw.js', { scope: '/' }); await navigator.serviceWorker.ready; const cur = await reg.pushManager.getSubscription();
   if (!on) { if (cur) { await post('/api/push/unsubscribe', { endpoint: cur.endpoint }).catch(() => {}); await cur.unsubscribe(); } return 'off'; }
   if (cur) return 'on'; if (await Notification.requestPermission() !== 'granted') return 'denied';
   const { key } = await fetch(API + '/api/push/key').then(r => r.json()), sub = await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: bytes(key) });
-  if (!(await post('/api/push/subscribe', { subscription: sub.toJSON() })).ok) throw new Error('subscribe'); return 'on';
+  if (!(await post('/api/push/subscribe', { subscription: sub.toJSON(), terms: pushTerms() })).ok) throw new Error('subscribe'); return 'on';
 }
 
 // ---- one headline in a list

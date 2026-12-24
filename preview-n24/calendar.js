@@ -14,4 +14,4 @@ function tick() { const c = $('#cd'); if (!c || !next.at) return; const ms = nex
 setInterval(tick, 1000);
 $('#kinds').onclick = e => { const b = e.target.closest('.chip'); if (!b) return; kind = b.dataset.f; for (const x of $$('#kinds .chip')) x.setAttribute('aria-pressed', x === b); draw(); };
 const load = () => show('/api/coming', j => { list = j.data; for (const e of list) EVT[e.id] = e; draw(); next(); }, () => { box.innerHTML = '<p class="empty">The calendar is not loading. Try again in a moment.</p>'; $('#next').hidden = true; });
-box.innerHTML = waitRows(5); load(); every(load, 6e4); Live.on(n => { if (n && n.kind === 'economic') load(); });
+box.innerHTML = waitRows(9); load(); every(load, 6e4); Live.on(n => { if (n && n.kind === 'economic') load(); });

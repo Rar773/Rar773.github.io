@@ -85,7 +85,7 @@ h2.s{font-size:19px}
 
 /* what matters today */
 .notice{display:grid;grid-template-columns:24px minmax(0,1fr) 20px;gap:12px;align-items:center;padding:13px 14px;border-radius:14px;background:var(--card);color:var(--ink);text-decoration:none;font-size:15px;line-height:21px}
-.notice strong{font-weight:600;display:block}
+.notice{min-height:68px}.notice strong{font-weight:600;display:block}
 .notice>:first-child{color:var(--redtext)}.notice>:last-child{color:var(--ink3)}
 .top3{display:flex;flex-direction:column;gap:14px}
 .lead{position:relative;border-radius:20px;background:var(--card);overflow:hidden;display:flex;flex-direction:column}
@@ -127,9 +127,9 @@ h2.s{font-size:19px}
 .meta .tk{color:var(--ink2);text-decoration:none;font-variant-numeric:tabular-nums}
 .meta .mr{border:0;background:none;padding:8px 0;margin:-8px 0;color:var(--ink2);text-decoration:underline;text-underline-offset:3px;font-size:14px;line-height:20px}
 .box{display:grid;grid-template-rows:0fr;transition:grid-template-rows .32s cubic-bezier(.2,.8,.2,1)}
-.box>ul{overflow:hidden;min-height:0;visibility:hidden;transition:visibility .32s}
+.box>*{overflow:hidden;min-height:0;visibility:hidden;transition:visibility .32s}
 .box.open{grid-template-rows:1fr}
-.box.open>ul{visibility:visible}
+.box.open>*{visibility:visible}
 .box li{display:grid;grid-template-columns:minmax(0,1fr);padding:10px 0 0 14px;border-left:2px solid var(--line);font-size:15px;line-height:22px}
 .box li:first-child{margin-top:10px;padding-top:2px}
 .box li a{color:var(--ink2);text-decoration:none}
@@ -207,7 +207,7 @@ section:empty,.bars:empty,#body:empty{display:none}
 .dl small{grid-column:1/-1;font-size:14px;line-height:20px;color:var(--ink3)}
 
 /* calendar */
-.next{display:flex;flex-direction:column;gap:6px;padding:18px;border-radius:20px;background:var(--card)}
+.next{min-height:134px;display:flex;flex-direction:column;gap:6px;padding:18px;border-radius:20px;background:var(--card)}
 .next h2{font-size:22px}
 .cd{font-size:34px;line-height:1.15;font-weight:600;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
 .cd small{font-size:16px;font-weight:500;color:var(--ink3);letter-spacing:0}
