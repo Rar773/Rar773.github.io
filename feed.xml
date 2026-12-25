@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 12:19:05 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 13:06:46 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Coinbase says hackers took $80 million in corporate cash by exploiting a bug that has since been patched. $COIN</title>
+      <link>https://n.instantnews24.net/n/5470</link>
+      <guid isPermaLink="false">instantnews-5470</guid>
+      <pubDate>Fri, 25 Dec 2026 13:06:46 +0000</pubDate>
+      <category>markets</category>
+      <description>Coinbase says hackers took $80 million in corporate cash by exploiting a bug that has since been patched. $COIN</description>
+    </item>
+    <item>
+      <title>Awami League: Sheikh Hasina to return to Bangladesh via Benapole land port on India-Bangladesh border on morning of December 28</title>
+      <link>https://n.instantnews24.net/n/5469</link>
+      <guid isPermaLink="false">instantnews-5469</guid>
+      <pubDate>Fri, 25 Dec 2026 12:59:15 +0000</pubDate>
+      <category>other</category>
+      <description>Awami League: Sheikh Hasina to return to Bangladesh via Benapole land port on India-Bangladesh border on morning of December 28</description>
+    </item>
     <item>
       <title>Finland&#x27;s foreign minister: summoned Russian ambassador, reiterated demand for explanation over serious airspace violation</title>
       <link>https://n.instantnews24.net/n/5468</link>
@@ -397,23 +413,6 @@ Which round number comes next, $55,000 or $1,700? 👇</description>
       <pubDate>Thu, 24 Dec 2026 18:27:42 +0000</pubDate>
       <category>energy</category>
       <description>New York Gov. Hochul: legislation requires data centers with energy capacity of 20MW and up to procure at least 70% of energy from renewable</description>
-    </item>
-    <item>
-      <title>New York Gov. Hochul signs law extending &#x27;moratorium&#x27; on certain data centers through 2027</title>
-      <link>https://n.instantnews24.net/n/5420</link>
-      <guid isPermaLink="false">instantnews-5420</guid>
-      <pubDate>Thu, 24 Dec 2026 18:25:40 +0000</pubDate>
-      <category>other</category>
-      <description>New York Gov. Hochul signs law extending &#x27;moratorium&#x27; on certain data centers through 2027</description>
-    </item>
-    <item>
-      <title>Trump to &quot;soon&quot; sign bill curbing AI chip exports to China</title>
-      <link>https://n.instantnews24.net/n/5419</link>
-      <guid isPermaLink="false">instantnews-5419</guid>
-      <pubDate>Thu, 24 Dec 2026 17:51:15 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>President Donald Trump says he will &quot;soon&quot; sign legislation restricting exports of AI chips to China.
-Beijing is weighing a complete ban on rare earth exports to the US in response, warning of &quot;resolute countermeasures&quot; if the United States enacts legislation limiting its access to advanced AI chips.</description>
     </item>
   </channel>
 </rss>
