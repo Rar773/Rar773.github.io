@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 00:18:27 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:23:32 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>China PBOC expected to fix yuan midpoint at 6.6754 per dollar: estimate</title>
+      <link>https://n.instantnews24.net/n/5437</link>
+      <guid isPermaLink="false">instantnews-5437</guid>
+      <pubDate>Fri, 25 Dec 2026 00:23:32 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China PBOC expected to fix yuan midpoint at 6.6754 per dollar: estimate</description>
+    </item>
     <item>
       <title>Japan cabinet approves record ¥151.7 trillion budget for fiscal 2027</title>
       <link>https://n.instantnews24.net/n/5436</link>
@@ -404,14 +412,6 @@ Oil $80.81 (−0.6%) · Gold $3,654 · 10Y 5.03% · BTC $48,654 (+3.5%)
       <pubDate>Thu, 24 Dec 2026 07:09:04 +0000</pubDate>
       <category>geopolitics</category>
       <description>China Foreign Ministry, on US trade truce extension, chips legislation: Hope US, China will meet each other halfway.</description>
-    </item>
-    <item>
-      <title>Saudi October imports decline 4.8%: government data</title>
-      <link>https://n.instantnews24.net/n/5387</link>
-      <guid isPermaLink="false">instantnews-5387</guid>
-      <pubDate>Thu, 24 Dec 2026 05:42:22 +0000</pubDate>
-      <category>other</category>
-      <description>Saudi October imports decline 4.8%: government data</description>
     </item>
   </channel>
 </rss>
