@@ -227,7 +227,7 @@ section:empty,.bars:empty,#body:empty{display:none}
 .ev p{font-size:15px;line-height:22px;color:var(--ink2);text-wrap:pretty;margin-top:3px}
 .ev .lt{font-size:14px;line-height:20px;color:var(--ink3);margin-top:3px}
 .ev .lt b{color:var(--ink);font-weight:600}
-.ev.over{opacity:.72}.ev.over .tag{background:var(--card2);color:var(--ink)}
+.ev.over{opacity:.78}.ev.over .tag{background:var(--card2);color:var(--ink)}
 .tag{display:inline-block;font-size:13px;line-height:19px;font-weight:600;color:#fff;background:var(--red);border-radius:9px;padding:0 8px;white-space:nowrap;vertical-align:1px}
 .dsec{display:flex;flex-direction:column;gap:8px}
 
