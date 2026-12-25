@@ -6,9 +6,27 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 16:27:26 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 16:33:02 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>A wave of AI cyberattacks struck banks, payment systems and government agencies this week $COIN</title>
+      <link>https://n.instantnews24.net/n/5491</link>
+      <guid isPermaLink="false">instantnews-5491</guid>
+      <pubDate>Fri, 25 Dec 2026 16:33:02 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Targets:
+• Fio Bank (Slovakia, Czech Republic)
+• Woori Bank (South Korea)
+• Bank of India (India)
+• Sweden&#x27;s BankID
+• France&#x27;s Interior Ministry
+• Korea Federation of Banks (South Korea)
+• South Korea&#x27;s Customs Service
+• India Meteorological Department
+• Venezuela&#x27;s National Transport Authority
+Coinbase, the crypto exchange, was also hacked on Christmas Day, losing over $80,000,000 in corporate cash through a bug that has since been patched.</description>
+    </item>
     <item>
       <title>Kuwait urges Iraqi government to take steps to stop armed group attacks, ensure territory not used as base for hostile acts against Kuwait: statement</title>
       <link>https://n.instantnews24.net/n/5490</link>
@@ -406,14 +424,6 @@ Which round number comes next, $55,000 or $1,700? 👇</description>
       <pubDate>Fri, 25 Dec 2026 05:03:07 +0000</pubDate>
       <category>geopolitics</category>
       <description>Four people wounded in strikes on Ukraine&#x27;s Zaporizhzhia over past 24 hours: authorities</description>
-    </item>
-    <item>
-      <title>US FDA: Ballerina Farm recalls tomato relish and chunky pear and apple sauce over botulism risk</title>
-      <link>https://n.instantnews24.net/n/5441</link>
-      <guid isPermaLink="false">instantnews-5441</guid>
-      <pubDate>Fri, 25 Dec 2026 02:16:23 +0000</pubDate>
-      <category>other</category>
-      <description>US FDA: Ballerina Farm recalls tomato relish and chunky pear and apple sauce over botulism risk</description>
     </item>
   </channel>
 </rss>
