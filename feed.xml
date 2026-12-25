@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 07:41:43 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 07:55:41 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Bitcoin climbs back above $50,000 $BTC</title>
+      <link>https://n.instantnews24.net/n/5448</link>
+      <guid isPermaLink="false">instantnews-5448</guid>
+      <pubDate>Fri, 25 Dec 2026 07:55:41 +0000</pubDate>
+      <category>crypto</category>
+      <description>Bitcoin climbs back above $50,000 $BTC</description>
+    </item>
     <item>
       <title>Saudi-led coalition: intercepted and destroyed Houthi drone launched towards Riyadh region</title>
       <link>https://n.instantnews24.net/n/5447</link>
@@ -401,14 +409,6 @@ Beijing is weighing a complete ban on rare earth exports to the US in response, 
       <pubDate>Thu, 24 Dec 2026 14:04:40 +0000</pubDate>
       <category>other</category>
       <description>Frontier Model Forum is developing an AI incident reporting framework</description>
-    </item>
-    <item>
-      <title>Gazprom: Far Eastern gas route to China will start working in a month</title>
-      <link>https://n.instantnews24.net/n/5398</link>
-      <guid isPermaLink="false">instantnews-5398</guid>
-      <pubDate>Thu, 24 Dec 2026 13:38:06 +0000</pubDate>
-      <category>energy</category>
-      <description>Gazprom: Far Eastern gas route to China will start working in a month</description>
     </item>
   </channel>
 </rss>
