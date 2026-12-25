@@ -67,6 +67,7 @@ svg.i{flex:none;display:block;fill:none;stroke:currentColor;stroke-width:2;strok
 main{display:flex;flex-direction:column;gap:20px;padding:20px 16px 24px;flex:1 0 auto;min-width:0;width:100%;min-height:100vh}
 h1{font-size:30px;line-height:1.12;font-weight:700;letter-spacing:-.02em;text-wrap:balance}
 h2{font-size:22px;line-height:1.2;font-weight:700;letter-spacing:-.01em;text-wrap:balance}
+h1,h2,h3{overflow-wrap:break-word} /* a very long word never runs out of its card */
 h2.s{font-size:19px}
 .lede{font-size:16px;color:var(--ink2);text-wrap:pretty}
 .intro{display:flex;flex-direction:column;gap:6px}
@@ -445,6 +446,7 @@ dialog[open]{animation:rise .3s cubic-bezier(.2,.9,.3,1)}
   .side .briefc{order:1}.side .tgc{order:2}.mid{align-self:center;min-width:280px}
   .toast{bottom:32px}
 }
+@media (min-width:980px) and (max-width:1199px){.top3{grid-template-columns:minmax(0,1fr);gap:22px}.seconds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}} /* a small window: the main story over the whole width, the other two side by side */
 @media (max-width:979px){.home{gap:20px}.home .col,.home .side{display:contents}.band{margin:4px -16px 4px;order:9}.close{order:10}.latest{order:7}.briefc{order:2;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;align-items:center;padding:6px 16px}.briefc h2{font-size:16px!important;font-weight:600}.briefc #bl{display:none}.tgc{order:9}}
 @media (min-width:700px) and (max-width:979px){.band{margin-inline:-28px}}
 
