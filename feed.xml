@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 05:03:07 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 05:22:15 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Elon Musk: AI will surpass all humans at everything in 2027.</title>
+      <link>https://n.instantnews24.net/n/5443</link>
+      <guid isPermaLink="false">instantnews-5443</guid>
+      <pubDate>Fri, 25 Dec 2026 05:22:15 +0000</pubDate>
+      <category>other</category>
+      <description>Elon Musk: AI will surpass all humans at everything in 2027.</description>
+    </item>
     <item>
       <title>Four people wounded in strikes on Ukraine&#x27;s Zaporizhzhia over past 24 hours: authorities</title>
       <link>https://n.instantnews24.net/n/5442</link>
@@ -404,14 +412,6 @@ Oil $80.81 (−0.6%) · Gold $3,654 · 10Y 5.03% · BTC $48,654 (+3.5%)
       <pubDate>Thu, 24 Dec 2026 11:49:44 +0000</pubDate>
       <category>other</category>
       <description>Rubio urges Trump to play long game on Cuba</description>
-    </item>
-    <item>
-      <title>South Korea&#x27;s NPS extends strategic FX hedging with BoK through 2027.</title>
-      <link>https://n.instantnews24.net/n/5393</link>
-      <guid isPermaLink="false">instantnews-5393</guid>
-      <pubDate>Thu, 24 Dec 2026 10:37:21 +0000</pubDate>
-      <category>other</category>
-      <description>South Korea&#x27;s NPS extends strategic FX hedging with BoK through 2027.</description>
     </item>
   </channel>
 </rss>
