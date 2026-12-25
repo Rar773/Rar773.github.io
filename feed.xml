@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 13:06:46 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 13:29:31 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Finland air force commander: received alert Wednesday from St. Petersburg regional air traffic control on unidentified object entering Finnish airspace</title>
+      <link>https://n.instantnews24.net/n/5471</link>
+      <guid isPermaLink="false">instantnews-5471</guid>
+      <pubDate>Fri, 25 Dec 2026 13:29:31 +0000</pubDate>
+      <category>other</category>
+      <description>Finland air force commander: received alert Wednesday from St. Petersburg regional air traffic control on unidentified object entering Finnish airspace</description>
+    </item>
     <item>
       <title>Coinbase says hackers took $80 million in corporate cash by exploiting a bug that has since been patched. $COIN</title>
       <link>https://n.instantnews24.net/n/5470</link>
@@ -405,14 +413,6 @@ Which round number comes next, $55,000 or $1,700? 👇</description>
       <pubDate>Thu, 24 Dec 2026 18:28:43 +0000</pubDate>
       <category>other</category>
       <description>US money-market fund assets rise to $8.08 trillion - ICI</description>
-    </item>
-    <item>
-      <title>New York Gov. Hochul: legislation requires data centers with energy capacity of 20MW and up to procure at least 70% of energy from renewable</title>
-      <link>https://n.instantnews24.net/n/5421</link>
-      <guid isPermaLink="false">instantnews-5421</guid>
-      <pubDate>Thu, 24 Dec 2026 18:27:42 +0000</pubDate>
-      <category>energy</category>
-      <description>New York Gov. Hochul: legislation requires data centers with energy capacity of 20MW and up to procure at least 70% of energy from renewable</description>
     </item>
   </channel>
 </rss>
