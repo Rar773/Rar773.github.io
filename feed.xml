@@ -6,9 +6,49 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 07:55:41 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 09:04:04 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Russian forces respond appropriately to all Ukrainian ceasefire breaches</title>
+      <link>https://n.instantnews24.net/n/5453</link>
+      <guid isPermaLink="false">instantnews-5453</guid>
+      <pubDate>Fri, 25 Dec 2026 09:04:04 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Russian forces respond appropriately to all Ukrainian ceasefire breaches</description>
+    </item>
+    <item>
+      <title>Russian defense ministry: Ukrainian forces continue attacks despite ceasefire</title>
+      <link>https://n.instantnews24.net/n/5452</link>
+      <guid isPermaLink="false">instantnews-5452</guid>
+      <pubDate>Fri, 25 Dec 2026 09:03:04 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Russian defense ministry: Ukrainian forces continue attacks despite ceasefire</description>
+    </item>
+    <item>
+      <title>Russian defence ministry: Ukraine breached ceasefire 3,210 times in past 24 hours</title>
+      <link>https://n.instantnews24.net/n/5451</link>
+      <guid isPermaLink="false">instantnews-5451</guid>
+      <pubDate>Fri, 25 Dec 2026 09:03:04 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Russian defence ministry: Ukraine breached ceasefire 3,210 times in past 24 hours</description>
+    </item>
+    <item>
+      <title>Russian Defence Ministry: Russian troops strictly comply with ceasefire</title>
+      <link>https://n.instantnews24.net/n/5450</link>
+      <guid isPermaLink="false">instantnews-5450</guid>
+      <pubDate>Fri, 25 Dec 2026 09:02:03 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Russian Defence Ministry: Russian troops strictly comply with ceasefire</description>
+    </item>
+    <item>
+      <title>FDI into China falls 4.6% y/y in yuan terms in Jan-Nov: commerce ministry</title>
+      <link>https://n.instantnews24.net/n/5449</link>
+      <guid isPermaLink="false">instantnews-5449</guid>
+      <pubDate>Fri, 25 Dec 2026 09:02:03 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>FDI into China falls 4.6% y/y in yuan terms in Jan-Nov: commerce ministry</description>
+    </item>
     <item>
       <title>Bitcoin climbs back above $50,000 $BTC</title>
       <link>https://n.instantnews24.net/n/5448</link>
@@ -369,46 +409,6 @@ Beijing is weighing a complete ban on rare earth exports to the US in response, 
       <pubDate>Thu, 24 Dec 2026 15:37:05 +0000</pubDate>
       <category>geopolitics</category>
       <description>Binance Wallet: Butter network&#x27;s legacy router v3 contract has been exploited, attackers using token approvals previously granted by users to transfer assets.</description>
-    </item>
-    <item>
-      <title>US 4-Week Bill High Yield Actual 4.165% (Forecast -, Previous 4.135%)</title>
-      <link>https://n.instantnews24.net/n/5403</link>
-      <guid isPermaLink="false">instantnews-5403</guid>
-      <pubDate>Thu, 24 Dec 2026 15:02:18 +0000</pubDate>
-      <category>markets</category>
-      <description>US 4-Week Bill High Yield Actual 4.165% (Forecast -, Previous 4.135%)</description>
-    </item>
-    <item>
-      <title>Pentagon: AI is accelerating the speed and scale of cyber threats.</title>
-      <link>https://n.instantnews24.net/n/5402</link>
-      <guid isPermaLink="false">instantnews-5402</guid>
-      <pubDate>Thu, 24 Dec 2026 14:49:03 +0000</pubDate>
-      <category>other</category>
-      <description>Pentagon: AI is accelerating the speed and scale of cyber threats.</description>
-    </item>
-    <item>
-      <title>Michael Burry buys Broadcom, says it is &#x27;natural winner&#x27; as Nvidia&#x27;s reign fades $AVGO $NVDA</title>
-      <link>https://n.instantnews24.net/n/5401</link>
-      <guid isPermaLink="false">instantnews-5401</guid>
-      <pubDate>Thu, 24 Dec 2026 14:21:57 +0000</pubDate>
-      <category>markets</category>
-      <description>Michael Burry buys Broadcom, says it is &#x27;natural winner&#x27; as Nvidia&#x27;s reign fades $AVGO $NVDA</description>
-    </item>
-    <item>
-      <title>Nvidia and SpaceX have joined the industry group frontier model forum as new members $NVDA $SPCX</title>
-      <link>https://n.instantnews24.net/n/5400</link>
-      <guid isPermaLink="false">instantnews-5400</guid>
-      <pubDate>Thu, 24 Dec 2026 14:04:40 +0000</pubDate>
-      <category>markets</category>
-      <description>Nvidia and SpaceX have joined the industry group frontier model forum as new members $NVDA $SPCX</description>
-    </item>
-    <item>
-      <title>Frontier Model Forum is developing an AI incident reporting framework</title>
-      <link>https://n.instantnews24.net/n/5399</link>
-      <guid isPermaLink="false">instantnews-5399</guid>
-      <pubDate>Thu, 24 Dec 2026 14:04:40 +0000</pubDate>
-      <category>other</category>
-      <description>Frontier Model Forum is developing an AI incident reporting framework</description>
     </item>
   </channel>
 </rss>
