@@ -2,8 +2,8 @@
 const id = Number(new URLSearchParams(location.search).get('id')) || 0; let S = null;
 const go = (() => { try { const g = JSON.parse(sessionStorage.getItem('n:go')); return g && g.id === id ? g : null; } catch { return null; } })();
 const kick = (topic, at) => `<b>${esc(topic)}</b>${at ? ', ' + when(at) + ' your time' : ''}`;
-const M = $('#main'), W = $('#where');
-if (go) { $('#h').textContent = go.title; $('#kick').innerHTML = kick(go.kick, go.at); W.hidden = !go.geo; M.classList.add('known'); }
+const M = $('#main'), W = $('#where'), fresh = at => Date.now() - Date.parse(at) < 23 * 36e5; // the price of the last 24 hours belongs to a story of today only
+if (go) { $('#h').textContent = go.title; $('#kick').innerHTML = kick(go.kick, go.at); W.hidden = !go.geo && !(go.kick === 'Crypto' && fresh(go.at)); M.classList.add('known'); }
 // the page appears whole: until then only a grey outline, so nothing jumps while it loads
 const ready = () => { M.classList.remove('load', 'known'); M.removeAttribute('aria-busy'); const w = $('#wait'); if (w) w.remove(); };
 const li = (x, now) => { const d = new Date(x.at); return `<li${now ? ' class="now"' : ''}><time datetime="${x.at}">${dayNo(d) === dayNo(new Date()) ? hm(d) : shortDay(d) + `<small>${hm(d)}</small>`}</time>${now ? `<span>${esc(x.title)}</span>` : `<a href="${storyUrl(x.id)}" data-k="${esc(x.topic)}" data-at="${x.at}"${x.geo ? ' data-g' : ''}>${esc(x.title)}</a>`}</li>`; };
@@ -16,7 +16,7 @@ function body(d) {
 function draw(j) {
   const d = S = j.data; ready(); document.title = d.title + ' | InstantNews'; $('#h').textContent = d.title; $('#kick').innerHTML = kick(d.topic, d.at);
   $('#body').innerHTML = [d.note && !(d.facts || []).length ? `<p class="big">${esc(d.note)}.</p>` : '', body(d), d.by ? `<p class="note">According to: ${esc(d.by)}</p>` : ''].join('');
-  if (!(d.places || []).some(p => GEO[p]) || /^(economic|brief|movers)$/.test(d.kind)) W.hidden = true; else if (!W.dataset.on) { W.dataset.on = 1; W.hidden = false; if (!globe($('canvas', W), d.places)) W.hidden = true; }
+  const land = (d.places || []).some(p => GEO[p]), price = !land && d.coins && fresh(d.at); if (!land && !price || /^(economic|brief|movers)$/.test(d.kind)) W.hidden = true; else if (!W.dataset.on) { W.dataset.on = 1; W.hidden = false; W.classList.toggle('bd', !land); if (!(land ? globe($('canvas', W), d.places) : board($('canvas', W), d))) W.hidden = true; }
   paintWhy(d.why, d.follow, d.ask);
   const m = d.more || []; $('#more').innerHTML = m.length ? (d.kind === 'economic' ? `<h2 class="s">The other numbers</h2><div class="lst">${m.map(x => { const k = x.title.lastIndexOf(': '); return `<div class="dl"><span>${esc(k > 0 ? x.title.slice(0, k) : x.title)}</span><b>${esc(k > 0 ? x.title.slice(k + 2) : '')}</b>${x.note ? `<small>${esc(x.note)}</small>` : ''}</div>`; }).join('')}</div>` : '') : '';
   const past = [...(d.kind === 'economic' ? [] : m.map(x => ({ ...x, topic: d.topic }))), ...(d.past || [])], all = [...past, { ...d, now: 1 }].sort((a, b) => Date.parse(b.at) - Date.parse(a.at)); $('#past').innerHTML = past.length ? `<h2 class="s">The story so far</h2><ul class="past">${all.map(x => li(x, x.now)).join('')}</ul>` : '';
