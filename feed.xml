@@ -6,9 +6,30 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 09:04:04 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 09:46:12 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Kremlin on Russia&#x27;s defense ministry accusing Ukraine of multiple ceasefire breaches: ceasefire is effective, hopes future pauses in fighting succeed</title>
+      <link>https://n.instantnews24.net/n/5455</link>
+      <guid isPermaLink="false">instantnews-5455</guid>
+      <pubDate>Fri, 25 Dec 2026 09:46:12 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Kremlin on Russia&#x27;s defense ministry accusing Ukraine of multiple ceasefire breaches: ceasefire is effective, hopes future pauses in fighting succeed</description>
+    </item>
+    <item>
+      <title>First Bitcoin broke $50,000, now Ethereum hits $1,600</title>
+      <link>https://n.instantnews24.net/n/5454</link>
+      <guid isPermaLink="false">instantnews-5454</guid>
+      <pubDate>Fri, 25 Dec 2026 09:46:01 +0000</pubDate>
+      <category>crypto</category>
+      <description>🎁 Bitcoin: $50,216, back above $50,000 for the first time since December 10
+🎁 Ethereum: $1,601. On Christmas Eve it got to $1,602 and fell back
+🛷 Since the start of Christmas Eve: Bitcoin +6.8%, Ethereum +5.0%
+⛄ From the lows of December 5: Bitcoin +23.1%, Ethereum +29.1%
+🎯 Next for Ethereum: above $1,664 its December candle turns green
+Which round number comes next, $55,000 or $1,700? 👇</description>
+    </item>
     <item>
       <title>Russian forces respond appropriately to all Ukrainian ceasefire breaches</title>
       <link>https://n.instantnews24.net/n/5453</link>
@@ -393,22 +414,6 @@ Beijing is weighing a complete ban on rare earth exports to the US in response, 
       <pubDate>Thu, 24 Dec 2026 15:40:26 +0000</pubDate>
       <category>markets</category>
       <description>Anthropic $ANT climbs to a fresh all-time high of $160</description>
-    </item>
-    <item>
-      <title>Binance Wallet: Confirmed that none of Binance Wallet&#x27;s cross-chain vendors route transactions through the affected contract.</title>
-      <link>https://n.instantnews24.net/n/5405</link>
-      <guid isPermaLink="false">instantnews-5405</guid>
-      <pubDate>Thu, 24 Dec 2026 15:38:04 +0000</pubDate>
-      <category>other</category>
-      <description>Binance Wallet: Confirmed that none of Binance Wallet&#x27;s cross-chain vendors route transactions through the affected contract.</description>
-    </item>
-    <item>
-      <title>Binance Wallet: Butter network&#x27;s legacy router v3 contract has been exploited, attackers using token approvals previously granted by users to transfer assets.</title>
-      <link>https://n.instantnews24.net/n/5404</link>
-      <guid isPermaLink="false">instantnews-5404</guid>
-      <pubDate>Thu, 24 Dec 2026 15:37:05 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Binance Wallet: Butter network&#x27;s legacy router v3 contract has been exploited, attackers using token approvals previously granted by users to transfer assets.</description>
     </item>
   </channel>
 </rss>
