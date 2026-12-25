@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 13:29:31 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 13:57:59 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>US European Command: After nearly five years of war, no significant long-range strikes reported by either side since ceasefire started</title>
+      <link>https://n.instantnews24.net/n/5473</link>
+      <guid isPermaLink="false">instantnews-5473</guid>
+      <pubDate>Fri, 25 Dec 2026 13:57:59 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>US European Command: After nearly five years of war, no significant long-range strikes reported by either side since ceasefire started</description>
+    </item>
+    <item>
+      <title>US European command: Christmas truce between Russia and Ukraine is holding</title>
+      <link>https://n.instantnews24.net/n/5472</link>
+      <guid isPermaLink="false">instantnews-5472</guid>
+      <pubDate>Fri, 25 Dec 2026 13:57:59 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>US European command: Christmas truce between Russia and Ukraine is holding</description>
+    </item>
     <item>
       <title>Finland air force commander: received alert Wednesday from St. Petersburg regional air traffic control on unidentified object entering Finnish airspace</title>
       <link>https://n.instantnews24.net/n/5471</link>
@@ -397,22 +413,6 @@ Which round number comes next, $55,000 or $1,700? 👇</description>
       <pubDate>Thu, 24 Dec 2026 18:33:48 +0000</pubDate>
       <category>other</category>
       <description>Total money market funds rose by $13.45b for week ended Dec. 23rd - ICI</description>
-    </item>
-    <item>
-      <title>NYMEX WTI crude February futures settle at $80.93 a barrel, down 36 cents, 0.44%</title>
-      <link>https://n.instantnews24.net/n/5423</link>
-      <guid isPermaLink="false">instantnews-5423</guid>
-      <pubDate>Thu, 24 Dec 2026 18:31:46 +0000</pubDate>
-      <category>energy</category>
-      <description>NYMEX WTI crude February futures settle at $80.93 a barrel, down 36 cents, 0.44%</description>
-    </item>
-    <item>
-      <title>US money-market fund assets rise to $8.08 trillion - ICI</title>
-      <link>https://n.instantnews24.net/n/5422</link>
-      <guid isPermaLink="false">instantnews-5422</guid>
-      <pubDate>Thu, 24 Dec 2026 18:28:43 +0000</pubDate>
-      <category>other</category>
-      <description>US money-market fund assets rise to $8.08 trillion - ICI</description>
     </item>
   </channel>
 </rss>
