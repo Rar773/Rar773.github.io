@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 20:33:02 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 22:25:18 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>China cautions that &quot;chaos&quot; will follow if President Trump signs a bill limiting its access to advanced AI chips.</title>
+      <link>https://n.instantnews24.net/n/5495</link>
+      <guid isPermaLink="false">instantnews-5495</guid>
+      <pubDate>Fri, 25 Dec 2026 22:25:18 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China cautions that &quot;chaos&quot; will follow if President Trump signs a bill limiting its access to advanced AI chips.</description>
+    </item>
     <item>
       <title>Finland defence ministry: Russian military plane suspected of breaching Finnish airspace over Gulf of Finland on Friday</title>
       <link>https://n.instantnews24.net/n/5494</link>
@@ -415,14 +423,6 @@ Which round number comes next, $55,000 or $1,700? 👇</description>
       <pubDate>Fri, 25 Dec 2026 00:18:27 +0000</pubDate>
       <category>other</category>
       <description>Japan cabinet approves record ¥151.7 trillion budget for fiscal 2027</description>
-    </item>
-    <item>
-      <title>Trump: just signed papers imposing 100% tariff on anthracite coal imports that will boost US coal mines</title>
-      <link>https://n.instantnews24.net/n/5435</link>
-      <guid isPermaLink="false">instantnews-5435</guid>
-      <pubDate>Fri, 25 Dec 2026 00:09:19 +0000</pubDate>
-      <category>other</category>
-      <description>Trump: just signed papers imposing 100% tariff on anthracite coal imports that will boost US coal mines</description>
     </item>
   </channel>
 </rss>
