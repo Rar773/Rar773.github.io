@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 01:51:59 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 01:56:03 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Japan finmin katayama: hopes expanded jgb lineup for retail investors will broaden investor base</title>
+      <link>https://n.instantnews24.net/n/5440</link>
+      <guid isPermaLink="false">instantnews-5440</guid>
+      <pubDate>Fri, 25 Dec 2026 01:56:03 +0000</pubDate>
+      <category>other</category>
+      <description>Japan finmin katayama: hopes expanded jgb lineup for retail investors will broaden investor base</description>
+    </item>
     <item>
       <title>Japan finance minister Katayama: FY2027 budget balances investment for economic growth and fiscal sustainability</title>
       <link>https://n.instantnews24.net/n/5439</link>
@@ -404,14 +412,6 @@ Oil $80.81 (−0.6%) · Gold $3,654 · 10Y 5.03% · BTC $48,654 (+3.5%)
       <pubDate>Thu, 24 Dec 2026 09:17:20 +0000</pubDate>
       <category>fed</category>
       <description>ECB&#x27;s Stournaras: Smooth adjustment needed to avoid hurting the real economy.</description>
-    </item>
-    <item>
-      <title>South Korea to issue 15.5t won of treasury bonds in January.</title>
-      <link>https://n.instantnews24.net/n/5390</link>
-      <guid isPermaLink="false">instantnews-5390</guid>
-      <pubDate>Thu, 24 Dec 2026 08:02:20 +0000</pubDate>
-      <category>markets</category>
-      <description>South Korea to issue 15.5t won of treasury bonds in January.</description>
     </item>
   </channel>
 </rss>
