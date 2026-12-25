@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 17:15:46 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 19:34:04 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Iraq&#x27;s Kataib Hezbollah says it struck US base in Kuwait Thursday - group&#x27;s Telegram page</title>
+      <link>https://n.instantnews24.net/n/5493</link>
+      <guid isPermaLink="false">instantnews-5493</guid>
+      <pubDate>Fri, 25 Dec 2026 19:34:04 +0000</pubDate>
+      <category>other</category>
+      <description>Iraq&#x27;s Kataib Hezbollah says it struck US base in Kuwait Thursday - group&#x27;s Telegram page</description>
+    </item>
     <item>
       <title>Banks hit by &quot;onslaught&quot; of AI cyberattacks</title>
       <link>https://n.instantnews24.net/n/5492</link>
@@ -415,14 +423,6 @@ Which round number comes next, $55,000 or $1,700? 👇</description>
       <pubDate>Fri, 25 Dec 2026 00:09:19 +0000</pubDate>
       <category>other</category>
       <description>Tokyo overall consumer prices rise by more than 3% for first time since June 2025</description>
-    </item>
-    <item>
-      <title>Japan Tobacco Inc. statement on potential bid for Imperial Brands Plc</title>
-      <link>https://n.instantnews24.net/n/5433</link>
-      <guid isPermaLink="false">instantnews-5433</guid>
-      <pubDate>Thu, 24 Dec 2026 23:02:12 +0000</pubDate>
-      <category>other</category>
-      <description>Japan Tobacco Inc. statement on potential bid for Imperial Brands Plc</description>
     </item>
   </channel>
 </rss>
