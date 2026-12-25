@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 22:25:18 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 22:43:56 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Mayor Vitali Klitschko: Explosions rattle Ukrainian capital as residents urged to seek shelter</title>
+      <link>https://n.instantnews24.net/n/5497</link>
+      <guid isPermaLink="false">instantnews-5497</guid>
+      <pubDate>Fri, 25 Dec 2026 22:43:56 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Mayor Vitali Klitschko: Explosions rattle Ukrainian capital as residents urged to seek shelter</description>
+    </item>
+    <item>
+      <title>🚨 Kyiv currently under ballistic missile strike: FT reporter on X</title>
+      <link>https://n.instantnews24.net/n/5496</link>
+      <guid isPermaLink="false">instantnews-5496</guid>
+      <pubDate>Fri, 25 Dec 2026 22:41:53 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Kyiv currently under ballistic missile strike: FT reporter on X</description>
+    </item>
     <item>
       <title>China cautions that &quot;chaos&quot; will follow if President Trump signs a bill limiting its access to advanced AI chips.</title>
       <link>https://n.instantnews24.net/n/5495</link>
@@ -407,22 +423,6 @@ Which round number comes next, $55,000 or $1,700? 👇</description>
       <pubDate>Fri, 25 Dec 2026 01:16:24 +0000</pubDate>
       <category>other</category>
       <description>PBOC sets yuan mid-point at strongest level since July 11, 2022</description>
-    </item>
-    <item>
-      <title>China PBOC expected to fix yuan midpoint at 6.6754 per dollar: estimate</title>
-      <link>https://n.instantnews24.net/n/5437</link>
-      <guid isPermaLink="false">instantnews-5437</guid>
-      <pubDate>Fri, 25 Dec 2026 00:23:32 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China PBOC expected to fix yuan midpoint at 6.6754 per dollar: estimate</description>
-    </item>
-    <item>
-      <title>Japan cabinet approves record ¥151.7 trillion budget for fiscal 2027</title>
-      <link>https://n.instantnews24.net/n/5436</link>
-      <guid isPermaLink="false">instantnews-5436</guid>
-      <pubDate>Fri, 25 Dec 2026 00:18:27 +0000</pubDate>
-      <category>other</category>
-      <description>Japan cabinet approves record ¥151.7 trillion budget for fiscal 2027</description>
     </item>
   </channel>
 </rss>

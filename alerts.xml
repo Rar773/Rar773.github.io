@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 11:53:14 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 22:43:56 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Mayor Vitali Klitschko: Explosions rattle Ukrainian capital as residents urged to seek shelter</title>
+      <link>https://n.instantnews24.net/n/5497</link>
+      <guid isPermaLink="false">instantnews-5497</guid>
+      <pubDate>Fri, 25 Dec 2026 22:43:56 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Mayor Vitali Klitschko: Explosions rattle Ukrainian capital as residents urged to seek shelter</description>
+    </item>
+    <item>
+      <title>🚨 Kyiv currently under ballistic missile strike: FT reporter on X</title>
+      <link>https://n.instantnews24.net/n/5496</link>
+      <guid isPermaLink="false">instantnews-5496</guid>
+      <pubDate>Fri, 25 Dec 2026 22:41:53 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Kyiv currently under ballistic missile strike: FT reporter on X</description>
+    </item>
     <item>
       <title>🚨 Airstrike hits ship trying to unload fuel at Yemen&#x27;s Ras Isa port without authorization: two military sources</title>
       <link>https://n.instantnews24.net/n/5465</link>
@@ -232,22 +248,6 @@
       <pubDate>Thu, 17 Dec 2026 10:38:57 +0000</pubDate>
       <category>geopolitics</category>
       <description>The EU has sanctioned MMK&#x27;s Turkish asset.</description>
-    </item>
-    <item>
-      <title>🚨 Iran: 2 tankers engaged in oil transfer hit mines in Hormuz</title>
-      <link>https://n.instantnews24.net/n/4495</link>
-      <guid isPermaLink="false">instantnews-4495</guid>
-      <pubDate>Thu, 17 Dec 2026 10:15:52 +0000</pubDate>
-      <category>energy</category>
-      <description>Iran: 2 tankers engaged in oil transfer hit mines in Hormuz</description>
-    </item>
-    <item>
-      <title>🚨 Iran&#x27;s navy says a tanker struck a naval mine East of Strait of Hormuz this morning</title>
-      <link>https://n.instantnews24.net/n/4492</link>
-      <guid isPermaLink="false">instantnews-4492</guid>
-      <pubDate>Thu, 17 Dec 2026 09:14:52 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Iran&#x27;s navy says a tanker struck a naval mine East of Strait of Hormuz this morning</description>
     </item>
   </channel>
 </rss>
