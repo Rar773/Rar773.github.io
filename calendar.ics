@@ -156,6 +156,17 @@ URL:https://instantnews24.net/calendar.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:d450d863d844d26dc77a@instantnews24.net
+DTSTAMP:20261222T150000Z
+DTSTART:20270114T133000Z
+DTEND:20270114T134500Z
+SUMMARY:🇺🇸 Unemployment Claims
+DESCRIPTION:Impact: Medium\nActual number the second it is out: https://t.m
+ e/FastestNewsFeed\nLive calendar: https://instantnews24.net/calendar.html
+URL:https://instantnews24.net/calendar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:91c6691ee21f575b8a54@instantnews24.net
 DTSTAMP:20261222T150000Z
 DTSTART:20270127T190000Z
