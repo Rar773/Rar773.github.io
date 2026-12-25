@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 11:37:05 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 11:53:14 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>China commerce ministry: strongly opposes U.S. 2026 export control modernization act, vows decisive countermeasures</title>
+      <link>https://n.instantnews24.net/n/5467</link>
+      <guid isPermaLink="false">instantnews-5467</guid>
+      <pubDate>Fri, 25 Dec 2026 11:53:14 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China commerce ministry: strongly opposes U.S. 2026 export control modernization act, vows decisive countermeasures</description>
+    </item>
+    <item>
+      <title>China commerce ministry: U.S. law would trigger major disruptions and turmoil in global supply chains</title>
+      <link>https://n.instantnews24.net/n/5466</link>
+      <guid isPermaLink="false">instantnews-5466</guid>
+      <pubDate>Fri, 25 Dec 2026 11:53:14 +0000</pubDate>
+      <category>energy</category>
+      <description>China commerce ministry: U.S. law would trigger major disruptions and turmoil in global supply chains</description>
+    </item>
+    <item>
+      <title>🚨 Airstrike hits ship trying to unload fuel at Yemen&#x27;s Ras Isa port without authorization: two military sources</title>
+      <link>https://n.instantnews24.net/n/5465</link>
+      <guid isPermaLink="false">instantnews-5465</guid>
+      <pubDate>Fri, 25 Dec 2026 11:53:14 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Airstrike hits ship trying to unload fuel at Yemen&#x27;s Ras Isa port without authorization: two military sources</description>
+    </item>
     <item>
       <title>Nato&#x27;s Rutte on Wednesday Incident: Another perilous episode stemming from Russia&#x27;s war on Ukraine</title>
       <link>https://n.instantnews24.net/n/5464</link>
@@ -390,30 +414,6 @@ Beijing is weighing a complete ban on rare earth exports to the US in response, 
       <pubDate>Thu, 24 Dec 2026 17:46:09 +0000</pubDate>
       <category>other</category>
       <description>Trump: Will sign bill despite problems it may cause</description>
-    </item>
-    <item>
-      <title>UKMTO: Received report of incident 19nm northeast of Oman&#x27;s Khasab</title>
-      <link>https://n.instantnews24.net/n/5417</link>
-      <guid isPermaLink="false">instantnews-5417</guid>
-      <pubDate>Thu, 24 Dec 2026 17:45:07 +0000</pubDate>
-      <category>other</category>
-      <description>UKMTO: Received report of incident 19nm northeast of Oman&#x27;s Khasab</description>
-    </item>
-    <item>
-      <title>Trump to sign export controls bill into law</title>
-      <link>https://n.instantnews24.net/n/5416</link>
-      <guid isPermaLink="false">instantnews-5416</guid>
-      <pubDate>Thu, 24 Dec 2026 17:41:03 +0000</pubDate>
-      <category>other</category>
-      <description>Trump to sign export controls bill into law</description>
-    </item>
-    <item>
-      <title>Companies may have under 6 months to upgrade the cryptography securing everything from bank transactions to private messages before AI can crack it, experts warn.</title>
-      <link>https://n.instantnews24.net/n/5415</link>
-      <guid isPermaLink="false">instantnews-5415</guid>
-      <pubDate>Thu, 24 Dec 2026 17:38:53 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Companies may have under 6 months to upgrade the cryptography securing everything from bank transactions to private messages before AI can crack it, experts warn.</description>
     </item>
   </channel>
 </rss>
