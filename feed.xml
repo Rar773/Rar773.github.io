@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 10:13:39 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 10:47:12 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Finland&#x27;s President Stubb: No basis to believe this was intentional act against Finland</title>
+      <link>https://n.instantnews24.net/n/5458</link>
+      <guid isPermaLink="false">instantnews-5458</guid>
+      <pubDate>Fri, 25 Dec 2026 10:47:12 +0000</pubDate>
+      <category>other</category>
+      <description>Finland&#x27;s President Stubb: No basis to believe this was intentional act against Finland</description>
+    </item>
+    <item>
+      <title>Finland&#x27;s President Stubb: Object shot down Wednesday in Finnish airspace likely a Russian missile with explosives</title>
+      <link>https://n.instantnews24.net/n/5457</link>
+      <guid isPermaLink="false">instantnews-5457</guid>
+      <pubDate>Fri, 25 Dec 2026 10:46:11 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Finland&#x27;s President Stubb: Object shot down Wednesday in Finnish airspace likely a Russian missile with explosives</description>
+    </item>
     <item>
       <title>PBoC: to keep pursuing moderately loose monetary policy</title>
       <link>https://n.instantnews24.net/n/5456</link>
@@ -398,22 +414,6 @@ Beijing is weighing a complete ban on rare earth exports to the US in response, 
       <pubDate>Thu, 24 Dec 2026 16:15:35 +0000</pubDate>
       <category>geopolitics</category>
       <description>Putin: Have not received a proposal for an extended holiday ceasefire. Taking control of the rest of Donetsk is a tough task for Russia</description>
-    </item>
-    <item>
-      <title>Putin: Ceasefire is being respected as a whole</title>
-      <link>https://n.instantnews24.net/n/5408</link>
-      <guid isPermaLink="false">instantnews-5408</guid>
-      <pubDate>Thu, 24 Dec 2026 16:10:29 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Putin: Ceasefire is being respected as a whole</description>
-    </item>
-    <item>
-      <title>Cyberattack hits &#x27;Praemium&#x27;, a major wealth management firm in Australia.</title>
-      <link>https://n.instantnews24.net/n/5407</link>
-      <guid isPermaLink="false">instantnews-5407</guid>
-      <pubDate>Thu, 24 Dec 2026 15:47:54 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Cyberattack hits &#x27;Praemium&#x27;, a major wealth management firm in Australia.</description>
     </item>
   </channel>
 </rss>
