@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 07:09:11 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 07:41:43 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Saudi-led coalition: intercepted and destroyed Houthi drone launched towards Riyadh region</title>
+      <link>https://n.instantnews24.net/n/5447</link>
+      <guid isPermaLink="false">instantnews-5447</guid>
+      <pubDate>Fri, 25 Dec 2026 07:41:43 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Saudi-led coalition: intercepted and destroyed Houthi drone launched towards Riyadh region</description>
+    </item>
     <item>
       <title>China foreign ministry: urges US to stop politicising and weaponising economic, trade, scientific and technological issues over Trump chip bill plan</title>
       <link>https://n.instantnews24.net/n/5446</link>
@@ -401,14 +409,6 @@ Beijing is weighing a complete ban on rare earth exports to the US in response, 
       <pubDate>Thu, 24 Dec 2026 13:38:06 +0000</pubDate>
       <category>energy</category>
       <description>Gazprom: Far Eastern gas route to China will start working in a month</description>
-    </item>
-    <item>
-      <title>Russia&#x27;s Gazprom: Supplied 39.5 billion cubic metres of gas to China via power of Siberia in 2026</title>
-      <link>https://n.instantnews24.net/n/5397</link>
-      <guid isPermaLink="false">instantnews-5397</guid>
-      <pubDate>Thu, 24 Dec 2026 13:37:05 +0000</pubDate>
-      <category>energy</category>
-      <description>Russia&#x27;s Gazprom: Supplied 39.5 billion cubic metres of gas to China via power of Siberia in 2026</description>
     </item>
   </channel>
 </rss>
