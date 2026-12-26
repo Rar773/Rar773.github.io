@@ -1,0 +1,87 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//InstantNews//numbers//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Заявки на допомогу з безробіття в
+  США
+BEGIN:VEVENT
+UID:claims-2026-12-31@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20261231T133000Z
+DTEND:20261231T134500Z
+SUMMARY:Заявки на допомогу з безробіття в СШ
+ А
+DESCRIPTION:Тиждень по 26 грудня 2026 р.
+URL:https://instantnews24.net/uk/numbers/us-jobless-claims.html
+END:VEVENT
+BEGIN:VEVENT
+UID:claims-2027-01-07@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270107T133000Z
+DTEND:20270107T134500Z
+SUMMARY:Заявки на допомогу з безробіття в СШ
+ А
+DESCRIPTION:Тиждень по 2 січня 2027 р.
+URL:https://instantnews24.net/uk/numbers/us-jobless-claims.html
+END:VEVENT
+BEGIN:VEVENT
+UID:claims-2027-01-14@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270114T133000Z
+DTEND:20270114T134500Z
+SUMMARY:Заявки на допомогу з безробіття в СШ
+ А
+DESCRIPTION:Тиждень по 9 січня 2027 р.
+URL:https://instantnews24.net/uk/numbers/us-jobless-claims.html
+END:VEVENT
+BEGIN:VEVENT
+UID:claims-2027-01-21@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270121T133000Z
+DTEND:20270121T134500Z
+SUMMARY:Заявки на допомогу з безробіття в СШ
+ А
+DESCRIPTION:Тиждень по 16 січня 2027 р.
+URL:https://instantnews24.net/uk/numbers/us-jobless-claims.html
+END:VEVENT
+BEGIN:VEVENT
+UID:claims-2027-01-28@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270128T133000Z
+DTEND:20270128T134500Z
+SUMMARY:Заявки на допомогу з безробіття в СШ
+ А
+DESCRIPTION:Тиждень по 23 січня 2027 р.
+URL:https://instantnews24.net/uk/numbers/us-jobless-claims.html
+END:VEVENT
+BEGIN:VEVENT
+UID:claims-2027-02-04@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270204T133000Z
+DTEND:20270204T134500Z
+SUMMARY:Заявки на допомогу з безробіття в СШ
+ А
+DESCRIPTION:Тиждень по 30 січня 2027 р.
+URL:https://instantnews24.net/uk/numbers/us-jobless-claims.html
+END:VEVENT
+BEGIN:VEVENT
+UID:claims-2027-02-11@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270211T133000Z
+DTEND:20270211T134500Z
+SUMMARY:Заявки на допомогу з безробіття в СШ
+ А
+DESCRIPTION:Тиждень по 6 лютого 2027 р.
+URL:https://instantnews24.net/uk/numbers/us-jobless-claims.html
+END:VEVENT
+BEGIN:VEVENT
+UID:claims-2027-02-18@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270218T133000Z
+DTEND:20270218T134500Z
+SUMMARY:Заявки на допомогу з безробіття в СШ
+ А
+DESCRIPTION:Тиждень по 13 лютого 2027 р.
+URL:https://instantnews24.net/uk/numbers/us-jobless-claims.html
+END:VEVENT
+END:VCALENDAR

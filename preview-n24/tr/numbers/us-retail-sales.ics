@@ -1,0 +1,114 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//InstantNews//numbers//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ABD perakende satışları
+BEGIN:VEVENT
+UID:retail-2027-01-15@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270115T133000Z
+DTEND:20270115T134500Z
+SUMMARY:ABD perakende satışları
+DESCRIPTION:Aralık 2026
+URL:https://instantnews24.net/tr/numbers/us-retail-sales.html
+END:VEVENT
+BEGIN:VEVENT
+UID:retail-2027-02-17@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270217T133000Z
+DTEND:20270217T134500Z
+SUMMARY:ABD perakende satışları
+DESCRIPTION:Ocak 2027
+URL:https://instantnews24.net/tr/numbers/us-retail-sales.html
+END:VEVENT
+BEGIN:VEVENT
+UID:retail-2027-03-16@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270316T123000Z
+DTEND:20270316T124500Z
+SUMMARY:ABD perakende satışları
+DESCRIPTION:Şubat 2027
+URL:https://instantnews24.net/tr/numbers/us-retail-sales.html
+END:VEVENT
+BEGIN:VEVENT
+UID:retail-2027-04-16@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270416T123000Z
+DTEND:20270416T124500Z
+SUMMARY:ABD perakende satışları
+DESCRIPTION:Mart 2027
+URL:https://instantnews24.net/tr/numbers/us-retail-sales.html
+END:VEVENT
+BEGIN:VEVENT
+UID:retail-2027-05-14@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270514T123000Z
+DTEND:20270514T124500Z
+SUMMARY:ABD perakende satışları
+DESCRIPTION:Nisan 2027
+URL:https://instantnews24.net/tr/numbers/us-retail-sales.html
+END:VEVENT
+BEGIN:VEVENT
+UID:retail-2027-06-16@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270616T123000Z
+DTEND:20270616T124500Z
+SUMMARY:ABD perakende satışları
+DESCRIPTION:Mayıs 2027
+URL:https://instantnews24.net/tr/numbers/us-retail-sales.html
+END:VEVENT
+BEGIN:VEVENT
+UID:retail-2027-07-16@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270716T123000Z
+DTEND:20270716T124500Z
+SUMMARY:ABD perakende satışları
+DESCRIPTION:Haziran 2027
+URL:https://instantnews24.net/tr/numbers/us-retail-sales.html
+END:VEVENT
+BEGIN:VEVENT
+UID:retail-2027-08-16@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270816T123000Z
+DTEND:20270816T124500Z
+SUMMARY:ABD perakende satışları
+DESCRIPTION:Temmuz 2027
+URL:https://instantnews24.net/tr/numbers/us-retail-sales.html
+END:VEVENT
+BEGIN:VEVENT
+UID:retail-2027-09-16@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270916T123000Z
+DTEND:20270916T124500Z
+SUMMARY:ABD perakende satışları
+DESCRIPTION:Ağustos 2027
+URL:https://instantnews24.net/tr/numbers/us-retail-sales.html
+END:VEVENT
+BEGIN:VEVENT
+UID:retail-2027-10-15@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20271015T123000Z
+DTEND:20271015T124500Z
+SUMMARY:ABD perakende satışları
+DESCRIPTION:Eylül 2027
+URL:https://instantnews24.net/tr/numbers/us-retail-sales.html
+END:VEVENT
+BEGIN:VEVENT
+UID:retail-2027-11-16@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20271116T133000Z
+DTEND:20271116T134500Z
+SUMMARY:ABD perakende satışları
+DESCRIPTION:Ekim 2027
+URL:https://instantnews24.net/tr/numbers/us-retail-sales.html
+END:VEVENT
+BEGIN:VEVENT
+UID:retail-2027-12-15@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20271215T133000Z
+DTEND:20271215T134500Z
+SUMMARY:ABD perakende satışları
+DESCRIPTION:Kasım 2027
+URL:https://instantnews24.net/tr/numbers/us-retail-sales.html
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,105 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//InstantNews//numbers//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Amerikai tőzsdei szünnapok 2027
+BEGIN:VEVENT
+UID:closed-2027-01-01@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Zárva az amerikai tőzsde: Újév
+URL:https://instantnews24.net/hu/numbers/us-stock-market-holidays-2027.htm
+ l
+END:VEVENT
+BEGIN:VEVENT
+UID:closed-2027-01-18@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Zárva az amerikai tőzsde: Martin Luther King-nap
+URL:https://instantnews24.net/hu/numbers/us-stock-market-holidays-2027.htm
+ l
+END:VEVENT
+BEGIN:VEVENT
+UID:closed-2027-02-15@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Zárva az amerikai tőzsde: Elnökök napja
+URL:https://instantnews24.net/hu/numbers/us-stock-market-holidays-2027.htm
+ l
+END:VEVENT
+BEGIN:VEVENT
+UID:closed-2027-03-26@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Zárva az amerikai tőzsde: Nagypéntek
+URL:https://instantnews24.net/hu/numbers/us-stock-market-holidays-2027.htm
+ l
+END:VEVENT
+BEGIN:VEVENT
+UID:closed-2027-05-31@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Zárva az amerikai tőzsde: Az elesett katonák emléknapja
+URL:https://instantnews24.net/hu/numbers/us-stock-market-holidays-2027.htm
+ l
+END:VEVENT
+BEGIN:VEVENT
+UID:closed-2027-06-18@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:Zárva az amerikai tőzsde: Juneteenth
+URL:https://instantnews24.net/hu/numbers/us-stock-market-holidays-2027.htm
+ l
+END:VEVENT
+BEGIN:VEVENT
+UID:closed-2027-07-05@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:Zárva az amerikai tőzsde: A függetlenség napja
+URL:https://instantnews24.net/hu/numbers/us-stock-market-holidays-2027.htm
+ l
+END:VEVENT
+BEGIN:VEVENT
+UID:closed-2027-09-06@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+SUMMARY:Zárva az amerikai tőzsde: A munka ünnepe
+URL:https://instantnews24.net/hu/numbers/us-stock-market-holidays-2027.htm
+ l
+END:VEVENT
+BEGIN:VEVENT
+UID:closed-2027-11-25@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY:Zárva az amerikai tőzsde: Hálaadás
+URL:https://instantnews24.net/hu/numbers/us-stock-market-holidays-2027.htm
+ l
+END:VEVENT
+BEGIN:VEVENT
+UID:closed-2027-11-26@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
+SUMMARY:Korán zárnak az amerikai tőzsdék: Hálaadás utáni nap
+URL:https://instantnews24.net/hu/numbers/us-stock-market-holidays-2027.htm
+ l
+END:VEVENT
+BEGIN:VEVENT
+UID:closed-2027-12-24@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:Zárva az amerikai tőzsde: Karácsony
+URL:https://instantnews24.net/hu/numbers/us-stock-market-holidays-2027.htm
+ l
+END:VEVENT
+END:VCALENDAR

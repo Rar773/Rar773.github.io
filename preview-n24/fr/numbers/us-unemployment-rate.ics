@@ -1,0 +1,114 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//InstantNews//numbers//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Taux de chômage aux États-Unis
+BEGIN:VEVENT
+UID:unemployment-2027-01-08@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270108T133000Z
+DTEND:20270108T134500Z
+SUMMARY:Taux de chômage aux États-Unis
+DESCRIPTION:Décembre 2026
+URL:https://instantnews24.net/fr/numbers/us-unemployment-rate.html
+END:VEVENT
+BEGIN:VEVENT
+UID:unemployment-2027-02-05@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270205T133000Z
+DTEND:20270205T134500Z
+SUMMARY:Taux de chômage aux États-Unis
+DESCRIPTION:Janvier 2027
+URL:https://instantnews24.net/fr/numbers/us-unemployment-rate.html
+END:VEVENT
+BEGIN:VEVENT
+UID:unemployment-2027-03-05@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270305T133000Z
+DTEND:20270305T134500Z
+SUMMARY:Taux de chômage aux États-Unis
+DESCRIPTION:Février 2027
+URL:https://instantnews24.net/fr/numbers/us-unemployment-rate.html
+END:VEVENT
+BEGIN:VEVENT
+UID:unemployment-2027-04-02@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270402T123000Z
+DTEND:20270402T124500Z
+SUMMARY:Taux de chômage aux États-Unis
+DESCRIPTION:Mars 2027
+URL:https://instantnews24.net/fr/numbers/us-unemployment-rate.html
+END:VEVENT
+BEGIN:VEVENT
+UID:unemployment-2027-05-07@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270507T123000Z
+DTEND:20270507T124500Z
+SUMMARY:Taux de chômage aux États-Unis
+DESCRIPTION:Avril 2027
+URL:https://instantnews24.net/fr/numbers/us-unemployment-rate.html
+END:VEVENT
+BEGIN:VEVENT
+UID:unemployment-2027-06-04@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270604T123000Z
+DTEND:20270604T124500Z
+SUMMARY:Taux de chômage aux États-Unis
+DESCRIPTION:Mai 2027
+URL:https://instantnews24.net/fr/numbers/us-unemployment-rate.html
+END:VEVENT
+BEGIN:VEVENT
+UID:unemployment-2027-07-02@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270702T123000Z
+DTEND:20270702T124500Z
+SUMMARY:Taux de chômage aux États-Unis
+DESCRIPTION:Juin 2027
+URL:https://instantnews24.net/fr/numbers/us-unemployment-rate.html
+END:VEVENT
+BEGIN:VEVENT
+UID:unemployment-2027-08-06@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270806T123000Z
+DTEND:20270806T124500Z
+SUMMARY:Taux de chômage aux États-Unis
+DESCRIPTION:Juillet 2027
+URL:https://instantnews24.net/fr/numbers/us-unemployment-rate.html
+END:VEVENT
+BEGIN:VEVENT
+UID:unemployment-2027-09-03@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270903T123000Z
+DTEND:20270903T124500Z
+SUMMARY:Taux de chômage aux États-Unis
+DESCRIPTION:Août 2027
+URL:https://instantnews24.net/fr/numbers/us-unemployment-rate.html
+END:VEVENT
+BEGIN:VEVENT
+UID:unemployment-2027-10-08@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20271008T123000Z
+DTEND:20271008T124500Z
+SUMMARY:Taux de chômage aux États-Unis
+DESCRIPTION:Septembre 2027
+URL:https://instantnews24.net/fr/numbers/us-unemployment-rate.html
+END:VEVENT
+BEGIN:VEVENT
+UID:unemployment-2027-11-05@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20271105T123000Z
+DTEND:20271105T124500Z
+SUMMARY:Taux de chômage aux États-Unis
+DESCRIPTION:Octobre 2027
+URL:https://instantnews24.net/fr/numbers/us-unemployment-rate.html
+END:VEVENT
+BEGIN:VEVENT
+UID:unemployment-2027-12-03@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20271203T133000Z
+DTEND:20271203T134500Z
+SUMMARY:Taux de chômage aux États-Unis
+DESCRIPTION:Novembre 2027
+URL:https://instantnews24.net/fr/numbers/us-unemployment-rate.html
+END:VEVENT
+END:VCALENDAR

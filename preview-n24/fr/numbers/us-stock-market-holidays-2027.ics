@@ -1,0 +1,106 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//InstantNews//numbers//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Jours fériés à la Bourse américaine en 2027
+BEGIN:VEVENT
+UID:closed-2027-01-01@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Bourse américaine fermée: Jour de l'an
+URL:https://instantnews24.net/fr/numbers/us-stock-market-holidays-2027.htm
+ l
+END:VEVENT
+BEGIN:VEVENT
+UID:closed-2027-01-18@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Bourse américaine fermée: Journée Martin Luther King
+URL:https://instantnews24.net/fr/numbers/us-stock-market-holidays-2027.htm
+ l
+END:VEVENT
+BEGIN:VEVENT
+UID:closed-2027-02-15@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Bourse américaine fermée: Jour des présidents
+URL:https://instantnews24.net/fr/numbers/us-stock-market-holidays-2027.htm
+ l
+END:VEVENT
+BEGIN:VEVENT
+UID:closed-2027-03-26@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Bourse américaine fermée: Vendredi saint
+URL:https://instantnews24.net/fr/numbers/us-stock-market-holidays-2027.htm
+ l
+END:VEVENT
+BEGIN:VEVENT
+UID:closed-2027-05-31@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Bourse américaine fermée: Memorial Day
+URL:https://instantnews24.net/fr/numbers/us-stock-market-holidays-2027.htm
+ l
+END:VEVENT
+BEGIN:VEVENT
+UID:closed-2027-06-18@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:Bourse américaine fermée: Juneteenth
+URL:https://instantnews24.net/fr/numbers/us-stock-market-holidays-2027.htm
+ l
+END:VEVENT
+BEGIN:VEVENT
+UID:closed-2027-07-05@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:Bourse américaine fermée: Fête nationale américaine
+URL:https://instantnews24.net/fr/numbers/us-stock-market-holidays-2027.htm
+ l
+END:VEVENT
+BEGIN:VEVENT
+UID:closed-2027-09-06@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+SUMMARY:Bourse américaine fermée: Labor Day
+URL:https://instantnews24.net/fr/numbers/us-stock-market-holidays-2027.htm
+ l
+END:VEVENT
+BEGIN:VEVENT
+UID:closed-2027-11-25@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY:Bourse américaine fermée: Thanksgiving
+URL:https://instantnews24.net/fr/numbers/us-stock-market-holidays-2027.htm
+ l
+END:VEVENT
+BEGIN:VEVENT
+UID:closed-2027-11-26@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
+SUMMARY:Les Bourses américaines ferment plus tôt: Lendemain de Thanksgiv
+ ing
+URL:https://instantnews24.net/fr/numbers/us-stock-market-holidays-2027.htm
+ l
+END:VEVENT
+BEGIN:VEVENT
+UID:closed-2027-12-24@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:Bourse américaine fermée: Noël
+URL:https://instantnews24.net/fr/numbers/us-stock-market-holidays-2027.htm
+ l
+END:VEVENT
+END:VCALENDAR

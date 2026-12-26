@@ -1,0 +1,114 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//InstantNews//numbers//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ABD enflasyon oranı (TÜFE)
+BEGIN:VEVENT
+UID:cpi-2027-01-13@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270113T133000Z
+DTEND:20270113T134500Z
+SUMMARY:ABD enflasyon oranı (TÜFE)
+DESCRIPTION:Aralık 2026
+URL:https://instantnews24.net/tr/numbers/us-inflation-rate-cpi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:cpi-2027-02-11@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270211T133000Z
+DTEND:20270211T134500Z
+SUMMARY:ABD enflasyon oranı (TÜFE)
+DESCRIPTION:Ocak 2027
+URL:https://instantnews24.net/tr/numbers/us-inflation-rate-cpi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:cpi-2027-03-10@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270310T133000Z
+DTEND:20270310T134500Z
+SUMMARY:ABD enflasyon oranı (TÜFE)
+DESCRIPTION:Şubat 2027
+URL:https://instantnews24.net/tr/numbers/us-inflation-rate-cpi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:cpi-2027-04-13@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270413T123000Z
+DTEND:20270413T124500Z
+SUMMARY:ABD enflasyon oranı (TÜFE)
+DESCRIPTION:Mart 2027
+URL:https://instantnews24.net/tr/numbers/us-inflation-rate-cpi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:cpi-2027-05-12@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270512T123000Z
+DTEND:20270512T124500Z
+SUMMARY:ABD enflasyon oranı (TÜFE)
+DESCRIPTION:Nisan 2027
+URL:https://instantnews24.net/tr/numbers/us-inflation-rate-cpi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:cpi-2027-06-10@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270610T123000Z
+DTEND:20270610T124500Z
+SUMMARY:ABD enflasyon oranı (TÜFE)
+DESCRIPTION:Mayıs 2027
+URL:https://instantnews24.net/tr/numbers/us-inflation-rate-cpi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:cpi-2027-07-14@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270714T123000Z
+DTEND:20270714T124500Z
+SUMMARY:ABD enflasyon oranı (TÜFE)
+DESCRIPTION:Haziran 2027
+URL:https://instantnews24.net/tr/numbers/us-inflation-rate-cpi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:cpi-2027-08-11@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270811T123000Z
+DTEND:20270811T124500Z
+SUMMARY:ABD enflasyon oranı (TÜFE)
+DESCRIPTION:Temmuz 2027
+URL:https://instantnews24.net/tr/numbers/us-inflation-rate-cpi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:cpi-2027-09-14@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270914T123000Z
+DTEND:20270914T124500Z
+SUMMARY:ABD enflasyon oranı (TÜFE)
+DESCRIPTION:Ağustos 2027
+URL:https://instantnews24.net/tr/numbers/us-inflation-rate-cpi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:cpi-2027-10-14@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20271014T123000Z
+DTEND:20271014T124500Z
+SUMMARY:ABD enflasyon oranı (TÜFE)
+DESCRIPTION:Eylül 2027
+URL:https://instantnews24.net/tr/numbers/us-inflation-rate-cpi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:cpi-2027-11-10@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20271110T133000Z
+DTEND:20271110T134500Z
+SUMMARY:ABD enflasyon oranı (TÜFE)
+DESCRIPTION:Ekim 2027
+URL:https://instantnews24.net/tr/numbers/us-inflation-rate-cpi.html
+END:VEVENT
+BEGIN:VEVENT
+UID:cpi-2027-12-10@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20271210T133000Z
+DTEND:20271210T134500Z
+SUMMARY:ABD enflasyon oranı (TÜFE)
+DESCRIPTION:Kasım 2027
+URL:https://instantnews24.net/tr/numbers/us-inflation-rate-cpi.html
+END:VEVENT
+END:VCALENDAR
