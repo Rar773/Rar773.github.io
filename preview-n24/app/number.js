@@ -1,0 +1,65 @@
+// Pages of the important US numbers: /numbers/ (26 Dec 2026). The page itself is written by tools/numbers.mjs in the language of its address; this script
+// adds the reader's own time, the countdown, the values under the finger and, when a number comes out, the new result within seconds.
+/*num:start*/
+// L = language of the page, S = its sentences. The page builder uses the same functions, so a fresh result looks like the rest of the page.
+function numFmt(L, S) {
+  const q = (t, ...v) => String(t).replace(/\{(\d)\}/g, (_, i) => v[i] ?? ''), LL = L === 'en' ? 'en-US' : L, cap = s => s[0].toLocaleUpperCase(LL) + s.slice(1);
+  const nf = o => { const f = new Intl.NumberFormat(LL, o); return v => f.formatToParts(v).map(p => p.type === 'minusSign' ? '−' : p.value).join('').replace(/(\d)[ \u202f](?=\d{3}(?!\d)|[%$€])/g, '$1\u00a0'); }, df = o => { const f = new Intl.DateTimeFormat(LL, { timeZone: 'UTC', ...o }); return p => f.format(new Date((p.length < 8 ? p + '-15' : p) + 'T12:00:00Z')); };
+  const p1 = nf({ style: 'percent', minimumFractionDigits: 1, maximumFractionDigits: 1 }), p1s = nf({ style: 'percent', minimumFractionDigits: 1, maximumFractionDigits: 1, signDisplay: 'exceptZero' }), p2 = nf({ style: 'percent', minimumFractionDigits: 2, maximumFractionDigits: 2 }), d2 = nf({ minimumFractionDigits: 2, maximumFractionDigits: 2 }), n0 = nf({ maximumFractionDigits: 0 }), n0s = nf({ maximumFractionDigits: 0, signDisplay: 'exceptZero' }), d1 = nf({ minimumFractionDigits: 1, maximumFractionDigits: 1 }), mio = nf({ notation: 'compact', compactDisplay: 'long', maximumFractionDigits: 2 });
+  const F = { pct: v => p1(v / 100), pcts: v => p1s(v / 100), rate: v => p2(v / 100), jobs: n0s, n: n0, mio, ix: d1 };
+  const my = df({ month: 'long', year: 'numeric' }), ms = df({ month: 'short', year: 'numeric' }), full = df({ day: 'numeric', month: 'long', year: 'numeric' }), ds = df({ day: 'numeric', month: 'short' });
+  // the period a result is about: a month, a quarter ("2026-Q3") or the week that ended on a day
+  const per = (p, short, low) => /Q/.test(p) ? q(S.q, p[6], p.slice(0, 4)) : p.length > 7 ? short ? ds(p) : q(S.w, full(p)) : low ? my(p) : cap((short ? ms : my)(p)); // low: inside a sentence
+  // the Fed's rate is a range, a quarter of a point wide
+  const val = (kind, v) => kind !== 'rate' ? F[kind](v) : /^%/.test(p2(.01)) ? p2((v - .25) / 100) + '–' + d2(v) : d2(v - .25) + '–' + p2(v / 100);
+  const cmp = r => r.exp == null ? '' : r.v === r.exp ? S.same : r.v > r.exp ? S.more : S.less;
+  const E = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
+  // the newest result: the period, the value as large as it fits, expected and before
+  const head = (kind, r, prev) => { const v = val(kind, r.v), c = cmp(r); return `<p class="kick"><b>${E(per(r.p))}</b></p>${c ? `<p class="ver">${E(c)}</p>` : ''}<p class="big num" style="--n:${[...v].length}">${E(v)}</p><div class="vs">${r.exp != null ? `<div><span>${E(S.exp)}</span><b class="num">${E(val(kind, r.exp))}</b></div>` : ''}${prev ? `<div><span>${E(per(prev.p))}</span><b class="num">${E(val(kind, prev.v))}</b></div>` : ''}</div>`; };
+  return { q, val, per, head, cap, full, df, LL, cmp };
+}
+/*num:end*/
+(() => {
+  const nd = document.getElementById('nd'); if (!nd) return; const N = JSON.parse(nd.textContent), F = numFmt(N.L, N.S), S = N.S, LL = F.LL;
+  const lf = o => new Intl.DateTimeFormat(LL, o), hm = d => lf({ hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(d), same = (a, b) => a.toDateString() === b.toDateString();
+  // ---- the reader's own time next to every date; far from New York the day can be another one
+  const own = d => F.q(S.your, hm(d)), nyWall = d => new Date(d.toLocaleString('en-US', { timeZone: 'America/New_York' }));
+  function times(root = document) { for (const t of root.querySelectorAll('time[data-o]')) { const d = new Date(t.dateTime); if (isNaN(d)) continue; const home = same(d, nyWall(d)) && hm(d) === hm(nyWall(d)); t.hidden = home; const other = !same(new Date(d.getFullYear(), d.getMonth(), d.getDate()), new Date(nyWall(d).getFullYear(), nyWall(d).getMonth(), nyWall(d).getDate())); t.textContent = t.dataset.o === 't' ? hm(d) : (other ? lf({ weekday: 'short', day: 'numeric', month: 'short' }).format(d) + ', ' : '') + own(d); } }
+  times();
+  // ---- countdown to the next result
+  const cd = document.getElementById('cd'), two = n => String(n).padStart(2, '0'); let at = N.next ? Date.parse(N.next) : 0;
+  function tick() { if (!cd || !at) return; const ms = at - Date.now(); cd.hidden = ms < -3600e3; if (ms <= 0) { cd.textContent = S.soon; return; } const s = Math.floor(ms / 1e3), d = Math.floor(s / 86400), t = two(Math.floor(s % 86400 / 3600)) + ':' + two(Math.floor(s % 3600 / 60)) + ':' + two(s % 60); cd.textContent = d ? (d === 1 ? S.day : F.q(S.days, d)) + ' ' + t : t; }
+  if (cd && at) { cd.hidden = false; tick(); setInterval(tick, 1000); }
+  // ---- the values of the chart under the finger, the mouse or the arrow keys
+  const plot = document.querySelector('.nc .pl');
+  if (plot && N.tips) {
+    const tip = plot.querySelector('.tip'), line = plot.querySelector('.hl'), pts = N.tips; let on = -1;
+    const go = i => { i = Math.max(0, Math.min(pts.length - 1, i)); on = i; const [x, y, v, p, e] = pts[i]; tip.hidden = line.hidden = false; tip.replaceChildren(...[['b', v], ['span', p], e && ['span', e]].filter(Boolean).map(([t, s]) => { const el = document.createElement(t); el.textContent = s; return el; })); line.style.left = x + '%'; const w = plot.clientWidth, tw = tip.offsetWidth, px = w * x / 100; tip.style.left = Math.max(0, Math.min(w - tw, px - tw / 2)) + 'px'; tip.style.top = (y != null && y < 42 ? plot.clientHeight * y / 100 + 14 : 0) + 'px'; for (const b of plot.querySelectorAll('.b')) b.classList.toggle('on', Number(b.dataset.i) === i); };
+    const off = () => { on = -1; tip.hidden = line.hidden = true; for (const b of plot.querySelectorAll('.b.on')) b.classList.remove('on'); }, near = e => { const r = plot.getBoundingClientRect(), x = (e.clientX - r.left) / r.width * 100; let best = 0; pts.forEach((p, i) => { if (Math.abs(p[0] - x) < Math.abs(pts[best][0] - x)) best = i; }); go(best); };
+    plot.addEventListener('pointermove', near); plot.addEventListener('pointerdown', near); plot.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') off(); }); document.addEventListener('pointerdown', e => { if (!plot.contains(e.target)) off(); });
+    plot.addEventListener('keydown', e => { const k = { ArrowLeft: -1, ArrowRight: 1 }[e.key]; if (k) { e.preventDefault(); go(on < 0 ? pts.length - 1 : on + k); } else if (e.key === 'Escape') off(); }); plot.addEventListener('focus', () => { if (on < 0 && plot.matches(':focus-visible')) go(pts.length - 1); }); plot.addEventListener('blur', off);
+  }
+  // ---- a new result: the page asks every few seconds around the minute it comes out, otherwise once when it is opened
+  const box = document.getElementById('nh');
+  if (box && N.k) {
+    let last = N.p, busy = false;
+    const look = async () => { if (busy) return; busy = true; try { const r = await fetch(N.api + '/api/number?k=' + N.k).then(x => x.json()), n = r.success && r.data; if (n && n.rows[0]) { const key = n.rows[0].p + '|' + n.rows[0].v; if (n.rows[0].p >= last.split('|')[0] && key !== last) { last = key; const c = document.querySelector('.nc'); box.innerHTML = F.head(N.kind, n.rows[0], n.prev); box.classList.add('fresh'); if (c && n.rows[0].p > N.tipsTo) c.hidden = true; for (const [k, l] of Object.entries(n.more || {})) { const e = document.querySelector(`[data-part="${k}"]`); if (e && l[0]) e.textContent = F.val(N.parts[k], l[0][1]); } } if (n.next && Date.parse(n.next.at) > at) { at = Date.parse(n.next.at); } } } catch {} finally { busy = false; } };
+    look(); setInterval(() => { const ms = at - Date.now(); if (at && ms < 90e3 && ms > -900e3 && !document.hidden) look(); }, 6000); document.addEventListener('visibilitychange', () => { if (!document.hidden) look(); });
+  }
+  // ---- the year at a glance: one kind of number or all
+  const fl = document.getElementById('nf');
+  if (fl) fl.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; for (const x of fl.children) x.setAttribute('aria-pressed', x === b); const k = b.dataset.f; for (const r of document.querySelectorAll('.cy [data-g]')) r.hidden = !!k && r.dataset.g !== k; for (const m of document.querySelectorAll('.cy section')) m.hidden = ![...m.querySelectorAll('[data-g]')].some(r => !r.hidden); });
+  // days that are over step back
+  const today = nyWall(new Date()), z2 = n => String(n).padStart(2, '0'), key0 = today.getFullYear() + '-' + z2(today.getMonth() + 1) + '-' + z2(today.getDate());
+  for (const e of document.querySelectorAll('.hr[data-d]')) if (e.dataset.d < key0) e.classList.add('gone'); for (const e of document.querySelectorAll('.cr')) if (Date.parse(e.querySelector('time').dateTime) < Date.now() - 36e5) e.classList.add('gone');
+  // ---- is Wall Street open? hours of New York, days off and short days from the page
+  const op = document.getElementById('open');
+  if (op && N.off) {
+    const show = () => {
+      const now = new Date(), ny = nyWall(now), z = n => String(n).padStart(2, '0'), key = d => d.getFullYear() + '-' + z(d.getMonth() + 1) + '-' + z(d.getDate()), free = d => d.getDay() % 6 === 0 || N.off.includes(key(d)), close = d => N.half.includes(key(d)) ? 13 : 16, m = ny.getHours() * 60 + ny.getMinutes(), shift = now - ny; let txt, sub, d = new Date(ny);
+      const real = (day, h, mi) => { const guess = new Date(day.getFullYear(), day.getMonth(), day.getDate(), h, mi).getTime() + shift, g = nyWall(new Date(guess)); return new Date(guess - ((g.getHours() - h) * 60 + g.getMinutes() - mi) * 6e4); };
+      if (!free(ny) && m >= 570 && m < close(ny) * 60) { txt = S.isopen; sub = F.q(S.closes, hm(real(ny, close(ny), 0))); } else { txt = S.isclosed; if (!(!free(ny) && m < 570)) do d.setDate(d.getDate() + 1); while (free(d)); const o = real(d, 9, 30); sub = F.q(S.opens, lf({ weekday: 'long', day: 'numeric', month: 'long' }).format(o) + ', ' + hm(o)); }
+      op.querySelector('b').textContent = txt; op.querySelector('span').textContent = sub; op.dataset.on = txt === S.isopen ? 1 : 0;
+    }; show(); setInterval(show, 30e3);
+  }
+})();
