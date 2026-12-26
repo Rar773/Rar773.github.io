@@ -2,6 +2,10 @@
 name: promo-data
 on:
   workflow_dispatch:
+    inputs:
+      langs:
+        description: "also the translations of the headlines, for example es,ja,de (costs a few cents)"
+        default: ""
 permissions:
   contents: write
 concurrency: promo-data
@@ -11,6 +15,8 @@ jobs:
     timeout-minutes: 5
     steps:
       - name: Fetch the site API
+        env:
+          LANGS: ${{ inputs.langs }}
         run: |
           mkdir out
           python3 - <<'PY'
@@ -43,6 +49,26 @@ jobs:
           top = [x['id'] for x in out['data'].get('/api/top', [])][:3]
           for p in ([f'/api/feed?limit=40&ticker={t}' for t in tick] + ['/api/quotes?t=' + ','.join(tick)] + [f'/api/story?id={i}' for i in top]):
               fetch(p)
+          # the words of the news in other languages: data['/tr/es'] = { English: Spanish }
+          import os
+          def ask(p, body=None):
+              h = {'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 Version/27.2 Mobile/15E148 Safari/604.1', 'Content-Type': 'application/json', 'Origin': 'https://instantnews24.net'}
+              return json.load(urllib.request.urlopen(urllib.request.Request(API + p, data=json.dumps(body).encode() if body else None, headers=h), timeout=40))
+          for l in [x for x in os.environ.get('LANGS', '').split(',') if x]:
+              m = {}
+              for p in ('/api/top', F + 'all', '/api/coming'):
+                  try: m.update(ask(p + ('&' if '?' in p else '?') + 'lang=' + l).get('tr') or {})
+                  except Exception as e: out['errors']['tr ' + l + p] = str(e)
+              need = [x for i in (out['data'].get('/api/top') or []) for x in (i.get('title'), i.get('why')) if x]
+              need += [x for f in ('all', 'big') for i in (out['data'].get(F + f) or [])[:14] for x in (i.get('title'), i.get('note'), i.get('text')) if x]
+              need = [x for x in dict.fromkeys(' '.join(x.split()) for x in need) if x not in m]
+              for _ in range(14):
+                  if not need: break
+                  try: j = ask('/api/tr', {'lang': l, 'texts': need[:40]})
+                  except Exception as e: out['errors']['tr ' + l] = str(e); break
+                  m.update(j.get('tr') or {}); need = [x for x in need if x not in m]
+                  if not j.get('more') and not j.get('tr'): break
+              out['data']['/tr/' + l] = m; print(l, len(m), 'translated,', len(need), 'left')
           json.dump(out, open('out/data.json', 'w'))
           print('ok', len(out['data']), 'errors', out['errors'])
           PY
