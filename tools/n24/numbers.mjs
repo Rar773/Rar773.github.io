@@ -12,11 +12,14 @@ const HOLI = 'us-stock-market-holidays-2027', YEARP = 'us-economic-calendar-2027
 const FILTER = [['', 'All'], ['Prices', 'Inflation'], ['Jobs', 'Jobs'], ['Interest rates', 'Interest rates'], ['Economy', 'Economy']];
 
 export const used = new Map(); // every English text that these pages need → the note for translators
-export async function numbers({ get, read, write, file, BASE, LIVE, SITE, API, esc, ico, org, loc, sitemap, problems }) {
+export async function numbers({ get, read, write, file, BASE, LIVE, SITE, API, esc, ico, org, loc, sitemap, problems, pic, nowImg }) {
   if (!existsSync(file('app/frame-number.en.html'))) return 'number pages not published yet';
   const list = (await get('/api/numbers')).data.filter(n => NUMS[n.key] && n.rows.length), by = Object.fromEntries(list.map(n => [n.key, n])); if (list.length < 10) throw new Error('only ' + list.length + ' numbers');
   const langs = JSON.parse(read('app/tr/num-langs.json')), numFmt = new Function(read('app/number.js').match(/\/\*num:start\*\/([\s\S]*?)\/\*num:end\*\//)[1] + '\nreturn numFmt;')();
   const nyDate = (iso, L, o) => new Intl.DateTimeFormat(L, { timeZone: NY, ...o }).format(new Date(iso)), nyKey = iso => nyDate(iso, 'en-CA', { year: 'numeric', month: '2-digit', day: '2-digit' }).replace(/^(\d+)\/(\d+)\/(\d+)$/, '$3-$1-$2');
+  // what a shared link shows: the newest value, drawn by the bot; the two pages of the year have a fixed picture
+  const PIC = { [HOLI + '.html']: SITE + '/og/holidays-2027.jpg', [YEARP + '.html']: SITE + '/og/calendar-2027.jpg', 'index.html': await pic('numbers', list.map(n => n.rows[0].at || '').sort().at(-1).slice(0, 16).replace(/\D/g, ''), nowImg('numbers/index.html')) };
+  for (const n of list) PIC[NUMS[n.key].slug + '.html'] = await pic('number-' + n.key, n.rows[0].p + '_' + n.rows[0].v, nowImg(`numbers/${NUMS[n.key].slug}.html`));
   const pages = []; let count = 0; const monthsOf = (a, b) => { const out = []; let [y, m] = a.split('-').map(Number); for (let i = 0; i < 90; i++) { const p = `${y}-${String(m).padStart(2, '0')}`; out.push(p); if (p >= b) break; if (++m > 12) { m = 1; y++; } } return out; };
   for (const lang of langs) {
     const D = lang === 'en' ? null : JSON.parse(read(`app/tr/num/${lang}.json`)), frame = read(`app/frame-number.${lang}.html`), miss = [];
@@ -30,7 +33,7 @@ export async function numbers({ get, read, write, file, BASE, LIVE, SITE, API, e
     function put(p, o) {
       const crumbs = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [...(o.top ? [] : [[T('US numbers'), url('')]]), [o.name, url(p)]].map(([name, item], i) => ({ '@type': 'ListItem', position: i + 1, name, item })) };
       const alts = LIVE ? [...langs.map(l => [l, `${SITE}/${l === 'en' ? '' : l + '/'}numbers/${p}`]), ['x-default', `${SITE}/numbers/${p}`]].map(([l, u]) => `<link rel="alternate" hreflang="${l}" href="${u.replace(/(^|\/)index\.html$/, '$1')}">`) : [];
-      const title = o.title.length <= 58 ? o.title + ' | InstantNews' : o.title, desc = o.desc.replace(/\s+/g, ' ').replace(/\.\.(?!\.)/g, '.'), marks = { TITLE: esc(title), DESC: esc(desc.length <= 160 ? desc : desc.slice(0, 157).replace(/[\s,;:–—-]+\S*$/, '') + '…'), MAIN: o.main + (o.data ? `\n<script type="application/json" id="nd">${JSON.stringify(o.data).replace(/</g, '\\u003c')}</script>` : ''), URL: `${dir}numbers/${p}`.replace(/(^|\/)index\.html$/, '$1'), ALT: `/numbers/${p}`.replace(/(^|\/)index\.html$/, '$1'), FILE: p, IMG: SITE + '/og/numbers.jpg', HEAD: [...alts, ...[...(o.ld || []), crumbs].map(x => `<script type="application/ld+json">${JSON.stringify(x).replace(/</g, '\\u003c')}</script>`)].join('\n') };
+      const title = o.title.length <= 58 ? o.title + ' | InstantNews' : o.title, desc = o.desc.replace(/\s+/g, ' ').replace(/\.\.(?!\.)/g, '.'), marks = { TITLE: esc(title), DESC: esc(desc.length <= 160 ? desc : desc.slice(0, 157).replace(/[\s,;:–—-]+\S*$/, '') + '…'), MAIN: o.main + (o.data ? `\n<script type="application/json" id="nd">${JSON.stringify(o.data).replace(/</g, '\\u003c')}</script>` : ''), URL: `${dir}numbers/${p}`.replace(/(^|\/)index\.html$/, '$1'), ALT: `/numbers/${p}`.replace(/(^|\/)index\.html$/, '$1'), FILE: p, IMG: esc(PIC[p] || SITE + '/og/numbers.jpg'), HEAD: [...alts, ...[...(o.ld || []), crumbs].map(x => `<script type="application/ld+json">${JSON.stringify(x).replace(/</g, '\\u003c')}</script>`)].join('\n') };
       write(`${dir}numbers/${p}`, frame.replace(/@@(TITLE|DESC|MAIN|URL|ALT|FILE|IMG|HEAD)@@/g, (_, k) => marks[k])); count++; pages.push([`${dir}numbers/${p}`.replace(/(^|\/)index\.html$/, '$1'), o.last || '', p === 'index.html' ? '0.7' : o.pri || '0.8']);
     }
     // a calendar file: every phone and computer can add all dates at once

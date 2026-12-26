@@ -3,7 +3,8 @@
 //   articles/<name>.html and the first stories in articles.html
 //   ticker/<T>.html and ticker/index.html
 //   data/imbalance/<day>.html, data/us-economic/<day>.html and data/index.html
-//   the rows of earnings.html, and with LIVE=1 the addresses in sitemap.xml
+//   the rows of earnings.html, the text of week-ahead.html, and with LIVE=1 the addresses in sitemap.xml
+//   the preview pictures of pages that live from dates and numbers: the bot draws them (n.instantnews24.net/og/p/<page>.png), all others are og/<page>.jpg
 //   numbers/*.html and <language>/numbers/*.html (numbers.mjs)
 // The frame of every page (app/frame-*.html) and the functions that write the rows (app/n.js, part "shared") come from the
 // published site itself, so these pages always look like the rest. Files are written only when something in them changed.
@@ -31,7 +32,7 @@ async function each(list, fn, n = 4) { const out = []; let k = 0; await Promise.
 // ---- the functions the browser uses too; here a time is a plain date that the browser turns into the reader's own time
 const app = read('app/n.js'), shared = app.match(/\/\*shared:start\*\/([\s\S]*?)\/\*shared:end\*\//)[1], V = read('app/frame-news-article.html').match(/n\.css\?v=(\d+)/)[1];
 const NY = 'America/New_York', mark = (iso, w) => `<time datetime="${iso}" data-w="${w}">${new Date(iso).toLocaleDateString('en-US', { timeZone: NY, month: 'short', day: 'numeric' })}</time>`;
-const H = new Function('BASE', 'SHARE', 'when', shared + '\nreturn { esc, ico, chg, dir, NAMES, clear, quo, CAT, artUrl, artImg, picHtml, ordersHtml, ordersTitle, orderWords, bellDays, bellSum, bellRows, nyDate, nyDay, crumbHtml, articleHtml, erRow, storyUrl };')(BASE, SHARE, iso => mark(iso, 'when'));
+const H = new Function('BASE', 'SHARE', 'when', shared + '\nreturn { esc, ico, chg, dir, NAMES, clear, numName, quo, CAT, artUrl, artImg, picHtml, ordersHtml, ordersTitle, orderWords, bellDays, bellSum, bellRows, nyDate, nyDay, crumbHtml, articleHtml, erRow, storyUrl };')(BASE, SHARE, iso => mark(iso, 'when'));
 const { esc, ico, chg, dir, NAMES, quo, nyDate, nyDay, crumbHtml, storyUrl } = H;
 // search results show about 155 characters: a whole sentence when one fits, otherwise whole words
 function clip(t, n = 156) { t = String(t || '').replace(/\s+/g, ' ').trim(); if (t.length <= n) return t; const ends = [...t.slice(0, n + 1).matchAll(/[.!?](?= )/g)].map(m => m.index + 1).filter(i => i >= 80); return ends.length ? t.slice(0, ends.at(-1)) : t.slice(0, n - 1).replace(/[\s,;:–—-]+\S*$/, '') + '…'; }
@@ -45,6 +46,15 @@ function page(p, on, js, o) {
   if (o.noindex) h = h.replace(/\n<meta name="robots" content="max-image-preview:large">/, '').replace(/<link rel="canonical"[^>]*>/, '<meta name="robots" content="noindex, follow">');
   write(p, h);
 }
+// a live preview picture: v changes together with what it shows, so X and others load it again. The bot is asked first whether it has one (only for a new address)
+const nowImg = p => existsSync(file(p)) ? (read(p).match(/<meta property="og:image" content="([^"]*)"/) || [])[1] || '' : '', asked = new Map();
+async function pic(name, v, was = '') {
+  if (!LIVE) return ''; const u = `${SHARE}og/p/${name}.png?v=${encodeURIComponent(v)}`; if (was === u) return u;
+  if (!asked.has(u)) asked.set(u, fetch(u, { headers: { 'user-agent': 'InstantNews/2.0 (+https://instantnews24.net)' }, redirect: 'manual', signal: AbortSignal.timeout(20e3) }).then(async r => { await r.arrayBuffer(); return r.status === 200 && /^image\/png/.test(r.headers.get('content-type') || '') ? 1 : r.status === 404 ? 0 : -1; }).catch(() => -1));
+  const ok = await asked.get(u); return ok > 0 ? u : ok < 0 && was.startsWith(SHARE + 'og/p/') ? was : ''; // the bot does not answer: what stands there stays
+}
+const setImg = (h, u) => h.replace(/(<meta (?:property="og:image"|name="twitter:image") content=")[^"]*/g, (_, a) => a + esc(u));
+const setHead = (h, title, desc) => h.replace(/<title>[^<]*<\/title>/, () => `<title>${title}</title>`).replace(/(<meta (?:property="og:title"|name="twitter:title") content=")[^"]*/g, (_, a) => a + title).replace(/(<meta (?:name="description"|property="og:description"|name="twitter:description") content=")[^"]*/g, (_, a) => a + desc);
 const org = { '@type': 'Organization', name: 'InstantNews', url: SITE, logo: { '@type': 'ImageObject', url: SITE + '/icon-512.png' } };
 const back = (h, t) => crumbHtml(h, t), tgButton = (terms, text) => `<button type="button" class="btn go" data-tgterms="${esc(terms)}">${TGI}${esc(text)}</button>`;
 const TGI = ico('tg', 20), sitemap = {};
@@ -93,8 +103,8 @@ async function tickers() {
   })).filter(Boolean);
   for (const { t, rows } of built) {
     if (!rows) continue; const n = name(t), w = reason(t), ab = about[t], others = built.filter(b => b.t !== t).slice(0, 8), shown = rows.slice(0, 12);
-    const aboutText = (ab?.about || '').trim();
-    page(`ticker/${t}.html`, 'markets', 'ticker', { title: `${n}${n === t ? '' : ` (${t})`} news today and price | InstantNews`, name: n, crumbs: [['Markets', '/markets.html'], ['Stocks and coins in the news', '/ticker/']],
+    const aboutText = (ab?.about || '').trim(), img = await pic('ticker-' + t, rows[0].id, nowImg(`ticker/${t}.html`));
+    page(`ticker/${t}.html`, 'markets', 'ticker', { title: `${n}${n === t ? '' : ` (${t})`} news today and price | InstantNews`, name: n, img, crumbs: [['Markets', '/markets.html'], ['Stocks and coins in the news', '/ticker/']],
       desc: `${nyDate(rows[0].at, { month: 'short', day: 'numeric' })}: ${rows[0].title.replace(/[.!]$/, '')}. ${w && w.day === today ? `${w.q} ${w.text}` : `${rows.length >= 40 ? 'All' : rows.length} ${n} headlines in plain words, seconds after they break.`}`,
       ld: { '@context': 'https://schema.org', '@type': 'CollectionPage', name: `${n} news`, description: clip(w ? `${w.q} ${w.text}` : aboutText || `Latest ${n} news`), url: `${SITE}/ticker/${t}.html`, about: { '@type': 'Thing', name: n }, publisher: org },
       main: `<main class="narrow" id="main" data-t="${t}" style="gap:26px"><div class="intro">${back('/ticker/', 'Stocks and coins')}<h1>${esc(n)} news</h1><div class="pxl" id="px"><span class="sk" style="width:170px;height:28px"></span></div></div>
@@ -183,24 +193,42 @@ async function days() {
 }
 // ---------------------------------------------------------------- orders at the bell: the last session stands in the page itself, so that search
 // engines and readers without scripts see today's numbers and not an empty frame (people look for "MOC imbalance today")
-let bellDay = '';
+let bellDay = '', bellAt = '';
 async function bell() {
   const all = (await get('/api/imbalances?limit=200')).data || [], r = all.find(x => x.type === 'MOC'); if (!r) return 'orders not ready, the page stays';
   const d = nyDay(r.created_at), s = H.bellSum, day = o => nyDate(r.created_at, o), full = v => v == null ? 'no number' : (v < 0 ? '−' : '+') + '$' + (Math.abs(v) >= 1000 ? (Math.abs(v) / 1000).toFixed(1) + ' billion' : Math.abs(v) + ' million');
   let h = read('moo-moc.html'); h = swap(h, 'BELL', `<h2 style="font-size:20px" id="oh">${esc(H.ordersTitle(r))}</h2><p class="kick" id="ot"><time datetime="${r.created_at}">${day({ weekday: 'long', month: 'long', day: 'numeric' })}, ${new Date(r.created_at).toLocaleTimeString('en-US', { timeZone: NY, hour: 'numeric', minute: '2-digit' })} in New York</time></p><div id="ob" style="min-height:116px">${H.ordersHtml(r)}</div><div class="say" id="os"><p>${esc(H.orderWords(r))}</p></div>`);
   h = swap(h, 'BELLDAYS', H.bellRows(H.bellDays(all).slice(0, 20)));
   const title = esc(`MOC imbalance today: S&P 500 ${s(r.sp500)}, Nasdaq ${s(r.nasdaq)} (${day({ month: 'short', day: 'numeric' })}) | InstantNews`), desc = esc(`Market on Close imbalance on ${day()}: S&P 500 ${full(r.sp500)}, Nasdaq 100 ${full(r.nasdaq)}, Dow 30 ${full(r.dow30)}, Mag 7 ${full(r.mag7)}. Every past day, MOO too.`);
-  h = h.replace(/<title>[^<]*<\/title>/, () => `<title>${title}</title>`).replace(/(<meta (?:property="og:title"|name="twitter:title") content=")[^"]*/g, (_, a) => a + title).replace(/(<meta (?:name="description"|property="og:description"|name="twitter:description") content=")[^"]*/g, (_, a) => a + desc);
-  write('moo-moc.html', h); bellDay = nyDay(all[0].created_at); return `orders of ${d}`;
+  write('moo-moc.html', setHead(h, title, desc)); bellDay = nyDay(all[0].created_at); bellAt = r.created_at.slice(0, 16).replace(/\D/g, ''); return `orders of ${d}`;
+}
+// ---------------------------------------------------------------- the week ahead: our text itself in the page, its dates in the title
+let weekDay = '';
+async function week() {
+  const w = (await get('/api/weekly?limit=1')).data?.[0]; if (!w) return 'no weekly text yet';
+  const weekHtml = new Function(read('app/week.js').match(/\/\*week:start\*\/([\s\S]*?)\/\*week:end\*\//)[1] + '\nreturn weekHtml;')(), at = o => t => new Date(t).toLocaleString('en-US', { timeZone: NY, ...o }), clock = at({ hour: 'numeric', minute: '2-digit' }), wd = at({ weekday: 'long' });
+  const html = weekHtml(w, H, t => `<span>${wd(t)}</span>, ${clock(t)} in New York`, at({ weekday: 'long', month: 'long', day: 'numeric' })(w.created_at));
+  const d = new Date(nyDay(w.created_at) + 'T17:00:00Z'), n = d.getUTCDay(), mon = new Date(+d + (n === 6 ? 2 : n === 0 ? 1 : 1 - n) * 864e5), fri = new Date(+mon + 4 * 864e5), md = at({ month: 'long', day: 'numeric' }), days = `${md(mon)} to ${mon.getUTCMonth() === fri.getUTCMonth() ? fri.getUTCDate() : md(fri)}`;
+  const text = html.replace(/<h2[^>]*>[^<]*<\/h2>/g, '').match(/<section class="card">(.*?)<\/section>/)?.[1].replace(/<[^>]+>/g, '') || '', un = s => s.replace(/&amp;/g, '&').replace(/&#39;/g, "'").replace(/&quot;/g, '"');
+  let h = swap(read('week-ahead.html'), 'WEEK', `<div id="week" data-still>${html}</div>`); if (text) h = setHead(h, esc(`Nasdaq week ahead, ${days} | InstantNews`), esc(clip(un(text))));
+  write('week-ahead.html', h); weekDay = nyDay(w.created_at); return `week of ${md(mon)}`;
+}
+// ---------------------------------------------------------------- live preview pictures of pages that already exist
+async function pictures() {
+  if (!LIVE) return 'no pictures in the preview'; const today = nyDay(new Date().toISOString()), w = (await get('/api/weekly?limit=1')).data?.[0]; let n = 0;
+  for (const [p, name, v] of [['calendar.html', 'calendar', today], ['earnings.html', 'earnings', today], ['fed.html', 'fed', today], ['moo-moc.html', 'moo-moc', bellAt], ['week-ahead.html', 'week-ahead', w ? w.created_at.slice(0, 16).replace(/\D/g, '') : '']]) {
+    if (!v) continue; const u = await pic(name, v, nowImg(p)) || `${SITE}/og/${name}.jpg`; if (u.startsWith(SHARE)) n++; write(p, setImg(read(p), u));
+  }
+  return `${n} live pictures`;
 }
 const LI = { info: '<circle cx="12" cy="12" r="8.5"/><path d="M12 11v5M12 7.8v.1"/>', cal: '<path d="M4 6h16v14H4z"/><path d="M4 10.5h16M8.5 3.5v4M15.5 3.5v4"/>', clock: '<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>' };
 const lrow = (h, t, s, i) => `<a class="lrow" href="${BASE}${h}"><svg class="i" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">${LI[i]}</svg><span><b>${t}</b><small>${s}</small></span>${ico('right', 20)}</a>`;
 
 // an icon that the pages of the browser do not need
-const icon = (n, s) => n === 'left' ? crumbHtml('', '').match(/<svg.*<\/svg>/)[0] : ico(n, s), numberPages = () => numbers({ get, read, write, file, BASE, LIVE, SITE, API, esc, ico: icon, org, loc, sitemap, problems });
+const icon = (n, s) => n === 'left' ? crumbHtml('', '').match(/<svg.*<\/svg>/)[0] : ico(n, s), numberPages = () => numbers({ get, read, write, file, BASE, LIVE, SITE, API, esc, ico: icon, org, loc, sitemap, problems, pic, nowImg });
 const said = []; let bad = 0;
-for (const [n, f] of [['articles', articles], ['tickers', tickers], ['results', results], ['days', days], ['orders', bell], ['numbers', numberPages]]) if (!process.env.ONLY || process.env.ONLY === n) try { said.push(await f()); } catch (e) { bad++; problems.push(`${n}: ${e.stack || e}`); }
-if (LIVE && !bad) { let s = read('sitemap.xml'); for (const k in sitemap) s = swap(s, k, '\n' + sitemap[k].join('\n') + '\n  '); if (bellDay) s = s.replace(/(\/moo-moc\.html<\/loc>)(?:<lastmod>[^<]*<\/lastmod>)?/, `$1<lastmod>${bellDay}</lastmod>`); write('sitemap.xml', s); }
+for (const [n, f] of [['articles', articles], ['tickers', tickers], ['results', results], ['days', days], ['orders', bell], ['week', week], ['numbers', numberPages], ['pictures', pictures]]) if (!process.env.ONLY || process.env.ONLY === n) try { said.push(await f()); } catch (e) { bad++; problems.push(`${n}: ${e.stack || e}`); }
+if (LIVE && !bad) { let s = read('sitemap.xml'); for (const k in sitemap) s = swap(s, k, '\n' + sitemap[k].join('\n') + '\n  '); if (bellDay) s = s.replace(/(\/moo-moc\.html<\/loc>)(?:<lastmod>[^<]*<\/lastmod>)?/, `$1<lastmod>${bellDay}</lastmod>`); if (weekDay) s = s.replace(/(\/week-ahead\.html<\/loc>)(?:<lastmod>[^<]*<\/lastmod>)?/, `$1<lastmod>${weekDay}</lastmod>`); write('sitemap.xml', s); }
 if (process.env.TEXTS) writeFileSync(process.env.TEXTS, JSON.stringify([...used], null, 0)); // the list of texts for translators
 console.log(`${said.join(', ')} | changed: ${changed.length ? changed.length > 12 ? changed.length + ' files' : changed.join(', ') : 'nothing'}`); for (const p of problems) console.log('::warning::' + String(p).slice(0, 400));
 process.exit(bad ? 1 : 0);
