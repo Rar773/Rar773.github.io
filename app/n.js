@@ -78,12 +78,12 @@ const dayName = d => { const n = dayNo(d) - dayNo(new Date()); return n === 0 ? 
 
 // ---- data
 async function get(path, opt) {
-  const r = await fetch(API + path, { cache: 'no-store', ...opt }); let j = null; try { j = await r.json(); } catch {}
+  const r = await fetch(API + (window.TR ? TR.path(path) : path), { cache: 'no-store', ...opt }); let j = null; try { j = await r.json(); } catch {}
   if (!r.ok || !j || !j.success) { const e = new Error((j && j.error) || 'HTTP ' + r.status); e.status = r.status; throw e; }
-  return j;
+  if (window.TR && j.tr) TR.add(j.tr); return j; // headlines come with their translation (tr.js)
 }
 // the last answer is shown at once when a page opens again, the fresh one replaces it
-const mem = { read(k, max = 6e5) { try { const x = JSON.parse(sessionStorage.getItem('n:' + k)); return x && Date.now() - x.t < max ? x.d : null; } catch { return null; } }, write(k, d) { try { sessionStorage.setItem('n:' + k, JSON.stringify({ t: Date.now(), d })); } catch {} } };
+const mem = { read(k, max = 6e5) { try { const x = JSON.parse(sessionStorage.getItem('n:' + k)), d = x && Date.now() - x.t < max ? x.d : null; if (d && d.tr && window.TR) TR.add(d.tr); return d; } catch { return null; } }, write(k, d) { try { sessionStorage.setItem('n:' + k, JSON.stringify({ t: Date.now(), d })); } catch {} } };
 async function show(path, draw, onFail) { const old = mem.read(path); if (old) draw(old, true); try { const j = await get(path); mem.write(path, j); draw(j, false); return j; } catch (e) { if (!old && onFail) onFail(e); return null; } }
 // new headlines are pushed to the open page the moment they go out; a hidden tab lets go of the line and catches up when shown again
 const Live = (() => {
@@ -236,6 +236,16 @@ function evTime(e) { const d = new Date(e.at); if (e.allDay) return e.kind === '
 
 const grow = el => seen($('.bars', el), () => requestAnimationFrame(() => $('.bars', el).classList.remove('wait')));
 
+// ---- language: as the phone or computer is set, until the reader picks another one. The words themselves are put in by tr.js
+const LANGS = {"en":"English","sk":"Slovenčina","cs":"Čeština","de":"Deutsch","es":"Español","fr":"Français","id":"Bahasa Indonesia","it":"Italiano","ja":"日本語","ko":"한국어","hu":"Magyar","nl":"Nederlands","pl":"Polski","pt":"Português","ro":"Română","tr":"Türkçe","uk":"Українська","vi":"Tiếng Việt"}, langNow = document.documentElement.dataset.tr || 'en';
+function setLang(l) { store.set('in_lang', l); try { for (const k of Object.keys(sessionStorage)) if (k.startsWith('n:')) sessionStorage.removeItem(k); } catch {} const u = new URL(location.href); if (!u.searchParams.has('lang')) return location.reload(); u.searchParams.delete('lang'); location.replace(u); }
+function openLang() {
+  const d = sheet(`<h2 class="s">Language</h2><p class="note">We write in English. Other languages are translated automatically.</p><div class="langs" translate="no">${Object.entries(LANGS).map(([k, n]) => `<button type="button" lang="${k}" data-l="${k}" aria-pressed="${k === langNow}">${ico('check', 20)}<span>${n}</span></button>`).join('')}</div><button type="button" class="link" data-close>Close</button>`, 'Language');
+  d.addEventListener('click', e => { const b = e.target.closest('[data-l]'); if (!b) return; if (b.dataset.l === langNow) d.close(); else setLang(b.dataset.l); });
+}
+for (const b of $$('[data-langs] [translate=no]')) b.textContent = LANGS[langNow] || 'English';
+document.addEventListener('click', e => { const t = e.target.closest && e.target.closest('[data-langs],[data-lang-en],[data-trbar]'); if (!t) return; if (t.hasAttribute('data-langs')) openLang(); else if (t.hasAttribute('data-lang-en')) setLang('en'); else { store.set('in_trbar', 3); t.closest('.trbar').remove(); } });
+
 // ---- search
 function openSearch() {
   const d = document.createElement('dialog'); d.className = 'find'; d.setAttribute('aria-label', 'Search headlines');
@@ -254,8 +264,8 @@ document.addEventListener('click', e => {
   if (to === (sys.matches ? 'light' : 'dark')) store.del('in_theme'); else store.set('in_theme', to); setTheme(to, t);
 });
 document.addEventListener('keydown', e => { if (e.key === '/' && !/INPUT|TEXTAREA/.test(document.activeElement.tagName) && !$('dialog[open]')) { e.preventDefault(); openSearch(); } });
-// how often each page is opened: the path, and the domain the reader came from. No cookies, nothing about the reader.
-if (COUNT && location.hostname === 'instantnews24.net' && !navigator.webdriver) try { const p = location.pathname.replace(/\.html$/, '') || '/', utm = (new URLSearchParams(location.search).get('utm_source') || '').slice(0, 40); let from = utm ? (utm.includes('.') ? utm : utm + '.utm') : ''; if (!from && document.referrer) { const h = new URL(document.referrer).hostname; if (h !== location.hostname) from = h; } const url = API + '/api/hit?p=' + encodeURIComponent(p) + (from ? '&r=' + encodeURIComponent(from) : ''); navigator.sendBeacon ? navigator.sendBeacon(url) : fetch(url, { method: 'POST', keepalive: true }); } catch {}
+// how often each page is opened: the path, the domain the reader came from and the language of the page. No cookies, nothing about the reader.
+if (COUNT && location.hostname === 'instantnews24.net' && !navigator.webdriver) try { const p = location.pathname.replace(/\.html$/, '') || '/', utm = (new URLSearchParams(location.search).get('utm_source') || '').slice(0, 40); let from = utm ? (utm.includes('.') ? utm : utm + '.utm') : ''; if (!from && document.referrer) { const h = new URL(document.referrer).hostname; if (h !== location.hostname) from = h; } const url = API + '/api/hit?p=' + encodeURIComponent(p) + (from ? '&r=' + encodeURIComponent(from) : '') + (langNow === 'en' ? '' : '&l=' + langNow); navigator.sendBeacon ? navigator.sendBeacon(url) : fetch(url, { method: 'POST', keepalive: true }); } catch {}
 localTimes(); try { sessionStorage.setItem('n:in', 1); } catch {}
 paintTheme(theme() || 'dark');
 if ($('.strip')) { loadMarkets(); every(loadMarkets, 6e4); }

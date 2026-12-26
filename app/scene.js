@@ -2,7 +2,7 @@
 // the real price of the last 24 hours, every other topic its own moving sign. It runs only while it is on the screen and can be paused.
 const board = (() => {
 const SIGN = { Fed: 'bank', 'Central banks': 'bank', Energy: 'pump', Tech: 'chip', Stocks: 'bell', Markets: 'bell', Bonds: 'percent', Earnings: 'report', 'US data': 'bars', Data: 'bars', 'Before the open': 'sun', Crypto: 'blocks' };
-const sat = x => x < 0 ? 0 : x > 1 ? 1 : x, hyp = Math.hypot, mod = (a, n) => ((a % n) + n) % n, bump = (z, k = 1) => Math.exp(-z * z * k);
+const say = s => window.TR ? TR.say(s) : s, sat = x => x < 0 ? 0 : x > 1 ? 1 : x, hyp = Math.hypot, mod = (a, n) => ((a % n) + n) % n, bump = (z, k = 1) => Math.exp(-z * z * k);
 // distance to simple shapes, below zero is inside
 const dCirc = (x, y, a, b, r) => hyp(x - a, y - b) - r;
 const dBox = (x, y, a, b, w, h, r = 0) => { const p = Math.abs(x - a) - w + r, q = Math.abs(y - b) - h + r; return Math.min(Math.max(p, q), 0) + hyp(Math.max(p, 0), Math.max(q, 0)) - r; };
@@ -124,10 +124,10 @@ return function board(cv, item, onTap) {
     for (let n = D.length - 1; n >= 0; n--) { // the first coin is on top
       const s = D[n]; g.strokeStyle = n ? C.ink : col; g.lineWidth = n ? 2 : 2.8; g.beginPath(); for (let i = 0; i < s.y.length && px(i) <= front; i++) i ? g.lineTo(px(i), py(s.y[i])) : g.moveTo(px(i), py(s.y[i])); if (intro < 1) g.lineTo(front, py(at(s, front))); g.stroke();
     }
-    g.font = '500 13px "DM Sans","DM Fallback",Arial,sans-serif'; g.textBaseline = 'middle'; g.fillStyle = C.low; if (hover == null) g.fillText('Last 24 hours', 18, 24);
+    g.font = '500 13px "DM Sans","DM Fallback",Arial,sans-serif'; g.textBaseline = 'middle'; g.fillStyle = C.low; if (hover == null) g.fillText(say('Last 24 hours'), 18, 24);
     // the red light: when the news came, so the price before and after it can be seen
     const ti = (Date.parse(item.at) - s0.t) / s0.step, sx = px(ti);
-    if (ti > 2 && ti < s0.y.length - 2 && front > sx) { dot(sx, py(at(s0, sx)), 3.8, C.red); if (hover == null) { dot(22, 44, 3.4, C.red); g.fillStyle = C.low; g.fillText('This story', 32, 44.5); } }
+    if (ti > 2 && ti < s0.y.length - 2 && front > sx) { dot(sx, py(at(s0, sx)), 3.8, C.red); if (hover == null) { dot(22, 44, 3.4, C.red); g.fillStyle = C.low; g.fillText(say('This story'), 32, 44.5); } }
     if (hover != null && intro === 1) { // the price under the finger
       const x = Math.max(0, Math.min(end, hover)), i = Math.round(x / end * (s0.y.length - 1)), X = px(i); g.globalAlpha = .5; g.strokeStyle = C.low; g.lineWidth = 1.5; g.setLineDash([2, 5]); g.beginPath(); g.moveTo(X, 38); g.lineTo(X, h); g.stroke(); g.setLineDash([]); g.globalAlpha = 1;
       D.forEach((s, n) => dot(X, py(s.y[i]), 4.2, n ? C.ink : col));
