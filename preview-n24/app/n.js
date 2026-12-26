@@ -180,13 +180,13 @@ const bytes = b => Uint8Array.from(atob((b + '='.repeat((4 - b.length % 4) % 4))
 const post = (p, b) => fetch(API + p, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(b) });
 const pushTerms = () => store.get('in_push_picks', false) ? Picks.get() : [];
 // the picks changed: this device is told apart only by its own notification address
-async function syncPush() { if (await pushState().catch(() => 'no') !== 'on') return; const r = await navigator.serviceWorker.getRegistration('/'), s = await r.pushManager.getSubscription(); if (s) await post('/api/push/terms', { endpoint: s.endpoint, terms: pushTerms() }).catch(() => {}); }
+async function syncPush() { if (await pushState().catch(() => 'no') !== 'on') return; const r = await navigator.serviceWorker.getRegistration('/'), s = await r.pushManager.getSubscription(); if (s && (await post('/api/push/terms', { endpoint: s.endpoint, terms: pushTerms(), lang: langNow }).catch(() => ({}))).ok) store.set('in_push_lang', langNow); }
 async function setPush(on) {
   const reg = await navigator.serviceWorker.register('/sw.js', { scope: '/' }); await navigator.serviceWorker.ready; const cur = await reg.pushManager.getSubscription();
   if (!on) { if (cur) { await post('/api/push/unsubscribe', { endpoint: cur.endpoint }).catch(() => {}); await cur.unsubscribe(); } return 'off'; }
   if (cur) return 'on'; if (await Notification.requestPermission() !== 'granted') return 'denied';
   const { key } = await fetch(API + '/api/push/key').then(r => r.json()), sub = await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: bytes(key) });
-  if (!(await post('/api/push/subscribe', { subscription: sub.toJSON(), terms: pushTerms() })).ok) throw new Error('subscribe'); return 'on';
+  if (!(await post('/api/push/subscribe', { subscription: sub.toJSON(), terms: pushTerms(), lang: langNow })).ok) throw new Error('subscribe'); store.set('in_push_lang', langNow); return 'on';
 }
 
 // ---- one headline in a list
@@ -248,6 +248,8 @@ function openLang() {
   d.addEventListener('click', e => { const b = e.target.closest('[data-l]'); if (!b) return; if (b.dataset.l === langNow) d.close(); else setLang(b.dataset.l); });
 }
 for (const b of $$('[data-langs] [translate=no]')) b.textContent = LANGS[langNow] || 'English';
+// notifications come in the language of the website: when it has changed since they were switched on, our server is told
+if (pushOk() && Notification.permission === 'granted' && store.get('in_push_lang', 'en') !== langNow) setTimeout(syncPush, 2500);
 document.addEventListener('click', e => { const t = e.target.closest && e.target.closest('[data-langs],[data-lang-en],[data-trbar]'); if (!t) return; if (t.hasAttribute('data-langs')) openLang(); else if (t.hasAttribute('data-lang-en')) setLang('en'); else { store.set('in_trbar', 3); t.closest('.trbar').remove(); } });
 
 // ---- search
