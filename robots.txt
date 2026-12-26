@@ -4,3 +4,4 @@ Disallow: /clipfarm-privacy.html
 Disallow: /api/
 
 Sitemap: https://instantnews24.net/sitemap.xml
+Sitemap: https://instantnews24.net/news-sitemap.xml

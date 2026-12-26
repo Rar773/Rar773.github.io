@@ -33,12 +33,14 @@ jobs:
             if OUT=. BASE= LIVE=1 node tools/n24/build.mjs; then
               # a failure in the feeds must not stop the articles from going out
               python3 tools/build_feeds.py || echo "::warning::feeds failed"
-              git add -A -- $(ls -d articles articles.html data ticker sitemap.xml feed.xml alerts.xml calendar.ics earnings.html moo-moc.html 2>/dev/null)
+              git add -A -- $(ls -d articles articles.html data ticker sitemap.xml feed.xml alerts.xml calendar.ics earnings.html moo-moc.html news-sitemap.xml 2>/dev/null)
               if git diff --cached --quiet; then echo "no change $(date -u +%T)"; else
                 git -c user.name=instantnews-articles -c user.email=articles-bot@users.noreply.github.com commit -qm "articles: build $(date -u +%FT%TZ)"
                 git pull -q --rebase origin main && git push -q && echo "published $(date -u +%T)"
                 # a push made with the workflow token does not start the Pages build by itself
                 gh api -X POST "repos/${GITHUB_REPOSITORY}/pages/builds" >/dev/null || echo "pages build request failed (the push may still deploy)"
+                # tells Bing and others about new pages (waits a minute until they are online)
+                node tools/n24/indexnow.mjs || true
               fi
             else
               echo "::warning::build failed $(date -u +%T)"; git reset -q --hard origin/main || true
