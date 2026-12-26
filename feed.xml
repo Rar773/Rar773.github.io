@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 15:52:17 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 16:16:34 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Cyberattack hits Rogers, Canada&#x27;s second-largest telecom company, potentially exposing customers&#x27; names, addresses, emails, phone numbers and account numbers.</title>
+      <link>https://n.instantnews24.net/n/5499</link>
+      <guid isPermaLink="false">instantnews-5499</guid>
+      <pubDate>Sat, 26 Dec 2026 16:16:34 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Cyberattack hits Rogers, Canada&#x27;s second-largest telecom company, potentially exposing customers&#x27; names, addresses, emails, phone numbers and account numbers.</description>
+    </item>
     <item>
       <title>🇨🇳 Hackers steal millions of yuan in AI cyberattack on more than 50 Chinese payment firms.</title>
       <link>https://n.instantnews24.net/n/5498</link>
@@ -415,14 +423,6 @@ Which round number comes next, $55,000 or $1,700? 👇</description>
       <pubDate>Fri, 25 Dec 2026 01:56:03 +0000</pubDate>
       <category>other</category>
       <description>Japan finmin katayama: hopes expanded jgb lineup for retail investors will broaden investor base</description>
-    </item>
-    <item>
-      <title>Japan finance minister Katayama: FY2027 budget balances investment for economic growth and fiscal sustainability</title>
-      <link>https://n.instantnews24.net/n/5439</link>
-      <guid isPermaLink="false">instantnews-5439</guid>
-      <pubDate>Fri, 25 Dec 2026 01:51:59 +0000</pubDate>
-      <category>other</category>
-      <description>Japan finance minister Katayama: FY2027 budget balances investment for economic growth and fiscal sustainability</description>
     </item>
   </channel>
 </rss>
