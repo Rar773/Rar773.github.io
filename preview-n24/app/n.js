@@ -1,0 +1,271 @@
+// InstantNews, new look: everything the pages share (24 Dec 2026)
+const API = 'https://bot-production-77f512be.up.railway.app', BASE = '/preview-n24', COUNT = '0' === '1', SITE = 'https://instantnews24.net', SHARE = 'https://n.instantnews24.net/', TG = 'https://t.me/FastestNewsFeed';
+/*shared:start*/
+// Pieces of the pages that both the browser and the page builder (tools/n24/build.mjs) use. No document here, only text.
+// when(iso) is given by the side that uses it: the browser writes the reader's own time, the builder a plain date.
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const IC = {
+  search: '<circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/>', bell: '<path d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.5 2h-15z"/><path d="M10 21h4"/>', clock: '<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>', right: '<path d="M9 5.5l6.5 6.5L9 18.5"/>',
+  share: '<path d="M12 15V4M8 7.5L12 3.5l4 4"/><path d="M6 11.5H5V20h14v-8.5h-1"/>', link: '<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>', plus: '<path d="M12 5.5v13M5.5 12h13"/>', x: '<path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/>', check: '<path d="M5 12.5l4.5 4.5L19 7.5"/>', cal: '<path d="M4 6h16v14H4z"/><path d="M4 10.5h16M8.5 3.5v4M15.5 3.5v4"/>', up: '<path d="M12 19V5.5M6 11l6-6 6 6"/>', heart: '<path d="M12 20S4 15.200 4 9.400A4.300 4.300 0 0 1 12 7.200a4.300 4.300 0 0 1 8 2.200C20 15.200 12 20 12 20z"/>', open: '<path d="M13.500 5H19v5.500M19 5l-8.500 8.500M10 6H5v13h13v-5"/>', tg: '<path d="M20.5 4.5L3.5 11.2l5.2 1.9 2 6 3-3.6 4.6 3.4z"/><path d="M8.7 13.1l9-6.2"/>'
+};
+const ico = (n, s = 22) => `<svg class="i" width="${s}" height="${s}" viewBox="0 0 24 24" aria-hidden="true">${IC[n]}</svg>`;
+// the day in New York as 2026-12-24, in every browser (some write the "en-CA" date with slashes)
+const nyDay = (d = new Date()) => new Date(d).toLocaleDateString('en-US', { timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit' }).replace(/^(\d+)\/(\d+)\/(\d+).*$/, '$3-$1-$2');
+const WD = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'], MO = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+const usd = v => v >= 1000 ? '$' + Math.round(v).toLocaleString('en-US') : v >= 1 ? '$' + v.toFixed(2) : '$' + v.toFixed(4);
+const chg = v => v == null || isNaN(v) ? '' : (v < 0 ? '−' : '+') + Math.abs(v).toFixed(Math.abs(v) < 0.1 ? 2 : 1) + '%';
+const dir = v => v < 0 ? 'down' : 'up';
+const NAMES = { NVDA: 'Nvidia', AAPL: 'Apple', TSLA: 'Tesla', MSFT: 'Microsoft', AMZN: 'Amazon', META: 'Meta', GOOGL: 'Google', AMD: 'AMD', NFLX: 'Netflix', INTC: 'Intel', AVGO: 'Broadcom', TSM: 'TSMC', ORCL: 'Oracle', PLTR: 'Palantir', COIN: 'Coinbase', MSTR: 'Strategy', JPM: 'JPMorgan', GS: 'Goldman Sachs', BA: 'Boeing', DIS: 'Disney', WMT: 'Walmart', MU: 'Micron', SMCI: 'Super Micro', ARM: 'Arm', ANT: 'Anthropic', SPCX: 'SpaceX', NKE: 'Nike', UBER: 'Uber', GM: 'General Motors', HOOD: 'Robinhood', ASML: 'ASML', MRVL: 'Marvell', LLY: 'Eli Lilly', NVO: 'Novo Nordisk', XOM: 'Exxon', CVX: 'Chevron', KO: 'Coca-Cola', COST: 'Costco', CRM: 'Salesforce', BABA: 'Alibaba', DELL: 'Dell', QCOM: 'Qualcomm', RTX: 'RTX', LMT: 'Lockheed Martin', BTC: 'Bitcoin', ETH: 'Ether', SOL: 'Solana', XRP: 'XRP', DOGE: 'Dogecoin', BNB: 'BNB', SPY: 'S&P 500', QQQ: 'Nasdaq 100', USO: 'Oil fund USO', BNO: 'Brent oil fund', GLD: 'Gold fund GLD', SLV: 'Silver fund SLV', TLT: 'US bond fund TLT', BAC: 'Bank of America', C: 'Citigroup', IBM: 'IBM', CRWV: 'CoreWeave', WLFI: 'World Liberty' };
+// texts written for traders, in words everybody knows
+const clear = t => String(t || '').replace(/\bE?-?mini\s+/gi, '').replace(/\bNQ\b/g, 'Nasdaq').replace(/\bES\b/g, 'S&P 500').replace(/\bRTY\b/g, 'Russell 2000').replace(/\bYM\b/g, 'Dow').replace(/\bMag(?:nificent)? 7\b/g, 'big 7 tech stocks').replace(/\bspecs\b/g, 'speculators').replace(/\bMOC\b/g, 'closing').replace(/\bMOO\b/g, 'opening').replace(/([-−+]?)\$([\d,.]+)\s?m\b/g, (_, s, n) => { const v = parseFloat(n.replace(/,/g, '')); return (s ? s.replace('-', '−') + '\u2060' : '') + '$' + (v >= 1000 ? (v / 1000).toFixed(1) + ' billion' : v + ' million'); }).replace(/([-−+]?)\$([\d,.]+)\s?b\b/g, (_, s, n) => (s ? s.replace('-', '−') + '\u2060' : '') + '$' + n + ' billion').replace(/\brisk-off\b/g, 'caution').replace(/\brisk appetite\b/g, 'courage').replace(/Nasdaq 100 100/g, 'Nasdaq 100').replace(/(^|[.!?]\s+)([a-z])/g, (_, a, b) => a + b.toUpperCase());
+const quo = t => (String(t).match(/"/g) || []).length % 2 ? t + '"' : t;
+// names of US numbers as the calendar source writes them, in plain words
+const NUMS = [[/core pce/i, 'Core inflation (PCE)'], [/pce/i, 'Inflation (PCE)'], [/core cpi/i, 'Core inflation (CPI)'], [/cpi/i, 'Inflation (CPI)'], [/gdp price/i, 'Prices in the economy (GDP)'], [/gdp/i, 'Economic growth (GDP)'], [/non-?farm|payroll/i, 'Jobs added'], [/adp/i, 'Jobs added (ADP)'], [/unemployment rate/i, 'Unemployment rate'], [/unemployment claims|jobless claims/i, 'New jobless claims'], [/average hourly/i, 'Hourly pay'], [/core retail/i, 'Retail sales without cars'], [/retail sales/i, 'Retail sales'], [/ism manu/i, 'Factories (ISM)'], [/ism serv/i, 'Services (ISM)'], [/core ppi/i, 'Core producer prices'], [/ppi/i, 'Producer prices'], [/federal funds/i, 'Fed interest rate'], [/fomc statement/i, 'Fed statement'], [/fomc|meeting minutes/i, 'Fed meeting notes'], [/jolts/i, 'Job openings'], [/consumer confidence/i, 'Consumer confidence'], [/michigan|uom|sentiment/i, 'Consumer mood'], [/new home/i, 'New homes sold'], [/existing home/i, 'Homes sold'], [/durable/i, 'Durable goods orders'], [/crude oil inv/i, 'Oil stocks']];
+const numName = t => { const h = NUMS.find(x => x[0].test(t)); if (!h) return t; return h[1] + (/m\/m|mom/i.test(t) ? ' in a month' : /y\/y|yoy/i.test(t) ? ' in a year' : /q\/q|qoq/i.test(t) ? ', yearly pace' : ''); };
+const storyUrl = id => BASE + '/story.html?id=' + id;
+// ---- longer stories (articles)
+const CAT = { markets: 'Markets', fed: 'Central banks', geopolitics: 'World', energy: 'Energy', crypto: 'Crypto', other: 'News' }, artUrl = s => BASE + '/articles/' + encodeURIComponent(s) + '.html';
+// photos come from Wikimedia in fixed widths: a small one for lists, a larger one for the page
+// a story without a photo gets a tile with the sign of its topic
+const SIGN = { markets: '<path d="M5 20V11M12 20V5M19 20v-6"/>', fed: '<path d="M4 9.5L12 5l8 4.5zM6 10v7M10 10v7M14 10v7M18 10v7M4 19.5h16"/>', geopolitics: '<circle cx="12" cy="12" r="8.500"/><path d="M3.500 12h17M12 3.500c2.600 2.600 3.600 5.400 3.600 8.500s-1 5.900-3.600 8.500c-2.600-2.600-3.600-5.400-3.600-8.500s1-5.900 3.600-8.500z"/>', energy: '<path d="M12 3.500c3.600 4.400 6 7.300 6 10.700a6 6 0 0 1-12 0c0-3.400 2.400-6.300 6-10.700z"/>', crypto: '<circle cx="12" cy="12" r="8.500"/><path d="M10 8h3a2 2 0 0 1 0 4h-3zM10 12h3.600a2 2 0 0 1 0 4H10zM10 7v10"/>', other: '<path d="M4 5h16v14H4z"/><path d="M8 9h8M8 12.500h8M8 16h5"/>' };
+const photo = (u, w) => /\/thumb\/.*\/\d+px-/.test(u) ? u.replace(/\/\d+px-/, '/' + w + 'px-') : u, artImg = (a, w) => photo(a.image_url, w);
+const picHtml = (a, big) => `<a class="pic${big ? ' big' : ''}" href="${artUrl(a.slug)}">${a.image_url ? `<img src="${esc(artImg(a, big ? 960 : 500))}" alt="" loading="${big ? 'eager' : 'lazy'}" width="640" height="360">` : `<span class="ph sign" aria-hidden="true"><svg class="i" viewBox="0 0 24 24">${SIGN[a.category] || SIGN.other}</svg></span>`}<span class="in"><span class="kick"><b>${esc(CAT[a.category] || 'News')}</b>, ${when(a.created_at)}</span><b class="t">${esc(quo(a.title))}</b>${a.dek ? `<span class="d">${esc(a.dek)}</span>` : ''}</span></a>`;
+// ---- closing and opening orders as bars
+function ordersHtml(r) {
+  const v = [['S&P 500', r.sp500], ['Nasdaq 100', r.nasdaq], ['Dow 30', r.dow30], ['Big 7 tech', r.mag7]].filter(x => x[1] != null).map(([n, x]) => [n, Number(x)]), hi = Math.max(1, ...v.map(x => x[1])), lo = Math.max(1, ...v.map(x => -x[1])), left = v.some(x => x[1] < 0) ? Math.min(45, Math.max(14, 100 * lo / (lo + hi))) : 3, right = v.some(x => x[1] > 0) ? 100 - left : 3, z = v.some(x => x[1] > 0) ? left : 97;
+  const m = x => (x < 0 ? '−' : '+') + '$' + (Math.abs(x) >= 1000 ? (Math.abs(x) / 1000).toFixed(1) + 'B' : Math.abs(x) + 'M');
+  return `<div class="bars wait">${v.map(([n, x]) => `<div class="bar"><span>${esc(n)}</span><span class="trk" style="--z:calc(${z}% - 1px)"><i style="${x < 0 ? `right:${100 - z}%;width:${z * -x / lo}%;transform-origin:right;background:var(--down)` : `left:${z}%;width:${(100 - z) * x / hi}%;transform-origin:left;background:var(--up)`}"></i></span><b class="${dir(x)}">${m(x)}</b></div>`).join('')}</div>`;
+}
+function ordersTitle(r) {
+  const v = [r.sp500, r.nasdaq, r.dow30, r.mag7].map(Number).filter(x => isFinite(x)), up = v.filter(x => x > 0).length, d = new Date(r.created_at), et = d.toLocaleDateString('en-US', { timeZone: 'America/New_York', weekday: 'long' }), today = nyDay(d) === nyDay();
+  return `${today ? 'Today' : et}'s ${r.type === 'MOO' ? 'open' : 'close'}: ${up >= v.length * .7 ? 'more buyers than sellers' : up <= v.length * .3 ? 'more sellers than buyers' : 'buyers and sellers in balance'}`;
+}
+// the text that came with the orders: it begins with the same numbers as the bars, and may end in the middle of a sentence
+const orderWords = r => { let s = String(r.claude_analysis || '').split(/\n\s*\n/).slice(1).join(' ').trim(); if (s && !/[.!?]$/.test(s)) { const e = Math.max(s.lastIndexOf('. '), s.lastIndexOf('! '), s.lastIndexOf('? ')); s = e > 80 ? s.slice(0, e + 1) : s; } return clear(s) || orderSimple(r); };
+function orderSimple(r) { const v = [['S&P 500', r.sp500], ['Nasdaq 100', r.nasdaq], ['Dow 30', r.dow30], ['Big 7 tech', r.mag7]].map(([n, x]) => [n, Number(x) || 0]), up = v.filter(x => x[1] > 0), dn = v.filter(x => x[1] < 0), hi = Math.max(...v.map(x => Math.abs(x[1]))), at = r.type === 'MOO' ? 'the opening price' : 'the closing price'; return (!dn.length ? `Buyers were ahead everywhere at ${at}. ` : !up.length ? `Sellers were ahead everywhere at ${at}. ` : `Buyers were ahead in ${up.map(x => x[0]).join(' and ')}, sellers in ${dn.map(x => x[0]).join(' and ')}. `) + (hi >= 1000 ? 'More than a billion dollars is enough to move the price.' : hi < 100 ? 'The amounts are small and hardly move anything.' : 'The amounts are ordinary.'); }
+// ---- one article, from the way back to its sources
+const nyDate = (iso, o = { month: 'long', day: 'numeric', year: 'numeric' }) => new Date(iso).toLocaleDateString('en-US', { timeZone: 'America/New_York', ...o });
+const crumbHtml = (h, t) => `<a class="crumb" href="${BASE}${h}"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5.5L8.5 12l6.5 6.5"/></svg>${t}</a>`;
+const refs = t => esc(t).replace(/\s*\[\[([\d,]+)\]\]/g, (_, l) => '<sup>' + l.split(',').map(n => `<a href="#src-${n}" aria-label="Source ${n}">${n}</a>`).join(' ') + '</sup>'), host = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
+function articleHtml(a) {
+  const src = a.sources || [], cap = a.image_url ? `Photo: ${esc(a.image_credit || 'Unknown author')}, <a href="${esc(a.image_page)}" target="_blank" rel="noopener">Wikimedia Commons</a>, ${a.image_license_url ? `<a href="${esc(a.image_license_url)}" target="_blank" rel="noopener">${esc(a.image_license)}</a>` : esc(a.image_license || '')}. For illustration.` : '';
+  return `<div class="intro">${crumbHtml('/articles.html', 'Longer stories')}<p class="kick"><b>${esc(CAT[a.category] || 'News')}</b>, <time datetime="${esc(a.created_at)}">${nyDate(a.created_at)}</time></p><h1>${esc(quo(a.title))}</h1>${a.dek ? `<p class="lede">${esc(a.dek)}</p>` : ''}</div>
+${a.image_url ? `<figure class="fig"><img src="${esc(artImg(a, 1280))}" alt="Photo for illustration" width="1200" height="675" fetchpriority="high"><figcaption>${cap}</figcaption></figure>` : ''}<div class="prose">${(a.body || []).map(p => `<p>${refs(p)}</p>`).join('')}</div>
+<section id="follow" data-t="${esc(a.tickers || '')}"></section><div class="acts"><button type="button" class="btn quiet" id="copy">${ico('link', 20)}Copy link</button><button type="button" class="btn quiet" id="send">${ico('share', 20)}Share</button></div><section id="talk"></section>
+${src.length ? `<section class="qa"><div><details id="sources"><summary>Sources (${src.length})</summary><ol class="num">${src.map((s, i) => `<li id="src-${i + 1}"><a href="${esc(s.url)}" target="_blank" rel="noopener nofollow">${esc(s.title)}</a> <small>${esc(host(s.url))}</small></li>`).join('')}</ol></details></div></section>` : ''}
+<p class="note">News and information only, not financial advice. Our articles are written with the help of AI from confirmed reports and checked against the sources above.</p><section id="next"></section>`;
+}
+// ---- one company with its results. t: how the time is written, has: it has a page of its own, side: what stands on the right
+const firm = n => n.replace(/,?\s+(Inc\.?|Incorporated|Corporation|Corp\.?|Company|Co\.|Ltd\.?|Limited|plc|N\.V\.|S\.A\.|Holdings?|Group)(?=$|[\s,])\.?/gi, '').replace(/[,.\s]+$/, '');
+const erPart = (n, r) => r ? `<p class="lt"><b>${n} ${esc(r.actual)}</b>, expected ${esc(r.est)}, <span class="${r.beat === 'beat' ? 'up' : r.beat === 'miss' ? 'down' : ''}">${r.beat === 'beat' ? 'better' : r.beat === 'miss' ? 'worse' : 'as expected'}</span></p>` : '';
+function erRow(e, t, has, side) {
+  const r = e.result, m = e.move, done = r || m;
+  return `<article class="ev"><time datetime="${esc(e.date)}">${done ? `<small>${MO[Number(e.date.slice(5, 7)) - 1]} ${Number(e.date.slice(8))}</small>` : t}</time><div><h3>${has ? `<a class="pl2" href="${BASE}/ticker/${esc(e.symbol)}.html">${esc(firm(e.name))}</a>` : esc(firm(e.name))} <span class="sy">${esc(e.symbol)}</span></h3>${r ? erPart('Profit', r.eps) + erPart('Sales', r.rev) : e.epsForecast && !done ? `<p class="lt">Expected profit: ${esc(e.epsForecast)} a share</p>` : e.epsForecast && done ? `<p class="lt">Expected profit was ${esc(e.epsForecast)} a share</p>` : ''}${m ? `<p class="lt">The share: <b class="${dir(m.pct)}">${chg(m.pct)}</b> ${esc({ 'first day': 'on the first day', 'after hours': 'after the bell', 'pre-market': 'before the bell' }[m.label] || m.label || '')}</p>` : ''}${r && r.id ? `<a class="link sm2" href="${storyUrl(r.id)}">All numbers</a>` : ''}</div>${side || '<span></span>'}</article>`;
+}
+/*shared:end*/
+const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const calm = matchMedia('(prefers-reduced-motion: reduce)'), wide = matchMedia('(min-width: 980px)');
+const store = { get(k, d) { try { const v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} }, del(k) { try { localStorage.removeItem(k); } catch {} } };
+const bolt = '<span class="bolt"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 2L4.5 13.5h6L9.5 22l9-12h-6z"/></svg></span>';
+
+// ---- time: always the reader's own
+const pad = n => String(n).padStart(2, '0'), hm = d => pad(d.getHours()) + ':' + pad(d.getMinutes());
+const dayNo = d => Math.round(new Date(d.getFullYear(), d.getMonth(), d.getDate(), 12) / 864e5);
+const longDay = d => d.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' });
+function when(iso) { const d = new Date(iso), n = dayNo(new Date()) - dayNo(d); return n === 0 ? 'today ' + hm(d) : n === 1 ? 'yesterday ' + hm(d) : n > 1 && n < 7 ? WD[d.getDay()] + ' ' + hm(d) : MO[d.getMonth()] + ' ' + d.getDate(); }
+const shortDay = d => { const n = dayNo(new Date()) - dayNo(d); return n === 0 ? hm(d) : n > 0 && n < 7 ? WD[d.getDay()] : MO[d.getMonth()] + ' ' + d.getDate(); };
+const dayName = d => { const n = dayNo(d) - dayNo(new Date()); return n === 0 ? 'Today' : n === 1 ? 'Tomorrow' : n === -1 ? 'Yesterday' : longDay(d); };
+
+// ---- data
+async function get(path, opt) {
+  const r = await fetch(API + (window.TR ? TR.path(path) : path), { cache: 'no-store', ...opt }); let j = null; try { j = await r.json(); } catch {}
+  if (!r.ok || !j || !j.success) { const e = new Error((j && j.error) || 'HTTP ' + r.status); e.status = r.status; throw e; }
+  if (window.TR && j.tr) TR.add(j.tr); return j; // headlines come with their translation (tr.js)
+}
+// the last answer is shown at once when a page opens again, the fresh one replaces it
+const mem = { read(k, max = 6e5) { try { const x = JSON.parse(sessionStorage.getItem('n:' + k)), d = x && Date.now() - x.t < max ? x.d : null; if (d && d.tr && window.TR) TR.add(d.tr); return d; } catch { return null; } }, write(k, d) { try { sessionStorage.setItem('n:' + k, JSON.stringify({ t: Date.now(), d })); } catch {} } };
+async function show(path, draw, onFail) { const old = mem.read(path); if (old) draw(old, true); try { const j = await get(path); mem.write(path, j); draw(j, false); return j; } catch (e) { if (!old && onFail) onFail(e); return null; } }
+// new headlines are pushed to the open page the moment they go out; a hidden tab lets go of the line and catches up when shown again
+const Live = (() => {
+  const subs = new Set(), ups = new Set(); let es = null, up = false, sleep = 0, wait = 0;
+  const say = v => { up = v; ups.forEach(f => f(v)); }, fire = n => { clearTimeout(wait); wait = setTimeout(() => subs.forEach(f => f(n)), 150); };
+  function open() {
+    if (es || !('EventSource' in window)) return;
+    es = new EventSource(API + '/api/stream'); es.onopen = () => say(true);
+    es.onerror = () => { say(false); if (es && es.readyState === 2) { es = null; setTimeout(() => { if (!document.hidden && subs.size) open(); }, 15e3); } };
+    for (const t of ['news', 'imbalance']) es.addEventListener(t, e => { let n = {}; try { n = JSON.parse(e.data); } catch {} fire({ ...n, type: t }); });
+  }
+  document.addEventListener('visibilitychange', () => { clearTimeout(sleep); if (document.hidden) sleep = setTimeout(() => { if (es) es.close(); es = null; say(false); }, 12e4); else if (subs.size) { open(); fire(null); } });
+  // a page kept by the browser for the Back button lets go of the line and takes it again when it returns
+  addEventListener('pagehide', () => { if (es) es.close(); es = null; up = false; }); addEventListener('pageshow', e => { if (e.persisted && subs.size) { open(); fire(null); } });
+  return { on(f) { subs.add(f); open(); }, state(f) { ups.add(f); f(up); }, get up() { return up; } };
+})();
+function every(fn, ms) { let last = Date.now(); setInterval(() => { if (document.hidden || Date.now() - last < ms - 60) return; last = Date.now(); fn(); }, Math.min(ms, 5e3)); }
+
+// ---- light and dark: as the phone is set, until the reader taps the button
+const sys = matchMedia('(prefers-color-scheme: light)');
+const theme = () => document.documentElement.dataset.theme;
+function paintTheme(t) {
+  document.documentElement.dataset.theme = t; const m = $('meta[name=theme-color]'); if (m) m.content = t === 'light' ? '#fbfbfa' : '#0b0b0d';
+  for (const b of $$('[data-theme-btn]')) b.setAttribute('aria-label', t === 'light' ? 'Switch to dark mode' : 'Switch to light mode');
+  const cur = store.get('in_theme', 'auto'); for (const b of $$('[data-theme-set]')) b.setAttribute('aria-pressed', String(b.dataset.themeSet === cur));
+  document.dispatchEvent(new CustomEvent('theme'));
+}
+// the new colours open in a circle from the button
+function setTheme(t, from) {
+  if (t === theme()) return paintTheme(t);
+  const root = document.documentElement;
+  if (!document.startViewTransition || calm.matches || !from) { root.classList.add('theming'); paintTheme(t); setTimeout(() => root.classList.remove('theming'), 50); return; }
+  const r = from.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2, far = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y));
+  root.classList.add('theming');
+  const vt = document.startViewTransition(() => paintTheme(t));
+  vt.ready.then(() => root.animate({ clipPath: [`circle(0 at ${x}px ${y}px)`, `circle(${far}px at ${x}px ${y}px)`] }, { duration: 520, easing: 'cubic-bezier(.3,.6,.3,1)', pseudoElement: '::view-transition-new(root)' })).catch(() => {});
+  vt.finished.finally(() => root.classList.remove('theming'));
+}
+// a page change that is interrupted (a quick second tap, a turned phone) is not an error
+for (const t of ['pageswap', 'pagereveal']) addEventListener(t, e => { const v = e.viewTransition; if (!v) return; v.ready.catch(() => {}); v.finished.catch(() => {}); if (t === 'pagereveal') comeBack(); });
+// back from a story: its headline glides to its place in the list
+function comeBack() { let u = ''; try { u = navigation.activation.from.url; } catch { return; } const id = (u.match(/story\.html\?id=(\d+)/) || [])[1]; if (!id || $('#h')) return; const a = $$(`a[href="${storyUrl(id)}"]`).find(x => { const r = x.getBoundingClientRect(); return r.height && r.bottom > 0 && r.top < innerHeight; }); for (const e of $$('[data-vt]')) { e.style.viewTransitionName = ''; e.removeAttribute('data-vt'); } if (a) { a.style.viewTransitionName = 'headline'; a.dataset.vt = 1; } }
+sys.addEventListener('change', () => { if (store.get('in_theme', 'auto') === 'auto') setTheme(sys.matches ? 'light' : 'dark'); });
+window.addEventListener('storage', e => { if (e.key === 'in_theme') { const v = store.get('in_theme', 'auto'); setTheme(v === 'auto' ? (sys.matches ? 'light' : 'dark') : v); } });
+
+// ---- small things
+let toastT = 0;
+function toast(msg) { let t = $('.toast'); if (!t) { t = document.createElement('div'); t.className = 'toast'; t.setAttribute('role', 'status'); document.body.append(t); } t.textContent = msg; requestAnimationFrame(() => t.classList.add('show')); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('show'), 3400); }
+async function copy(text) { try { await navigator.clipboard.writeText(text); return true; } catch { const t = document.createElement('textarea'); t.value = text; t.style.position = 'fixed'; t.style.opacity = 0; document.body.append(t); t.select(); let ok = false; try { ok = document.execCommand('copy'); } catch {} t.remove(); return ok; } }
+async function share(id, title) { const url = SHARE + id; if (navigator.share && matchMedia('(pointer: coarse)').matches) { try { await navigator.share({ title, url }); } catch {} return; } toast(await copy(url) ? 'Link copied.' : 'Could not copy the link.'); }
+function sheet(html, label) {
+  const d = document.createElement('dialog'); d.className = 'sheet'; d.setAttribute('aria-label', label); d.innerHTML = '<div class="in">' + html + '</div>'; document.body.append(d);
+  d.addEventListener('click', e => { if (e.target === d || e.target.closest('[data-close]')) d.close(); }); d.addEventListener('close', () => d.remove()); d.showModal(); return d;
+}
+const MOOD = v => v < 25 ? 'Very fearful' : v < 45 ? 'Fearful' : v < 56 ? 'Calm' : v < 76 ? 'Greedy' : 'Very greedy';
+const seen = (el, fn) => { if (!el) return; if (!('IntersectionObserver' in window)) return fn(); const o = new IntersectionObserver(x => { if (x.some(i => i.isIntersecting)) { o.disconnect(); fn(); } }, { threshold: .25 }); o.observe(el); };
+
+// ---- prices: they flash softly in green or red when they change
+let MKT = null; const mktSubs = new Set();
+function onMarkets(f) { mktSubs.add(f); if (MKT) f(MKT); }
+function flash(el, v) { const old = Number(el.dataset.v); el.dataset.v = v; if (!old || old === v || !isFinite(old)) return; el.classList.remove('tick', 'u', 'd'); void el.offsetWidth; el.classList.add('tick', v > old ? 'u' : 'd'); }
+function paintStrip(m) {
+  const s = $('.strip'); if (!s) return; const ix = k => (m.indices || []).find(x => x.sym === k), co = k => (m.coins || []).find(x => x.sym === k);
+  const put = (k, val, ch, raw) => { const c = $(`[data-mk="${k}"]`, s); if (!c) return; $('b', c).textContent = val; const l = c.lastElementChild; l.textContent = ch[0]; l.className = ch[1]; if (raw) flash(c, raw); };
+  for (const [k, x] of [['nq', ix('NQ')], ['sp', ix('S&P')]]) x ? put(k, Math.round(x.price).toLocaleString('en-US'), [chg(x.change24h), dir(x.change24h)], x.price) : $(`[data-mk="${k}"] b`, s).textContent === '\u00a0' && put(k, '–', ['', '']);
+  for (const [k, sym] of [['btc', 'BTC'], ['eth', 'ETH'], ['sol', 'SOL']]) { const x = co(sym); if (x) put(k, usd(x.price), [chg(x.change24h), dir(x.change24h)], x.price); }
+  if (m.fearGreed) put('mood', m.fearGreed.value + ' / 100', [MOOD(m.fearGreed.value), m.fearGreed.value < 45 ? 'down' : m.fearGreed.value > 55 ? 'up' : '']);
+}
+async function loadMarkets() { await show('/api/markets', j => { MKT = j.data; paintStrip(MKT); mktSubs.forEach(f => f(MKT)); }); }
+
+// ---- what the reader follows (the same list as on the watchlist page, plus topics and words)
+const TOPICS = { fed: 'Fed', data: 'US data', oil: 'Oil', crypto: 'Crypto', earnings: 'Earnings', geopolitics: 'World politics', moves: 'Sharp moves', alerts: 'Big news', brief: 'Morning brief', movers: 'Movers before the open' };
+const COINS = new Set(['BTC', 'ETH', 'SOL', 'XRP', 'DOGE', 'BNB']);
+const Picks = {
+  get() { const t = store.get('in_watchlist', []), w = store.get('in_topics', []); return [...(Array.isArray(t) ? t : []).filter(x => /^[A-Z]{1,5}$/.test(x)).map(x => '$' + x), ...(Array.isArray(w) ? w : []).filter(x => typeof x === 'string' && x)]; },
+  set(list) { store.set('in_watchlist', list.filter(x => x[0] === '$').map(x => x.slice(1)).slice(0, 20)); store.set('in_topics', list.filter(x => x[0] !== '$').slice(0, 20)); document.dispatchEvent(new CustomEvent('picks')); },
+  has(x) { return this.get().some(y => y.toLowerCase() === x.toLowerCase()); },
+  add(x) { const l = this.get(); if (l.length >= 25) { toast('25 is the most you can follow.'); return false; } if (!this.has(x)) this.set([...l, x]); return true; },
+  drop(x) { this.set(this.get().filter(y => y.toLowerCase() !== x.toLowerCase())); },
+  // "nvidia", "$nvda", "Fed", "rare earths" → what we store
+  parse(s) { s = s.trim().replace(/^[#@]/, ''); if (!s) return null; const low = s.replace(/^\$/, '').toLowerCase(), by = Object.entries(NAMES).find(([, n]) => n.toLowerCase() === low); if (by) return '$' + by[0]; if (low === 'ethereum') return '$ETH'; if (low === 'google' || low === 'alphabet') return '$GOOGL'; const tp = Object.entries(TOPICS).find(([k, n]) => k === low || n.toLowerCase() === low); if (tp) return tp[0]; if (/^\$[a-z]{1,5}$/i.test(s) || /^[A-Z]{2,5}$/.test(s) || NAMES[s.toUpperCase()]) return '$' + low.toUpperCase(); return /^[\p{L}\p{N}][\p{L}\p{N} &.'-]{1,30}$/u.test(s) ? s : null; },
+  label(x) { return x[0] === '$' ? NAMES[x.slice(1)] || x.slice(1) : TOPICS[x.toLowerCase()] || x[0].toUpperCase() + x.slice(1); }
+};
+
+// ---- notifications on this device (web push, big news only)
+const pushOk = () => 'serviceWorker' in navigator && 'PushManager' in window && 'Notification' in window;
+const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+async function pushState() { if (!pushOk()) return 'no'; if (Notification.permission === 'denied') return 'denied'; const r = await navigator.serviceWorker.getRegistration('/'), s = r && await r.pushManager.getSubscription(); return s ? 'on' : 'off'; }
+const bytes = b => Uint8Array.from(atob((b + '='.repeat((4 - b.length % 4) % 4)).replace(/-/g, '+').replace(/_/g, '/')), c => c.charCodeAt(0));
+const post = (p, b) => fetch(API + p, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(b) });
+const pushTerms = () => store.get('in_push_picks', false) ? Picks.get() : [];
+// the picks changed: this device is told apart only by its own notification address
+async function syncPush() { if (await pushState().catch(() => 'no') !== 'on') return; const r = await navigator.serviceWorker.getRegistration('/'), s = await r.pushManager.getSubscription(); if (s) await post('/api/push/terms', { endpoint: s.endpoint, terms: pushTerms() }).catch(() => {}); }
+async function setPush(on) {
+  const reg = await navigator.serviceWorker.register('/sw.js', { scope: '/' }); await navigator.serviceWorker.ready; const cur = await reg.pushManager.getSubscription();
+  if (!on) { if (cur) { await post('/api/push/unsubscribe', { endpoint: cur.endpoint }).catch(() => {}); await cur.unsubscribe(); } return 'off'; }
+  if (cur) return 'on'; if (await Notification.requestPermission() !== 'granted') return 'denied';
+  const { key } = await fetch(API + '/api/push/key').then(r => r.json()), sub = await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: bytes(key) });
+  if (!(await post('/api/push/subscribe', { subscription: sub.toJSON(), terms: pushTerms() })).ok) throw new Error('subscribe'); return 'on';
+}
+
+// ---- one headline in a list
+// the story page can draw its headline before any answer arrives (and the headline glides over from the list)
+function carry(a) { const id = Number(new URL(a.href, location).searchParams.get('id')); if (!id) return; const h = a.closest('[data-k]'); try { sessionStorage.setItem('n:go', JSON.stringify({ id, title: a.textContent, kick: h ? h.dataset.k : '', at: h ? h.dataset.at : '', geo: !!h && 'g' in h.dataset })); } catch {} for (const e of $$('[data-vt]')) { e.style.viewTransitionName = ''; e.removeAttribute('data-vt'); } a.style.viewTransitionName = 'headline'; a.dataset.vt = 1; }
+document.addEventListener('click', e => { const a = e.target.closest && e.target.closest('a[href*="/story.html?id="]'); if (a && !e.metaKey && !e.ctrlKey) carry(a); });
+let QUOTES = {};
+// price and change of the day for tickers: { NVDA: { price, pct } }
+async function quotesOf(list) { const d = (await get('/api/quotes?t=' + list.slice(0, 20).join(','))).data || {}, o = {}; for (const k in d) if (d[k] && d[k].price != null) o[k] = { price: d[k].price, pct: d[k].chg ?? d[k].pct }; return o; }
+const tag = t => { const c = COINS.has(t) && MKT ? (MKT.coins || []).find(x => x.sym === t) : null, q = c ? { pct: c.change24h } : QUOTES[t]; return `<a class="tk" data-tk="${esc(t)}" href="${BASE}/watchlist.html?add=${esc(t)}" title="Follow ${esc(NAMES[t] || t)}">${esc(NAMES[t] || t)}${q && q.pct != null ? ` <span class="${dir(q.pct)}">${chg(q.pct)}</span>` : ''}</a>`; };
+function rowHtml(i, open, isNew, col) {
+  const d = new Date(i.at), more = i.more || [];
+  return `<article class="row${isNew ? ' new' : ''}" data-id="${i.id}" data-k="${esc(i.topic)}" data-at="${i.at}"${i.geo ? ' data-g' : ''}><time datetime="${i.at}" title="${esc(longDay(d) + ', ' + hm(d))}">${col ? col(d) : hm(d)}</time><div><h3><a href="${storyUrl(i.id)}">${esc(i.title)}</a></h3>` +
+    `<div class="meta">${i.big ? '<span class="bn">Big news</span>' : ''}<span>${esc(i.topic)}</span>${i.note ? `<span>${esc(i.note)}</span>` : ''}${(i.tickers || []).map(tag).join('')}${more.length ? `<button type="button" class="mr" aria-expanded="${open}">${open ? 'Show less' : more.length + ' more on this'}</button>` : ''}</div>` +
+    (more.length ? `<div class="box${open ? ' open' : ''}"><ul>${more.slice(0, 20).map(m => `<li><a href="${storyUrl(m.id)}">${esc(m.title)}</a>${m.note ? `<small>${esc(m.note)}</small>` : ''}</li>`).join('')}</ul></div>` : '') + '</div></article>';
+}
+const opened = new Set();
+document.addEventListener('click', e => { const b = e.target.closest && e.target.closest('.mr'); if (!b) return; const r = b.closest('.row'), x = $('.box', r), on = !x.classList.contains('open'), n = $$('li', x).length; x.classList.toggle('open', on); b.setAttribute('aria-expanded', on); b.textContent = on ? 'Show less' : n + ' more on this'; const id = Number(r.dataset.id); on ? opened.add(id) : opened.delete(id); });
+function daysHtml(items, fresh = new Set()) { let day = null, h = ''; for (const i of items) { const n = dayNo(new Date(i.at)); if (n !== day) { if (day !== null || n !== dayNo(new Date())) h += `<div class="day">${dayName(new Date(i.at))}</div>`; day = n; } h += rowHtml(i, opened.has(i.id), fresh.has(i.id)); } return h; }
+const waitRows = n => Array.from({ length: n }, (_, i) => `<div class="row" aria-hidden="true"><span class="sk" style="width:38px;height:18px"></span><div><span class="sk" style="width:${92 - (i % 3) * 12}%;height:20px"></span><span class="sk" style="width:${40 + (i % 2) * 14}%;height:15px;margin-top:9px"></span></div></div>`).join('');
+async function loadQuotes(list) {
+  const t = [...new Set(list)].filter(x => !COINS.has(x)).slice(0, 20); if (!t.length) return; try { Object.assign(QUOTES, await quotesOf(t)); } catch { return; }
+  for (const a of $$('[data-tk]')) { const n = document.createElement('div'); n.innerHTML = tag(a.dataset.tk); if (a.innerHTML !== n.firstChild.innerHTML) a.innerHTML = n.firstChild.innerHTML; }
+}
+
+// buttons to follow the tickers and words of a story
+function followHtml(l) { const f = [...new Set(l)].slice(0, 4); return f.length ? `<h2 class="s">Follow this story</h2><div class="chips wrap">${f.map(x => { const p = Picks.parse(x) || x, on = Picks.has(p); return `<button type="button" class="chip" data-p="${esc(p)}" aria-pressed="${on}">${ico(on ? 'check' : 'plus', 17)}${esc(Picks.label(p))}</button>`; }).join('')}</div>` : ''; }
+document.addEventListener('click', e => { const b = e.target.closest && e.target.closest('.chip[data-p]'); if (!b) return; const p = b.dataset.p, on = !Picks.has(p); if (on ? !Picks.add(p) : (Picks.drop(p), false)) return; b.setAttribute('aria-pressed', on); $('svg', b).outerHTML = ico(on ? 'check' : 'plus', 17); toast(on ? Picks.label(p) + ' is on your list.' : Picks.label(p) + ' is off your list.'); });
+document.addEventListener('click', async e => { const b = e.target.closest && e.target.closest('[data-copy]'); if (b) toast(await copy(b.dataset.copy) ? 'Copied.' : 'Could not copy.'); });
+
+// ---- reminders for coming events
+const EVT = {};
+function remind(id) {
+  const e = EVT[id]; if (!e) return; const d = new Date(e.at), z = x => new Date(x).toISOString().replace(/[-:]|\.\d{3}/g, ''), day = e.day.replace(/-/g, ''), next = new Date(Date.parse(e.day + 'T12:00:00Z') + 864e5).toISOString().slice(0, 10).replace(/-/g, '');
+  const g = 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' + encodeURIComponent(e.title) + '&dates=' + (e.allDay ? day + '/' + next : z(d) + '/' + z(+d + 9e5)) + '&details=' + encodeURIComponent(e.text + '\n' + SITE + '/calendar.html');
+  const topic = e.kind === 'earnings' ? 'earnings' : e.kind === 'fed' ? 'fed' : e.kind === 'data' ? 'data' : '';
+  const s = sheet(`<h2 class="s">${esc(e.title)}</h2><p class="note">${e.allDay ? dayName(new Date(e.day + 'T12:00:00')) : dayName(d) + ', ' + hm(d) + ' your time'}</p><a class="btn go" href="${API}/api/event.ics?id=${encodeURIComponent(e.id)}" ${isIOS ? '' : 'download'}>${ico('cal', 20)}Add to my calendar</a><a class="btn" target="_blank" rel="noopener" href="${esc(g)}">Add to Google Calendar</a>${topic ? `<button type="button" class="btn" data-tgtopic="${topic}">${ico('tg', 20)}${topic === 'earnings' ? 'Send me earnings on Telegram' : topic === 'fed' ? 'Send me Fed news on Telegram' : 'Send me the number on Telegram'}</button>` : ''}<button type="button" class="link" data-close>Close</button>`, 'Reminder');
+  const b = $('[data-tgtopic]', s); if (b) b.onclick = () => toTelegram([topic], b);
+}
+document.addEventListener('click', e => { const b = e.target.closest && e.target.closest('[data-remind]'); if (b) remind(b.dataset.remind); });
+// buttons that send one topic to our Telegram bot
+document.addEventListener('click', e => { const b = e.target.closest && e.target.closest('[data-tgterms]'); if (b) toTelegram(b.dataset.tgterms.split('|'), b); });
+async function toTelegram(terms, btn) {
+  btn.disabled = true; try { const r = await fetch(API + '/api/follow-preset', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ terms }) }).then(x => x.json()); if (!r.url) throw 0; location.href = r.url; } catch { toast('Telegram could not be opened. Try again in a moment.'); } finally { btn.disabled = false; }
+}
+// times written by the page builder become the reader's own
+function localTimes(root = document) { for (const t of $$('time[data-w]', root)) { const d = new Date(t.dateTime), w = t.dataset.w; if (!isNaN(d)) t.textContent = w === 'when' ? when(t.dateTime) : w === 'hm' ? hm(d) + ' your time' : shortDay(d); } }
+const cdText = ms => { let s = Math.max(0, Math.floor(ms / 1000)); const d = Math.floor(s / 86400); s %= 86400; const t = pad(Math.floor(s / 3600)) + ':' + pad(Math.floor(s % 3600 / 60)) + ':' + pad(s % 60); return d ? `${d} ${d === 1 ? 'day' : 'days'} ${t}` : t; };
+// "15:30", for company results "before 15:30" or "after 22:00" (the exact minute is never known)
+function evTime(e) { const d = new Date(e.at); if (e.allDay) return e.kind === 'earnings' ? 'Any time' : 'All day'; if (e.kind !== 'earnings') return hm(d); const b = /^Before/.test(e.text), r = new Date(Math.round(+d / 9e5) * 9e5); return `<small>${b ? 'before' : 'after'}</small>${hm(r)}`; }
+
+const grow = el => seen($('.bars', el), () => requestAnimationFrame(() => $('.bars', el).classList.remove('wait')));
+
+// ---- language: as the phone or computer is set, until the reader picks another one. The words themselves are put in by tr.js
+const LANGS = {"en":"English","sk":"Slovenčina","cs":"Čeština","de":"Deutsch","es":"Español","fr":"Français","id":"Bahasa Indonesia","it":"Italiano","ja":"日本語","ko":"한국어","hu":"Magyar","nl":"Nederlands","pl":"Polski","pt":"Português","ro":"Română","tr":"Türkçe","uk":"Українська","vi":"Tiếng Việt"}, langNow = document.documentElement.dataset.tr || 'en';
+function setLang(l) { store.set('in_lang', l); try { for (const k of Object.keys(sessionStorage)) if (k.startsWith('n:')) sessionStorage.removeItem(k); } catch {} const u = new URL(location.href); if (!u.searchParams.has('lang')) return location.reload(); u.searchParams.delete('lang'); location.replace(u); }
+function openLang() {
+  const d = sheet(`<h2 class="s">Language</h2><p class="note">We write in English. Other languages are translated automatically.</p><div class="langs" translate="no">${Object.entries(LANGS).map(([k, n]) => `<button type="button" lang="${k}" data-l="${k}" aria-pressed="${k === langNow}">${ico('check', 20)}<span>${n}</span></button>`).join('')}</div><button type="button" class="link" data-close>Close</button>`, 'Language');
+  d.addEventListener('click', e => { const b = e.target.closest('[data-l]'); if (!b) return; if (b.dataset.l === langNow) d.close(); else setLang(b.dataset.l); });
+}
+for (const b of $$('[data-langs] span')) b.textContent = LANGS[langNow] || 'English';
+document.addEventListener('click', e => { const t = e.target.closest && e.target.closest('[data-langs],[data-lang-en],[data-trbar]'); if (!t) return; if (t.hasAttribute('data-langs')) openLang(); else if (t.hasAttribute('data-lang-en')) setLang('en'); else { store.set('in_trbar', 3); t.closest('.trbar').remove(); } });
+
+// ---- search
+function openSearch() {
+  const d = document.createElement('dialog'); d.className = 'find'; d.setAttribute('aria-label', 'Search headlines');
+  d.innerHTML = `<div class="in"><div class="top"><label class="field">${ico('search', 21)}<input type="search" placeholder="Search headlines" aria-label="Search headlines" autocomplete="off" enterkeyhint="search"></label><button type="button" class="ib" aria-label="Close search" data-close>${ico('x')}</button></div><div class="res" aria-live="polite"><p class="note" style="margin-bottom:12px">Try a company, a country or a topic.</p><div class="chips wrap">${['Nvidia', 'Bitcoin', 'Oil', 'China', 'Fed', 'Inflation', 'Tariffs'].map(x => `<button type="button" class="chip" data-q="${x}">${x}</button>`).join('')}</div></div></div>`;
+  document.body.append(d); d.showModal(); const inp = $('input', d), res = $('.res', d), start = res.innerHTML; inp.focus(); let t = 0, n = 0;
+  const run = async () => { const q = inp.value.trim(), my = ++n; if (q.length < 2) { res.innerHTML = start; return; } res.innerHTML = res.querySelector('.row') ? res.innerHTML : waitRows(4); try { const j = await get('/api/feed?limit=40&q=' + encodeURIComponent(q)); if (my !== n) return; res.innerHTML = j.data.length ? `<div class="rows">${j.data.map(i => rowHtml(i, false, false, shortDay)).join('')}</div>` : `<p class="empty">Nothing about “${esc(q)}” yet. Try a shorter word.</p>`; } catch { if (my === n) res.innerHTML = '<p class="empty">Search is not answering. Try again in a moment.</p>'; } };
+  inp.addEventListener('input', () => { clearTimeout(t); t = setTimeout(run, 260); }); inp.addEventListener('keydown', e => { if (e.key === 'Escape') { e.preventDefault(); d.close(); } if (e.key === 'Enter') { clearTimeout(t); run(); inp.blur(); } });
+  d.addEventListener('click', e => { if (e.target.closest('[data-close]')) d.close(); const q = e.target.closest('[data-q]'); if (q) { inp.value = q.dataset.q; run(); } }); d.addEventListener('close', () => d.remove());
+}
+
+document.addEventListener('click', e => {
+  const t = e.target.closest && e.target.closest('[data-theme-btn],[data-theme-set],[data-search]'); if (!t) return;
+  if (t.hasAttribute('data-search')) return openSearch();
+  if (t.dataset.themeSet) { const v = t.dataset.themeSet; if (v === 'auto') store.del('in_theme'); else store.set('in_theme', v); return setTheme(v === 'auto' ? (sys.matches ? 'light' : 'dark') : v, t); }
+  const to = theme() === 'light' ? 'dark' : 'light'; // back to what the phone says = follow the phone again
+  if (to === (sys.matches ? 'light' : 'dark')) store.del('in_theme'); else store.set('in_theme', to); setTheme(to, t);
+});
+document.addEventListener('keydown', e => { if (e.key === '/' && !/INPUT|TEXTAREA/.test(document.activeElement.tagName) && !$('dialog[open]')) { e.preventDefault(); openSearch(); } });
+// how often each page is opened: the path, the domain the reader came from and the language of the page. No cookies, nothing about the reader.
+if (COUNT && location.hostname === 'instantnews24.net' && !navigator.webdriver) try { const p = location.pathname.replace(/\.html$/, '') || '/', utm = (new URLSearchParams(location.search).get('utm_source') || '').slice(0, 40); let from = utm ? (utm.includes('.') ? utm : utm + '.utm') : ''; if (!from && document.referrer) { const h = new URL(document.referrer).hostname; if (h !== location.hostname) from = h; } const url = API + '/api/hit?p=' + encodeURIComponent(p) + (from ? '&r=' + encodeURIComponent(from) : '') + (langNow === 'en' ? '' : '&l=' + langNow); navigator.sendBeacon ? navigator.sendBeacon(url) : fetch(url, { method: 'POST', keepalive: true }); } catch {}
+localTimes(); try { sessionStorage.setItem('n:in', 1); } catch {}
+paintTheme(theme() || 'dark');
+if ($('.strip')) { loadMarkets(); every(loadMarkets, 6e4); }
