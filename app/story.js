@@ -6,7 +6,7 @@ const M = $('#main'), W = $('#where'), fresh = at => Date.now() - Date.parse(at)
 if (go) { $('#h').textContent = go.title; $('#kick').innerHTML = kick(go.kick, go.at); W.hidden = !go.geo && !(go.kick === 'Crypto' && fresh(go.at)); M.classList.add('known'); }
 // the page appears whole: until then only a grey outline, so nothing jumps while it loads
 const ready = () => { M.classList.remove('load', 'known'); M.removeAttribute('aria-busy'); const w = $('#wait'); if (w) w.remove(); };
-const li = (x, now) => { const d = new Date(x.at); return `<li${now ? ' class="now"' : ''}><time datetime="${x.at}">${dayNo(d) === dayNo(new Date()) ? hm(d) : shortDay(d) + `<small>${hm(d)}</small>`}</time>${now ? `<span>${esc(x.title)}</span>` : `<a href="${storyUrl(x.id)}" data-k="${esc(x.topic)}" data-at="${x.at}"${x.geo ? ' data-g' : ''}>${esc(x.title)}</a>`}</li>`; };
+const li = (x, now, off) => { const d = new Date(x.at); return `<li${now ? ' class="now"' : ''}${off ? ' hidden' : ''}><time datetime="${x.at}">${dayNo(d) === dayNo(new Date()) ? hm(d) : shortDay(d) + `<small>${hm(d)}</small>`}</time>${now ? `<span>${esc(x.title)}</span>` : `<a href="${storyUrl(x.id)}" data-k="${esc(x.topic)}" data-at="${x.at}"${x.geo ? ' data-g' : ''}>${esc(x.title)}</a>`}</li>`; };
 const fact = f => { const d = f.at && new Date(f.at); return `<div class="dl"><span>${d ? `<b style="margin-right:10px">${hm(d)}</b>` : ''}${esc(f.name)}${f.big && f.at ? ' <span class="tag">Big mover</span>' : ''}</span>${f.value ? `<b>${esc(f.value)}</b>` : f.at && f.note ? `<span style="color:var(--ink3);font-size:15px">${esc(f.note)}</span>` : '<b></b>'}${f.note && !f.at ? `<small>${/^[−+]/.test(f.note) ? `<span class="${f.note[0] === '−' ? 'down' : 'up'}">${esc(f.note)}</span> in a day` : esc(f.note)}</small>` : ''}</div>`; };
 function body(d) {
   const f = d.kind === 'economic' && (d.more || []).length ? [] : d.facts || [], t = d.text || [], h = d.heads || {};
@@ -19,9 +19,22 @@ function draw(j) {
   const land = (d.places || []).some(p => GEO[p]), price = !land && d.coins && fresh(d.at); if (!land && !price || /^(economic|brief|movers)$/.test(d.kind)) W.hidden = true; else if (!W.dataset.on) { W.dataset.on = 1; W.hidden = false; W.classList.toggle('bd', !land); if (!(land ? globe($('canvas', W), d.places) : board($('canvas', W), d))) W.hidden = true; }
   paintWhy(d.why, d.follow, d.ask);
   const m = d.more || []; $('#more').innerHTML = m.length ? (d.kind === 'economic' ? `<h2 class="s">The other numbers</h2><div class="lst">${m.map(x => { const k = x.title.lastIndexOf(': '); return `<div class="dl"><span>${esc(k > 0 ? x.title.slice(0, k) : x.title)}</span><b>${esc(k > 0 ? x.title.slice(k + 2) : '')}</b>${x.note ? `<small>${esc(x.note)}</small>` : ''}</div>`; }).join('')}</div>` : '') : '';
-  const past = [...(d.kind === 'economic' ? [] : m.map(x => ({ ...x, topic: d.topic }))), ...(d.past || [])], all = [...past, { ...d, now: 1 }].sort((a, b) => Date.parse(b.at) - Date.parse(a.at)); $('#past').innerHTML = past.length ? `<h2 class="s">The story so far</h2><ul class="past">${all.map(x => li(x, x.now)).join('')}</ul>` : '';
+  paintPast(d);
   if ((d.tickers || []).length) quotes(d.tickers); if (!$('#talk').children.length) seen($('.acts'), () => Talk.mount($('#talk'), 'n:' + id));
 }
+// newest first: the first lines, as far as one step behind this story, the older ones under a button (26 Dec, Marian missed where it all began)
+let whole = false;
+function paintPast(d) {
+  const past = [...(d.kind === 'economic' ? [] : (d.more || []).map(x => ({ ...x, topic: d.topic }))), ...(d.past || [])], all = [...past, { ...d, now: 1 }].sort((a, b) => Date.parse(b.at) - Date.parse(a.at));
+  const first = Math.max(6, all.findIndex(x => x.now) + 2), rest = all.length - first, some = rest > 1;
+  $('#past').innerHTML = past.length ? `<h2 class="s">The story so far</h2><ul class="past" id="tl">${all.map((x, i) => li(x, x.now, some && !whole && i >= first)).join('')}</ul>${some ? `<button type="button" class="btn quiet" id="older" aria-expanded="${whole}" aria-controls="tl">${whole ? 'Show less' : `<span>Show older headlines</span><span class="num">(${rest})</span>`}</button>` : ''}` : '';
+}
+$('#past').onclick = e => {
+  if (!e.target.closest('#older')) return; const from = $$('#tl li:not([hidden])').length; whole = !whole; paintPast(S);
+  if (!whole) { $('#older').focus({ preventScroll: true }); return $('#older').scrollIntoView({ block: 'center' }); }
+  const l = $$('#tl li').slice(from), a = $('a', l[0]); if (a) a.focus({ preventScroll: true });
+  if (!calm.matches) l.forEach((x, k) => x.animate([{ opacity: 0, transform: 'translateY(-8px)' }, { opacity: 1, transform: 'none' }], { duration: 260, delay: Math.min(k, 8) * 40, easing: 'cubic-bezier(.2,.8,.2,1)', fill: 'backwards' }));
+};
 let asked = 0;
 function paintWhy(why, follow, ask) {
   const b = $('#why'); let wait = 0; if (why) { b.hidden = false; b.innerHTML = `<h2 class="s">${S && (S.kind === 'brief' || S.kind === 'movers') ? 'In short' : 'Why it matters'}</h2><p style="font-size:17px;color:var(--ink2);text-wrap:pretty">${esc(why)}</p>`; }
