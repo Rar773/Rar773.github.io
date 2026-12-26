@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 16:16:34 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 20:48:14 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Lebanon&#x27;s Middle East Airlines cancels over 30 Sunday flights due to protests: airline</title>
+      <link>https://n.instantnews24.net/n/5500</link>
+      <guid isPermaLink="false">instantnews-5500</guid>
+      <pubDate>Sat, 26 Dec 2026 20:48:14 +0000</pubDate>
+      <category>other</category>
+      <description>Lebanon&#x27;s Middle East Airlines cancels over 30 Sunday flights due to protests: airline</description>
+    </item>
     <item>
       <title>Cyberattack hits Rogers, Canada&#x27;s second-largest telecom company, potentially exposing customers&#x27; names, addresses, emails, phone numbers and account numbers.</title>
       <link>https://n.instantnews24.net/n/5499</link>
@@ -415,14 +423,6 @@ Which round number comes next, $55,000 or $1,700? 👇</description>
       <pubDate>Fri, 25 Dec 2026 02:16:23 +0000</pubDate>
       <category>other</category>
       <description>US FDA: Ballerina Farm recalls tomato relish and chunky pear and apple sauce over botulism risk</description>
-    </item>
-    <item>
-      <title>Japan finmin katayama: hopes expanded jgb lineup for retail investors will broaden investor base</title>
-      <link>https://n.instantnews24.net/n/5440</link>
-      <guid isPermaLink="false">instantnews-5440</guid>
-      <pubDate>Fri, 25 Dec 2026 01:56:03 +0000</pubDate>
-      <category>other</category>
-      <description>Japan finmin katayama: hopes expanded jgb lineup for retail investors will broaden investor base</description>
     </item>
   </channel>
 </rss>
