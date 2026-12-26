@@ -4,7 +4,7 @@
 (() => {
   const root = document.documentElement, lang = root.dataset.tr, D = window.TR_DICT, open = () => { delete root.dataset.trwait; };
   if (!lang || !D) { delete root.dataset.tr; root.lang = 'en'; return open(); }
-  const API = 'https://bot-production-77f512be.up.railway.app', M = new Map(), P = [], SKIP = 'script,style,noscript,textarea,code,svg,[translate=no]', ATTR = ['aria-label', 'title', 'placeholder', 'alt'];
+  const API = 'https://bot-production-77f512be.up.railway.app', M = new Map(), P = [], SKIP = 'script,style,noscript,textarea,code,svg,[translate=no],[data-own]', ATTR = ['aria-label', 'title', 'placeholder', 'alt'];
 
   // ---- numbers, money, days and times as the reader writes them
   const DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
@@ -98,6 +98,9 @@
     for (const n of [...PART]) { if (!n.isConnected) { PART.delete(n); continue; } const s = SRC.get(n); OUT.delete(n); n.data = s; text(n); } for (const x of [...held]) x.isConnected ? 0 : held.delete(x); walk(root);
   }
   window.TR = { lang, add, norm: s => norm(s)[0], path: p => live.test(p) ? p + (p.includes('?') ? '&' : '?') + 'lang=' + lang : p, say: s => (tr(s) || { t: s }).t, sweep: () => walk(root) };
+
+  // a page that has its own address in this language (html[data-fix]) comes with its words in place; only what the scripts add still needs us
+  if (root.dataset.fix) { const w = document.createTreeWalker(root, 4); while (w.nextNode()) OUT.set(w.currentNode, w.currentNode.data); for (const e of document.querySelectorAll('[aria-label],[title],[placeholder],[alt]')) { const o = {}; for (const a of ATTR) if (e.hasAttribute(a)) o[a] = e.getAttribute(a); AT.set(e, o); } }
 
   // the reader sees that it is a translation and can go back to the original: a line on top of the first three pages, a note in the footer always
   const el = (tag, cls, html) => { const e = document.createElement(tag); e.className = cls; e.innerHTML = html; return e; }, hd = document.querySelector('.hd'), fm = document.querySelector('.foot .fmin');

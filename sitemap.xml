@@ -21,6 +21,8 @@
   <url><loc>https://instantnews24.net/week-ahead.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://instantnews24.net/about.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://instantnews24.net/more.html</loc><changefreq>monthly</changefreq><priority>0.3</priority></url>
+  <!-- NUMBERS:START -->
+  <!-- NUMBERS:END -->
   <!-- ARTICLES:START -->
   <url><loc>https://instantnews24.net/articles.html</loc><changefreq>hourly</changefreq><priority>0.9</priority></url>
   <url><loc>https://instantnews24.net/articles/airstrike-hits-fuel-ship-at-yemens-ras-isa-port-houthi-side-says-two-50.html</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
