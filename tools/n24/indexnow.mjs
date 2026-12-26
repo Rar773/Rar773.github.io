@@ -6,7 +6,7 @@ import { existsSync, readFileSync } from 'node:fs';
 const KEY = '774d9a7f6b56b4d1a07d26c4643bd77b', HOST = 'instantnews24.net';
 const urls = process.argv.includes('all') ? [...readFileSync('sitemap.xml', 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1])
   : (() => { const l = execSync('git diff --name-status HEAD~1 HEAD', { encoding: 'utf8' }).split('\n'), fresh = l.filter(x => /^A\t(?:articles|data|ticker|(?:[a-z]{2}\/)?numbers)\/.+\.html$/.test(x)), better = l.filter(x => /^M\t(?:[a-z]{2}\/)?numbers\/.+\.html$/.test(x)); // a new result changes a few pages; a new look changes all of them, that is no news
-    return [...fresh, ...(better.length <= 90 ? better : [])].map(x => `https://${HOST}/${x.slice(2).replace(/index\.html$/, '')}`); })();
+    return [...fresh, ...(better.length <= 90 ? better : [])].map(x => `https://${HOST}/${x.slice(2).replace(/(^|\/)index\.html$/, '$1')}`); })();
 if (!urls.length || !existsSync(`${KEY}.txt`)) process.exit(0);
 await new Promise(r => setTimeout(r, process.argv.includes('now') ? 0 : 75_000)); // GitHub Pages needs about a minute until the new pages are there
 const r = await fetch('https://api.indexnow.org/indexnow', { method: 'POST', headers: { 'content-type': 'application/json; charset=utf-8' }, body: JSON.stringify({ host: HOST, key: KEY, keyLocation: `https://${HOST}/${KEY}.txt`, urlList: urls.slice(0, 1000) }) });
