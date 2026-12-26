@@ -1,0 +1,114 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//InstantNews//numbers//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Locuri de muncă vacante în SUA (JOLTS)
+BEGIN:VEVENT
+UID:jolts-2027-01-05@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270105T150000Z
+DTEND:20270105T151500Z
+SUMMARY:Locuri de muncă vacante în SUA (JOLTS)
+DESCRIPTION:Noiembrie 2026
+URL:https://instantnews24.net/ro/numbers/us-job-openings-jolts.html
+END:VEVENT
+BEGIN:VEVENT
+UID:jolts-2027-02-02@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270202T150000Z
+DTEND:20270202T151500Z
+SUMMARY:Locuri de muncă vacante în SUA (JOLTS)
+DESCRIPTION:Decembrie 2026
+URL:https://instantnews24.net/ro/numbers/us-job-openings-jolts.html
+END:VEVENT
+BEGIN:VEVENT
+UID:jolts-2027-03-09@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270309T150000Z
+DTEND:20270309T151500Z
+SUMMARY:Locuri de muncă vacante în SUA (JOLTS)
+DESCRIPTION:Ianuarie 2027
+URL:https://instantnews24.net/ro/numbers/us-job-openings-jolts.html
+END:VEVENT
+BEGIN:VEVENT
+UID:jolts-2027-03-30@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270330T140000Z
+DTEND:20270330T141500Z
+SUMMARY:Locuri de muncă vacante în SUA (JOLTS)
+DESCRIPTION:Februarie 2027
+URL:https://instantnews24.net/ro/numbers/us-job-openings-jolts.html
+END:VEVENT
+BEGIN:VEVENT
+UID:jolts-2027-05-04@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270504T140000Z
+DTEND:20270504T141500Z
+SUMMARY:Locuri de muncă vacante în SUA (JOLTS)
+DESCRIPTION:Martie 2027
+URL:https://instantnews24.net/ro/numbers/us-job-openings-jolts.html
+END:VEVENT
+BEGIN:VEVENT
+UID:jolts-2027-06-02@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270602T140000Z
+DTEND:20270602T141500Z
+SUMMARY:Locuri de muncă vacante în SUA (JOLTS)
+DESCRIPTION:Aprilie 2027
+URL:https://instantnews24.net/ro/numbers/us-job-openings-jolts.html
+END:VEVENT
+BEGIN:VEVENT
+UID:jolts-2027-06-29@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270629T140000Z
+DTEND:20270629T141500Z
+SUMMARY:Locuri de muncă vacante în SUA (JOLTS)
+DESCRIPTION:Mai 2027
+URL:https://instantnews24.net/ro/numbers/us-job-openings-jolts.html
+END:VEVENT
+BEGIN:VEVENT
+UID:jolts-2027-08-03@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270803T140000Z
+DTEND:20270803T141500Z
+SUMMARY:Locuri de muncă vacante în SUA (JOLTS)
+DESCRIPTION:Iunie 2027
+URL:https://instantnews24.net/ro/numbers/us-job-openings-jolts.html
+END:VEVENT
+BEGIN:VEVENT
+UID:jolts-2027-08-31@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270831T140000Z
+DTEND:20270831T141500Z
+SUMMARY:Locuri de muncă vacante în SUA (JOLTS)
+DESCRIPTION:Iulie 2027
+URL:https://instantnews24.net/ro/numbers/us-job-openings-jolts.html
+END:VEVENT
+BEGIN:VEVENT
+UID:jolts-2027-10-05@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20271005T140000Z
+DTEND:20271005T141500Z
+SUMMARY:Locuri de muncă vacante în SUA (JOLTS)
+DESCRIPTION:August 2027
+URL:https://instantnews24.net/ro/numbers/us-job-openings-jolts.html
+END:VEVENT
+BEGIN:VEVENT
+UID:jolts-2027-11-02@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20271102T140000Z
+DTEND:20271102T141500Z
+SUMMARY:Locuri de muncă vacante în SUA (JOLTS)
+DESCRIPTION:Septembrie 2027
+URL:https://instantnews24.net/ro/numbers/us-job-openings-jolts.html
+END:VEVENT
+BEGIN:VEVENT
+UID:jolts-2027-12-01@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20271201T150000Z
+DTEND:20271201T151500Z
+SUMMARY:Locuri de muncă vacante în SUA (JOLTS)
+DESCRIPTION:Octombrie 2027
+URL:https://instantnews24.net/ro/numbers/us-job-openings-jolts.html
+END:VEVENT
+END:VCALENDAR

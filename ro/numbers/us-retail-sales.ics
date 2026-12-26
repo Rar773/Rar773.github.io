@@ -1,0 +1,114 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//InstantNews//numbers//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Vânzările cu amănuntul din SUA
+BEGIN:VEVENT
+UID:retail-2027-01-15@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270115T133000Z
+DTEND:20270115T134500Z
+SUMMARY:Vânzările cu amănuntul din SUA
+DESCRIPTION:Decembrie 2026
+URL:https://instantnews24.net/ro/numbers/us-retail-sales.html
+END:VEVENT
+BEGIN:VEVENT
+UID:retail-2027-02-17@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270217T133000Z
+DTEND:20270217T134500Z
+SUMMARY:Vânzările cu amănuntul din SUA
+DESCRIPTION:Ianuarie 2027
+URL:https://instantnews24.net/ro/numbers/us-retail-sales.html
+END:VEVENT
+BEGIN:VEVENT
+UID:retail-2027-03-16@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270316T123000Z
+DTEND:20270316T124500Z
+SUMMARY:Vânzările cu amănuntul din SUA
+DESCRIPTION:Februarie 2027
+URL:https://instantnews24.net/ro/numbers/us-retail-sales.html
+END:VEVENT
+BEGIN:VEVENT
+UID:retail-2027-04-16@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270416T123000Z
+DTEND:20270416T124500Z
+SUMMARY:Vânzările cu amănuntul din SUA
+DESCRIPTION:Martie 2027
+URL:https://instantnews24.net/ro/numbers/us-retail-sales.html
+END:VEVENT
+BEGIN:VEVENT
+UID:retail-2027-05-14@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270514T123000Z
+DTEND:20270514T124500Z
+SUMMARY:Vânzările cu amănuntul din SUA
+DESCRIPTION:Aprilie 2027
+URL:https://instantnews24.net/ro/numbers/us-retail-sales.html
+END:VEVENT
+BEGIN:VEVENT
+UID:retail-2027-06-16@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270616T123000Z
+DTEND:20270616T124500Z
+SUMMARY:Vânzările cu amănuntul din SUA
+DESCRIPTION:Mai 2027
+URL:https://instantnews24.net/ro/numbers/us-retail-sales.html
+END:VEVENT
+BEGIN:VEVENT
+UID:retail-2027-07-16@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270716T123000Z
+DTEND:20270716T124500Z
+SUMMARY:Vânzările cu amănuntul din SUA
+DESCRIPTION:Iunie 2027
+URL:https://instantnews24.net/ro/numbers/us-retail-sales.html
+END:VEVENT
+BEGIN:VEVENT
+UID:retail-2027-08-16@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270816T123000Z
+DTEND:20270816T124500Z
+SUMMARY:Vânzările cu amănuntul din SUA
+DESCRIPTION:Iulie 2027
+URL:https://instantnews24.net/ro/numbers/us-retail-sales.html
+END:VEVENT
+BEGIN:VEVENT
+UID:retail-2027-09-16@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270916T123000Z
+DTEND:20270916T124500Z
+SUMMARY:Vânzările cu amănuntul din SUA
+DESCRIPTION:August 2027
+URL:https://instantnews24.net/ro/numbers/us-retail-sales.html
+END:VEVENT
+BEGIN:VEVENT
+UID:retail-2027-10-15@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20271015T123000Z
+DTEND:20271015T124500Z
+SUMMARY:Vânzările cu amănuntul din SUA
+DESCRIPTION:Septembrie 2027
+URL:https://instantnews24.net/ro/numbers/us-retail-sales.html
+END:VEVENT
+BEGIN:VEVENT
+UID:retail-2027-11-16@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20271116T133000Z
+DTEND:20271116T134500Z
+SUMMARY:Vânzările cu amănuntul din SUA
+DESCRIPTION:Octombrie 2027
+URL:https://instantnews24.net/ro/numbers/us-retail-sales.html
+END:VEVENT
+BEGIN:VEVENT
+UID:retail-2027-12-15@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20271215T133000Z
+DTEND:20271215T134500Z
+SUMMARY:Vânzările cu amănuntul din SUA
+DESCRIPTION:Noiembrie 2027
+URL:https://instantnews24.net/ro/numbers/us-retail-sales.html
+END:VEVENT
+END:VCALENDAR

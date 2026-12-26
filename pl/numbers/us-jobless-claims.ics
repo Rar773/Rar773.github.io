@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//InstantNews//numbers//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Wnioski o zasiłek w USA
+BEGIN:VEVENT
+UID:claims-2026-12-31@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20261231T133000Z
+DTEND:20261231T134500Z
+SUMMARY:Wnioski o zasiłek w USA
+DESCRIPTION:Tydzień do 26 grudnia 2026
+URL:https://instantnews24.net/pl/numbers/us-jobless-claims.html
+END:VEVENT
+BEGIN:VEVENT
+UID:claims-2027-01-07@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270107T133000Z
+DTEND:20270107T134500Z
+SUMMARY:Wnioski o zasiłek w USA
+DESCRIPTION:Tydzień do 2 stycznia 2027
+URL:https://instantnews24.net/pl/numbers/us-jobless-claims.html
+END:VEVENT
+BEGIN:VEVENT
+UID:claims-2027-01-14@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270114T133000Z
+DTEND:20270114T134500Z
+SUMMARY:Wnioski o zasiłek w USA
+DESCRIPTION:Tydzień do 9 stycznia 2027
+URL:https://instantnews24.net/pl/numbers/us-jobless-claims.html
+END:VEVENT
+BEGIN:VEVENT
+UID:claims-2027-01-21@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270121T133000Z
+DTEND:20270121T134500Z
+SUMMARY:Wnioski o zasiłek w USA
+DESCRIPTION:Tydzień do 16 stycznia 2027
+URL:https://instantnews24.net/pl/numbers/us-jobless-claims.html
+END:VEVENT
+BEGIN:VEVENT
+UID:claims-2027-01-28@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270128T133000Z
+DTEND:20270128T134500Z
+SUMMARY:Wnioski o zasiłek w USA
+DESCRIPTION:Tydzień do 23 stycznia 2027
+URL:https://instantnews24.net/pl/numbers/us-jobless-claims.html
+END:VEVENT
+BEGIN:VEVENT
+UID:claims-2027-02-04@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270204T133000Z
+DTEND:20270204T134500Z
+SUMMARY:Wnioski o zasiłek w USA
+DESCRIPTION:Tydzień do 30 stycznia 2027
+URL:https://instantnews24.net/pl/numbers/us-jobless-claims.html
+END:VEVENT
+BEGIN:VEVENT
+UID:claims-2027-02-11@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270211T133000Z
+DTEND:20270211T134500Z
+SUMMARY:Wnioski o zasiłek w USA
+DESCRIPTION:Tydzień do 6 lutego 2027
+URL:https://instantnews24.net/pl/numbers/us-jobless-claims.html
+END:VEVENT
+BEGIN:VEVENT
+UID:claims-2027-02-18@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270218T133000Z
+DTEND:20270218T134500Z
+SUMMARY:Wnioski o zasiłek w USA
+DESCRIPTION:Tydzień do 13 lutego 2027
+URL:https://instantnews24.net/pl/numbers/us-jobless-claims.html
+END:VEVENT
+END:VCALENDAR
