@@ -85,10 +85,13 @@
   function ask(s) { if (missing || asked.has(s) || s.length > 1500) return; need.add(s); clearTimeout(timer); timer = setTimeout(send, 120); }
   async function send() {
     const l = []; let n = 0; for (const s of need) { if (l.length >= 40 || n > 9000) break; l.push(s); n += s.length; need.delete(s); asked.add(s); } if (!l.length) return; if (need.size) timer = setTimeout(send, 50);
-    busy++; if (l.length > 2) root.dataset.trbusy = ''; try { const j = await fetch(API + '/api/tr', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ lang, texts: l }) }).then(r => r.json()); if (j && j.tr) add(j.tr); } catch {} if (!--busy) delete root.dataset.trbusy;
+    busy++; if (l.length > 2) root.dataset.trbusy = '';
+    // the server answers with what is ready, from the top of the page down; we ask again for the rest
+    let left = l; try { for (let i = 0; i < 14 && left.length; i++) { const j = await fetch(API + '/api/tr', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ lang, texts: left }) }).then(r => r.json()); if (!j || !j.tr) break; add(j.tr); delete root.dataset.trbusy; if (!j.more) break; left = left.filter(s => j.tr[s] == null); } } catch {}
+    if (!--busy) delete root.dataset.trbusy;
   }
   function add(map) {
-    let fresh = 0; for (const k in map) { const s = tidy(k); if (M.get(s) !== map[k]) { M.set(s, map[k]); cache.delete(s); fresh++; } } if (!fresh || !root.dataset.tron) return;
+    let fresh = 0; for (const k in map) { const s = tidy(k); if (M.get(s) !== map[k]) { M.set(s, map[k]); cache.delete(s); fresh++; } } if (!fresh || root.dataset.tron == null) return;
     for (const n of [...PART]) { if (!n.isConnected) { PART.delete(n); continue; } const s = SRC.get(n); OUT.delete(n); n.data = s; text(n); } for (const x of [...held]) x.isConnected ? 0 : held.delete(x); walk(root);
   }
   window.TR = { lang, add, norm: s => norm(s)[0], path: p => live.test(p) ? p + (p.includes('?') ? '&' : '?') + 'lang=' + lang : p, say: s => (tr(s) || { t: s }).t, sweep: () => walk(root) };
