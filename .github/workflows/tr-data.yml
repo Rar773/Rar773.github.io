@@ -1,0 +1,30 @@
+# The texts of the website in other languages: brings the finished dictionaries from the bot to the branch tr-data (run on demand).
+# They are checked by hand before they go into the source of the website (branch web-new, folder tr).
+name: tr-data
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/tr-data.yml"]
+permissions:
+  contents: write
+concurrency: tr-data
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Fetch the dictionaries
+        run: |
+          mkdir out
+          for l in sk cs de es fr id it ja ko hu nl pl pt ro tr uk vi; do
+            curl -fsS --retry 3 -m 40 -A 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 Version/27.2 Mobile/15E148 Safari/604.1' "https://bot-production-77f512be.up.railway.app/api/i18n?lang=$l&prev=1&all=1" -o "out/$l.json"
+          done
+          ls -la out
+      - name: Save to the branch tr-data
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cd out && git init -q -b tr-data && git add -A
+          git -c user.name=instantnews-tr -c user.email=articles-bot@users.noreply.github.com commit -qm "dictionaries $(date -u +%FT%TZ)"
+          git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" tr-data
