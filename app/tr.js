@@ -45,7 +45,7 @@
   const cache = new Map(), need = new Set(), asked = new Set(); let missing = window.TR_MISS;
   const words = s => (s.replace(/<[^>]*>|\{[^}]*\}/g, ' ').match(/[A-Za-z][A-Za-z'’-]+/g) || []).length;
   function tr(s) { // → { t: the text, part: some words inside are still English } or null
-    if (cache.has(s)) return cache.get(s); let r = null; const x = M.get(s) ?? D[s], later = [];
+    if (cache.has(s)) return cache.get(s); let r = null; const x = D[s] ?? M.get(s), later = []; // the words of the page were checked, so they go first
     let g; if (x != null) r = { t: x }; else if (g = s.match(RANGE)) r = { t: range(g) }; else {
       const [k, v] = norm(s); if (v.length && D[k] != null) r = { t: fill(D[k], v) }; else if (v.length && !/[A-Za-z]/.test(k.replace(/<[^>]*>/g, ''))) r = { t: fill(k, v) };
       else for (const [rx, w, out, , safe, bare] of P) { const m = k.match(rx); if (!m) continue; let part = false, odd = false; const t = out.replace(/\{[wu]\d\}/g, y => { const p = m[w.indexOf(y) + 1]; if (y[1] === 'u') return raw(p, v); if (/^\{\d+\}$/.test(p)) return p; const q = raw(p, v); if (DAYS.includes(q)) return weekday(q); const z = q === s ? null : tr(q); if (z) { part ||= z.part; return z.t; } if (bare ? !INDEX.test(q) : words(q) && !NAME.test(q)) { if (!safe) odd = true; else { part = true; if (words(q) > 1) later.push(q); } } return q; }); if (odd) { later.length = 0; continue; } later.forEach(ask); r = { t: fill(t, v), part }; break; }
@@ -84,7 +84,7 @@
   function miss(s, n) { const e = n.parentElement; if (missing) missing.push(['text', s, spot(e)]); if (words(s) > 1 && e && e.closest('main,dialog,title') && !e.closest('.pick,.chip')) ask(s); }
 
   // ---- words the page does not know: our server translates them, but only texts of our own news and pages
-  let timer = 0, busy = 0; const PROSE = '.art p,.art li,.legal p,.legal li', live = /^\/api\/(?:top|feed|story|story-why|coming|five|articles|fed|brief)\b/;
+  let timer = 0, busy = 0; const PROSE = '.art p,.art li,.legal p,.legal li', live = /^\/api\/(?:top|feed|story|story-why|coming|five|articles|fed|brief|why)\b/;
   function ask(s) { if (missing || asked.has(s) || s.length > 1500) return; need.add(s); clearTimeout(timer); timer = setTimeout(send, 120); }
   async function send() {
     const l = []; let n = 0; for (const s of need) { if (l.length >= 40 || n > 9000) break; l.push(s); n += s.length; need.delete(s); asked.add(s); } if (!l.length) return; if (need.size) timer = setTimeout(send, 50);
@@ -108,6 +108,7 @@
   const bar = seen < 3 && el('section', 'trbar', '<p>Translated automatically. <button type="button" data-lang-en>Show the original</button></p><button type="button" class="x" data-trbar aria-label="Hide this line"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>'); if (hd && bar) { bar.setAttribute('aria-label', 'Language'); hd.after(bar); }
   if (fm) fm.before(el('span', 'trnote', 'Translated automatically. If something reads differently, the English original counts.'));
 
+  for (const p of document.querySelectorAll('[data-lpic]')) for (const e of p.children) { const a = e.srcset ? 'srcset' : 'src'; e.setAttribute(a, e.getAttribute(a).replace('/en', '/' + lang)); } // pictures of the panel exist in every language
   walk(root); root.dataset.tron = ''; open();
   new MutationObserver(l => { for (const m of l) if (m.type === 'childList') { if (!m.addedNodes.length) continue; const t = m.target; if (t.nodeType === 1 && t.isConnected && mixed(t) && !t.closest(SKIP) && unit(t) && !held.has(t) && !inner(t).some(n => OUT.get(n) === n.data)) held.add(t); for (const n of m.addedNodes) if (n.isConnected && !(t.nodeType === 1 && held.has(t))) walk(n); } else if (m.type === 'characterData') { const p = m.target.parentElement; if (p && !p.closest(SKIP)) text(m.target); } else attr(m.target, m.attributeName); }).observe(root, { subtree: true, childList: true, characterData: true, attributes: true, attributeFilter: ATTR });
 })();
