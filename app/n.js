@@ -160,7 +160,7 @@ function paintStrip(m) {
 async function loadMarkets() { await show('/api/markets', j => { MKT = j.data; paintStrip(MKT); mktSubs.forEach(f => f(MKT)); }); }
 
 // ---- what the reader follows (the same list as on the watchlist page, plus topics and words)
-const TOPICS = { fed: 'Fed', data: 'US data', oil: 'Oil', crypto: 'Crypto', earnings: 'Earnings', geopolitics: 'World politics', moves: 'Sharp moves', alerts: 'Big news', brief: 'Morning brief', movers: 'Movers before the open' };
+const TOPICS = { fed: 'Fed', data: 'US data', oil: 'Oil', crypto: 'Crypto', earnings: 'Earnings', geopolitics: 'World politics', moves: 'Sharp moves', alerts: 'Big news', brief: 'Morning brief', movers: 'Movers before the open', imbalance: 'MOO and MOC' };
 const COINS = new Set(['BTC', 'ETH', 'SOL', 'XRP', 'DOGE', 'BNB']);
 const Picks = {
   get() { const t = store.get('in_watchlist', []), w = store.get('in_topics', []); return [...(Array.isArray(t) ? t : []).filter(x => /^[A-Z]{1,5}$/.test(x)).map(x => '$' + x), ...(Array.isArray(w) ? w : []).filter(x => typeof x === 'string' && x)]; },
