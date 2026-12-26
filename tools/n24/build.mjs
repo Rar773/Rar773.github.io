@@ -29,7 +29,7 @@ async function each(list, fn, n = 4) { const out = []; let k = 0; await Promise.
 // ---- the functions the browser uses too; here a time is a plain date that the browser turns into the reader's own time
 const app = read('app/n.js'), shared = app.match(/\/\*shared:start\*\/([\s\S]*?)\/\*shared:end\*\//)[1], V = read('app/frame-news-article.html').match(/n\.css\?v=(\d+)/)[1];
 const NY = 'America/New_York', mark = (iso, w) => `<time datetime="${iso}" data-w="${w}">${new Date(iso).toLocaleDateString('en-US', { timeZone: NY, month: 'short', day: 'numeric' })}</time>`;
-const H = new Function('BASE', 'SHARE', 'when', shared + '\nreturn { esc, ico, chg, dir, NAMES, clear, quo, CAT, artUrl, artImg, picHtml, ordersHtml, ordersTitle, orderWords, nyDate, nyDay, crumbHtml, articleHtml, erRow, storyUrl };')(BASE, SHARE, iso => mark(iso, 'when'));
+const H = new Function('BASE', 'SHARE', 'when', shared + '\nreturn { esc, ico, chg, dir, NAMES, clear, quo, CAT, artUrl, artImg, picHtml, ordersHtml, ordersTitle, orderWords, bellDays, bellSum, bellRows, nyDate, nyDay, crumbHtml, articleHtml, erRow, storyUrl };')(BASE, SHARE, iso => mark(iso, 'when'));
 const { esc, ico, chg, dir, NAMES, quo, nyDate, nyDay, crumbHtml, storyUrl } = H;
 // search results show about 155 characters: a whole sentence when one fits, otherwise whole words
 function clip(t, n = 156) { t = String(t || '').replace(/\s+/g, ' ').trim(); if (t.length <= n) return t; const ends = [...t.slice(0, n + 1).matchAll(/[.!?](?= )/g)].map(m => m.index + 1).filter(i => i >= 80); return ends.length ? t.slice(0, ends.at(-1)) : t.slice(0, n - 1).replace(/[\s,;:–—-]+\S*$/, '') + '…'; }
@@ -163,11 +163,23 @@ async function days() {
   sitemap.DATA = [loc('data/', '', '0.6', 'daily'), ...I.map(d => loc(`data/imbalance/${d}.html`, d, '0.5')), ...E.map(d => loc(`data/us-economic/${d}.html`, d, '0.5'))];
   return `${I.length} days of orders, ${E.length} days of numbers`;
 }
+// ---------------------------------------------------------------- orders at the bell: the last session stands in the page itself, so that search
+// engines and readers without scripts see today's numbers and not an empty frame (people look for "MOC imbalance today")
+let bellDay = '';
+async function bell() {
+  const all = (await get('/api/imbalances?limit=200')).data || [], r = all.find(x => x.type === 'MOC'); if (!r) return 'orders not ready, the page stays';
+  const d = nyDay(r.created_at), s = H.bellSum, day = o => nyDate(r.created_at, o), full = v => v == null ? 'no number' : (v < 0 ? '−' : '+') + '$' + (Math.abs(v) >= 1000 ? (Math.abs(v) / 1000).toFixed(1) + ' billion' : Math.abs(v) + ' million');
+  let h = read('moo-moc.html'); h = swap(h, 'BELL', `<h2 style="font-size:20px" id="oh">${esc(H.ordersTitle(r))}</h2><p class="kick" id="ot"><time datetime="${r.created_at}">${day({ weekday: 'long', month: 'long', day: 'numeric' })}, ${new Date(r.created_at).toLocaleTimeString('en-US', { timeZone: NY, hour: 'numeric', minute: '2-digit' })} in New York</time></p><div id="ob" style="min-height:116px">${H.ordersHtml(r)}</div><div class="say" id="os"><p>${esc(H.orderWords(r))}</p></div>`);
+  h = swap(h, 'BELLDAYS', H.bellRows(H.bellDays(all).slice(0, 20)));
+  const title = esc(`MOC imbalance today: S&P 500 ${s(r.sp500)}, Nasdaq ${s(r.nasdaq)} (${day({ month: 'short', day: 'numeric' })}) | InstantNews`), desc = esc(`Market on Close imbalance on ${day()}: S&P 500 ${full(r.sp500)}, Nasdaq 100 ${full(r.nasdaq)}, Dow 30 ${full(r.dow30)}, Mag 7 ${full(r.mag7)}. Every past day, MOO too.`);
+  h = h.replace(/<title>[^<]*<\/title>/, () => `<title>${title}</title>`).replace(/(<meta (?:property="og:title"|name="twitter:title") content=")[^"]*/g, (_, a) => a + title).replace(/(<meta (?:name="description"|property="og:description"|name="twitter:description") content=")[^"]*/g, (_, a) => a + desc);
+  write('moo-moc.html', h); bellDay = nyDay(all[0].created_at); return `orders of ${d}`;
+}
 const LI = { cal: '<path d="M4 6h16v14H4z"/><path d="M4 10.5h16M8.5 3.5v4M15.5 3.5v4"/>', clock: '<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>' };
 const lrow = (h, t, s, i) => `<a class="lrow" href="${BASE}${h}"><svg class="i" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">${LI[i]}</svg><span><b>${t}</b><small>${s}</small></span>${ico('right', 20)}</a>`;
 
 const said = []; let bad = 0;
-for (const [n, f] of [['articles', articles], ['tickers', tickers], ['results', results], ['days', days]]) try { said.push(await f()); } catch (e) { bad++; problems.push(`${n}: ${e.stack || e}`); }
-if (LIVE && !bad) { let s = read('sitemap.xml'); for (const k in sitemap) s = swap(s, k, '\n' + sitemap[k].join('\n') + '\n  '); write('sitemap.xml', s); }
+for (const [n, f] of [['articles', articles], ['tickers', tickers], ['results', results], ['days', days], ['orders', bell]]) try { said.push(await f()); } catch (e) { bad++; problems.push(`${n}: ${e.stack || e}`); }
+if (LIVE && !bad) { let s = read('sitemap.xml'); for (const k in sitemap) s = swap(s, k, '\n' + sitemap[k].join('\n') + '\n  '); if (bellDay) s = s.replace(/(\/moo-moc\.html<\/loc>)(?:<lastmod>[^<]*<\/lastmod>)?/, `$1<lastmod>${bellDay}</lastmod>`); write('sitemap.xml', s); }
 console.log(`${said.join(', ')} | changed: ${changed.length ? changed.length > 12 ? changed.length + ' files' : changed.join(', ') : 'nothing'}`); for (const p of problems) console.log('::warning::' + String(p).slice(0, 400));
 process.exit(bad ? 1 : 0);
