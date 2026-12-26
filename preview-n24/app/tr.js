@@ -48,7 +48,7 @@
     if (cache.has(s)) return cache.get(s); let r = null; const x = M.get(s) ?? D[s], later = [];
     let g; if (x != null) r = { t: x }; else if (g = s.match(RANGE)) r = { t: range(g) }; else {
       const [k, v] = norm(s); if (v.length && D[k] != null) r = { t: fill(D[k], v) }; else if (v.length && !/[A-Za-z]/.test(k.replace(/<[^>]*>/g, ''))) r = { t: fill(k, v) };
-      else for (const [rx, w, out, , safe, bare] of P) { const m = k.match(rx); if (!m) continue; let part = false, odd = false; const t = out.replace(/\{[wu]\d\}/g, y => { const p = m[w.indexOf(y) + 1]; if (y[1] === 'u') return raw(p, v); const q = raw(p, v), z = q === s ? null : tr(q); if (z) { part ||= z.part; return z.t; } if (bare ? !INDEX.test(q) : words(q) && !NAME.test(q)) { if (!safe) odd = true; else { part = true; if (words(q) > 1) later.push(q); } } return q; }); if (odd) { later.length = 0; continue; } later.forEach(ask); r = { t: fill(t, v), part }; break; }
+      else for (const [rx, w, out, , safe, bare] of P) { const m = k.match(rx); if (!m) continue; let part = false, odd = false; const t = out.replace(/\{[wu]\d\}/g, y => { const p = m[w.indexOf(y) + 1]; if (y[1] === 'u') return raw(p, v); if (/^\{\d+\}$/.test(p)) return p; const q = raw(p, v), z = q === s ? null : tr(q); if (z) { part ||= z.part; return z.t; } if (bare ? !INDEX.test(q) : words(q) && !NAME.test(q)) { if (!safe) odd = true; else { part = true; if (words(q) > 1) later.push(q); } } return q; }); if (odd) { later.length = 0; continue; } later.forEach(ask); r = { t: fill(t, v), part }; break; }
     }
     if (r && /^[A-Z]/.test(s) && /^\p{Ll}/u.test(r.t)) r.t = r.t[0].toLocaleUpperCase(lang) + r.t.slice(1); // a sentence begins with a big letter if the English one does
     if (r) r.t = firm(r.t);
