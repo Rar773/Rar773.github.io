@@ -1,0 +1,106 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//InstantNews//numbers//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Lịch nghỉ lễ chứng khoán Mỹ 2027
+BEGIN:VEVENT
+UID:closed-2027-01-01@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Chứng khoán Mỹ nghỉ giao dịch: Tết Dương lịch
+URL:https://instantnews24.net/vi/numbers/us-stock-market-holidays-2027.htm
+ l
+END:VEVENT
+BEGIN:VEVENT
+UID:closed-2027-01-18@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Chứng khoán Mỹ nghỉ giao dịch: Ngày Martin Luther King J
+ r.
+URL:https://instantnews24.net/vi/numbers/us-stock-market-holidays-2027.htm
+ l
+END:VEVENT
+BEGIN:VEVENT
+UID:closed-2027-02-15@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Chứng khoán Mỹ nghỉ giao dịch: Ngày Tổng thống
+URL:https://instantnews24.net/vi/numbers/us-stock-market-holidays-2027.htm
+ l
+END:VEVENT
+BEGIN:VEVENT
+UID:closed-2027-03-26@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Chứng khoán Mỹ nghỉ giao dịch: Thứ Sáu Tuần Thánh
+URL:https://instantnews24.net/vi/numbers/us-stock-market-holidays-2027.htm
+ l
+END:VEVENT
+BEGIN:VEVENT
+UID:closed-2027-05-31@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Chứng khoán Mỹ nghỉ giao dịch: Ngày Tưởng niệm
+URL:https://instantnews24.net/vi/numbers/us-stock-market-holidays-2027.htm
+ l
+END:VEVENT
+BEGIN:VEVENT
+UID:closed-2027-06-18@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:Chứng khoán Mỹ nghỉ giao dịch: Ngày Juneteenth
+URL:https://instantnews24.net/vi/numbers/us-stock-market-holidays-2027.htm
+ l
+END:VEVENT
+BEGIN:VEVENT
+UID:closed-2027-07-05@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:Chứng khoán Mỹ nghỉ giao dịch: Ngày Độc lập
+URL:https://instantnews24.net/vi/numbers/us-stock-market-holidays-2027.htm
+ l
+END:VEVENT
+BEGIN:VEVENT
+UID:closed-2027-09-06@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+SUMMARY:Chứng khoán Mỹ nghỉ giao dịch: Ngày Lao động
+URL:https://instantnews24.net/vi/numbers/us-stock-market-holidays-2027.htm
+ l
+END:VEVENT
+BEGIN:VEVENT
+UID:closed-2027-11-25@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY:Chứng khoán Mỹ nghỉ giao dịch: Lễ Tạ ơn
+URL:https://instantnews24.net/vi/numbers/us-stock-market-holidays-2027.htm
+ l
+END:VEVENT
+BEGIN:VEVENT
+UID:closed-2027-11-26@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
+SUMMARY:Chứng khoán Mỹ đóng cửa sớm: Ngày sau Lễ Tạ ơn
+URL:https://instantnews24.net/vi/numbers/us-stock-market-holidays-2027.htm
+ l
+END:VEVENT
+BEGIN:VEVENT
+UID:closed-2027-12-24@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:Chứng khoán Mỹ nghỉ giao dịch: Lễ Giáng sinh
+URL:https://instantnews24.net/vi/numbers/us-stock-market-holidays-2027.htm
+ l
+END:VEVENT
+END:VCALENDAR
