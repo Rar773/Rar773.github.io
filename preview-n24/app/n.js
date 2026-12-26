@@ -243,7 +243,7 @@ function openLang() {
   const d = sheet(`<h2 class="s">Language</h2><p class="note">We write in English. Other languages are translated automatically.</p><div class="langs" translate="no">${Object.entries(LANGS).map(([k, n]) => `<button type="button" lang="${k}" data-l="${k}" aria-pressed="${k === langNow}">${ico('check', 20)}<span>${n}</span></button>`).join('')}</div><button type="button" class="link" data-close>Close</button>`, 'Language');
   d.addEventListener('click', e => { const b = e.target.closest('[data-l]'); if (!b) return; if (b.dataset.l === langNow) d.close(); else setLang(b.dataset.l); });
 }
-for (const b of $$('[data-langs] span')) b.textContent = LANGS[langNow] || 'English';
+for (const b of $$('[data-langs] [translate=no]')) b.textContent = LANGS[langNow] || 'English';
 document.addEventListener('click', e => { const t = e.target.closest && e.target.closest('[data-langs],[data-lang-en],[data-trbar]'); if (!t) return; if (t.hasAttribute('data-langs')) openLang(); else if (t.hasAttribute('data-lang-en')) setLang('en'); else { store.set('in_trbar', 3); t.closest('.trbar').remove(); } });
 
 // ---- search

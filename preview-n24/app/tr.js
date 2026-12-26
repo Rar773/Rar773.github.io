@@ -99,7 +99,7 @@
   // the reader sees that it is a translation and can go back to the original: a line on top of the first three pages, a note in the footer always
   const el = (tag, cls, html) => { const e = document.createElement(tag); e.className = cls; e.innerHTML = html; return e; }, hd = document.querySelector('.hd'), fm = document.querySelector('.foot .fmin');
   let seen = 0; try { seen = Number(localStorage.getItem('in_trbar')) || 0; if (seen < 3) localStorage.setItem('in_trbar', seen + 1); } catch {}
-  if (hd && seen < 3) hd.after(el('div', 'trbar', '<p>Translated automatically. <button type="button" data-lang-en>Show the original</button></p><button type="button" class="x" data-trbar aria-label="Hide this line"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>'));
+  const bar = seen < 3 && el('section', 'trbar', '<p>Translated automatically. <button type="button" data-lang-en>Show the original</button></p><button type="button" class="x" data-trbar aria-label="Hide this line"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>'); if (hd && bar) { bar.setAttribute('aria-label', 'Language'); hd.after(bar); }
   if (fm) fm.before(el('span', 'trnote', 'Translated automatically. If something reads differently, the English original counts.'));
 
   walk(root); root.dataset.tron = ''; open();

@@ -402,7 +402,7 @@ html[data-trwait] body{visibility:hidden}
 html[data-tr] main{transition:opacity .2s}html[data-trbusy] main{opacity:.72}
 html[data-tr] :is(h1,h2,h3,.t,.lrow,.btn,.chip,summary,.dl,.tr,.bar,.kick){overflow-wrap:break-word;hyphens:auto;hyphenate-limit-chars:12 5 4}
 html[data-tr] .bar{grid-template-columns:88px minmax(0,1fr) 86px}html[data-tr] #hist .bar{grid-template-columns:40px minmax(0,1fr) 86px!important}.bar b{white-space:nowrap}
-html[data-tr] .mk span{overflow:hidden;text-overflow:ellipsis}html[data-tr] .card :not(.chips)>.chip{flex:0 1 auto;text-align:start}html[data-tr] .acts .btn{white-space:normal;line-height:20px}
+html[data-tr] .mk span{overflow:hidden;text-overflow:ellipsis}html[data-tr] .card :not(.chips)>.chip{flex:0 1 auto;text-align:start}html[data-tr] .chips.wrap .chip{max-width:100%;text-align:start;line-height:19px}html[data-tr] .acts .btn{white-space:normal;line-height:20px}
 @media (max-width:699px){html[data-tr] .strip{grid-template-columns:repeat(3,minmax(0,1fr)) minmax(0,1.32fr);gap:8px}html[data-tr] .tabs a{font-size:12px;letter-spacing:-.01em}}
 .ib.wd{display:none}.flang{padding:2px 0 4px}.flang .chip{display:inline-flex}.langb{padding-inline:20px}
 .langs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.langs button{display:flex;align-items:center;gap:8px;min-height:46px;padding:0 12px;border:0;border-radius:14px;background:var(--card2);color:var(--ink);font-size:16px;font-weight:500;text-align:start;min-width:0}.langs svg{color:var(--redtext);display:none}.langs [aria-pressed=true]{font-weight:600}.langs [aria-pressed=true] svg{display:block}

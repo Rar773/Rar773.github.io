@@ -24,9 +24,9 @@ const Talk = (() => {
     } catch (x) { msg.textContent = x.message; } };
   }
   async function mount(el, t) {
-    el.innerHTML = `<div class="lh"><h2 class="s">Comments</h2><button type="button" class="chip like" aria-pressed="false" aria-label="Like this story">${ico('heart', 18)}<span></span></button></div><div class="tl"></div><div class="tf"></div>`;
+    el.innerHTML = `<div class="lh"><h2 class="s">Comments</h2><button type="button" class="chip like" aria-pressed="false">${ico('heart', 18)}<span></span></button></div><div class="tl"></div><div class="tf"></div>`;
     const lb = $('.like', el), box = $('.tl', el), form = $('.tf', el); let rows = [];
-    const like = (n, on) => { lb.setAttribute('aria-pressed', on); $('span', lb).textContent = n || 'Like'; };
+    const like = (n, on) => { lb.setAttribute('aria-pressed', on); $('span', lb).innerHTML = n ? `<span class="sr">Like this story</span> ${Number(n)}` : 'Like'; };
     like(0, false); const count = () => call('/api/social?targets=' + t).then(j => { const c = (j.data || {})[t] || {}; like(c.likes || 0, !!c.liked); }).catch(() => {}); count();
     lb.onclick = async () => { if (!authed()) return login(); lb.disabled = true; try { const j = await call('/api/likes', 'POST', { target: t }); like(j.likes, j.liked); } catch (e) { toast(e.message); } lb.disabled = false; };
     const paint = () => { box.innerHTML = rows.length ? rows.map(c => `<div class="tc" data-id="${c.id}"><span class="av" aria-hidden="true" translate="no">${esc((c.name || '?')[0].toUpperCase())}</span><div><p class="kick"><b style="color:var(--ink)" translate="no">${esc(c.name)}</b>, ${when(c.created_at)}${c.held ? ', waiting for a short check' : ''}</p><p translate="no">${esc(c.body)}</p><button type="button" class="link sm2" data-k="${c.mine ? 'del' : 'rep'}">${c.mine ? 'Delete' : 'Report'}</button></div></div>`).join('') : '<p class="note">Nobody has written yet. What do you think about it?</p>'; };
