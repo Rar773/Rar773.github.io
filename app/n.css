@@ -378,7 +378,7 @@ html:has(dialog[open]){overflow:hidden}
 .find .in{max-width:760px;margin:0 auto;padding:10px 16px 40px}
 .find .top{display:flex;align-items:center;gap:8px;position:sticky;top:0;background:var(--bg);padding:6px 0 12px;z-index:2}
 .find .field{flex:1}.find .field:focus-within{outline:2px solid var(--ink3);outline-offset:0}
-.sheet{inset:auto 0 0;width:100%;margin:0 auto;max-width:560px;border-radius:24px 24px 0 0;background:var(--card);padding:22px 18px calc(22px + env(safe-area-inset-bottom))}
+.sheet{inset:auto 0 0;width:100%;margin:0 auto;max-width:560px;border-radius:24px 24px 0 0;background:var(--card);padding:22px 18px calc(22px + env(safe-area-inset-bottom));max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px);overflow-y:auto;overscroll-behavior:contain}
 .sheet .in{display:flex;flex-direction:column;gap:12px}
 .sheet .btn{background:var(--card2)}
 .sheet .btn.go{background:var(--red)}
