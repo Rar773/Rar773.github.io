@@ -4,4 +4,6 @@
   const mine = phone || /Safari\//.test(u) && !/Chrom|Edg|Firefox/.test(u) ? '' : /Firefox\//.test(u) ? 'firefox' : /Edg\//.test(u) ? 'edge' : 'chrome', b = l.find(x => x.dataset.store === mine);
   for (const x of l) if (x !== b) { x.classList.remove('go'); x.classList.add('quiet'); }
   if (b) box.prepend(b); else $('#need').hidden = false;
+  // how often these buttons are pressed, as a sum per day, and how many of the presses come after an ad of ours. Nothing about the reader
+  if (COUNT && location.hostname === 'instantnews24.net' && !navigator.webdriver) box.addEventListener('click', e => { const a = e.target.closest('[data-store]'), s = (new URLSearchParams(location.search).get('utm_source') || '').slice(0, 40); if (a) try { navigator.sendBeacon(API + '/api/press?w=' + a.dataset.store + (s ? '&r=' + encodeURIComponent(s + '.utm') : '')); } catch {} });
 })();
