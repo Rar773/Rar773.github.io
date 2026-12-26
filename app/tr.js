@@ -45,7 +45,7 @@
   const cache = new Map(), need = new Set(), asked = new Set(); let missing = window.TR_MISS;
   const words = s => (s.replace(/<[^>]*>|\{[^}]*\}/g, ' ').match(/[A-Za-z][A-Za-z'’-]+/g) || []).length;
   function tr(s) { // → { t: the text, part: some words inside are still English } or null
-    if (cache.has(s)) return cache.get(s); let r = null; const x = D[s] ?? M.get(s), later = []; // the words of the page were checked, so they go first
+    if (cache.has(s)) return cache.get(s); let r = null; const x = D[s] ?? M.get(s) ?? (/^[A-Z][a-z]/.test(s) ? M.get(s[0].toLowerCase() + s.slice(1)) : null), later = []; // the words of the page were checked, so they go first
     let g; if (x != null) r = { t: x }; else if (g = s.match(RANGE)) r = { t: range(g) }; else {
       const [k, v] = norm(s); if (v.length && D[k] != null) r = { t: fill(D[k], v) }; else if (v.length && !/[A-Za-z]/.test(k.replace(/<[^>]*>/g, ''))) r = { t: fill(k, v) };
       else for (const [rx, w, out, , safe, bare] of P) { const m = k.match(rx); if (!m) continue; let part = false, odd = false; const t = out.replace(/\{[wu]\d\}/g, y => { const p = m[w.indexOf(y) + 1]; if (y[1] === 'u') return raw(p, v); if (/^\{\d+\}$/.test(p)) return p; const q = raw(p, v); if (DAYS.includes(q)) return weekday(q); const z = q === s ? null : tr(q); if (z) { part ||= z.part; return z.t; } if (bare ? !INDEX.test(q) : words(q) && !NAME.test(q)) { if (!safe) odd = true; else { part = true; if (words(q) > 1) later.push(q); } } return q; }); if (odd) { later.length = 0; continue; } later.forEach(ask); r = { t: fill(t, v), part }; break; }
@@ -81,7 +81,7 @@
     const w = document.createTreeWalker(e, 5, n => n.nodeType === 3 ? 1 : n.matches(SKIP) || held.has(n) ? 2 : 3), l = []; while (w.nextNode()) l.push(w.currentNode); l.forEach(text);
   }
   const spot = e => { const p = []; for (let x = e; x && x !== document.body && p.length < 3; x = x.parentElement) p.unshift(x.tagName.toLowerCase() + (x.id ? '#' + x.id : x.classList[0] ? '.' + x.classList[0] : '')); return p.join('>'); };
-  function miss(s, n) { const e = n.parentElement; if (missing) missing.push(['text', s, spot(e)]); if (words(s) > 1 && e && e.closest('main,dialog,title') && !e.closest('.pick,.chip')) ask(s); }
+  function miss(s, n) { const e = n.parentElement; if (missing) missing.push(['text', s, spot(e)]); if (words(s) > 1 && e && e.closest('main,dialog,title') && (!e.closest('.pick,.chip') || e.closest('#follow'))) ask(s); }
 
   // ---- words the page does not know: our server translates them, but only texts of our own news and pages
   let timer = 0, busy = 0; const PROSE = '.art p,.art li,.legal p,.legal li', live = /^\/api\/(?:top|feed|story|story-why|coming|five|articles|fed|brief|why)\b/;
