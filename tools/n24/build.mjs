@@ -155,7 +155,7 @@ async function days() {
   const bare = r => r.n.replace(/^US /, ''), cap = s => s[0].toUpperCase() + s.slice(1), expd = r => (/Expected ([^,]+(?:,\d{3})*)/.exec(r.note || '') || [])[1], same = (a, b) => parseFloat(a.replace(/[^\d.−-]/g, '').replace('−', '-')) === parseFloat(b.replace(/[^\d.−-]/g, '').replace('−', '-'));
   const known = us => { const out = []; for (const [re, name] of CALLED) { const r = us.find(x => re.test(x.n) || re.test(cap(bare(x)))); if (r) out.push({ r, name }); } return out; };
   function dayTitle(us, day) {
-    const k = known(us)[0]; if (!k) return `US economic data, ${day}: ${us[0].n.replace(/^US /, '')} ${us[0].v}`; const { r, name } = k, un = name === 'jobs report' && us.find(x => /^(?:US )?unemployment rate/i.test(x.n)), e = expd(r), t = `US ${name}, ${day}: ${name === 'jobs report' ? `${r.v} jobs` : r.v}`;
+    const k = known(us)[0]; if (!k) return `US economic data, ${day}: ${us[0].n.replace(/^US /, '')} ${us[0].v}`; const { r, name } = k, un = name === 'jobs report' && us.find(x => /^(?:US )?unemployment rate/i.test(x.n)), e = expd(r), t = `${/^Fed/.test(name) ? '' : 'US '}${name}, ${day}: ${name === 'jobs report' ? `${r.v} jobs` : r.v}`;
     if (un && (t + un.v).length < 64) return `${t}, unemployment ${un.v}`; const long = e ? t + (same(r.v, e) ? ', as expected' : `, expected ${e}`) : t; return long.length <= 66 ? long : t;
   }
   function dayDesc(us, day) {
