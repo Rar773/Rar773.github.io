@@ -84,7 +84,7 @@
   function miss(s, n) { const e = n.parentElement; if (missing) missing.push(['text', s, spot(e)]); if (words(s) > 1 && e && e.closest('main,dialog,title') && !e.closest('.pick,.chip')) ask(s); }
 
   // ---- words the page does not know: our server translates them, but only texts of our own news and pages
-  let timer = 0, busy = 0; const PROSE = '.art p,.art li,.legal p,.legal li', live = /^\/api\/(?:top|feed|story|story-why|coming|five|articles|fed|brief)\b/;
+  let timer = 0, busy = 0; const PROSE = '.art p,.art li,.legal p,.legal li', live = /^\/api\/(?:top|feed|story|story-why|coming|five|articles|fed|brief|why)\b/;
   function ask(s) { if (missing || asked.has(s) || s.length > 1500) return; need.add(s); clearTimeout(timer); timer = setTimeout(send, 120); }
   async function send() {
     const l = []; let n = 0; for (const s of need) { if (l.length >= 40 || n > 9000) break; l.push(s); n += s.length; need.delete(s); asked.add(s); } if (!l.length) return; if (need.size) timer = setTimeout(send, 50);
