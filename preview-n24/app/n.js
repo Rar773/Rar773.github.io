@@ -230,7 +230,7 @@ document.addEventListener('click', e => { const b = e.target.closest && e.target
 // buttons that send one topic to our Telegram bot
 document.addEventListener('click', e => { const b = e.target.closest && e.target.closest('[data-tgterms]'); if (b) toTelegram(b.dataset.tgterms.split('|'), b); });
 async function toTelegram(terms, btn) {
-  btn.disabled = true; try { const r = await fetch(API + '/api/follow-preset', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ terms }) }).then(x => x.json()); if (!r.url) throw 0; location.href = r.url; } catch { toast('Telegram could not be opened. Try again in a moment.'); } finally { btn.disabled = false; }
+  btn.disabled = true; try { const r = await fetch(API + '/api/follow-preset', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ terms, lang: langNow }) }).then(x => x.json()); if (!r.url) throw 0; location.href = r.url; } catch { toast('Telegram could not be opened. Try again in a moment.'); } finally { btn.disabled = false; }
 }
 // times written by the page builder become the reader's own
 function localTimes(root = document) { for (const t of $$('time[data-w]', root)) { const d = new Date(t.dateTime), w = t.dataset.w; if (!isNaN(d)) t.textContent = w === 'when' ? when(t.dateTime) : w === 'hm' ? hm(d) + ' your time' : shortDay(d); } }
@@ -244,7 +244,7 @@ const grow = el => seen($('.bars', el), () => requestAnimationFrame(() => $('.ba
 const LANGS = {"en":"English","sk":"Slovenčina","cs":"Čeština","de":"Deutsch","es":"Español","fr":"Français","id":"Bahasa Indonesia","it":"Italiano","ja":"日本語","ko":"한국어","hu":"Magyar","nl":"Nederlands","pl":"Polski","pt":"Português","ro":"Română","tr":"Türkçe","uk":"Українська","vi":"Tiếng Việt"}, langNow = document.documentElement.dataset.tr || 'en';
 function setLang(l) { store.set('in_lang', l); try { for (const k of Object.keys(sessionStorage)) if (k.startsWith('n:')) sessionStorage.removeItem(k); } catch {} const u = new URL(location.href); if (!u.searchParams.has('lang')) return location.reload(); u.searchParams.delete('lang'); location.replace(u); }
 function openLang() {
-  const d = sheet(`<h2 class="s">Language</h2><p class="note">We write in English. Other languages are translated automatically.</p><div class="langs" translate="no">${Object.entries(LANGS).map(([k, n]) => `<button type="button" lang="${k}" data-l="${k}" aria-pressed="${k === langNow}">${ico('check', 20)}<span>${n}</span></button>`).join('')}</div><button type="button" class="link" data-close>Close</button>`, 'Language');
+  const d = sheet(`<h2 class="s">Language</h2><p class="note">We write in English. Other languages are translated automatically. Alerts on this device come in the same language.</p><div class="langs" translate="no">${Object.entries(LANGS).map(([k, n]) => `<button type="button" lang="${k}" data-l="${k}" aria-pressed="${k === langNow}">${ico('check', 20)}<span>${n}</span></button>`).join('')}</div><button type="button" class="link" data-close>Close</button>`, 'Language');
   d.addEventListener('click', e => { const b = e.target.closest('[data-l]'); if (!b) return; if (b.dataset.l === langNow) d.close(); else setLang(b.dataset.l); });
 }
 for (const b of $$('[data-langs] [translate=no]')) b.textContent = LANGS[langNow] || 'English';
