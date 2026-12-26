@@ -249,7 +249,7 @@ function openLang() {
 }
 for (const b of $$('[data-langs] [translate=no]')) b.textContent = LANGS[langNow] || 'English';
 // the pages about US numbers have an address of their own in every language
-if ([].includes(langNow) && !document.documentElement.dataset.fix) for (const a of $$(`a[href^="${BASE}/numbers/"]`)) a.href = BASE + '/' + langNow + a.getAttribute('href').slice(BASE.length);
+if (["sk","cs","de","es","fr","id","it","ja","ko","hu","nl","pl","pt","ro","tr","uk","vi"].includes(langNow) && !document.documentElement.dataset.fix) for (const a of $$(`a[href^="${BASE}/numbers/"]`)) a.href = BASE + '/' + langNow + a.getAttribute('href').slice(BASE.length);
 // notifications come in the language of the website: when it has changed since they were switched on, our server is told
 if (pushOk() && Notification.permission === 'granted' && store.get('in_push_lang', 'en') !== langNow) setTimeout(syncPush, 2500);
 document.addEventListener('click', e => { const t = e.target.closest && e.target.closest('[data-langs],[data-lang-en],[data-trbar]'); if (!t) return; if (t.hasAttribute('data-langs')) openLang(); else if (t.hasAttribute('data-lang-en')) setLang('en'); else { store.set('in_trbar', 3); t.closest('.trbar').remove(); } });

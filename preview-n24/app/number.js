@@ -16,7 +16,9 @@ function numFmt(L, S) {
   const E = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
   // the newest result: the period, the value as large as it fits, expected and before
   const head = (kind, r, prev) => { const v = val(kind, r.v), c = cmp(r); return `<p class="kick"><b>${E(per(r.p))}</b></p>${c ? `<p class="ver">${E(c)}</p>` : ''}<p class="big num" style="--n:${[...v].length}">${E(v)}</p><div class="vs">${r.exp != null ? `<div><span>${E(S.exp)}</span><b class="num">${E(val(kind, r.exp))}</b></div>` : ''}${prev ? `<div><span>${E(per(prev.p))}</span><b class="num">${E(val(kind, prev.v))}</b></div>` : ''}</div>`; };
-  return { q, val, per, head, cap, full, df, LL, cmp };
+  // the next date: the day, and the time in New York
+  const ny = o => { const f = new Intl.DateTimeFormat(LL, { timeZone: 'America/New_York', ...o }); return iso => f.format(new Date(iso)); }, dl = ny({ weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }), tl = ny({ hour: 'numeric', minute: '2-digit' }), long = iso => cap(dl(iso)), inNY = iso => q(S.ny, tl(iso));
+  return { q, val, per, head, cap, full, df, LL, cmp, long, inNY };
 }
 /*num:end*/
 (() => {
@@ -27,8 +29,8 @@ function numFmt(L, S) {
   function times(root = document) { for (const t of root.querySelectorAll('time[data-o]')) { const d = new Date(t.dateTime); if (isNaN(d)) continue; const home = same(d, nyWall(d)) && hm(d) === hm(nyWall(d)); t.hidden = home; const other = !same(new Date(d.getFullYear(), d.getMonth(), d.getDate()), new Date(nyWall(d).getFullYear(), nyWall(d).getMonth(), nyWall(d).getDate())); t.textContent = t.dataset.o === 't' ? hm(d) : (other ? lf({ weekday: 'short', day: 'numeric', month: 'short' }).format(d) + ', ' : '') + own(d); } }
   times();
   // ---- countdown to the next result
-  const cd = document.getElementById('cd'), two = n => String(n).padStart(2, '0'); let at = N.next ? Date.parse(N.next) : 0;
-  function tick() { if (!cd || !at) return; const ms = at - Date.now(); cd.hidden = ms < -3600e3; if (ms <= 0) { cd.textContent = S.soon; return; } const s = Math.floor(ms / 1e3), d = Math.floor(s / 86400), t = two(Math.floor(s % 86400 / 3600)) + ':' + two(Math.floor(s % 3600 / 60)) + ':' + two(s % 60); cd.textContent = d ? (d === 1 ? S.day : F.q(S.days, d)) + ' ' + t : t; }
+  const cd = document.getElementById('cd'), two = n => String(n).padStart(2, '0'), days = new Intl.NumberFormat(LL, { style: 'unit', unit: 'day', unitDisplay: 'long' }); let at = N.next ? Date.parse(N.next) : 0;
+  function tick() { if (!cd || !at) return; const ms = at - Date.now(); cd.hidden = ms < -3600e3; if (ms <= 0) { cd.textContent = S.soon; return; } const s = Math.floor(ms / 1e3), d = Math.floor(s / 86400), t = two(Math.floor(s % 86400 / 3600)) + ':' + two(Math.floor(s % 3600 / 60)) + ':' + two(s % 60); cd.textContent = d ? days.format(d) + ' ' + t : t; }
   if (cd && at) { cd.hidden = false; tick(); setInterval(tick, 1000); }
   // ---- the values of the chart under the finger, the mouse or the arrow keys
   const plot = document.querySelector('.nc .pl');
@@ -43,7 +45,7 @@ function numFmt(L, S) {
   const box = document.getElementById('nh');
   if (box && N.k) {
     let last = N.p, busy = false;
-    const look = async () => { if (busy) return; busy = true; try { const r = await fetch(N.api + '/api/number?k=' + N.k).then(x => x.json()), n = r.success && r.data; if (n && n.rows[0]) { const key = n.rows[0].p + '|' + n.rows[0].v; if (n.rows[0].p >= last.split('|')[0] && key !== last) { last = key; const c = document.querySelector('.nc'); box.innerHTML = F.head(N.kind, n.rows[0], n.prev); box.classList.add('fresh'); if (c && n.rows[0].p > N.tipsTo) c.hidden = true; for (const [k, l] of Object.entries(n.more || {})) { const e = document.querySelector(`[data-part="${k}"]`); if (e && l[0]) e.textContent = F.val(N.parts[k], l[0][1]); } } if (n.next && Date.parse(n.next.at) > at) { at = Date.parse(n.next.at); } } } catch {} finally { busy = false; } };
+    const look = async () => { if (busy) return; busy = true; try { const r = await fetch(N.api + '/api/number?k=' + N.k).then(x => x.json()), n = r.success && r.data; if (n && n.rows[0]) { const key = n.rows[0].p + '|' + n.rows[0].v; if (n.rows[0].p >= last.split('|')[0] && key !== last) { last = key; const c = document.querySelector('.nc'); box.innerHTML = F.head(N.kind, n.rows[0], n.prev); box.classList.add('fresh'); if (c && n.rows[0].p > N.tipsTo) c.hidden = true; for (const [k, l] of Object.entries(n.more || {})) { const e = document.querySelector(`[data-part="${k}"]`); if (e && l[0]) e.textContent = F.val(N.parts[k], l[0][1]); } } if (n.next && Date.parse(n.next.at) > at + 36e5) { at = Date.parse(n.next.at); const x = document.querySelector('.nx'); x.querySelector('.kick').textContent = S.next + (N.kind === 'rate' ? '' : ': ' + F.per(n.next.p)); x.querySelector('h2').textContent = F.long(n.next.at); const nt = x.querySelector('.note'), tm = nt.querySelector('time'); tm.dateTime = n.next.at; nt.replaceChildren(F.inNY(n.next.at), tm); times(x); tick(); } } } catch {} finally { busy = false; } };
     look(); setInterval(() => { const ms = at - Date.now(); if (at && ms < 90e3 && ms > -900e3 && !document.hidden) look(); }, 6000); document.addEventListener('visibilitychange', () => { if (!document.hidden) look(); });
   }
   // ---- the year at a glance: one kind of number or all

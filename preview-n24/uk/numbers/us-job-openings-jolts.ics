@@ -1,0 +1,114 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//InstantNews//numbers//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Вакансії в США (JOLTS)
+BEGIN:VEVENT
+UID:jolts-2027-01-05@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270105T150000Z
+DTEND:20270105T151500Z
+SUMMARY:Вакансії в США (JOLTS)
+DESCRIPTION:Листопад 2026 р.
+URL:https://instantnews24.net/uk/numbers/us-job-openings-jolts.html
+END:VEVENT
+BEGIN:VEVENT
+UID:jolts-2027-02-02@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270202T150000Z
+DTEND:20270202T151500Z
+SUMMARY:Вакансії в США (JOLTS)
+DESCRIPTION:Грудень 2026 р.
+URL:https://instantnews24.net/uk/numbers/us-job-openings-jolts.html
+END:VEVENT
+BEGIN:VEVENT
+UID:jolts-2027-03-09@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270309T150000Z
+DTEND:20270309T151500Z
+SUMMARY:Вакансії в США (JOLTS)
+DESCRIPTION:Січень 2027 р.
+URL:https://instantnews24.net/uk/numbers/us-job-openings-jolts.html
+END:VEVENT
+BEGIN:VEVENT
+UID:jolts-2027-03-30@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270330T140000Z
+DTEND:20270330T141500Z
+SUMMARY:Вакансії в США (JOLTS)
+DESCRIPTION:Лютий 2027 р.
+URL:https://instantnews24.net/uk/numbers/us-job-openings-jolts.html
+END:VEVENT
+BEGIN:VEVENT
+UID:jolts-2027-05-04@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270504T140000Z
+DTEND:20270504T141500Z
+SUMMARY:Вакансії в США (JOLTS)
+DESCRIPTION:Березень 2027 р.
+URL:https://instantnews24.net/uk/numbers/us-job-openings-jolts.html
+END:VEVENT
+BEGIN:VEVENT
+UID:jolts-2027-06-02@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270602T140000Z
+DTEND:20270602T141500Z
+SUMMARY:Вакансії в США (JOLTS)
+DESCRIPTION:Квітень 2027 р.
+URL:https://instantnews24.net/uk/numbers/us-job-openings-jolts.html
+END:VEVENT
+BEGIN:VEVENT
+UID:jolts-2027-06-29@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270629T140000Z
+DTEND:20270629T141500Z
+SUMMARY:Вакансії в США (JOLTS)
+DESCRIPTION:Травень 2027 р.
+URL:https://instantnews24.net/uk/numbers/us-job-openings-jolts.html
+END:VEVENT
+BEGIN:VEVENT
+UID:jolts-2027-08-03@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270803T140000Z
+DTEND:20270803T141500Z
+SUMMARY:Вакансії в США (JOLTS)
+DESCRIPTION:Червень 2027 р.
+URL:https://instantnews24.net/uk/numbers/us-job-openings-jolts.html
+END:VEVENT
+BEGIN:VEVENT
+UID:jolts-2027-08-31@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270831T140000Z
+DTEND:20270831T141500Z
+SUMMARY:Вакансії в США (JOLTS)
+DESCRIPTION:Липень 2027 р.
+URL:https://instantnews24.net/uk/numbers/us-job-openings-jolts.html
+END:VEVENT
+BEGIN:VEVENT
+UID:jolts-2027-10-05@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20271005T140000Z
+DTEND:20271005T141500Z
+SUMMARY:Вакансії в США (JOLTS)
+DESCRIPTION:Серпень 2027 р.
+URL:https://instantnews24.net/uk/numbers/us-job-openings-jolts.html
+END:VEVENT
+BEGIN:VEVENT
+UID:jolts-2027-11-02@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20271102T140000Z
+DTEND:20271102T141500Z
+SUMMARY:Вакансії в США (JOLTS)
+DESCRIPTION:Вересень 2027 р.
+URL:https://instantnews24.net/uk/numbers/us-job-openings-jolts.html
+END:VEVENT
+BEGIN:VEVENT
+UID:jolts-2027-12-01@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20271201T150000Z
+DTEND:20271201T151500Z
+SUMMARY:Вакансії в США (JOLTS)
+DESCRIPTION:Жовтень 2027 р.
+URL:https://instantnews24.net/uk/numbers/us-job-openings-jolts.html
+END:VEVENT
+END:VCALENDAR

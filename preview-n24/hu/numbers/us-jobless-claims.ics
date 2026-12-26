@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//InstantNews//numbers//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Amerikai segélykérelmek
+BEGIN:VEVENT
+UID:claims-2026-12-31@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20261231T133000Z
+DTEND:20261231T134500Z
+SUMMARY:Amerikai segélykérelmek
+DESCRIPTION:A hét vége: 2026. december 26.
+URL:https://instantnews24.net/hu/numbers/us-jobless-claims.html
+END:VEVENT
+BEGIN:VEVENT
+UID:claims-2027-01-07@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270107T133000Z
+DTEND:20270107T134500Z
+SUMMARY:Amerikai segélykérelmek
+DESCRIPTION:A hét vége: 2027. január 2.
+URL:https://instantnews24.net/hu/numbers/us-jobless-claims.html
+END:VEVENT
+BEGIN:VEVENT
+UID:claims-2027-01-14@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270114T133000Z
+DTEND:20270114T134500Z
+SUMMARY:Amerikai segélykérelmek
+DESCRIPTION:A hét vége: 2027. január 9.
+URL:https://instantnews24.net/hu/numbers/us-jobless-claims.html
+END:VEVENT
+BEGIN:VEVENT
+UID:claims-2027-01-21@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270121T133000Z
+DTEND:20270121T134500Z
+SUMMARY:Amerikai segélykérelmek
+DESCRIPTION:A hét vége: 2027. január 16.
+URL:https://instantnews24.net/hu/numbers/us-jobless-claims.html
+END:VEVENT
+BEGIN:VEVENT
+UID:claims-2027-01-28@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270128T133000Z
+DTEND:20270128T134500Z
+SUMMARY:Amerikai segélykérelmek
+DESCRIPTION:A hét vége: 2027. január 23.
+URL:https://instantnews24.net/hu/numbers/us-jobless-claims.html
+END:VEVENT
+BEGIN:VEVENT
+UID:claims-2027-02-04@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270204T133000Z
+DTEND:20270204T134500Z
+SUMMARY:Amerikai segélykérelmek
+DESCRIPTION:A hét vége: 2027. január 30.
+URL:https://instantnews24.net/hu/numbers/us-jobless-claims.html
+END:VEVENT
+BEGIN:VEVENT
+UID:claims-2027-02-11@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270211T133000Z
+DTEND:20270211T134500Z
+SUMMARY:Amerikai segélykérelmek
+DESCRIPTION:A hét vége: 2027. február 6.
+URL:https://instantnews24.net/hu/numbers/us-jobless-claims.html
+END:VEVENT
+BEGIN:VEVENT
+UID:claims-2027-02-18@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270218T133000Z
+DTEND:20270218T134500Z
+SUMMARY:Amerikai segélykérelmek
+DESCRIPTION:A hét vége: 2027. február 13.
+URL:https://instantnews24.net/hu/numbers/us-jobless-claims.html
+END:VEVENT
+END:VCALENDAR

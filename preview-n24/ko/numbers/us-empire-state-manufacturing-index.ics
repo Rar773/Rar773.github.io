@@ -1,0 +1,114 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//InstantNews//numbers//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:엠파이어스테이트 제조업지수
+BEGIN:VEVENT
+UID:empire-2027-01-15@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270115T133000Z
+DTEND:20270115T134500Z
+SUMMARY:엠파이어스테이트 제조업지수
+DESCRIPTION:2027년 1월
+URL:https://instantnews24.net/ko/numbers/us-empire-state-manufacturing-
+END:VEVENT
+BEGIN:VEVENT
+UID:empire-2027-02-16@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270216T133000Z
+DTEND:20270216T134500Z
+SUMMARY:엠파이어스테이트 제조업지수
+DESCRIPTION:2027년 2월
+URL:https://instantnews24.net/ko/numbers/us-empire-state-manufacturing-
+END:VEVENT
+BEGIN:VEVENT
+UID:empire-2027-03-15@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270315T123000Z
+DTEND:20270315T124500Z
+SUMMARY:엠파이어스테이트 제조업지수
+DESCRIPTION:2027년 3월
+URL:https://instantnews24.net/ko/numbers/us-empire-state-manufacturing-
+END:VEVENT
+BEGIN:VEVENT
+UID:empire-2027-04-15@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270415T123000Z
+DTEND:20270415T124500Z
+SUMMARY:엠파이어스테이트 제조업지수
+DESCRIPTION:2027년 4월
+URL:https://instantnews24.net/ko/numbers/us-empire-state-manufacturing-
+END:VEVENT
+BEGIN:VEVENT
+UID:empire-2027-05-17@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270517T123000Z
+DTEND:20270517T124500Z
+SUMMARY:엠파이어스테이트 제조업지수
+DESCRIPTION:2027년 5월
+URL:https://instantnews24.net/ko/numbers/us-empire-state-manufacturing-
+END:VEVENT
+BEGIN:VEVENT
+UID:empire-2027-06-15@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270615T123000Z
+DTEND:20270615T124500Z
+SUMMARY:엠파이어스테이트 제조업지수
+DESCRIPTION:2027년 6월
+URL:https://instantnews24.net/ko/numbers/us-empire-state-manufacturing-
+END:VEVENT
+BEGIN:VEVENT
+UID:empire-2027-07-15@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270715T123000Z
+DTEND:20270715T124500Z
+SUMMARY:엠파이어스테이트 제조업지수
+DESCRIPTION:2027년 7월
+URL:https://instantnews24.net/ko/numbers/us-empire-state-manufacturing-
+END:VEVENT
+BEGIN:VEVENT
+UID:empire-2027-08-16@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270816T123000Z
+DTEND:20270816T124500Z
+SUMMARY:엠파이어스테이트 제조업지수
+DESCRIPTION:2027년 8월
+URL:https://instantnews24.net/ko/numbers/us-empire-state-manufacturing-
+END:VEVENT
+BEGIN:VEVENT
+UID:empire-2027-09-15@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270915T123000Z
+DTEND:20270915T124500Z
+SUMMARY:엠파이어스테이트 제조업지수
+DESCRIPTION:2027년 9월
+URL:https://instantnews24.net/ko/numbers/us-empire-state-manufacturing-
+END:VEVENT
+BEGIN:VEVENT
+UID:empire-2027-10-15@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20271015T123000Z
+DTEND:20271015T124500Z
+SUMMARY:엠파이어스테이트 제조업지수
+DESCRIPTION:2027년 10월
+URL:https://instantnews24.net/ko/numbers/us-empire-state-manufacturing-
+END:VEVENT
+BEGIN:VEVENT
+UID:empire-2027-11-15@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20271115T133000Z
+DTEND:20271115T134500Z
+SUMMARY:엠파이어스테이트 제조업지수
+DESCRIPTION:2027년 11월
+URL:https://instantnews24.net/ko/numbers/us-empire-state-manufacturing-
+END:VEVENT
+BEGIN:VEVENT
+UID:empire-2027-12-15@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20271215T133000Z
+DTEND:20271215T134500Z
+SUMMARY:엠파이어스테이트 제조업지수
+DESCRIPTION:2027년 12월
+URL:https://instantnews24.net/ko/numbers/us-empire-state-manufacturing-
+END:VEVENT
+END:VCALENDAR
