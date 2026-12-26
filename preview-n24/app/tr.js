@@ -40,6 +40,8 @@
   const SAFE = /: |[“|<]|your list\.$|^Globe showing|'s (?:open|close):/, NAME = /^\(?[\p{Lu}\d$][\p{L}\d.&'’/-]*\)?(?: (?:\(?[\p{Lu}\d&$][\p{L}\d.&'’/-]*\)?|of|de)){0,4}$/u, INDEX = /^(?:S&P 500|Nasdaq 100|Dow 30)$/;
   for (const k in D) if (/\{[wu]\d\}/.test(k)) { const w = []; P.push([new RegExp('^' + k.split(/(\{[wu]\d\})/).map(x => /^\{[wu]\d\}$/.test(x) ? (w.push(x), '(.+?)') : x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('') + '$'), w, D[k], k.replace(/\{[wu]\d\}/g, '').length, SAFE.test(k), !/[A-Za-z]{4}/.test(k)]); }
   P.sort((a, b) => b[3] - a[3]);
+  // "50 000" and a single letter with its word ("v USA") never stand on two lines
+  const LONE = /^(?:sk|cs|pl|uk)$/.test(lang) && /(^|[\s\u00a0(„"«])([aikosuvzAIKOSUVZwWаіоузвйАІОУЗВ]) (?=\S)/g, firm = t => { t = t.replace(/(\d) (?=\d{3}(?!\d)|[%$€])/g, '$1\u00a0'); return LONE ? t.replace(LONE, '$1$2\u00a0').replace(LONE, '$1$2\u00a0') : t; };
   const cache = new Map(), need = new Set(), asked = new Set(); let missing = window.TR_MISS;
   const words = s => (s.replace(/<[^>]*>|\{[^}]*\}/g, ' ').match(/[A-Za-z][A-Za-z'’-]+/g) || []).length;
   function tr(s) { // → { t: the text, part: some words inside are still English } or null
@@ -49,6 +51,7 @@
       else for (const [rx, w, out, , safe, bare] of P) { const m = k.match(rx); if (!m) continue; let part = false, odd = false; const t = out.replace(/\{[wu]\d\}/g, y => { const p = m[w.indexOf(y) + 1]; if (y[1] === 'u') return raw(p, v); const q = raw(p, v), z = q === s ? null : tr(q); if (z) { part ||= z.part; return z.t; } if (bare ? !INDEX.test(q) : words(q) && !NAME.test(q)) { if (!safe) odd = true; else { part = true; if (words(q) > 1) later.push(q); } } return q; }); if (odd) { later.length = 0; continue; } later.forEach(ask); r = { t: fill(t, v), part }; break; }
     }
     if (r && /^[A-Z]/.test(s) && /^\p{Ll}/u.test(r.t)) r.t = r.t[0].toLocaleUpperCase(lang) + r.t.slice(1); // a sentence begins with a big letter if the English one does
+    if (r) r.t = firm(r.t);
     if (!r || !r.part) cache.set(s, r); return r;
   }
 
