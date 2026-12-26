@@ -375,6 +375,8 @@ textarea{display:block;width:100%;font:inherit;color:var(--ink);background:var(-
 .dl.cp{align-items:center}.dl.cp b{display:block;text-align:left}.dl.cp small{word-break:break-all}
 .hero{gap:18px}.hero>div{display:flex;flex-direction:column;gap:12px;align-items:flex-start}.hero img,.shot{width:100%;height:auto;border-radius:14px;display:block}
 .shot{border-radius:20px}
+/* the page of the extension: on a computer the buttons stand above the picture, on a phone (where the panel does not work) the picture comes first */
+@media (max-width:699px){main:has(>#get)>.intro{order:-2}main:has(>#get)>picture{order:-1}}
 .ticks{display:flex;flex-direction:column;margin-top:8px}.ticks li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:12px;padding:11px 0;border-top:1px solid var(--line);font-size:16px;line-height:23px;color:var(--ink2)}.ticks li:first-child{border-top:0}.ticks svg{color:var(--up);margin-top:1px}
 .opts{display:flex;flex-direction:column}.opt{display:grid;grid-template-columns:24px minmax(0,1fr);gap:12px;align-items:center;padding:13px 0;border-top:1px solid var(--line);cursor:pointer}.opt:first-child{border-top:0;padding-top:0}.opt input{appearance:none;-webkit-appearance:none;width:24px;height:24px;margin:0;border-radius:12px;border:2px solid var(--ink3);background:transparent;cursor:pointer}.opt input:checked{border:7px solid var(--red)}.opt b{display:block;font-size:17px;line-height:23px;font-weight:600}.opt small{display:block;font-size:15px;line-height:21px;color:var(--ink2)}
 .codebox textarea{font:13px/1.5 ui-monospace,"SF Mono",Menlo,Consolas,monospace;background:var(--card2);word-break:break-all}
