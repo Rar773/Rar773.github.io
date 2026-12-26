@@ -1,6 +1,6 @@
 # The texts of the website in other languages: brings the finished dictionaries from the bot to the branch tr-data (run on demand).
 # They are checked by hand before they go into the source of the website (branch web-new, folder tr).
-# last run asked for: 26 Dec 2026 12:11
+# last run asked for: 26 Dec 2026 12:59
 name: tr-data
 on:
   workflow_dispatch:
