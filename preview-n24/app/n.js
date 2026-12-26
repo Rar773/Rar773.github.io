@@ -5,6 +5,7 @@ const API = 'https://bot-production-77f512be.up.railway.app', BASE = '/preview-n
 // when(iso) is given by the side that uses it: the browser writes the reader's own time, the builder a plain date.
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const IC = {
+  star: '<path d="M12 4l2.5 5.2 5.7.7-4.2 3.9 1.1 5.6L12 16.6l-5.1 2.8L8 13.8 3.8 9.9l5.7-.7z"/>', chat: '<path d="M4 5.5h16v11H10l-4.5 4v-4H4z"/>',
   search: '<circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/>', bell: '<path d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.5 2h-15z"/><path d="M10 21h4"/>', clock: '<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>', right: '<path d="M9 5.5l6.5 6.5L9 18.5"/>',
   share: '<path d="M12 15V4M8 7.5L12 3.5l4 4"/><path d="M6 11.5H5V20h14v-8.5h-1"/>', link: '<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>', plus: '<path d="M12 5.5v13M5.5 12h13"/>', x: '<path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/>', check: '<path d="M5 12.5l4.5 4.5L19 7.5"/>', cal: '<path d="M4 6h16v14H4z"/><path d="M4 10.5h16M8.5 3.5v4M15.5 3.5v4"/>', up: '<path d="M12 19V5.5M6 11l6-6 6 6"/>', heart: '<path d="M12 20S4 15.200 4 9.400A4.300 4.300 0 0 1 12 7.200a4.300 4.300 0 0 1 8 2.200C20 15.200 12 20 12 20z"/>', open: '<path d="M13.500 5H19v5.500M19 5l-8.500 8.500M10 6H5v13h13v-5"/>', tg: '<path d="M20.5 4.5L3.5 11.2l5.2 1.9 2 6 3-3.6 4.6 3.4z"/><path d="M8.7 13.1l9-6.2"/>'
 };
@@ -230,6 +231,8 @@ document.addEventListener('click', e => { const b = e.target.closest && e.target
 // buttons that send one topic to our Telegram bot
 document.addEventListener('click', e => { const b = e.target.closest && e.target.closest('[data-tgterms]'); if (b) toTelegram(b.dataset.tgterms.split('|'), b); });
 async function toTelegram(terms, btn) {
+  // somebody with an account stays here: it goes on his list and our bot, which knows him, writes to him
+  if (Me.authed()) { btn.disabled = true; if (terms.every(x => Picks.has(x) || Picks.add(x))) await Me.news(true); btn.disabled = false; return; }
   btn.disabled = true; try { const r = await fetch(API + '/api/follow-preset', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ terms, lang: langNow }) }).then(x => x.json()); if (!r.url) throw 0; location.href = r.url; } catch { toast('Telegram could not be opened. Try again in a moment.'); } finally { btn.disabled = false; }
 }
 // times written by the page builder become the reader's own
@@ -277,3 +280,94 @@ if (COUNT && location.hostname === 'instantnews24.net' && !navigator.webdriver) 
 localTimes(); try { sessionStorage.setItem('n:in', 1); } catch {}
 paintTheme(theme() || 'dark');
 if ($('.strip')) { loadMarkets(); every(loadMarkets, 6e4); }
+
+// ---- account: log in with Telegram, on every page (26 Dec 2026). No password: the reader says yes in our bot and this page waits for it.
+// What he follows lives in the account, so it is the same on the phone, on the computer and in the messages of the bot.
+// The key of the login stays in this browser until he logs out; there are no cookies. (build.ts joins this file to n.js)
+const Me = (() => {
+  const root = document.documentElement, subs = new Set(), sync = () => store.get('in_sync', null) || {}, line = l => [...l.filter(x => x[0] === '$'), ...l.filter(x => x[0] !== '$')].join('|');
+  let ses = store.get('in_session', null), box = null, link = null, tapped = false, timer = 0, up = 0, quiet = false;
+  const authed = () => !!(ses && ses.token), user = () => (ses && ses.user) || { name: '' }, letter = () => ([...(user().name || '?').trim()][0] || '?').toUpperCase();
+  function mark() {
+    if (authed()) { root.dataset.me = ''; root.style.setProperty('--me', JSON.stringify(letter())); } else delete root.dataset.me;
+    for (const b of $$('.me')) b.setAttribute('aria-label', authed() ? 'Your account' : 'Log in with Telegram');
+    for (const e of $$('[data-me-name]')) e.textContent = user().name;
+    for (const i of $$('[data-tgnews]')) i.checked = !!sync().tg;
+  }
+  const keep = s => { ses = s; if (s) store.set('in_session', s); else { store.del('in_session'); store.del('in_sync'); } mark(); subs.forEach(f => f()); };
+  async function call(path, method = 'GET', body, last) {
+    const headers = {}, tok = ses && ses.token; if (body) headers['content-type'] = 'application/json'; if (tok) headers.authorization = 'Bearer ' + tok;
+    const r = await fetch(API + path, { method, headers, keepalive: !!last, body: body ? JSON.stringify(body) : undefined }), j = await r.json().catch(() => ({}));
+    if (r.status === 401 && tok && ses && ses.token === tok) keep(null); // logged out somewhere else, or the account is gone
+    if (!r.ok || j.success === false) { const e = new Error(j.error === 'login' ? 'Log in first.' : j.error && j.error !== 'expired' ? j.error : 'That did not work. Try again in a moment.'); e.status = r.status; throw e; } return j;
+  }
+
+  // ---- the list: what is done here goes to the account, what was done elsewhere comes from it
+  function take(r) { if (Array.isArray(r.picks) && line(r.picks) !== line(Picks.get())) { quiet = true; Picks.set(r.picks); quiet = false; } store.set('in_sync', { at: r.at, tg: !!r.tg }); mark(); }
+  async function push(last) { // merge: the first time after the login, so that nothing is lost on either side
+    clearTimeout(up); if (!authed()) return; const l = Picks.get(), r = await call('/api/me', 'POST', { picks: l, ...(sync().merge ? { merge: true } : {}) }, last);
+    if (line(l) === line(Picks.get())) take(r); else store.set('in_sync', { at: r.at, tg: !!r.tg, dirty: 1 });
+  }
+  document.addEventListener('picks', () => { if (quiet || !authed()) return; store.set('in_sync', { ...sync(), dirty: 1 }); clearTimeout(up); up = setTimeout(() => push().catch(() => {}), 700); });
+  async function check(now) {
+    if (!authed()) return; if (sync().dirty) return push().catch(() => {}); if (!now && mem.read('me', 6e4)) return; mem.write('me', 1);
+    try { const r = await call('/api/me'); if (sync().dirty) return; if (!r.picks) { store.set('in_sync', { dirty: 1, merge: 1 }); return push().catch(() => {}); } if (r.at !== sync().at) take(r); else if (!!r.tg !== !!sync().tg) { store.set('in_sync', { at: r.at, tg: !!r.tg }); mark(); } if (r.user.name !== user().name) keep({ token: ses.token, user: r.user }); } catch {}
+  }
+  // our bot writes about the list, or stops
+  async function news(on) {
+    if (on && !Picks.get().length) { mark(); toast('Pick something on My list first.'); return false; }
+    try { if (sync().dirty) await push(); const r = await call('/api/me', 'POST', { tg: on }); store.set('in_sync', { ...sync(), tg: !!r.tg }); toast(on ? 'Done. Our bot writes to you about your list.' : 'No more messages about your list.'); return true; } catch (e) { toast(e.message); return false; } finally { mark(); }
+  }
+  const swNews = () => `<label class="sw"><span><b>News about my list on Telegram</b><small>Private messages from our bot, in your language</small></span><input type="checkbox" role="switch" data-tgnews${sync().tg ? ' checked' : ''}></label>`;
+
+  // ---- log in: the button opens our bot, on a computer the phone can read the code instead. This page waits until he has said yes there,
+  // also when the phone has thrown it away in the meantime and it loads again.
+  const waiting = () => { const p = store.get('in_login', null); return p && Date.now() - p.at < 6e5 ? p : null; };
+  async function poll() {
+    clearTimeout(timer); const p = waiting(); if (!p || authed() || document.hidden) return;
+    try { const j = await call('/api/auth/poll?nonce=' + p.nonce); if (j.token) return done(j); } catch (e) { if (e.status === 410) { store.del('in_login'); if (box) { link = null; say('This link is too old. Tap the button again.'); fresh(); } return; } }
+    timer = setTimeout(poll, 2000);
+  }
+  const say = t => { const p = box && $('#ls', box); if (p) p.textContent = t; };
+  async function fresh() {
+    try {
+      if (!link || Date.now() - link.at > 3e5) { const j = await call('/api/auth/start', 'POST', { lang: langNow }); link = { nonce: j.nonce, url: j.url, at: Date.now() }; }
+      if (!box) return; const a = $('#lg', box), q = $('.qr', box); a.href = link.url; a.removeAttribute('aria-disabled');
+      if (q) { q.innerHTML = `<img src="${API}/api/auth/qr?nonce=${link.nonce}" width="172" height="172" alt="QR code that opens our bot in Telegram">`; store.set('in_login', { nonce: link.nonce, at: link.at }); poll(); }
+    } catch (e) { say(e.message); }
+  }
+  function login() {
+    if (box || authed()) return; const pc = matchMedia('(min-width: 700px) and (pointer: fine)').matches; tapped = false;
+    const d = box = sheet(`<div class="lgm"><h2 class="s">Log in with Telegram</h2><ul class="ticks"><li>${ico('star')}<span>One list on your phone and your computer</span></li><li>${ico('bell')}<span>News about it in a private message</span></li><li>${ico('chat')}<span>Likes and comments under stories</span></li></ul><a class="btn go" id="lg"${pc ? ' target="_blank" rel="noopener"' : ''} aria-disabled="true">${ico('tg', 20)}Open Telegram</a><p class="note" id="ls" role="status">Press Start there and then Log in. No password and no e-mail.</p></div>${pc ? '<div class="lgq"><span class="qr"></span><p class="note">Or scan it with your phone</p></div>' : ''}<p class="note lgs">By logging in you accept our <a href="${BASE}/terms.html#comments">rules for comments</a> and our <a href="${BASE}/privacy.html#accounts">privacy policy</a>.</p><button type="button" class="link" data-close>Close</button>`, 'Log in with Telegram');
+    if (pc) d.classList.add('two'); fresh();
+    d.addEventListener('close', () => { box = null; if (!tapped && !authed()) { clearTimeout(timer); store.del('in_login'); } });
+    $('#lg', d).addEventListener('click', e => { if (!link) return e.preventDefault(); tapped = true; store.set('in_login', { nonce: link.nonce, at: link.at }); d.classList.add('wait'); say('We are waiting for you: press Start in Telegram and then Log in.'); clearTimeout(timer); timer = setTimeout(poll, 1500); });
+  }
+  async function done(j) {
+    clearTimeout(timer); store.del('in_login'); link = null; keep({ token: j.token, user: j.user }); const d = box;
+    store.set('in_sync', { dirty: 1, merge: 1 }); await push().catch(() => {}); const hello = 'Hello, ' + user().name.replace(/\.$/, '') + '.', n = Picks.get().length;
+    if (!d || !d.open) return toast(hello); d.classList.remove('two', 'wait');
+    $('.in', d).innerHTML = `<div class="who">${ico('check', 26)}<h2 class="s">${esc(hello)}</h2></div><p class="note">${n ? 'Your list is now in your account. You will find it on every device where you log in.' : 'Now pick what you want to follow. You will find it on every device where you log in.'}</p>${n ? swNews() : ''}${$('#picks') ? '' : `<a class="btn go" href="${BASE}/watchlist.html">${ico('star', 20)}My list</a>`}<button type="button" class="btn" data-close>Done</button>`; const f = $('.btn', d); if (f) f.focus({ preventScroll: true });
+  }
+  function account() {
+    const d = sheet(`<div class="who"><span class="av" aria-hidden="true" translate="no">${esc(letter())}</span><div><h2 class="s" translate="no">${esc(user().name)}</h2><p class="note">Logged in with Telegram</p></div></div><div><a class="lrow" href="${BASE}/watchlist.html">${ico('star', 24)}<span><b>My list</b><small>The same on all your devices</small></span>${ico('right', 20)}</a>${swNews()}</div><div class="nm"><label for="nm">Name under your comments</label><span class="field"><input id="nm" maxlength="30" autocomplete="off" value="${esc(user().name)}"><button type="button" data-a="save">Save</button></span></div><p class="note" role="status"></p><div class="tk2"><button type="button" class="link" data-a="out">Log out</button><button type="button" class="link" data-a="del">Delete my account</button></div><button type="button" class="btn" data-close>Close</button>`, 'Your account'), msg = $('p[role=status]', d);
+    d.addEventListener('click', async e => {
+      const b = e.target.closest('[data-a]'); if (!b) return; const k = b.dataset.a; msg.textContent = '';
+      if (k === 'del' && !b.dataset.sure) { b.dataset.sure = 1; b.textContent = 'Really delete the account, the list in it and all my comments?'; return; }
+      b.disabled = true; try {
+        if (k === 'save') { const j = await call('/api/me', 'POST', { name: $('#nm', d).value }); keep({ token: ses.token, user: j.user }); $('h2', d).textContent = j.user.name; $('.av', d).textContent = letter(); toast('Your name is saved.'); }
+        if (k === 'out') { if (sync().dirty) await push().catch(() => {}); await call('/api/logout', 'POST', {}).catch(() => {}); keep(null); d.close(); toast('You are logged out. The list stays on this device.'); }
+        if (k === 'del') { await call('/api/me', 'DELETE'); keep(null); d.close(); toast('Your account is deleted.'); }
+      } catch (x) { msg.textContent = x.message; } b.disabled = false;
+    });
+  }
+
+  document.addEventListener('click', e => { if (e.target.closest && e.target.closest('[data-me-btn]')) authed() ? account() : login(); });
+  document.addEventListener('change', e => { if (e.target.matches && e.target.matches('[data-tgnews]')) news(e.target.checked); });
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) { poll(); check(); } else if (authed() && sync().dirty) push(true).catch(() => {}); });
+  addEventListener('pageshow', e => { if (e.persisted) { ses = store.get('in_session', null); mark(); poll(); check(); } });
+  // another tab of the same browser logged in or out, or changed the list
+  addEventListener('storage', e => { if (e.key === 'in_session') { ses = store.get('in_session', null); mark(); subs.forEach(f => f()); } else if (e.key === 'in_sync') mark(); else if (e.key === 'in_topics' || e.key === 'in_watchlist') { quiet = true; document.dispatchEvent(new CustomEvent('picks')); quiet = false; } });
+  mark(); poll(); if (authed()) setTimeout(() => check(!!$('#picks')), $('#picks') ? 0 : 1200);
+  return { authed, user, call, login, account, news, on: f => subs.add(f) };
+})();
