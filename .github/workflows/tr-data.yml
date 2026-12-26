@@ -1,6 +1,6 @@
 # The texts of the website in other languages: brings the finished dictionaries from the bot to the branch tr-data (run on demand).
 # They are checked by hand before they go into the source of the website (branch web-new, folder tr).
-# last run asked for 26 Dec 19:55
+# last run asked for: 26 Dec 2026 19:58
 name: tr-data
 on:
   workflow_dispatch:
@@ -23,7 +23,7 @@ jobs:
             curl -fsS --retry 3 -m 40 -A 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 Version/27.2 Mobile/15E148 Safari/604.1' "https://bot-production-77f512be.up.railway.app/api/i18n?lang=$l&prev=1&all=1&set=num" -o "out/num-$l.json"
           done
           # real answers of the server in some languages, for pictures of the website
-          grep -q "^# last run asked for 26 Dec 19:55
+          grep -q "^# last run asked for: .*with pictures" .github/workflows/tr-data.yml 2>/dev/null && for l in es ja de pl fr; do mkdir -p out/snap/$l
             for x in "top?lang=$l" "feed?limit=60&f=all&lang=$l" "coming?lang=$l" "articles?limit=3&lang=$l" "markets" "imbalances?type=MOC&limit=5"; do n=${x%%\?*}
               curl -fsS --retry 3 -m 40 -A 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 Version/27.2 Mobile/15E148 Safari/604.1' "https://bot-production-77f512be.up.railway.app/api/$x" -o "out/snap/$l/$n.json" || true
             done; sleep 8
