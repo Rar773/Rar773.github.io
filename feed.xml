@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 18:03:37 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 19:13:04 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Yemen&#x27;s Houthis: attack on &#x27;sensitive target&#x27; in Saudi capital Riyadh</title>
+      <link>https://n.instantnews24.net/n/5551</link>
+      <guid isPermaLink="false">instantnews-5551</guid>
+      <pubDate>Sun, 27 Dec 2026 19:13:04 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Yemen&#x27;s Houthis: attack on &#x27;sensitive target&#x27; in Saudi capital Riyadh</description>
+    </item>
+    <item>
+      <title>Yemen&#x27;s Houthis claim attack on power transmission station in Saudi Arabia&#x27;s Jeddah</title>
+      <link>https://n.instantnews24.net/n/5550</link>
+      <guid isPermaLink="false">instantnews-5550</guid>
+      <pubDate>Sun, 27 Dec 2026 19:11:02 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Yemen&#x27;s Houthis claim attack on power transmission station in Saudi Arabia&#x27;s Jeddah</description>
+    </item>
     <item>
       <title>Trump unveils executive order barring money transfers from the US to Somalia</title>
       <link>https://n.instantnews24.net/n/5549</link>
@@ -399,22 +415,6 @@ Itamar Ben-Gvir, Israel&#x27;s former National Security Minister, has threatened
       <pubDate>Sat, 26 Dec 2026 20:49:15 +0000</pubDate>
       <category>geopolitics</category>
       <description>Israeli military: struck and killed Hezbollah chief of staff</description>
-    </item>
-    <item>
-      <title>Lebanon&#x27;s Middle East Airlines cancels over 30 Sunday flights due to protests: airline</title>
-      <link>https://n.instantnews24.net/n/5500</link>
-      <guid isPermaLink="false">instantnews-5500</guid>
-      <pubDate>Sat, 26 Dec 2026 20:48:14 +0000</pubDate>
-      <category>other</category>
-      <description>Lebanon&#x27;s Middle East Airlines cancels over 30 Sunday flights due to protests: airline</description>
-    </item>
-    <item>
-      <title>Cyberattack hits Rogers, Canada&#x27;s second-largest telecom company, potentially exposing customers&#x27; names, addresses, emails, phone numbers and account numbers.</title>
-      <link>https://n.instantnews24.net/n/5499</link>
-      <guid isPermaLink="false">instantnews-5499</guid>
-      <pubDate>Sat, 26 Dec 2026 16:16:34 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Cyberattack hits Rogers, Canada&#x27;s second-largest telecom company, potentially exposing customers&#x27; names, addresses, emails, phone numbers and account numbers.</description>
     </item>
   </channel>
 </rss>
