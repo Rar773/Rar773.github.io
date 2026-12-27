@@ -6,9 +6,41 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 20:01:07 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 20:57:37 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Serbia&#x27;s &quot;Student List&quot; declares its candidate Sajicic the winner of the presidential elections.</title>
+      <link>https://n.instantnews24.net/n/5559</link>
+      <guid isPermaLink="false">instantnews-5559</guid>
+      <pubDate>Sun, 27 Dec 2026 20:57:37 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Serbia&#x27;s &quot;Student List&quot; declares its candidate Sajicic the winner of the presidential elections.</description>
+    </item>
+    <item>
+      <title>Trump on Iran: The Iranians would do well to be careful, they are overdoing the pressure they are applying.</title>
+      <link>https://n.instantnews24.net/n/5558</link>
+      <guid isPermaLink="false">instantnews-5558</guid>
+      <pubDate>Sun, 27 Dec 2026 20:56:38 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Trump on Iran: The Iranians would do well to be careful, they are overdoing the pressure they are applying.</description>
+    </item>
+    <item>
+      <title>Trump: I have noticed an increase in Iranian military activity.</title>
+      <link>https://n.instantnews24.net/n/5557</link>
+      <guid isPermaLink="false">instantnews-5557</guid>
+      <pubDate>Sun, 27 Dec 2026 20:56:38 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Trump: I have noticed an increase in Iranian military activity.</description>
+    </item>
+    <item>
+      <title>JD Vance and Scott Bessent have sent a letter to Iran&#x27;s leadership offering to open direct dialogue.</title>
+      <link>https://n.instantnews24.net/n/5556</link>
+      <guid isPermaLink="false">instantnews-5556</guid>
+      <pubDate>Sun, 27 Dec 2026 20:55:25 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>JD Vance and Scott Bessent have sent a letter to Iran&#x27;s leadership offering to open direct dialogue.</description>
+    </item>
     <item>
       <title>Serbia&#x27;s Radomir Saicic poised to win presidential race: Pollster Crta partial vote count shows</title>
       <link>https://n.instantnews24.net/n/5555</link>
@@ -383,38 +415,6 @@ Itamar Ben-Gvir, Israel&#x27;s former National Security Minister, has threatened
       <pubDate>Sun, 27 Dec 2026 06:34:17 +0000</pubDate>
       <category>geopolitics</category>
       <description>Israeli military issues evacuation alert for residents of buildings in Lebanon&#x27;s Nabi Chit village</description>
-    </item>
-    <item>
-      <title>Kuwait November Bank Loans to Private Sector Grow 6.70% Year-on-Year: Central Bank</title>
-      <link>https://n.instantnews24.net/n/5508</link>
-      <guid isPermaLink="false">instantnews-5508</guid>
-      <pubDate>Sun, 27 Dec 2026 05:04:49 +0000</pubDate>
-      <category>fed</category>
-      <description>Kuwait November Bank Loans to Private Sector Grow 6.70% Year-on-Year: Central Bank</description>
-    </item>
-    <item>
-      <title>Kuwait November M2 money supply down 0.23% y/y: central bank</title>
-      <link>https://n.instantnews24.net/n/5507</link>
-      <guid isPermaLink="false">instantnews-5507</guid>
-      <pubDate>Sun, 27 Dec 2026 05:03:50 +0000</pubDate>
-      <category>fed</category>
-      <description>Kuwait November M2 money supply down 0.23% y/y: central bank</description>
-    </item>
-    <item>
-      <title>Kuwait Oct bank lending to private sector rises 6.12% y/y: central bank</title>
-      <link>https://n.instantnews24.net/n/5506</link>
-      <guid isPermaLink="false">instantnews-5506</guid>
-      <pubDate>Sun, 27 Dec 2026 05:00:45 +0000</pubDate>
-      <category>fed</category>
-      <description>Kuwait Oct bank lending to private sector rises 6.12% y/y: central bank</description>
-    </item>
-    <item>
-      <title>Kuwait Oct M2 money supply rises 0.36% y/y: central bank</title>
-      <link>https://n.instantnews24.net/n/5505</link>
-      <guid isPermaLink="false">instantnews-5505</guid>
-      <pubDate>Sun, 27 Dec 2026 04:58:43 +0000</pubDate>
-      <category>fed</category>
-      <description>Kuwait Oct M2 money supply rises 0.36% y/y: central bank</description>
     </item>
   </channel>
 </rss>
