@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 19:13:04 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 19:36:27 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Sudanese foreign minister: Sudan recalled ambassador in Ethiopia&#x27;s Addis Ababa for consultations</title>
+      <link>https://n.instantnews24.net/n/5552</link>
+      <guid isPermaLink="false">instantnews-5552</guid>
+      <pubDate>Sun, 27 Dec 2026 19:36:27 +0000</pubDate>
+      <category>other</category>
+      <description>Sudanese foreign minister: Sudan recalled ambassador in Ethiopia&#x27;s Addis Ababa for consultations</description>
+    </item>
     <item>
       <title>Yemen&#x27;s Houthis: attack on &#x27;sensitive target&#x27; in Saudi capital Riyadh</title>
       <link>https://n.instantnews24.net/n/5551</link>
@@ -407,14 +415,6 @@ Itamar Ben-Gvir, Israel&#x27;s former National Security Minister, has threatened
       <pubDate>Sat, 26 Dec 2026 23:41:31 +0000</pubDate>
       <category>other</category>
       <description>Iraq&#x27;s Kataib Hezbollah tells fighters to hold off on actions until new orders issued: statement on Telegram channel</description>
-    </item>
-    <item>
-      <title>Israeli military: struck and killed Hezbollah chief of staff</title>
-      <link>https://n.instantnews24.net/n/5501</link>
-      <guid isPermaLink="false">instantnews-5501</guid>
-      <pubDate>Sat, 26 Dec 2026 20:49:15 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Israeli military: struck and killed Hezbollah chief of staff</description>
     </item>
   </channel>
 </rss>
