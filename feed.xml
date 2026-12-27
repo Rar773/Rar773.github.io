@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 12:20:17 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 12:51:48 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Israel&#x27;s bank governor Amir Yaron resigns: Bank of Israel statement</title>
+      <link>https://n.instantnews24.net/n/5542</link>
+      <guid isPermaLink="false">instantnews-5542</guid>
+      <pubDate>Sun, 27 Dec 2026 12:51:48 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Israel&#x27;s bank governor Amir Yaron resigns: Bank of Israel statement</description>
+    </item>
+    <item>
+      <title>Ukraine strikes Russian missile parts factory in Bryansk region, Zelenskiy says</title>
+      <link>https://n.instantnews24.net/n/5541</link>
+      <guid isPermaLink="false">instantnews-5541</guid>
+      <pubDate>Sun, 27 Dec 2026 12:49:46 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Ukraine strikes Russian missile parts factory in Bryansk region, Zelenskiy says</description>
+    </item>
     <item>
       <title>Iraq names new navy and air defense chiefs: state news agency</title>
       <link>https://n.instantnews24.net/n/5540</link>
@@ -399,32 +415,6 @@ Itamar Ben-Gvir, Israel&#x27;s former National Security Minister, has threatened
       <pubDate>Fri, 25 Dec 2026 19:34:04 +0000</pubDate>
       <category>other</category>
       <description>Iraq&#x27;s Kataib Hezbollah says it struck US base in Kuwait Thursday - group&#x27;s Telegram page</description>
-    </item>
-    <item>
-      <title>Banks hit by &quot;onslaught&quot; of AI cyberattacks</title>
-      <link>https://n.instantnews24.net/n/5492</link>
-      <guid isPermaLink="false">instantnews-5492</guid>
-      <pubDate>Fri, 25 Dec 2026 17:15:46 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Banks hit by &quot;onslaught&quot; of AI cyberattacks</description>
-    </item>
-    <item>
-      <title>A wave of AI cyberattacks struck banks, payment systems and government agencies this week $COIN</title>
-      <link>https://n.instantnews24.net/n/5491</link>
-      <guid isPermaLink="false">instantnews-5491</guid>
-      <pubDate>Fri, 25 Dec 2026 16:33:02 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Targets:
-• Fio Bank (Slovakia, Czech Republic)
-• Woori Bank (South Korea)
-• Bank of India (India)
-• Sweden&#x27;s BankID
-• France&#x27;s Interior Ministry
-• Korea Federation of Banks (South Korea)
-• South Korea&#x27;s Customs Service
-• India Meteorological Department
-• Venezuela&#x27;s National Transport Authority
-Coinbase, the crypto exchange, was also hacked on Christmas Day, losing over $80,000,000 in corporate cash through a bug that has since been patched.</description>
     </item>
   </channel>
 </rss>
