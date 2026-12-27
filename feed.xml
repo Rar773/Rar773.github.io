@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 20:57:37 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 21:32:13 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 UKMTO: tanker hit by unidentified projectile while passing through Strait of Hormuz inbound</title>
+      <link>https://n.instantnews24.net/n/5562</link>
+      <guid isPermaLink="false">instantnews-5562</guid>
+      <pubDate>Sun, 27 Dec 2026 21:32:13 +0000</pubDate>
+      <category>other</category>
+      <description>UKMTO: tanker hit by unidentified projectile while passing through Strait of Hormuz inbound</description>
+    </item>
+    <item>
+      <title>UKMTO: reports incident 18nm northeast of Khasab, Oman</title>
+      <link>https://n.instantnews24.net/n/5561</link>
+      <guid isPermaLink="false">instantnews-5561</guid>
+      <pubDate>Sun, 27 Dec 2026 21:31:12 +0000</pubDate>
+      <category>other</category>
+      <description>UKMTO: reports incident 18nm northeast of Khasab, Oman</description>
+    </item>
+    <item>
+      <title>Trump: I will not sign export controls modernization act of 2026 as it is unnecessary</title>
+      <link>https://n.instantnews24.net/n/5560</link>
+      <guid isPermaLink="false">instantnews-5560</guid>
+      <pubDate>Sun, 27 Dec 2026 21:27:08 +0000</pubDate>
+      <category>other</category>
+      <description>Trump: I will not sign export controls modernization act of 2026 as it is unnecessary</description>
+    </item>
     <item>
       <title>Serbia&#x27;s &quot;Student List&quot; declares its candidate Sajicic the winner of the presidential elections.</title>
       <link>https://n.instantnews24.net/n/5559</link>
@@ -391,30 +415,6 @@ Itamar Ben-Gvir, Israel&#x27;s former National Security Minister, has threatened
       <pubDate>Sun, 27 Dec 2026 06:41:38 +0000</pubDate>
       <category>geopolitics</category>
       <description>Many experts expect the operation against Cuba could begin in early January. Monitoring is ongoing.</description>
-    </item>
-    <item>
-      <title>Cyberattack hits Germany-based Chaos Computer Club, Europe&#x27;s largest hacker organization</title>
-      <link>https://n.instantnews24.net/n/5511</link>
-      <guid isPermaLink="false">instantnews-5511</guid>
-      <pubDate>Sun, 27 Dec 2026 06:37:02 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Cyberattack hits Germany-based Chaos Computer Club, Europe&#x27;s largest hacker organization</description>
-    </item>
-    <item>
-      <title>Technology and Media Multitasking Have Pushed People Into a &quot;32-Hour Day&quot;</title>
-      <link>https://n.instantnews24.net/n/5510</link>
-      <guid isPermaLink="false">instantnews-5510</guid>
-      <pubDate>Sun, 27 Dec 2026 06:34:24 +0000</pubDate>
-      <category>other</category>
-      <description>The state stems from the rise of technology and the habit of consuming media content alongside other activities. The spread of artificial intelligence is expected to lengthen this conceptual duration of daily life even further.</description>
-    </item>
-    <item>
-      <title>Israeli military issues evacuation alert for residents of buildings in Lebanon&#x27;s Nabi Chit village</title>
-      <link>https://n.instantnews24.net/n/5509</link>
-      <guid isPermaLink="false">instantnews-5509</guid>
-      <pubDate>Sun, 27 Dec 2026 06:34:17 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Israeli military issues evacuation alert for residents of buildings in Lebanon&#x27;s Nabi Chit village</description>
     </item>
   </channel>
 </rss>
