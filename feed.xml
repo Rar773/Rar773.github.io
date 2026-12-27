@@ -6,9 +6,18 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 07:30:12 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 07:59:41 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Gazprom reports record daily gas supply to Armenia</title>
+      <link>https://n.instantnews24.net/n/5523</link>
+      <guid isPermaLink="false">instantnews-5523</guid>
+      <pubDate>Sun, 27 Dec 2026 07:59:41 +0000</pubDate>
+      <category>energy</category>
+      <description>The Russian Foreign Ministry warned Armenia in May 2026 that Russia would suspend agreements on gas and oil products if the country continued its EU accession process.
+In September 2026, Armenia&#x27;s Central Bank head, Galstyan, described a potential Russian gas price hike as an &quot;apocalyptic scenario,&quot; warning it could drive up inflation and pose risks to economic growth.</description>
+    </item>
     <item>
       <title>Crew safe and accounted for, no environmental impact reported so far</title>
       <link>https://n.instantnews24.net/n/5522</link>
@@ -413,14 +422,6 @@ Coinbase, the crypto exchange, was also hacked on Christmas Day, losing over $80
       <pubDate>Fri, 25 Dec 2026 11:37:05 +0000</pubDate>
       <category>geopolitics</category>
       <description>Nato&#x27;s Rutte on Wednesday Incident: Another perilous episode stemming from Russia&#x27;s war on Ukraine</description>
-    </item>
-    <item>
-      <title>Nato&#x27;s Rutte: I&#x27;ve maintained close contact with Finland&#x27;s president</title>
-      <link>https://n.instantnews24.net/n/5463</link>
-      <guid isPermaLink="false">instantnews-5463</guid>
-      <pubDate>Fri, 25 Dec 2026 11:37:05 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Nato&#x27;s Rutte: I&#x27;ve maintained close contact with Finland&#x27;s president</description>
     </item>
   </channel>
 </rss>
