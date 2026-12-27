@@ -6,9 +6,41 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 04:03:49 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 05:04:49 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Kuwait November Bank Loans to Private Sector Grow 6.70% Year-on-Year: Central Bank</title>
+      <link>https://n.instantnews24.net/n/5508</link>
+      <guid isPermaLink="false">instantnews-5508</guid>
+      <pubDate>Sun, 27 Dec 2026 05:04:49 +0000</pubDate>
+      <category>fed</category>
+      <description>Kuwait November Bank Loans to Private Sector Grow 6.70% Year-on-Year: Central Bank</description>
+    </item>
+    <item>
+      <title>Kuwait November M2 money supply down 0.23% y/y: central bank</title>
+      <link>https://n.instantnews24.net/n/5507</link>
+      <guid isPermaLink="false">instantnews-5507</guid>
+      <pubDate>Sun, 27 Dec 2026 05:03:50 +0000</pubDate>
+      <category>fed</category>
+      <description>Kuwait November M2 money supply down 0.23% y/y: central bank</description>
+    </item>
+    <item>
+      <title>Kuwait Oct bank lending to private sector rises 6.12% y/y: central bank</title>
+      <link>https://n.instantnews24.net/n/5506</link>
+      <guid isPermaLink="false">instantnews-5506</guid>
+      <pubDate>Sun, 27 Dec 2026 05:00:45 +0000</pubDate>
+      <category>fed</category>
+      <description>Kuwait Oct bank lending to private sector rises 6.12% y/y: central bank</description>
+    </item>
+    <item>
+      <title>Kuwait Oct M2 money supply rises 0.36% y/y: central bank</title>
+      <link>https://n.instantnews24.net/n/5505</link>
+      <guid isPermaLink="false">instantnews-5505</guid>
+      <pubDate>Sun, 27 Dec 2026 04:58:43 +0000</pubDate>
+      <category>fed</category>
+      <description>Kuwait Oct M2 money supply rises 0.36% y/y: central bank</description>
+    </item>
     <item>
       <title>Lebanon&#x27;s Hezbollah: chief of staff Abu Issa killed in Israeli strike on Mount Lebanon</title>
       <link>https://n.instantnews24.net/n/5504</link>
@@ -391,38 +423,6 @@ Which round number comes next, $55,000 or $1,700? 👇</description>
       <pubDate>Fri, 25 Dec 2026 09:02:03 +0000</pubDate>
       <category>geopolitics</category>
       <description>FDI into China falls 4.6% y/y in yuan terms in Jan-Nov: commerce ministry</description>
-    </item>
-    <item>
-      <title>Bitcoin climbs back above $50,000 $BTC</title>
-      <link>https://n.instantnews24.net/n/5448</link>
-      <guid isPermaLink="false">instantnews-5448</guid>
-      <pubDate>Fri, 25 Dec 2026 07:55:41 +0000</pubDate>
-      <category>crypto</category>
-      <description>Bitcoin climbs back above $50,000 $BTC</description>
-    </item>
-    <item>
-      <title>Saudi-led coalition: intercepted and destroyed Houthi drone launched towards Riyadh region</title>
-      <link>https://n.instantnews24.net/n/5447</link>
-      <guid isPermaLink="false">instantnews-5447</guid>
-      <pubDate>Fri, 25 Dec 2026 07:41:43 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Saudi-led coalition: intercepted and destroyed Houthi drone launched towards Riyadh region</description>
-    </item>
-    <item>
-      <title>China foreign ministry: urges US to stop politicising and weaponising economic, trade, scientific and technological issues over Trump chip bill plan</title>
-      <link>https://n.instantnews24.net/n/5446</link>
-      <guid isPermaLink="false">instantnews-5446</guid>
-      <pubDate>Fri, 25 Dec 2026 07:09:11 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China foreign ministry: urges US to stop politicising and weaponising economic, trade, scientific and technological issues over Trump chip bill plan</description>
-    </item>
-    <item>
-      <title>China foreign ministry on Trump planning to sign chip bill into law: urges US not to enact legislation or China will firmly respond</title>
-      <link>https://n.instantnews24.net/n/5445</link>
-      <guid isPermaLink="false">instantnews-5445</guid>
-      <pubDate>Fri, 25 Dec 2026 07:09:11 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China foreign ministry on Trump planning to sign chip bill into law: urges US not to enact legislation or China will firmly respond</description>
     </item>
   </channel>
 </rss>
