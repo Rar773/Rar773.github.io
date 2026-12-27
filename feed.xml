@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 12:51:48 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 13:09:57 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Yemen&#x27;s Houthis strike Pump Station No. 5 on Saudi Arabia&#x27;s East-West pipeline.</title>
+      <link>https://n.instantnews24.net/n/5543</link>
+      <guid isPermaLink="false">instantnews-5543</guid>
+      <pubDate>Sun, 27 Dec 2026 13:09:57 +0000</pubDate>
+      <category>energy</category>
+      <description>Yemen&#x27;s Houthis strike Pump Station No. 5 on Saudi Arabia&#x27;s East-West pipeline.</description>
+    </item>
     <item>
       <title>Israel&#x27;s bank governor Amir Yaron resigns: Bank of Israel statement</title>
       <link>https://n.instantnews24.net/n/5542</link>
@@ -407,14 +415,6 @@ Itamar Ben-Gvir, Israel&#x27;s former National Security Minister, has threatened
       <pubDate>Fri, 25 Dec 2026 20:33:02 +0000</pubDate>
       <category>geopolitics</category>
       <description>Finland defence ministry: Russian military plane suspected of breaching Finnish airspace over Gulf of Finland on Friday</description>
-    </item>
-    <item>
-      <title>Iraq&#x27;s Kataib Hezbollah says it struck US base in Kuwait Thursday - group&#x27;s Telegram page</title>
-      <link>https://n.instantnews24.net/n/5493</link>
-      <guid isPermaLink="false">instantnews-5493</guid>
-      <pubDate>Fri, 25 Dec 2026 19:34:04 +0000</pubDate>
-      <category>other</category>
-      <description>Iraq&#x27;s Kataib Hezbollah says it struck US base in Kuwait Thursday - group&#x27;s Telegram page</description>
     </item>
   </channel>
 </rss>
