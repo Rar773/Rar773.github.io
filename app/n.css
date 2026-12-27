@@ -352,7 +352,7 @@ ol.num{margin:0;padding:0 0 14px 22px;font-size:16px;line-height:1.5;color:var(-
 /* room for texts that arrive a moment later, so that nothing jumps */
 #weeks{min-height:44px}.room{min-height:var(--r1,0)}@media (min-width:700px){.room{min-height:var(--r2,0)}}[data-tr] [data-still]{visibility:hidden}
 /* the week ahead */
-.part{padding:18px 0 0}.part p,#week .card p{margin-top:6px;font-size:17px;line-height:1.55;color:var(--ink2);text-wrap:pretty}#week .card{gap:0}
+.part{padding:18px 0 0}.part p,#week .card p{margin-top:6px;font-size:17px;line-height:1.55;color:var(--ink2);text-wrap:pretty}#week .card{gap:0}#week .ask{gap:10px;margin-top:20px}#week .ask p{margin-top:-4px;font-size:16px;line-height:1.45}.ask .btn{white-space:normal}.ask .btn:not(.go){background:var(--card2)}
 .when li{padding:10px 0;border-top:1px solid var(--line);font-size:16px;line-height:22px}.when li:first-child{border-top:0}.when b{display:block;font-weight:600}.when span{color:var(--ink2)}.when b span{color:inherit}.when small{display:block;font-size:14px;color:var(--ink3)}
 /* options */
 .lim{position:relative;height:56px;margin:0 2px}.lim::before{content:"";position:absolute;left:0;right:0;bottom:4px;height:12px;border-radius:6px;background:linear-gradient(90deg,var(--down) 0 10px,var(--card2) 10px calc(100% - 10px),var(--up) calc(100% - 10px))}
