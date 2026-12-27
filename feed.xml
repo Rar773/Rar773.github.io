@@ -6,9 +6,26 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 08:35:27 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 08:51:49 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>North Korean hackers are using US AI models including Gemini, Claude, ChatGPT and Grok to strengthen their operations</title>
+      <link>https://n.instantnews24.net/n/5527</link>
+      <guid isPermaLink="false">instantnews-5527</guid>
+      <pubDate>Sun, 27 Dec 2026 08:51:49 +0000</pubDate>
+      <category>other</category>
+      <description>The tools have been instrumental in their cyber activities, including the theft of sensitive information and cryptocurrency.</description>
+    </item>
+    <item>
+      <title>OKX CEO Star Xu: value of simply writing source code at the exchange will gradually approach zero by 2027</title>
+      <link>https://n.instantnews24.net/n/5526</link>
+      <guid isPermaLink="false">instantnews-5526</guid>
+      <pubDate>Sun, 27 Dec 2026 08:46:34 +0000</pubDate>
+      <category>other</category>
+      <description>The founder and CEO of the cryptocurrency exchange said AI has already replaced 99% of manual coding at OKX.
+OKX aims to become a company fully focused on AI utilization by 2027.</description>
+    </item>
     <item>
       <title>XRP community member proposes permanently destroying XRP held in Ripple&#x27;s escrow wallets $XRP</title>
       <link>https://n.instantnews24.net/n/5525</link>
@@ -407,22 +424,6 @@ Coinbase, the crypto exchange, was also hacked on Christmas Day, losing over $80
       <pubDate>Fri, 25 Dec 2026 12:19:05 +0000</pubDate>
       <category>geopolitics</category>
       <description>Finland&#x27;s foreign minister: summoned Russian ambassador, reiterated demand for explanation over serious airspace violation</description>
-    </item>
-    <item>
-      <title>China commerce ministry: strongly opposes U.S. 2026 export control modernization act, vows decisive countermeasures</title>
-      <link>https://n.instantnews24.net/n/5467</link>
-      <guid isPermaLink="false">instantnews-5467</guid>
-      <pubDate>Fri, 25 Dec 2026 11:53:14 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China commerce ministry: strongly opposes U.S. 2026 export control modernization act, vows decisive countermeasures</description>
-    </item>
-    <item>
-      <title>China commerce ministry: U.S. law would trigger major disruptions and turmoil in global supply chains</title>
-      <link>https://n.instantnews24.net/n/5466</link>
-      <guid isPermaLink="false">instantnews-5466</guid>
-      <pubDate>Fri, 25 Dec 2026 11:53:14 +0000</pubDate>
-      <category>energy</category>
-      <description>China commerce ministry: U.S. law would trigger major disruptions and turmoil in global supply chains</description>
     </item>
   </channel>
 </rss>
