@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 05:04:49 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 06:37:02 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Cyberattack hits Germany-based Chaos Computer Club, Europe&#x27;s largest hacker organization</title>
+      <link>https://n.instantnews24.net/n/5511</link>
+      <guid isPermaLink="false">instantnews-5511</guid>
+      <pubDate>Sun, 27 Dec 2026 06:37:02 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Cyberattack hits Germany-based Chaos Computer Club, Europe&#x27;s largest hacker organization</description>
+    </item>
+    <item>
+      <title>Technology and Media Multitasking Have Pushed People Into a &quot;32-Hour Day&quot;</title>
+      <link>https://n.instantnews24.net/n/5510</link>
+      <guid isPermaLink="false">instantnews-5510</guid>
+      <pubDate>Sun, 27 Dec 2026 06:34:24 +0000</pubDate>
+      <category>other</category>
+      <description>The state stems from the rise of technology and the habit of consuming media content alongside other activities. The spread of artificial intelligence is expected to lengthen this conceptual duration of daily life even further.</description>
+    </item>
+    <item>
+      <title>Israeli military issues evacuation alert for residents of buildings in Lebanon&#x27;s Nabi Chit village</title>
+      <link>https://n.instantnews24.net/n/5509</link>
+      <guid isPermaLink="false">instantnews-5509</guid>
+      <pubDate>Sun, 27 Dec 2026 06:34:17 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Israeli military issues evacuation alert for residents of buildings in Lebanon&#x27;s Nabi Chit village</description>
+    </item>
     <item>
       <title>Kuwait November Bank Loans to Private Sector Grow 6.70% Year-on-Year: Central Bank</title>
       <link>https://n.instantnews24.net/n/5508</link>
@@ -399,30 +423,6 @@ Which round number comes next, $55,000 or $1,700? 👇</description>
       <pubDate>Fri, 25 Dec 2026 09:03:04 +0000</pubDate>
       <category>geopolitics</category>
       <description>Russian defense ministry: Ukrainian forces continue attacks despite ceasefire</description>
-    </item>
-    <item>
-      <title>Russian defence ministry: Ukraine breached ceasefire 3,210 times in past 24 hours</title>
-      <link>https://n.instantnews24.net/n/5451</link>
-      <guid isPermaLink="false">instantnews-5451</guid>
-      <pubDate>Fri, 25 Dec 2026 09:03:04 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Russian defence ministry: Ukraine breached ceasefire 3,210 times in past 24 hours</description>
-    </item>
-    <item>
-      <title>Russian Defence Ministry: Russian troops strictly comply with ceasefire</title>
-      <link>https://n.instantnews24.net/n/5450</link>
-      <guid isPermaLink="false">instantnews-5450</guid>
-      <pubDate>Fri, 25 Dec 2026 09:02:03 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Russian Defence Ministry: Russian troops strictly comply with ceasefire</description>
-    </item>
-    <item>
-      <title>FDI into China falls 4.6% y/y in yuan terms in Jan-Nov: commerce ministry</title>
-      <link>https://n.instantnews24.net/n/5449</link>
-      <guid isPermaLink="false">instantnews-5449</guid>
-      <pubDate>Fri, 25 Dec 2026 09:02:03 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>FDI into China falls 4.6% y/y in yuan terms in Jan-Nov: commerce ministry</description>
     </item>
   </channel>
 </rss>
