@@ -84,7 +84,7 @@ h2.s{font-size:19px}
 .intro{display:flex;flex-direction:column;gap:6px}
 .date{font-size:15px;color:var(--ink3)}
 .card{display:flex;flex-direction:column;gap:14px;padding:18px;border-radius:20px;background:var(--card)}
-.btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 18px;border-radius:14px;border:0;font-size:16px;font-weight:600;text-decoration:none;background:var(--card);color:var(--ink);text-align:center}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:8px 18px;line-height:20px;border-radius:14px;border:0;font-size:16px;font-weight:600;text-decoration:none;background:var(--card);color:var(--ink);text-align:center}
 .btn.go{background:var(--red);color:#fff}
 .btn:active,.chip:active,.ib:active{transform:scale(.97)}
 .btn[disabled]{opacity:.55;cursor:default}
@@ -256,7 +256,7 @@ section:empty,.bars:empty,#body:empty{display:none}
 .pr b{font-weight:600;font-variant-numeric:tabular-nums;text-align:right}
 .pr em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums;font-size:15px}
 .seg{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:4px;padding:4px;border-radius:14px;background:var(--card2)}
-.seg button{border:0;background:none;min-height:40px;border-radius:11px;font-size:15px;font-weight:600;color:var(--ink2);padding:0 8px}
+.seg button{border:0;background:none;min-height:40px;border-radius:11px;font-size:15px;line-height:20px;font-weight:600;color:var(--ink2);padding:4px 8px}
 .seg button[aria-pressed=true]{background:var(--on);color:var(--ontext)}
 .lrow{display:grid;grid-template-columns:28px minmax(0,1fr) 20px;gap:12px;align-items:center;padding:13px 0;min-height:44px;border-top:1px solid var(--line);color:var(--ink);text-decoration:none}
 .lrow.no{grid-template-columns:minmax(0,1fr) 20px}
@@ -266,7 +266,7 @@ section:empty,.bars:empty,#body:empty{display:none}
 .lrow>:last-child{color:var(--ink3)}
 /* the language of the alerts: the whole line opens the list of languages */
 main.alp{gap:26px}
-.lrow.lang{width:100%;grid-template-columns:28px minmax(0,1fr) auto;padding:14px 0;border-width:1px 0 0;border-radius:0;background:none;font:inherit;text-align:start;cursor:pointer}.card>.lrow.lang{border:0;padding:0}
+.lrow.lang{position:relative;display:flex;flex-wrap:wrap;gap:6px 12px;width:100%;padding:14px 0 14px 40px;border-width:1px 0 0;border-radius:0;background:none;font:inherit;text-align:start;cursor:pointer}.lrow.lang>svg{position:absolute;left:2px;top:50%;margin-top:-12px}.lrow.lang>svg+span{flex:1 1 130px;min-width:0}.card>.lrow.lang{border:0;padding:0 0 0 40px}
 .lrow.lang .now{display:inline-flex;align-items:center;gap:4px;min-height:40px;padding:0 9px 0 15px;border-radius:20px;background:var(--card);color:var(--ink);font-size:15px;font-weight:600;white-space:nowrap}.card .lrow.lang .now{background:var(--card2)}.lang .now svg{color:var(--ink3);transform:rotate(90deg)}
 .lst{margin-top:10px}
 
@@ -433,9 +433,9 @@ dialog[open]{animation:rise .3s cubic-bezier(.2,.9,.3,1)}
 /* other languages (tr.js): the page waits for its words, long words may break, a line on top says that it is a translation */
 html[data-trwait] body{visibility:hidden}
 html[data-tr] main{transition:opacity .2s}html[data-trbusy] main{opacity:.72}
-html[data-tr] :is(h1,h2,h3,.t,.lrow,.btn,.chip,summary,.dl,.tr,.bar,.kick){overflow-wrap:break-word;hyphens:auto;hyphenate-limit-chars:12 5 4}
+html[data-tr] :is(h1,h2,h3,.t,.lrow,.btn,.chip,.seg button,summary,.dl,.tr,.bar,.kick){overflow-wrap:break-word;hyphens:auto;hyphenate-limit-chars:12 5 4}
 html[data-tr] .bar{grid-template-columns:88px minmax(0,1fr) 86px}html[data-tr] #hist .bar{grid-template-columns:40px minmax(0,1fr) 86px!important}.bar b{white-space:nowrap}
-html[data-tr] .mk span{overflow:hidden;text-overflow:ellipsis}html[data-tr] .card :not(.chips)>.chip{flex:0 1 auto;text-align:start}html[data-tr] .chips.wrap .chip{max-width:100%;text-align:start;line-height:19px}html[data-tr] .acts .btn{white-space:normal;line-height:20px}
+html[data-tr] .mk span{overflow:hidden;text-overflow:ellipsis}html[data-tr] .card :not(.chips)>.chip{flex:0 1 auto;text-align:start}html[data-tr] .chips.wrap .chip{max-width:100%;text-align:start;line-height:19px;padding-block:5px}html[data-tr] .acts .btn{white-space:normal}
 @media (max-width:699px){html[data-tr] .strip{grid-template-columns:repeat(3,minmax(0,1fr)) minmax(0,1.32fr);gap:8px}html[data-tr] .tabs a{font-size:12px;letter-spacing:-.01em}}
 .ib.wd{display:none}.flang{padding:2px 0 4px}.flang .chip{display:inline-flex}.langb{padding-inline:20px}
 .langs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.langs button{display:flex;align-items:center;gap:8px;min-height:46px;padding:0 12px;border:0;border-radius:14px;background:var(--card2);color:var(--ink);font-size:16px;font-weight:500;text-align:start;min-width:0}.langs svg{color:var(--redtext);display:none}.langs [aria-pressed=true]{font-weight:600}.langs [aria-pressed=true] svg{display:block}
@@ -535,3 +535,4 @@ main.numb{gap:26px}.numb .side{display:contents}.numb .oth{order:9}.numb .body{d
 @media (min-width:700px){.acts.stack{grid-template-columns:repeat(2,minmax(0,1fr))}.ud>div{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}.dts{grid-template-columns:repeat(3,minmax(0,1fr))}.pl,.yl{height:210px}}
 @media (min-width:980px){main.numb{display:grid;grid-template-columns:minmax(0,1fr) 350px;grid-template-rows:auto auto 1fr;gap:28px 48px;max-width:1160px;margin:0 auto;width:100%}.numb>.intro{grid-column:1/-1}.numb>.nh{grid-column:1;grid-row:2;align-self:start}.numb .side{display:flex;flex-direction:column;gap:28px;grid-column:2;grid-row:2/span 2;align-self:start;position:sticky;top:20px}.numb>.body{grid-column:1;grid-row:3;gap:36px}.nh{padding:24px 26px}}
 @media (min-width:700px) and (max-width:979px){main.numb{max-width:816px;margin:0 auto;width:100%}}
+@media (max-width:340px){.mk b{font-size:14px}.tabs{grid-template-columns:repeat(5,auto)}.tabs a{font-size:11.5px;white-space:nowrap}}
