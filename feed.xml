@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 21:32:13 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 21:53:01 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🇺🇸🇨🇳 Curbing advanced AI chip exports to China could trigger World War 3, President Trump warns.</title>
+      <link>https://n.instantnews24.net/n/5563</link>
+      <guid isPermaLink="false">instantnews-5563</guid>
+      <pubDate>Sun, 27 Dec 2026 21:53:01 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>🇺🇸🇨🇳 Curbing advanced AI chip exports to China could trigger World War 3, President Trump warns.</description>
+    </item>
     <item>
       <title>🚨 UKMTO: tanker hit by unidentified projectile while passing through Strait of Hormuz inbound</title>
       <link>https://n.instantnews24.net/n/5562</link>
@@ -407,14 +415,6 @@ Itamar Ben-Gvir, Israel&#x27;s former National Security Minister, has threatened
       <pubDate>Sun, 27 Dec 2026 06:45:09 +0000</pubDate>
       <category>geopolitics</category>
       <description>The partnership is intended to strengthen defense cooperation as geopolitical tensions rise.</description>
-    </item>
-    <item>
-      <title>U.S. moves at least 22 refueling aircraft to Florida within a day amid possible preparations for a military operation against Cuba</title>
-      <link>https://n.instantnews24.net/n/5512</link>
-      <guid isPermaLink="false">instantnews-5512</guid>
-      <pubDate>Sun, 27 Dec 2026 06:41:38 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Many experts expect the operation against Cuba could begin in early January. Monitoring is ongoing.</description>
     </item>
   </channel>
 </rss>
