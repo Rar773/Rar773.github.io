@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 22:53:51 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 23:37:32 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Three israeli attacks hit beirut&#x27;s southern suburbs: two lebanese security sources</title>
+      <link>https://n.instantnews24.net/n/5568</link>
+      <guid isPermaLink="false">instantnews-5568</guid>
+      <pubDate>Sun, 27 Dec 2026 23:37:32 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Three israeli attacks hit beirut&#x27;s southern suburbs: two lebanese security sources</description>
+    </item>
     <item>
       <title>Mistral: unauthorized third-party access was contained within hours</title>
       <link>https://n.instantnews24.net/n/5567</link>
@@ -406,14 +414,6 @@ British Prime Minister Burnham said the UK and the EU are exploring options for 
       <pubDate>Sun, 27 Dec 2026 07:15:00 +0000</pubDate>
       <category>geopolitics</category>
       <description>The group earlier claimed responsibility for a drone attack on a U.S. military base in Kuwait and has threatened to strike the U.S. embassy in Baghdad and other facilities.</description>
-    </item>
-    <item>
-      <title>South Korea Starts Building Its Own Nuclear Submarines, President Lee Jae Myung Announces</title>
-      <link>https://n.instantnews24.net/n/5517</link>
-      <guid isPermaLink="false">instantnews-5517</guid>
-      <pubDate>Sun, 27 Dec 2026 07:11:31 +0000</pubDate>
-      <category>other</category>
-      <description>South Korea Starts Building Its Own Nuclear Submarines, President Lee Jae Myung Announces</description>
     </item>
   </channel>
 </rss>
