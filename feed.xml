@@ -6,9 +6,18 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 08:12:22 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 08:35:27 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>XRP community member proposes permanently destroying XRP held in Ripple&#x27;s escrow wallets $XRP</title>
+      <link>https://n.instantnews24.net/n/5525</link>
+      <guid isPermaLink="false">instantnews-5525</guid>
+      <pubDate>Sun, 27 Dec 2026 08:35:27 +0000</pubDate>
+      <category>crypto</category>
+      <description>The official proposal, titled EscrowBurn, was submitted on the XRPL Standards page on GitHub and would amend the protocol to allow the burn.
+It aims to eliminate 97 escrow accounts from the 20 wallets used by Ripple, holding 30.8 billion XRP, or 30.8% of total XRP supply.</description>
+    </item>
     <item>
       <title>Russia has offered the United States a mutual lifting of air travel restrictions, Ryabkov said in an interview.</title>
       <link>https://n.instantnews24.net/n/5524</link>
@@ -190,12 +199,12 @@ Itamar Ben-Gvir, Israel&#x27;s former National Security Minister, has threatened
       <description>China’s November industrial profits rise 4.9% year on year: stats bureau</description>
     </item>
     <item>
-      <title>Iraq&#x27;s S Kataib Hezbollah tells fighters to hold off on actions until new orders issued: statement on Telegram channel</title>
+      <title>Iraq&#x27;s Kataib Hezbollah tells fighters to hold off on actions until new orders issued: statement on Telegram channel</title>
       <link>https://n.instantnews24.net/n/5502</link>
       <guid isPermaLink="false">instantnews-5502</guid>
       <pubDate>Sat, 26 Dec 2026 23:41:31 +0000</pubDate>
       <category>other</category>
-      <description>Iraq&#x27;s S Kataib Hezbollah tells fighters to hold off on actions until new orders issued: statement on Telegram channel</description>
+      <description>Iraq&#x27;s Kataib Hezbollah tells fighters to hold off on actions until new orders issued: statement on Telegram channel</description>
     </item>
     <item>
       <title>Israeli military: struck and killed Hezbollah chief of staff</title>
@@ -414,14 +423,6 @@ Coinbase, the crypto exchange, was also hacked on Christmas Day, losing over $80
       <pubDate>Fri, 25 Dec 2026 11:53:14 +0000</pubDate>
       <category>energy</category>
       <description>China commerce ministry: U.S. law would trigger major disruptions and turmoil in global supply chains</description>
-    </item>
-    <item>
-      <title>🚨 Airstrike hits ship trying to unload fuel at Yemen&#x27;s Ras Isa port without authorization: two military sources</title>
-      <link>https://n.instantnews24.net/n/5465</link>
-      <guid isPermaLink="false">instantnews-5465</guid>
-      <pubDate>Fri, 25 Dec 2026 11:53:14 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Airstrike hits ship trying to unload fuel at Yemen&#x27;s Ras Isa port without authorization: two military sources</description>
     </item>
   </channel>
 </rss>
