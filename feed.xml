@@ -6,9 +6,26 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 06:47:44 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 06:54:37 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Saudi-led coalition: air defenses intercepted two drones launched by Yemen&#x27;s Houthis toward western Saudi Arabia</title>
+      <link>https://n.instantnews24.net/n/5516</link>
+      <guid isPermaLink="false">instantnews-5516</guid>
+      <pubDate>Sun, 27 Dec 2026 06:54:37 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Saudi-led coalition: air defenses intercepted two drones launched by Yemen&#x27;s Houthis toward western Saudi Arabia</description>
+    </item>
+    <item>
+      <title>Netanyahu supporters stage fresh protests in Israel against Eisenkot&#x27;s government</title>
+      <link>https://n.instantnews24.net/n/5515</link>
+      <guid isPermaLink="false">instantnews-5515</guid>
+      <pubDate>Sun, 27 Dec 2026 06:51:50 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>After protests resumed in early December, Netanyahu said it was &quot;just the beginning&quot; of his fight to regain power.
+Itamar Ben-Gvir, Israel&#x27;s former National Security Minister, has threatened civil war.</description>
+    </item>
     <item>
       <title>Serbia heads to the polls today in extraordinary presidential elections.</title>
       <link>https://n.instantnews24.net/n/5514</link>
@@ -402,22 +419,6 @@ Coinbase, the crypto exchange, was also hacked on Christmas Day, losing over $80
       <pubDate>Fri, 25 Dec 2026 10:46:11 +0000</pubDate>
       <category>geopolitics</category>
       <description>Finland&#x27;s President Stubb: Object shot down Wednesday in Finnish airspace likely a Russian missile with explosives</description>
-    </item>
-    <item>
-      <title>PBoC: to keep pursuing moderately loose monetary policy</title>
-      <link>https://n.instantnews24.net/n/5456</link>
-      <guid isPermaLink="false">instantnews-5456</guid>
-      <pubDate>Fri, 25 Dec 2026 10:13:39 +0000</pubDate>
-      <category>fed</category>
-      <description>PBoC: to keep pursuing moderately loose monetary policy</description>
-    </item>
-    <item>
-      <title>Kremlin on Russia&#x27;s defense ministry accusing Ukraine of multiple ceasefire breaches: ceasefire is effective, hopes future pauses in fighting succeed</title>
-      <link>https://n.instantnews24.net/n/5455</link>
-      <guid isPermaLink="false">instantnews-5455</guid>
-      <pubDate>Fri, 25 Dec 2026 09:46:12 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Kremlin on Russia&#x27;s defense ministry accusing Ukraine of multiple ceasefire breaches: ceasefire is effective, hopes future pauses in fighting succeed</description>
     </item>
   </channel>
 </rss>
