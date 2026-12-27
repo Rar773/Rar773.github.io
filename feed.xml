@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 07:59:41 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 08:12:22 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Russia has offered the United States a mutual lifting of air travel restrictions, Ryabkov said in an interview.</title>
+      <link>https://n.instantnews24.net/n/5524</link>
+      <guid isPermaLink="false">instantnews-5524</guid>
+      <pubDate>Sun, 27 Dec 2026 08:12:22 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Russia has offered the United States a mutual lifting of air travel restrictions, Ryabkov said in an interview.</description>
+    </item>
     <item>
       <title>Gazprom reports record daily gas supply to Armenia</title>
       <link>https://n.instantnews24.net/n/5523</link>
@@ -414,14 +422,6 @@ Coinbase, the crypto exchange, was also hacked on Christmas Day, losing over $80
       <pubDate>Fri, 25 Dec 2026 11:53:14 +0000</pubDate>
       <category>geopolitics</category>
       <description>Airstrike hits ship trying to unload fuel at Yemen&#x27;s Ras Isa port without authorization: two military sources</description>
-    </item>
-    <item>
-      <title>Nato&#x27;s Rutte on Wednesday Incident: Another perilous episode stemming from Russia&#x27;s war on Ukraine</title>
-      <link>https://n.instantnews24.net/n/5464</link>
-      <guid isPermaLink="false">instantnews-5464</guid>
-      <pubDate>Fri, 25 Dec 2026 11:37:05 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Nato&#x27;s Rutte on Wednesday Incident: Another perilous episode stemming from Russia&#x27;s war on Ukraine</description>
     </item>
   </channel>
 </rss>
