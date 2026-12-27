@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 09:31:37 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 09:41:29 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Whales are scooping up BTC at a record pace despite worrying macro signals $BTC</title>
+      <link>https://n.instantnews24.net/n/5537</link>
+      <guid isPermaLink="false">instantnews-5537</guid>
+      <pubDate>Sun, 27 Dec 2026 09:41:29 +0000</pubDate>
+      <category>crypto</category>
+      <description>Heavy purchases started in early December and are still ongoing, with &quot;new&quot; whales behind most of the buying activity.</description>
+    </item>
     <item>
       <title>Bitcoin mining difficulty posts first-ever yearly decline $BTC</title>
       <link>https://n.instantnews24.net/n/5536</link>
@@ -417,14 +425,6 @@ Coinbase, the crypto exchange, was also hacked on Christmas Day, losing over $80
       <pubDate>Fri, 25 Dec 2026 14:56:57 +0000</pubDate>
       <category>other</category>
       <description>UKMTO: all crew safe, no environmental damage reported</description>
-    </item>
-    <item>
-      <title>All measures will be taken to enforce Hasina’s death sentence: Bangladesh embassy official on her proposed return</title>
-      <link>https://n.instantnews24.net/n/5477</link>
-      <guid isPermaLink="false">instantnews-5477</guid>
-      <pubDate>Fri, 25 Dec 2026 14:55:56 +0000</pubDate>
-      <category>other</category>
-      <description>All measures will be taken to enforce Hasina’s death sentence: Bangladesh embassy official on her proposed return</description>
     </item>
   </channel>
 </rss>
