@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 17:14:23 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 18:03:37 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Trump unveils executive order barring money transfers from the US to Somalia</title>
+      <link>https://n.instantnews24.net/n/5549</link>
+      <guid isPermaLink="false">instantnews-5549</guid>
+      <pubDate>Sun, 27 Dec 2026 18:03:37 +0000</pubDate>
+      <category>other</category>
+      <description>Trump unveils executive order barring money transfers from the US to Somalia</description>
+    </item>
     <item>
       <title>Cyberattack strikes Vodafone, Europe&#x27;s second-largest telecom company.</title>
       <link>https://n.instantnews24.net/n/5548</link>
@@ -411,14 +419,6 @@ Itamar Ben-Gvir, Israel&#x27;s former National Security Minister, has threatened
       <pubDate>Sat, 26 Dec 2026 20:48:14 +0000</pubDate>
       <category>other</category>
       <description>Lebanon&#x27;s Middle East Airlines cancels over 30 Sunday flights due to protests: airline</description>
-    </item>
-    <item>
-      <title>Cyberattack hits Rogers, Canada&#x27;s second-largest telecom company, potentially exposing customers&#x27; names, addresses, emails, phone numbers and account numbers.</title>
-      <link>https://n.instantnews24.net/n/5499</link>
-      <guid isPermaLink="false">instantnews-5499</guid>
-      <pubDate>Sat, 26 Dec 2026 16:16:34 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Cyberattack hits Rogers, Canada&#x27;s second-largest telecom company, potentially exposing customers&#x27; names, addresses, emails, phone numbers and account numbers.</description>
     </item>
   </channel>
 </rss>
