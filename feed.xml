@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 13:09:57 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 13:32:28 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Saudi-led coalition: Yemen&#x27;s Houthis hit transformer at Jeddah power station</title>
+      <link>https://n.instantnews24.net/n/5544</link>
+      <guid isPermaLink="false">instantnews-5544</guid>
+      <pubDate>Sun, 27 Dec 2026 13:32:28 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Saudi-led coalition: Yemen&#x27;s Houthis hit transformer at Jeddah power station</description>
+    </item>
     <item>
       <title>Yemen&#x27;s Houthis strike Pump Station No. 5 on Saudi Arabia&#x27;s East-West pipeline.</title>
       <link>https://n.instantnews24.net/n/5543</link>
@@ -407,14 +415,6 @@ Itamar Ben-Gvir, Israel&#x27;s former National Security Minister, has threatened
       <pubDate>Fri, 25 Dec 2026 22:25:18 +0000</pubDate>
       <category>geopolitics</category>
       <description>China cautions that &quot;chaos&quot; will follow if President Trump signs a bill limiting its access to advanced AI chips.</description>
-    </item>
-    <item>
-      <title>Finland defence ministry: Russian military plane suspected of breaching Finnish airspace over Gulf of Finland on Friday</title>
-      <link>https://n.instantnews24.net/n/5494</link>
-      <guid isPermaLink="false">instantnews-5494</guid>
-      <pubDate>Fri, 25 Dec 2026 20:33:02 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Finland defence ministry: Russian military plane suspected of breaching Finnish airspace over Gulf of Finland on Friday</description>
     </item>
   </channel>
 </rss>
