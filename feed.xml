@@ -6,9 +6,29 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 13:32:28 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 15:07:17 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🎄 Key events for the week of December 28 to January 1 are highlighted.</title>
+      <link>https://n.instantnews24.net/n/5546</link>
+      <guid isPermaLink="false">instantnews-5546</guid>
+      <pubDate>Sun, 27 Dec 2026 15:07:17 +0000</pubDate>
+      <category>other</category>
+      <description>On Monday, December 28, Britain, Australia, and Canada observe Boxing Day with no trading. The U.S. will release its trade balance for November at 16:30 MSK and the Dallas Fed Manufacturing Business Index for December at 18:30 MSK.
+On Tuesday, December 29, Russia will announce its Manufacturing PMI at 09:00 MSK, while the U.S. will publish the SP-Case-Shiller Index at 17:00 MSK and the API crude oil inventories at 00:30 MSK.
+Wednesday includes the Chicago PMI at 17:45 MSK and the EIA crude oil inventories at 18:30 MSK in the U.S., along with Russia&#x27;s consumer inflation CPI at 19:00 MSK and the FOMC meeting minutes at 22:00 MSK.
+Thursday, December 31, marks New Year’s Eve with no trading in Germany, Switzerland, Japan, Brazil, and Argentina, early closures in Hong Kong, New Zealand, Australia, and Britain, and trading in the SPB exchange. China will release its Manufacturing/Services/Composite PMI at 04:30 MSK, followed by U.S. Initial Jobless Claims at 16:30 MSK and EIA natural gas inventories at 20:00 MSK.
+Most countries will have no trading on Friday, January 1, due to New Year’s Day, while trading continues on the SPB exchange in Russia.</description>
+    </item>
+    <item>
+      <title>Yemen&#x27;s Houthi-run Al Masirah: 11 killed, 21 wounded in Saudi strike on market in Taiz; Saudi Arabia has no comment</title>
+      <link>https://n.instantnews24.net/n/5545</link>
+      <guid isPermaLink="false">instantnews-5545</guid>
+      <pubDate>Sun, 27 Dec 2026 15:00:55 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Yemen&#x27;s Houthi-run Al Masirah: 11 killed, 21 wounded in Saudi strike on market in Taiz; Saudi Arabia has no comment</description>
+    </item>
     <item>
       <title>Saudi-led coalition: Yemen&#x27;s Houthis hit transformer at Jeddah power station</title>
       <link>https://n.instantnews24.net/n/5544</link>
@@ -399,22 +419,6 @@ Itamar Ben-Gvir, Israel&#x27;s former National Security Minister, has threatened
       <pubDate>Fri, 25 Dec 2026 22:43:56 +0000</pubDate>
       <category>geopolitics</category>
       <description>Mayor Vitali Klitschko: Explosions rattle Ukrainian capital as residents urged to seek shelter</description>
-    </item>
-    <item>
-      <title>🚨 Kyiv currently under ballistic missile strike: FT reporter on X</title>
-      <link>https://n.instantnews24.net/n/5496</link>
-      <guid isPermaLink="false">instantnews-5496</guid>
-      <pubDate>Fri, 25 Dec 2026 22:41:53 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Kyiv currently under ballistic missile strike: FT reporter on X</description>
-    </item>
-    <item>
-      <title>China cautions that &quot;chaos&quot; will follow if President Trump signs a bill limiting its access to advanced AI chips.</title>
-      <link>https://n.instantnews24.net/n/5495</link>
-      <guid isPermaLink="false">instantnews-5495</guid>
-      <pubDate>Fri, 25 Dec 2026 22:25:18 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China cautions that &quot;chaos&quot; will follow if President Trump signs a bill limiting its access to advanced AI chips.</description>
     </item>
   </channel>
 </rss>
