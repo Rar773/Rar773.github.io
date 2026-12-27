@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 21:53:01 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 22:38:36 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Saudi-led coalition: intercepted and destroyed drone launched by Houthis toward Riyadh region</title>
+      <link>https://n.instantnews24.net/n/5565</link>
+      <guid isPermaLink="false">instantnews-5565</guid>
+      <pubDate>Sun, 27 Dec 2026 22:38:36 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Saudi-led coalition: intercepted and destroyed drone launched by Houthis toward Riyadh region</description>
+    </item>
+    <item>
+      <title>Saudi-led coalition: Intercepts and destroys two drones launched by Yemen&#x27;s Houthis towards western Saudi Arabia</title>
+      <link>https://n.instantnews24.net/n/5564</link>
+      <guid isPermaLink="false">instantnews-5564</guid>
+      <pubDate>Sun, 27 Dec 2026 22:37:35 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Saudi-led coalition: Intercepts and destroys two drones launched by Yemen&#x27;s Houthis towards western Saudi Arabia</description>
+    </item>
     <item>
       <title>🇺🇸🇨🇳 Curbing advanced AI chip exports to China could trigger World War 3, President Trump warns.</title>
       <link>https://n.instantnews24.net/n/5563</link>
@@ -399,22 +415,6 @@ British Prime Minister Burnham said the UK and the EU are exploring options for 
       <category>geopolitics</category>
       <description>After protests resumed in early December, Netanyahu said it was &quot;just the beginning&quot; of his fight to regain power.
 Itamar Ben-Gvir, Israel&#x27;s former National Security Minister, has threatened civil war.</description>
-    </item>
-    <item>
-      <title>Serbia heads to the polls today in extraordinary presidential elections.</title>
-      <link>https://n.instantnews24.net/n/5514</link>
-      <guid isPermaLink="false">instantnews-5514</guid>
-      <pubDate>Sun, 27 Dec 2026 06:47:44 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Serbia heads to the polls today in extraordinary presidential elections.</description>
-    </item>
-    <item>
-      <title>🚨 NATO and Japan seek deal on joint arms procurement</title>
-      <link>https://n.instantnews24.net/n/5513</link>
-      <guid isPermaLink="false">instantnews-5513</guid>
-      <pubDate>Sun, 27 Dec 2026 06:45:09 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>The partnership is intended to strengthen defense cooperation as geopolitical tensions rise.</description>
     </item>
   </channel>
 </rss>
