@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 19:54:13 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 20:01:07 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Serbia&#x27;s Radomir Saicic poised to win presidential race: Pollster Crta partial vote count shows</title>
+      <link>https://n.instantnews24.net/n/5555</link>
+      <guid isPermaLink="false">instantnews-5555</guid>
+      <pubDate>Sun, 27 Dec 2026 20:01:07 +0000</pubDate>
+      <category>other</category>
+      <description>Serbia&#x27;s Radomir Saicic poised to win presidential race: Pollster Crta partial vote count shows</description>
+    </item>
     <item>
       <title>Senior Iranian official to source: Tehran has not replied yet</title>
       <link>https://n.instantnews24.net/n/5554</link>
@@ -407,14 +415,6 @@ Itamar Ben-Gvir, Israel&#x27;s former National Security Minister, has threatened
       <pubDate>Sun, 27 Dec 2026 04:58:43 +0000</pubDate>
       <category>fed</category>
       <description>Kuwait Oct M2 money supply rises 0.36% y/y: central bank</description>
-    </item>
-    <item>
-      <title>Lebanon&#x27;s Hezbollah: chief of staff Abu Issa killed in Israeli strike on Mount Lebanon</title>
-      <link>https://n.instantnews24.net/n/5504</link>
-      <guid isPermaLink="false">instantnews-5504</guid>
-      <pubDate>Sun, 27 Dec 2026 04:03:49 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Lebanon&#x27;s Hezbollah: chief of staff Abu Issa killed in Israeli strike on Mount Lebanon</description>
     </item>
   </channel>
 </rss>
