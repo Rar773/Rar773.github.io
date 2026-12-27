@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 07:11:31 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 07:15:00 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Iraq heightens military readiness over threats from pro-Iranian group &quot;Kataib Hezbollah&quot;</title>
+      <link>https://n.instantnews24.net/n/5518</link>
+      <guid isPermaLink="false">instantnews-5518</guid>
+      <pubDate>Sun, 27 Dec 2026 07:15:00 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>The group earlier claimed responsibility for a drone attack on a U.S. military base in Kuwait and has threatened to strike the U.S. embassy in Baghdad and other facilities.</description>
+    </item>
     <item>
       <title>South Korea Starts Building Its Own Nuclear Submarines, President Yoon Suk-yeol Announces</title>
       <link>https://n.instantnews24.net/n/5517</link>
@@ -411,14 +419,6 @@ Coinbase, the crypto exchange, was also hacked on Christmas Day, losing over $80
       <pubDate>Fri, 25 Dec 2026 10:48:01 +0000</pubDate>
       <category>geopolitics</category>
       <description>Finland&#x27;s President Stubb: in contact with allies and Nato Secretary General Mark Rutte</description>
-    </item>
-    <item>
-      <title>Finland&#x27;s President Stubb: No basis to believe this was intentional act against Finland</title>
-      <link>https://n.instantnews24.net/n/5458</link>
-      <guid isPermaLink="false">instantnews-5458</guid>
-      <pubDate>Fri, 25 Dec 2026 10:47:12 +0000</pubDate>
-      <category>other</category>
-      <description>Finland&#x27;s President Stubb: No basis to believe this was intentional act against Finland</description>
     </item>
   </channel>
 </rss>
