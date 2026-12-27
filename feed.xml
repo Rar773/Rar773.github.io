@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 16:40:41 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 17:14:23 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Cyberattack strikes Vodafone, Europe&#x27;s second-largest telecom company.</title>
+      <link>https://n.instantnews24.net/n/5548</link>
+      <guid isPermaLink="false">instantnews-5548</guid>
+      <pubDate>Sun, 27 Dec 2026 17:14:23 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Cyberattack strikes Vodafone, Europe&#x27;s second-largest telecom company.</description>
+    </item>
     <item>
       <title>Cyberattack hits Bank of Cyprus, forcing suspension of web banking and other services.</title>
       <link>https://n.instantnews24.net/n/5547</link>
@@ -411,14 +419,6 @@ Itamar Ben-Gvir, Israel&#x27;s former National Security Minister, has threatened
       <pubDate>Sat, 26 Dec 2026 16:16:34 +0000</pubDate>
       <category>geopolitics</category>
       <description>Cyberattack hits Rogers, Canada&#x27;s second-largest telecom company, potentially exposing customers&#x27; names, addresses, emails, phone numbers and account numbers.</description>
-    </item>
-    <item>
-      <title>🇨🇳 Hackers steal millions of yuan in AI cyberattack on more than 50 Chinese payment firms.</title>
-      <link>https://n.instantnews24.net/n/5498</link>
-      <guid isPermaLink="false">instantnews-5498</guid>
-      <pubDate>Sat, 26 Dec 2026 15:52:17 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>🇨🇳 Hackers steal millions of yuan in AI cyberattack on more than 50 Chinese payment firms.</description>
     </item>
   </channel>
 </rss>
