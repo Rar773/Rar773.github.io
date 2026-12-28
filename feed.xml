@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 07:53:35 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 07:56:17 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Venezuela&#x27;s leader targeted too, marking the first U.S. presidential action against him in history</title>
+      <link>https://n.instantnews24.net/n/5629</link>
+      <guid isPermaLink="false">instantnews-5629</guid>
+      <pubDate>Mon, 28 Dec 2026 07:56:17 +0000</pubDate>
+      <category>other</category>
+      <description>Venezuela&#x27;s leader targeted too, marking the first U.S. presidential action against him in history</description>
+    </item>
+    <item>
+      <title>Iran&#x27;s foreign ministry spokesperson: Iran is not interfering in Iraqi internal affairs</title>
+      <link>https://n.instantnews24.net/n/5628</link>
+      <guid isPermaLink="false">instantnews-5628</guid>
+      <pubDate>Mon, 28 Dec 2026 07:56:09 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Iran&#x27;s foreign ministry spokesperson: Iran is not interfering in Iraqi internal affairs</description>
+    </item>
+    <item>
+      <title>Novak says Russian LNG will go to other countries after EU ban, with preparations already made</title>
+      <link>https://n.instantnews24.net/n/5627</link>
+      <guid isPermaLink="false">instantnews-5627</guid>
+      <pubDate>Mon, 28 Dec 2026 07:54:40 +0000</pubDate>
+      <category>energy</category>
+      <description>Novak says Russian LNG will go to other countries after EU ban, with preparations already made</description>
+    </item>
     <item>
       <title>Novak: Unclear how EU will replace Russian LNG imports once embargo begins January 1</title>
       <link>https://n.instantnews24.net/n/5626</link>
@@ -394,30 +418,6 @@ Democrats have pledged to block Trump&#x27;s potential military plans, though so
       <pubDate>Mon, 28 Dec 2026 00:30:18 +0000</pubDate>
       <category>other</category>
       <description>Japan education minister Seki submits resignation to PM Takaichi</description>
-    </item>
-    <item>
-      <title>China PBOC to set yuan midpoint at 6.6841 per dollar: estimate</title>
-      <link>https://n.instantnews24.net/n/5579</link>
-      <guid isPermaLink="false">instantnews-5579</guid>
-      <pubDate>Mon, 28 Dec 2026 00:23:10 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China PBOC to set yuan midpoint at 6.6841 per dollar: estimate</description>
-    </item>
-    <item>
-      <title>BOJ summary: cabinet office rep says BOJ must consider impact of rate hike on households with mortgages, smaller firms unable to pass on higher costs</title>
-      <link>https://n.instantnews24.net/n/5578</link>
-      <guid isPermaLink="false">instantnews-5578</guid>
-      <pubDate>Sun, 27 Dec 2026 23:58:53 +0000</pubDate>
-      <category>fed</category>
-      <description>BOJ summary: cabinet office rep says BOJ must consider impact of rate hike on households with mortgages, smaller firms unable to pass on higher costs</description>
-    </item>
-    <item>
-      <title>BOJ summary: one member said if economy’s momentum changes, central bank must act swiftly including rate cuts</title>
-      <link>https://n.instantnews24.net/n/5577</link>
-      <guid isPermaLink="false">instantnews-5577</guid>
-      <pubDate>Sun, 27 Dec 2026 23:57:52 +0000</pubDate>
-      <category>fed</category>
-      <description>BOJ summary: one member said if economy’s momentum changes, central bank must act swiftly including rate cuts</description>
     </item>
   </channel>
 </rss>
