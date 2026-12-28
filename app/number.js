@@ -71,7 +71,7 @@ function numFmt(L, S) {
     const show = () => {
       const now = new Date(), ny = nyWall(now), z = n => String(n).padStart(2, '0'), key = d => d.getFullYear() + '-' + z(d.getMonth() + 1) + '-' + z(d.getDate()), free = d => d.getDay() % 6 === 0 || N.off.includes(key(d)), close = d => N.half.includes(key(d)) ? 13 : 16, m = ny.getHours() * 60 + ny.getMinutes(), shift = now - ny; let txt, sub, d = new Date(ny);
       const real = (day, h, mi) => { const guess = new Date(day.getFullYear(), day.getMonth(), day.getDate(), h, mi).getTime() + shift, g = nyWall(new Date(guess)); return new Date(guess - ((g.getHours() - h) * 60 + g.getMinutes() - mi) * 6e4); };
-      if (!free(ny) && m >= 570 && m < close(ny) * 60) { txt = S.isopen; sub = F.q(S.closes, hm(real(ny, close(ny), 0))); } else { txt = S.isclosed; if (!(!free(ny) && m < 570)) do d.setDate(d.getDate() + 1); while (free(d)); const o = real(d, 9, 30); sub = F.q(S.opens, lf({ weekday: 'long', day: 'numeric', month: 'long' }).format(o) + (N.L === 'ja' ? ' ' : ', ') + hm(o)); }
+      if (!free(ny) && m >= 570 && m < close(ny) * 60) { txt = S.isopen; sub = F.q(S.closes, hm(real(ny, close(ny), 0))); } else { txt = S.isclosed; if (!(!free(ny) && m < 570)) do d.setDate(d.getDate() + 1); while (free(d)); const o = real(d, 9, 30); sub = F.q(S.opens, lf({ weekday: 'long', day: 'numeric', month: 'long' }).format(o) + (/^(?:ja|zh)/.test(N.L) ? ' ' : ', ') + hm(o)); }
       op.querySelector('b').textContent = txt; op.querySelector('span').textContent = sub; op.dataset.on = txt === S.isopen ? 1 : 0;
     }; show(); setInterval(show, 30e3);
   }

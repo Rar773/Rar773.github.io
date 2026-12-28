@@ -222,7 +222,7 @@ h2.s{font-size:19px}
 .past .now span{font-size:16px;line-height:24px;font-weight:600}
 section:empty,.bars:empty,#body:empty{display:none}
 noscript li{padding:7px 0}noscript h2:not(:first-child){margin-top:22px}
-.acts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.acts .btn{padding-inline:8px;white-space:nowrap}@media (max-width:359px){.acts{grid-template-columns:minmax(0,1fr)}}
+.acts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.acts .btn{padding-inline:8px;white-space:nowrap}@media (max-width:359px){.acts{grid-template-columns:minmax(0,1fr)}}.acts .btn:only-child{grid-column:1/-1}
 .quote{display:flex;align-items:baseline;justify-content:space-between;gap:12px;font-size:17px;font-weight:600;text-decoration:none}
 .quote+.quote{border-top:1px solid var(--line);padding-top:12px}
 .dl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;padding:11px 0;border-top:1px solid var(--line);font-size:16px;line-height:22px}
@@ -448,6 +448,10 @@ dialog[open]{animation:rise .3s cubic-bezier(.2,.9,.3,1)}
 html[data-trwait] body{visibility:hidden}
 html[data-tr] main{transition:opacity .2s}html[data-trbusy] main{opacity:.72}
 html[data-tr] :is(h1,h2,h3,.t,.lrow,.btn,.chip,.seg button,summary,.dl,.tr,.bar,.kick){overflow-wrap:break-word;hyphens:auto;hyphenate-limit-chars:12 5 4}
+/* Chinese and Japanese characters need more air than letters; the short title of a page is not cut inside a word */
+:is(h1,h2):lang(zh),:is(h1,h2):lang(ja){letter-spacing:0;line-height:1.28}
+h1:lang(zh){word-break:keep-all;overflow-wrap:anywhere}:is(.story,.art) h1:lang(zh){word-break:normal}
+:is(h1,h2,h3):lang(ja){word-break:auto-phrase}
 html[data-tr] .bar{grid-template-columns:88px minmax(0,1fr) 86px}html[data-tr] #hist .bar{grid-template-columns:40px minmax(0,1fr) 86px!important}.bar b{white-space:nowrap}
 html[data-tr] .mk span{overflow:hidden;text-overflow:ellipsis}html[data-tr] .card :not(.chips)>.chip{flex:0 1 auto;text-align:start}html[data-tr] .chips.wrap .chip{max-width:100%;text-align:start;line-height:19px;padding-block:5px}html[data-tr] .acts .btn{white-space:normal}
 @media (max-width:699px){html[data-tr] .strip{grid-template-columns:repeat(3,minmax(0,1fr)) minmax(0,1.32fr);gap:8px}html[data-tr] .tabs a{font-size:12px;letter-spacing:-.01em}}
