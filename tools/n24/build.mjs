@@ -68,8 +68,8 @@ async function articles() {
   const todo = list.filter((a, i) => { if (i < 15) return true; const f = file(`articles/${a.slug}.html`); return !existsSync(f) || !readFileSync(f, 'utf8').includes('n.css?v=' + V); });
   await each(todo, async it => {
     const a = (await get('/api/articles?s=' + encodeURIComponent(it.slug))).data[0]; if (!a || !/^[a-z0-9-]{1,90}$/.test(a.slug)) return;
-    const title = quo(a.title), url = `${SITE}/articles/${a.slug}.html`, img = a.image_url || `${SHARE}og/a${a.id}.png`, data = { id: a.id, slug: a.slug, title, created_at: a.created_at };
-    page(`articles/${a.slug}.html`, 'news', 'article', { title: title + ' | InstantNews', name: title, desc: a.dek || a.title, img, article: true, photo: !!a.image_url, crumbs: [['News', '/news.html'], ['Longer stories', '/articles.html']],
+    const title = quo(a.title), url = `${SITE}/articles/${a.slug}.html`, own = /^[\w.-]{1,80}$/.test(a.card || '') ? `${SITE}/pics/${a.card}` : '', img = own || a.image_url || `${SHARE}og/a${a.id}.png`, data = { id: a.id, slug: a.slug, title, created_at: a.created_at };
+    page(`articles/${a.slug}.html`, 'news', 'article', { title: title + ' | InstantNews', name: title, desc: a.dek || a.title, img, article: true, photo: !!(own || a.image_url), crumbs: [['News', '/news.html'], ['Longer stories', '/articles.html']],
       ld: { '@context': 'https://schema.org', '@type': 'NewsArticle', headline: title, description: a.dek || title, image: [img], datePublished: a.created_at, dateModified: a.created_at, mainEntityOfPage: url, articleSection: H.CAT[a.category] || 'News', author: { '@type': 'Organization', name: 'InstantNews', url: SITE }, publisher: org },
       head: `<meta property="article:published_time" content="${esc(a.created_at)}">`,
       main: `<main class="narrow art" id="main">${H.articleHtml(a)}</main>\n<script type="application/json" id="article-data">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>` });
