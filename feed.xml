@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 07:38:04 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 07:47:53 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Russia facing slight gasoline shortage, Deputy Prime Minister Alexander Novak says</title>
+      <link>https://n.instantnews24.net/n/5622</link>
+      <guid isPermaLink="false">instantnews-5622</guid>
+      <pubDate>Mon, 28 Dec 2026 07:47:53 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Novak said imports are covering the deficit to meet domestic demand.</description>
+    </item>
+    <item>
+      <title>Markets show no significant further drop after initial reaction to US strike on Cuba, monitoring reports say</title>
+      <link>https://n.instantnews24.net/n/5621</link>
+      <guid isPermaLink="false">instantnews-5621</guid>
+      <pubDate>Mon, 28 Dec 2026 07:47:19 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Markets show no significant further drop after initial reaction to US strike on Cuba, monitoring reports say</description>
+    </item>
+    <item>
+      <title>Iran&#x27;s foreign minister on talks with US: Our requests are clear, without meeting them, there will be no negotiations</title>
+      <link>https://n.instantnews24.net/n/5620</link>
+      <guid isPermaLink="false">instantnews-5620</guid>
+      <pubDate>Mon, 28 Dec 2026 07:39:04 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Iran&#x27;s foreign minister on talks with US: Our requests are clear, without meeting them, there will be no negotiations</description>
+    </item>
     <item>
       <title>US Sec. of Defense Hegseth: Know Cuba has been covertly procuring, assembling, storing, and testing attack drones</title>
       <link>https://n.instantnews24.net/n/5619</link>
@@ -394,30 +418,6 @@ Democrats have pledged to block Trump&#x27;s potential military plans, though so
       <pubDate>Sun, 27 Dec 2026 23:53:48 +0000</pubDate>
       <category>fed</category>
       <description>BOJ summary: one member said focus on whether global rate hike outlooks persist next year</description>
-    </item>
-    <item>
-      <title>BOJ summary: one member said still considerable gap before financial conditions turn restrictive</title>
-      <link>https://n.instantnews24.net/n/5572</link>
-      <guid isPermaLink="false">instantnews-5572</guid>
-      <pubDate>Sun, 27 Dec 2026 23:53:48 +0000</pubDate>
-      <category>fed</category>
-      <description>BOJ summary: one member said still considerable gap before financial conditions turn restrictive</description>
-    </item>
-    <item>
-      <title>BoJ summary: one member says it&#x27;s better to delay rate hikes until consumption rebounds</title>
-      <link>https://n.instantnews24.net/n/5571</link>
-      <guid isPermaLink="false">instantnews-5571</guid>
-      <pubDate>Sun, 27 Dec 2026 23:52:47 +0000</pubDate>
-      <category>fed</category>
-      <description>BoJ summary: one member says it&#x27;s better to delay rate hikes until consumption rebounds</description>
-    </item>
-    <item>
-      <title>Bank of Japan December meeting summary of opinions: one member said must monitor currency moves in guiding policy as they are key factors affecting domestic inflation</title>
-      <link>https://n.instantnews24.net/n/5570</link>
-      <guid isPermaLink="false">instantnews-5570</guid>
-      <pubDate>Sun, 27 Dec 2026 23:51:46 +0000</pubDate>
-      <category>other</category>
-      <description>Bank of Japan December meeting summary of opinions: one member said must monitor currency moves in guiding policy as they are key factors affecting domestic inflation</description>
     </item>
   </channel>
 </rss>
