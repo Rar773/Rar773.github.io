@@ -6,9 +6,35 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 07:21:38 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 07:28:28 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Latility</title>
+      <link>https://n.instantnews24.net/n/5613</link>
+      <guid isPermaLink="false">instantnews-5613</guid>
+      <pubDate>Mon, 28 Dec 2026 07:28:28 +0000</pubDate>
+      <category>other</category>
+      <description>Latility</description>
+    </item>
+    <item>
+      <title>Top S&amp;P 500 Stock Names Implied Volatiliy</title>
+      <link>https://n.instantnews24.net/n/5612</link>
+      <guid isPermaLink="false">instantnews-5612</guid>
+      <pubDate>Mon, 28 Dec 2026 07:27:27 +0000</pubDate>
+      <category>markets</category>
+      <description>Top S&amp;P 500 Stock Names Implied Volatiliy</description>
+    </item>
+    <item>
+      <title>🚨 U.S. launches airstrikes on Cuba targeting offensive missiles and drones</title>
+      <link>https://n.instantnews24.net/n/5611</link>
+      <guid isPermaLink="false">instantnews-5611</guid>
+      <pubDate>Mon, 28 Dec 2026 07:27:16 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>The strikes began at 2 a.m. and hit four storage facilities in Havana.
+President Trump warned that any Cuban retaliation will be met with a more severe attack.
+No additional strikes or operations are currently planned.</description>
+    </item>
     <item>
       <title>Bitcoin (BTC) slips below $48,000 as crypto market trends lower $BTC</title>
       <link>https://n.instantnews24.net/n/5610</link>
@@ -391,30 +417,6 @@ Democrats have pledged to block Trump&#x27;s potential military plans, though so
       <pubDate>Sun, 27 Dec 2026 22:37:35 +0000</pubDate>
       <category>geopolitics</category>
       <description>Saudi-led coalition: Intercepts and destroys two drones launched by Yemen&#x27;s Houthis towards western Saudi Arabia</description>
-    </item>
-    <item>
-      <title>🇺🇸🇨🇳 Curbing advanced AI chip exports to China could trigger World War 3, President Trump warns.</title>
-      <link>https://n.instantnews24.net/n/5563</link>
-      <guid isPermaLink="false">instantnews-5563</guid>
-      <pubDate>Sun, 27 Dec 2026 21:53:01 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>🇺🇸🇨🇳 Curbing advanced AI chip exports to China could trigger World War 3, President Trump warns.</description>
-    </item>
-    <item>
-      <title>🚨 UKMTO: tanker hit by unidentified projectile while passing through Strait of Hormuz inbound</title>
-      <link>https://n.instantnews24.net/n/5562</link>
-      <guid isPermaLink="false">instantnews-5562</guid>
-      <pubDate>Sun, 27 Dec 2026 21:32:13 +0000</pubDate>
-      <category>other</category>
-      <description>UKMTO: tanker hit by unidentified projectile while passing through Strait of Hormuz inbound</description>
-    </item>
-    <item>
-      <title>UKMTO: reports incident 18nm northeast of Khasab, Oman</title>
-      <link>https://n.instantnews24.net/n/5561</link>
-      <guid isPermaLink="false">instantnews-5561</guid>
-      <pubDate>Sun, 27 Dec 2026 21:31:12 +0000</pubDate>
-      <category>other</category>
-      <description>UKMTO: reports incident 18nm northeast of Khasab, Oman</description>
     </item>
   </channel>
 </rss>

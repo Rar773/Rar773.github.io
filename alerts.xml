@@ -6,9 +6,19 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 07:17:03 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 07:27:16 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 U.S. launches airstrikes on Cuba targeting offensive missiles and drones</title>
+      <link>https://n.instantnews24.net/n/5611</link>
+      <guid isPermaLink="false">instantnews-5611</guid>
+      <pubDate>Mon, 28 Dec 2026 07:27:16 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>The strikes began at 2 a.m. and hit four storage facilities in Havana.
+President Trump warned that any Cuban retaliation will be met with a more severe attack.
+No additional strikes or operations are currently planned.</description>
+    </item>
     <item>
       <title>🚨 US armed forces hit Cuba in strikes aimed at drone and missile facility.</title>
       <link>https://n.instantnews24.net/n/5608</link>
@@ -241,14 +251,6 @@ Bears, citing new historical negative phenomena, say this could be only the begi
       <pubDate>Fri, 18 Dec 2026 03:14:28 +0000</pubDate>
       <category>other</category>
       <description>US Southcom: operation kills three narco-terrorists</description>
-    </item>
-    <item>
-      <title>🚨 BoJ Rate Decision Actual 1.5% (Forecast 1.5%, Previous 1.25%)</title>
-      <link>https://n.instantnews24.net/n/4704</link>
-      <guid isPermaLink="false">instantnews-4704</guid>
-      <pubDate>Fri, 18 Dec 2026 02:54:08 +0000</pubDate>
-      <category>markets</category>
-      <description>BoJ Rate Decision Actual 1.5% (Forecast 1.5%, Previous 1.25%)</description>
     </item>
   </channel>
 </rss>
