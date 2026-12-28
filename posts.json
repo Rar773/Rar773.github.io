@@ -695,5 +695,28 @@
     "title": "UN Chief Guterres Condemns US Strikes on Cuba, Calls for De-Escalation"
    }
   ]
+ },
+ {
+  "id": "tanker-2",
+  "until": "2026-12-28T17:41:24Z",
+  "text": "🚨 Second tanker in a day hit in the Strait of Hormuz, one crew member hurt\n\nWhat we know\n• An unknown projectile struck it east of Kumzar in Oman, at the end of its way out of the strait.\n• The ship sailed on under its own power. No oil spill has been reported.\n• Last night another tanker was hit nearby on its way in. Its whole crew was safe.\n• Nobody has said yet who fired. The reports come from UKMTO, the British navy office that watches ships there.\n\nWhy it matters\nA large part of the world's oil passes through this strait. Attacks make insurance and freight more expensive, and in the end fuel too.\n\nOil has not reacted so far. Brent is down about 0.8% today, near $87.50 a barrel. US crude is down 1.8% and below $80.\n\nWhat to watch: whether shipping companies stop sending tankers through. That would move the oil price more than one more attack.\n\nNot financial advice.",
+  "card": {
+   "tag": "December 28",
+   "foot": "Source: UKMTO. Oil price at 12:10 PM in New York.",
+   "title": "Second tanker in a day hit in the Strait of Hormuz",
+   "box": "What we know",
+   "lines": [
+    "Hit by an unknown projectile near Oman",
+    "One crew member hurt",
+    "Sailed on under its own power",
+    "Nobody has said who fired"
+   ],
+   "side": {
+    "title": "Brent oil today",
+    "big": "−0.8%",
+    "tone": "down",
+    "sub": "near $87.50 a barrel"
+   }
+  }
  }
 ]
