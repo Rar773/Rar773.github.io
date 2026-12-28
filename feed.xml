@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 11:11:18 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 11:33:09 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Value Stocks Beat Growth Stocks by Widest Margin in a Century in 2026</title>
+      <link>https://n.instantnews24.net/n/5673</link>
+      <guid isPermaLink="false">instantnews-5673</guid>
+      <pubDate>Mon, 28 Dec 2026 11:33:09 +0000</pubDate>
+      <category>markets</category>
+      <description>The trend marks a notable shift in the investment landscape, underscoring the advantages of value investing in the current economic climate.</description>
+    </item>
+    <item>
+      <title>European Union prohibits European airlines from flying to Cuba until January 4 after U.S. strikes</title>
+      <link>https://n.instantnews24.net/n/5672</link>
+      <guid isPermaLink="false">instantnews-5672</guid>
+      <pubDate>Mon, 28 Dec 2026 11:28:15 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>European Union prohibits European airlines from flying to Cuba until January 4 after U.S. strikes</description>
+    </item>
     <item>
       <title>Chinese Ministry of Foreign Affairs strongly condemns the US strikes on Cuba</title>
       <link>https://n.instantnews24.net/n/5671</link>
@@ -395,22 +411,6 @@ The move is viewed as a crucial step in tackling the region&#x27;s ongoing narco
       <pubDate>Mon, 28 Dec 2026 07:47:19 +0000</pubDate>
       <category>geopolitics</category>
       <description>Markets show no significant further drop after initial reaction to US strike on Cuba, monitoring reports say</description>
-    </item>
-    <item>
-      <title>Iran&#x27;s foreign minister on talks with US: Our requests are clear, without meeting them, there will be no negotiations</title>
-      <link>https://n.instantnews24.net/n/5620</link>
-      <guid isPermaLink="false">instantnews-5620</guid>
-      <pubDate>Mon, 28 Dec 2026 07:39:04 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Iran&#x27;s foreign minister on talks with US: Our requests are clear, without meeting them, there will be no negotiations</description>
-    </item>
-    <item>
-      <title>US Sec. of Defense Hegseth: Know Cuba has been covertly procuring, assembling, storing, and testing attack drones</title>
-      <link>https://n.instantnews24.net/n/5619</link>
-      <guid isPermaLink="false">instantnews-5619</guid>
-      <pubDate>Mon, 28 Dec 2026 07:38:04 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>US Sec. of Defense Hegseth: Know Cuba has been covertly procuring, assembling, storing, and testing attack drones</description>
     </item>
   </channel>
 </rss>
