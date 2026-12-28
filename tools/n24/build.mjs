@@ -32,7 +32,7 @@ async function each(list, fn, n = 4) { const out = []; let k = 0; await Promise.
 // ---- the functions the browser uses too; here a time is a plain date that the browser turns into the reader's own time
 const app = read('app/n.js'), shared = app.match(/\/\*shared:start\*\/([\s\S]*?)\/\*shared:end\*\//)[1], V = read('app/frame-news-article.html').match(/n\.css\?v=(\d+)/)[1];
 const NY = 'America/New_York', mark = (iso, w) => `<time datetime="${iso}" data-w="${w}">${new Date(iso).toLocaleDateString('en-US', { timeZone: NY, month: 'short', day: 'numeric' })}</time>`;
-const H = new Function('BASE', 'SHARE', 'when', shared + '\nreturn { esc, ico, chg, dir, NAMES, clear, numName, quo, CAT, artUrl, artImg, picHtml, ordersHtml, ordersTitle, orderWords, bellDays, bellSum, bellRows, nyDate, nyDay, crumbHtml, articleHtml, erRow, storyUrl, askHtml };')(BASE, SHARE, iso => mark(iso, 'when'));
+const H = new Function('BASE', 'SHARE', 'when', shared + '\nreturn { esc, ico, chg, dir, NAMES, clear, numName, quo, CAT, artUrl, artImg, picHtml, ordersHtml, ordersTitle, orderWords, bellDays, bellSum, bellRows, nyDate, nyDay, crumbHtml, articleHtml, erRow, storyUrl, askHtml, fiveList, fiveDay, fiveOlder, FIVE_FROM };')(BASE, SHARE, iso => mark(iso, 'when'));
 const { esc, ico, chg, dir, NAMES, quo, nyDate, nyDay, crumbHtml, storyUrl, askHtml } = H;
 // search results show about 155 characters: a whole sentence when one fits, otherwise whole words
 function clip(t, n = 156) { t = String(t || '').replace(/\s+/g, ' ').trim(); if (t.length <= n) return t; const ends = [...t.slice(0, n + 1).matchAll(/[.!?](?= )/g)].map(m => m.index + 1).filter(i => i >= 80); return ends.length ? t.slice(0, ends.at(-1)) : t.slice(0, n - 1).replace(/[\s,;:–—-]+\S*$/, '') + '…'; }
@@ -57,7 +57,7 @@ const setImg = (h, u) => h.replace(/(<meta (?:property="og:image"|name="twitter:
 const setHead = (h, title, desc) => h.replace(/<title>[^<]*<\/title>/, () => `<title>${title}</title>`).replace(/(<meta (?:property="og:title"|name="twitter:title") content=")[^"]*/g, (_, a) => a + title).replace(/(<meta (?:name="description"|property="og:description"|name="twitter:description") content=")[^"]*/g, (_, a) => a + desc);
 const org = { '@type': 'Organization', name: 'InstantNews', url: SITE, logo: { '@type': 'ImageObject', url: SITE + '/icon-512.png' } };
 const back = (h, t) => crumbHtml(h, t), tgButton = (terms, text) => `<button type="button" class="btn go" data-tgterms="${esc(terms)}">${TGI}${esc(text)}</button>`;
-const TGI = ico('tg', 20), sitemap = {};
+const TGI = ico('tg', 20), sitemap = {}, lastmod = {}; // lastmod: the day of the newest text in a page of the site
 const swap = (text, name, body) => { const a = `<!-- ${name}:START -->`, b = `<!-- ${name}:END -->`, i = text.indexOf(a), j = text.indexOf(b); if (i < 0 || j < 0) throw new Error('mark not found: ' + name); return text.slice(0, i + a.length) + body + text.slice(j); };
 const loc = (u, last, pri, freq) => `  <url><loc>${SITE}/${u}</loc>${last ? `<lastmod>${last.slice(0, 10)}</lastmod>` : ''}${freq ? `<changefreq>${freq}</changefreq>` : ''}<priority>${pri}</priority></url>`;
 
@@ -193,14 +193,31 @@ async function days() {
 }
 // ---------------------------------------------------------------- orders at the bell: the last session stands in the page itself, so that search
 // engines and readers without scripts see today's numbers and not an empty frame (people look for "MOC imbalance today")
-let bellDay = '', bellAt = '';
+let bellAt = '';
 async function bell() {
   const all = (await get('/api/imbalances?limit=200')).data || [], r = all.find(x => x.type === 'MOC'); if (!r) return 'orders not ready, the page stays';
   const d = nyDay(r.created_at), s = H.bellSum, day = o => nyDate(r.created_at, o), full = v => v == null ? 'no number' : (v < 0 ? '−' : '+') + '$' + (Math.abs(v) >= 1000 ? (Math.abs(v) / 1000).toFixed(1) + ' billion' : Math.abs(v) + ' million');
   let h = read('moo-moc.html'); h = swap(h, 'BELL', `<h2 style="font-size:20px" id="oh">${esc(H.ordersTitle(r))}</h2><p class="kick" id="ot"><time datetime="${r.created_at}">${day({ weekday: 'long', month: 'long', day: 'numeric' })}, ${new Date(r.created_at).toLocaleTimeString('en-US', { timeZone: NY, hour: 'numeric', minute: '2-digit' })} in New York</time></p><div id="ob" style="min-height:116px">${H.ordersHtml(r)}</div><div class="say" id="os"><p>${esc(H.orderWords(r))}</p></div>`);
   h = swap(h, 'BELLDAYS', H.bellRows(H.bellDays(all).slice(0, 20)));
   const title = esc(`MOC imbalance today: S&P 500 ${s(r.sp500)}, Nasdaq ${s(r.nasdaq)} (${day({ month: 'short', day: 'numeric' })}) | InstantNews`), desc = esc(`Market on Close imbalance on ${day()}: S&P 500 ${full(r.sp500)}, Nasdaq 100 ${full(r.nasdaq)}, Dow 30 ${full(r.dow30)}, Mag 7 ${full(r.mag7)}. Every past day, MOO too.`);
-  write('moo-moc.html', setHead(h, title, desc)); bellDay = nyDay(all[0].created_at); bellAt = r.created_at.slice(0, 16).replace(/\D/g, ''); return `orders of ${d}`;
+  write('moo-moc.html', setHead(h, title, desc)); lastmod['moo-moc.html'] = nyDay(all[0].created_at); bellAt = r.created_at.slice(0, 16).replace(/\D/g, ''); return `orders of ${d}`;
+}
+// ---------------------------------------------------------------- the day in five stories: the newest ones in brief.html itself and a page for every evening
+async function fives() {
+  const have = existsSync(file('brief')) ? readdirSync(file('brief')).filter(f => /^\d{4}-\d\d-\d\d\.html$/.test(f)).map(f => f.slice(0, 10)) : [], same = have.length > 8 && have.every(d => read(`brief/${d}.html`).includes('n.css?v=' + V)); // a new look of the site: all of them again
+  const all = ((await get('/api/five?limit=' + (same ? 14 : 200))).data || []).filter(d => d.items?.length); if (!all.length) return 'no brief yet';
+  const { fiveList, fiveDay, fiveOlder, FIVE_FROM } = H, day = d => d.at.slice(0, 10), own = 'translate="no" lang="en" ', two = all.slice(0, 14);
+  // the browser draws the same lists with the newest stories; for readers in another language the bot translates them
+  let h = swap(read('brief.html'), 'FIVE', `<section id="today"><h2 class="s">${fiveDay(two[0])}</h2>${fiveList(two[0]).replace('<ol ', '<ol ' + own)}</section>`); h = swap(h, 'FIVEOLD', `<section id="older" class="qa">${fiveOlder(two.slice(1), own)}</section>`);
+  write('brief.html', setHead(h, esc(`Daily market brief, ${fiveDay(two[0]).replace(/^\w+, /, '')}: the day in five stories | InstantNews`), esc(clip(`The five stories that mattered most on ${fiveDay(two[0])}: ${two[0].items.map(i => i.title).join('; ')}.`))));
+  const list = all.filter(d => day(d) >= FIVE_FROM && d.items.length > 3), days = [...new Set([...have, ...list.map(day)])].sort(), short = d => nyDate(d + 'T17:00:00Z', { weekday: 'short', month: 'short', day: 'numeric' });
+  for (const x of list) {
+    const d = day(x), long = nyDate(x.at, { month: 'long', day: 'numeric', year: 'numeric' }), a = days[days.indexOf(d) - 1], b = days[days.indexOf(d) + 1], url = `${SITE}/brief/${d}.html`;
+    page(`brief/${d}.html`, 'news', 'day', { title: `World and market news, ${long}: five stories | InstantNews`, name: `The day in five stories, ${long}`, crumbs: [['Latest news', '/news.html'], ['The day in five stories', '/brief.html']], desc: `The five stories that mattered most on ${long} and why: ${x.items.slice(0, 3).map(i => i.title).join('; ')}.`, img: SITE + '/og/brief.jpg', article: true,
+      ld: { '@context': 'https://schema.org', '@type': 'NewsArticle', headline: clip(`The day in five stories, ${long}`, 108), description: clip(x.items.map(i => i.title).join('; '), 300), articleBody: x.items.map(i => `${i.title}. ${i.text}`).join('\n'), datePublished: x.at, dateModified: x.at, inLanguage: 'en', url, mainEntityOfPage: url, image: [SITE + '/og/brief.jpg'], author: org, publisher: org, isAccessibleForFree: true },
+      main: `<main class="narrow" id="main" style="gap:24px"><div class="intro">${back('/brief.html', 'The day in five stories')}<h1>What mattered on ${long.replace(/, \d{4}$/, '')}</h1><p class="lede">${nyDate(x.at, { weekday: 'long' })}. The five stories of the day and why they matter.</p></div><section><h2 class="sr">The day in five stories</h2><div data-five="${d}" translate="no" lang="en">${fiveList(x)}</div></section>${askHtml('five')}<nav class="pn" aria-label="Other days">${a ? `<a href="${BASE}/brief/${a}.html">Day before<b>${short(a)}</b></a>` : '<span></span>'}${b ? `<a href="${BASE}/brief/${b}.html">Day after<b>${short(b)}</b></a>` : `<a href="${BASE}/news.html">Newest<b>Latest news</b></a>`}</nav><div class="lst">${existsSync(file(`data/us-economic/${d}.html`)) ? lrow(`/data/us-economic/${d}.html`, 'US numbers of that day', 'What came out and what was expected', 'cal') : ''}${existsSync(file(`data/imbalance/${d}.html`)) ? lrow(`/data/imbalance/${d}.html`, 'Orders at the bell of that day', 'More buyers or more sellers at the open and close', 'clock') : ''}${lrow('/brief.html', 'All evenings', 'The last two weeks in one place', 'info')}</div></main>` });
+  }
+  lastmod['brief.html'] = day(two[0]); sitemap.FIVE = days.map(d => loc(`brief/${d}.html`, d, '0.6')); return `five stories of ${days.length} days`;
 }
 // what big funds hold: the newest weekly report in the page itself, its numbers in the title (28 Dec: people look for "COT report", the page was empty for them)
 async function funds() {
@@ -208,7 +225,7 @@ async function funds() {
   const cftcHtml = new Function(read('app/cftc.js').match(/\/\*cftc:start\*\/([\s\S]*?)\/\*cftc:end\*\//)[1] + '\nreturn cftcHtml;')(), x = cftcHtml(all, 0, H), of = re => x.ms.find(m => re.test(m.name)), n = v => Math.abs(v).toLocaleString('en-US'), sign = m => (m.net < 0 ? '−' : '+') + n(m.net), lean = (t, m) => m ? `${t} ${m.net < 0 ? 'short' : 'long'} ${n(m.net)}` : '';
   let h = swap(swap(swap(read('cftc.html'), 'FUNDWEEKS', x.weeks), 'FUNDSAY', `<section class="card" id="say"${x.say ? '' : ' hidden'}>${x.say}</section>`), 'FUNDS', x.mk); const nq = of(/^Nasdaq/), es = of(/^S&P/); if (!nq || !es) return 'report of the funds without the big indexes, the page stays';
   const on = new Date(all[0].week_ending).toLocaleDateString('en-US', { timeZone: 'UTC', month: 'long', day: 'numeric', year: 'numeric' }), desc = `What large funds hold in the CFTC report (COT) of ${on}, in contracts: ${[lean('Nasdaq 100', nq), lean('S&P 500', es), lean('gold', of(/Gold/)), lean('oil', of(/WTI|Crude/)), lean('Bitcoin', of(/Bitcoin/))].filter(Boolean).join(', ')}.`;
-  write('cftc.html', setHead(h, esc(`COT report (${x.day}): Nasdaq ${sign(nq)}, S&P 500 ${sign(es)} | InstantNews`), esc(desc))); return `funds of ${x.day}`;
+  write('cftc.html', setHead(h, esc(`COT report (${x.day}): Nasdaq ${sign(nq)}, S&P 500 ${sign(es)} | InstantNews`), esc(desc))); lastmod['cftc.html'] = nyDay(all[0].created_at || all[0].week_ending); return `funds of ${x.day}`;
 }
 // max pain of the next Fridays, once a day after the options of the day ended at 8:00 UTC: people look for "bitcoin max pain today", and the page itself is drawn in the browser (28 Dec)
 async function maxpain() {
@@ -218,10 +235,9 @@ async function maxpain() {
   const kind = e => e.quarterly ? 'End of the quarter' : e.monthly ? 'End of the month' : 'Weekly', first = list[0], md = { month: 'short', day: 'numeric' };
   const box = `<h2 class="s" data-mp="${day}">Max pain for the next Fridays</h2><p class="note" style="margin-top:6px">The price at which most open options would end worthless. Numbers of ${at(now, { month: 'long', day: 'numeric' })}.</p><div style="margin-top:6px"><div class="tr th w3"><span>Day</span><span>Bitcoin</span><span>Ether</span></div>${list.map(e => `<div class="tr w3"><span>${at(e.date, { weekday: 'short', ...md })}<small>${kind(e)}</small></span><b>${px(e.maxPain)}</b><b>${px(of(e))}</b></div>`).join('')}</div>`;
   const title = `Bitcoin max pain today: ${px(first.maxPain)} for ${at(first.date, md)}, Ether ${px(of(first))} | InstantNews`, desc = `Max pain on ${at(now, { month: 'long', day: 'numeric', year: 'numeric' })}: Bitcoin ${px(first.maxPain)} and Ether ${px(of(first))} for ${at(first.date, { month: 'long', day: 'numeric' })}. Next dates, put/call ratio, the range for this week and the chance of each price.`;
-  write('crypto-options.html', setHead(swap(h, 'MAXPAIN', box), esc(title), esc(desc))); return `max pain of ${day}`;
+  write('crypto-options.html', setHead(swap(h, 'MAXPAIN', box), esc(title), esc(desc))); lastmod['crypto-options.html'] = day; return `max pain of ${day}`;
 }
 // ---------------------------------------------------------------- the week ahead: our text itself in the page, its dates in the title
-let weekDay = '';
 async function week() {
   const w = (await get('/api/weekly?limit=1')).data?.[0]; if (!w) return 'no weekly text yet';
   const weekHtml = new Function(read('app/week.js').match(/\/\*week:start\*\/([\s\S]*?)\/\*week:end\*\//)[1] + '\nreturn weekHtml;')(), at = o => t => new Date(t).toLocaleString('en-US', { timeZone: NY, ...o }), clock = at({ hour: 'numeric', minute: '2-digit' }), wd = at({ weekday: 'long' });
@@ -229,7 +245,7 @@ async function week() {
   const d = new Date(nyDay(w.created_at) + 'T17:00:00Z'), n = d.getUTCDay(), mon = new Date(+d + (n === 6 ? 2 : n === 0 ? 1 : 1 - n) * 864e5), fri = new Date(+mon + 4 * 864e5), md = at({ month: 'long', day: 'numeric' }), days = `${md(mon)} to ${md(fri)}`;
   const text = html.replace(/<h2[^>]*>[^<]*<\/h2>/g, '').match(/<section class="card">(.*?)<\/section>/)?.[1].replace(/<[^>]+>/g, '') || '', un = s => s.replace(/&amp;/g, '&').replace(/&#39;/g, "'").replace(/&quot;/g, '"');
   let h = swap(read('week-ahead.html'), 'WEEK', `<div id="week" data-still>${html}</div>`); if (text) h = setHead(h, esc(`Nasdaq week ahead, ${days} | InstantNews`), esc(clip(un(text))));
-  write('week-ahead.html', h); weekDay = nyDay(w.created_at); return `week of ${md(mon)}`;
+  write('week-ahead.html', h); lastmod['week-ahead.html'] = nyDay(w.created_at); return `week of ${md(mon)}`;
 }
 // ---------------------------------------------------------------- live preview pictures of pages that already exist
 async function pictures() {
@@ -245,8 +261,8 @@ const lrow = (h, t, s, i) => `<a class="lrow" href="${BASE}${h}"><svg class="i" 
 // an icon that the pages of the browser do not need
 const icon = (n, s) => n === 'left' ? crumbHtml('', '').match(/<svg.*<\/svg>/)[0] : ico(n, s), numberPages = () => numbers({ get, read, write, file, BASE, LIVE, SITE, API, esc, ico: icon, org, loc, sitemap, problems, pic, nowImg });
 const said = []; let bad = 0;
-for (const [n, f] of [['articles', articles], ['tickers', tickers], ['results', results], ['days', days], ['orders', bell], ['week', week], ['funds', funds], ['maxpain', maxpain], ['numbers', numberPages], ['pictures', pictures]]) if (!process.env.ONLY || process.env.ONLY === n) try { said.push(await f()); } catch (e) { bad++; problems.push(`${n}: ${e.stack || e}`); }
-if (LIVE && !bad) { let s = read('sitemap.xml'); for (const k in sitemap) s = swap(s, k, '\n' + sitemap[k].join('\n') + '\n  '); if (bellDay) s = s.replace(/(\/moo-moc\.html<\/loc>)(?:<lastmod>[^<]*<\/lastmod>)?/, `$1<lastmod>${bellDay}</lastmod>`); if (weekDay) s = s.replace(/(\/week-ahead\.html<\/loc>)(?:<lastmod>[^<]*<\/lastmod>)?/, `$1<lastmod>${weekDay}</lastmod>`); write('sitemap.xml', s); }
+for (const [n, f] of [['articles', articles], ['tickers', tickers], ['results', results], ['days', days], ['fives', fives], ['orders', bell], ['week', week], ['funds', funds], ['maxpain', maxpain], ['numbers', numberPages], ['pictures', pictures]]) if (!process.env.ONLY || process.env.ONLY === n) try { said.push(await f()); } catch (e) { bad++; problems.push(`${n}: ${e.stack || e}`); }
+if (LIVE && !bad) { let s = read('sitemap.xml'); for (const k in sitemap) { if (!s.includes(`<!-- ${k}:START -->`)) s = s.replace('</urlset>', `  <!-- ${k}:START --><!-- ${k}:END -->\n</urlset>`); s = swap(s, k, '\n' + sitemap[k].join('\n') + '\n  '); } for (const p in lastmod) if (lastmod[p]) s = s.replace(new RegExp(`(/${p.replace('.', '\\.')}</loc>)(?:<lastmod>[^<]*</lastmod>)?`), (_, a) => `${a}<lastmod>${lastmod[p]}</lastmod>`); write('sitemap.xml', s); }
 if (process.env.TEXTS) writeFileSync(process.env.TEXTS, JSON.stringify([...used], null, 0)); // the list of texts for translators
 console.log(`${said.join(', ')} | changed: ${changed.length ? changed.length > 12 ? changed.length + ' files' : changed.join(', ') : 'nothing'}`); for (const p of problems) console.log('::warning::' + String(p).slice(0, 400));
 process.exit(bad ? 1 : 0);

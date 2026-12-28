@@ -83,6 +83,12 @@ const ASK = {
 };
 const followX = `<a class="btn" target="_blank" rel="noopener" href="https://x.com/intent/follow?screen_name=InstantNews73">Follow us on X</a>`;
 const askHtml = (k, cls = '') => { const [terms, h, p, b] = ASK[k]; return `<section class="card ask${cls ? ' ' + cls : ''}"><h2 class="s">${h}</h2><p class="note">${p}</p><div class="acts stack">${terms ? `<button type="button" class="btn go" data-tgterms="${terms}">${ico('tg', 20)}${b}</button>` : `<a class="btn go" target="_blank" rel="noopener" href="https://t.me/FastestNewsFeed">${ico('tg', 20)}${b}</a>`}${followX}</div>${terms ? '' : `<a class="link" href="${BASE}/alerts.html">Only my picks, in my language</a>`}</section>`; };
+// ---- the five stories of an evening: brief.html draws them; the page builder (tools/build.mjs) writes the same lists into the page and gives every evening a page of its own,
+// so that search engines and AI assistants can read them (28 Dec)
+const fiveList = d => `<ol class="five">${d.items.map(i => `<li><div><h3>${i.id ? `<a href="${storyUrl(i.id)}">${esc(i.title)}</a>` : esc(i.title)}</h3>${i.note ? `<p class="note" style="font-size:15px;color:var(--ink3)">${esc(i.note)}</p>` : ''}<p class="note" style="font-size:16px">${esc(i.text)}</p></div></li>`).join('')}</ol>`;
+const fiveDay = d => new Date(d.at).toLocaleDateString('en-US', { timeZone: 'America/New_York', weekday: 'long', month: 'long', day: 'numeric' }), FIVE_FROM = '2026-12-17'; // since then every story has its reason in whole sentences
+// own = the list in English that a reader in another language gets only until the translated one is here
+const fiveOlder = (rest, own = '') => rest.length ? `<h2 class="s">Earlier days</h2><div>${rest.map(d => `<details><summary>${fiveDay(d)}</summary>${fiveList(d).replace('<ol ', '<ol ' + own)}${d.at.slice(0, 10) >= FIVE_FROM ? `<p><a class="link" href="${BASE}/brief/${d.at.slice(0, 10)}.html">This day on a page of its own</a></p>` : ''}</details>`).join('')}</div>` : '';
 /*shared:end*/
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const calm = matchMedia('(prefers-reduced-motion: reduce)'), wide = matchMedia('(min-width: 980px)');
