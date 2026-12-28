@@ -101,6 +101,7 @@ h2.s{font-size:19px}
 .notice{min-height:68px}.notice strong{font-weight:600;display:block}
 .notice>:first-child{color:var(--redtext)}.notice>:last-child{color:var(--ink3)}
 .top3{display:flex;flex-direction:column;gap:14px}
+.tgn{order:1}.top3 .seconds{order:2}
 .lead{position:relative;border-radius:20px;background:var(--card);overflow:hidden;display:flex;flex-direction:column}
 .lead .tx{display:flex;flex-direction:column;gap:10px;padding:18px;position:relative}
 .where{position:relative;height:196px;margin-bottom:-14px}
@@ -489,7 +490,7 @@ html[data-tr] .mk span{overflow:hidden;text-overflow:ellipsis}html[data-tr] .car
   .home .col{display:flex;flex-direction:column;gap:24px;min-width:0}
   .coming{display:flex}
   .pics.grid{grid-template-columns:repeat(3,minmax(0,1fr))}
-  .top3{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:28px}
+  .top3{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);grid-template-rows:1fr auto;gap:18px 28px}.top3 .lead{grid-row:1/span 2}.top3 .seconds{order:0}
   .lead .tx{padding:22px 24px 26px}.lead h2{font-size:31px;line-height:1.16}
   .where{height:230px}.lead .where{flex-basis:230px}.where .still{right:11px;bottom:-40px}
   .second:first-child{border-top:1px solid var(--line)}
@@ -512,7 +513,7 @@ html[data-tr] .mk span{overflow:hidden;text-overflow:ellipsis}html[data-tr] .car
 }
 /* a small window of a computer: the menu keeps its words on one line; the alerts are one of them (My list) */
 @media (min-width:980px) and (max-width:1199px){.hd{gap:16px;padding-inline:30px}.topnav{gap:0}.topnav a{padding:0 12px;white-space:nowrap}.ib.al,.me svg{display:none}.me>span{padding:0 15px}}
-@media (min-width:980px) and (max-width:1199px){.top3{grid-template-columns:minmax(0,1fr);gap:22px}.seconds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}} /* a small window: the main story over the whole width, the other two side by side */
+@media (min-width:980px) and (max-width:1199px){.top3{grid-template-columns:minmax(0,1fr);grid-template-rows:none;gap:22px}.top3 .lead{grid-row:auto}.seconds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}} /* a small window: the main story over the whole width, the other two side by side */
 @media (max-width:979px){.home{gap:20px}.home .col,.home .side{display:contents}.band{margin:4px -16px 4px;order:9}.close{order:10}.latest{order:7}.briefc{order:2;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;align-items:center;padding:6px 16px}.briefc h2{font-size:16px!important;font-weight:600}.briefc #bl{display:none}.tgc{order:9}}
 @media (min-width:700px) and (max-width:979px){.band{margin-inline:-28px}}
 
