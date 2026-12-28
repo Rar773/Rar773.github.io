@@ -33,7 +33,8 @@
   }
   // "January 26 to 27, 2027"
   const RANGE = new RegExp(`^(${MO}) (\\d{1,2}) to (?:(${MO}) )?(\\d{1,2}), (\\d{4})$`), range = m => new Intl.DateTimeFormat(lang, { timeZone: 'UTC', day: 'numeric', month: 'long', year: 'numeric' }).formatRange(new Date(Date.UTC(m[5], ix(MONTHS, m[1]), m[2], 12)), new Date(Date.UTC(m[5], ix(MONTHS, m[3] || m[1]), m[4], 12)));
-  const fill = (t, v) => t.replace(/\{(\d+)\}/g, (_, i) => v[i] ? local(v[i].s, v[i].a) : ''), raw = (t, v) => t.replace(/\{(\d+)\}/g, (_, i) => v[i] ? v[i].s : '');
+  // {0~ de}: the word stands there only when the number carries a word ("2,07 millions de barils", but "828 000 barils")
+  const fill = (t, v) => t.replace(/\{(\d+)(?:~([^}]*))?\}/g, (_, i, w) => { const x = v[i] ? local(v[i].s, v[i].a) : ''; return w && /\p{L}{3}/u.test(x) ? x + w : x; }), raw = (t, v) => t.replace(/\{(\d+)\}/g, (_, i) => v[i] ? v[i].s : '');
 
   // ---- one text
   // {w1} takes words we know or a name ("Nvidia", "Bank of America"); anything else only where the rest of the text can be nothing but ours
