@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 12:03:50 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 12:22:56 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Nvidia stock drops 3% as market analysts keep weighing how recent economic developments are affecting the tech giant. $NVDA</title>
+      <link>https://n.instantnews24.net/n/5679</link>
+      <guid isPermaLink="false">instantnews-5679</guid>
+      <pubDate>Mon, 28 Dec 2026 12:22:56 +0000</pubDate>
+      <category>markets</category>
+      <description>Nvidia stock drops 3% as market analysts keep weighing how recent economic developments are affecting the tech giant. $NVDA</description>
+    </item>
+    <item>
+      <title>Vietnam grants first cryptocurrency exchange license to SCEX</title>
+      <link>https://n.instantnews24.net/n/5678</link>
+      <guid isPermaLink="false">instantnews-5678</guid>
+      <pubDate>Mon, 28 Dec 2026 12:21:47 +0000</pubDate>
+      <category>crypto</category>
+      <description>The approval falls under a five-year pilot project and marks a notable step in the country&#x27;s embrace of digital currencies.</description>
+    </item>
     <item>
       <title>Zelensky Sends Putin Two Messages via Alexander Stubb</title>
       <link>https://n.instantnews24.net/n/5677</link>
@@ -397,22 +413,6 @@ The move is viewed as a crucial step in tackling the region&#x27;s ongoing narco
       <pubDate>Mon, 28 Dec 2026 07:54:40 +0000</pubDate>
       <category>energy</category>
       <description>Novak says Russian LNG will go to other countries after EU ban, with preparations already made</description>
-    </item>
-    <item>
-      <title>Novak: Unclear how EU will replace Russian LNG imports once embargo begins January 1</title>
-      <link>https://n.instantnews24.net/n/5626</link>
-      <guid isPermaLink="false">instantnews-5626</guid>
-      <pubDate>Mon, 28 Dec 2026 07:53:35 +0000</pubDate>
-      <category>energy</category>
-      <description>Novak: Unclear how EU will replace Russian LNG imports once embargo begins January 1</description>
-    </item>
-    <item>
-      <title>Iran&#x27;s foreign ministry Spokesperson: Iran received a message from US officials three weeks ago, not a letter</title>
-      <link>https://n.instantnews24.net/n/5625</link>
-      <guid isPermaLink="false">instantnews-5625</guid>
-      <pubDate>Mon, 28 Dec 2026 07:50:04 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Iran&#x27;s foreign ministry Spokesperson: Iran received a message from US officials three weeks ago, not a letter</description>
     </item>
   </channel>
 </rss>
