@@ -75,4 +75,13 @@ SUMMARY:Cereri de șomaj în SUA
 DESCRIPTION:Săptămâna încheiată la 13 februarie 2027
 URL:https://instantnews24.net/ro/numbers/us-jobless-claims.html
 END:VEVENT
+BEGIN:VEVENT
+UID:claims-2027-02-25@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270225T133000Z
+DTEND:20270225T134500Z
+SUMMARY:Cereri de șomaj în SUA
+DESCRIPTION:Săptămâna încheiată la 20 februarie 2027
+URL:https://instantnews24.net/ro/numbers/us-jobless-claims.html
+END:VEVENT
 END:VCALENDAR

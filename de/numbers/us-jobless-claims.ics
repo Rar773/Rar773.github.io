@@ -75,4 +75,13 @@ SUMMARY:US-Erstanträge auf Arbeitslosenhilfe
 DESCRIPTION:Woche bis 13. Februar 2027
 URL:https://instantnews24.net/de/numbers/us-jobless-claims.html
 END:VEVENT
+BEGIN:VEVENT
+UID:claims-2027-02-25@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270225T133000Z
+DTEND:20270225T134500Z
+SUMMARY:US-Erstanträge auf Arbeitslosenhilfe
+DESCRIPTION:Woche bis 20. Februar 2027
+URL:https://instantnews24.net/de/numbers/us-jobless-claims.html
+END:VEVENT
 END:VCALENDAR

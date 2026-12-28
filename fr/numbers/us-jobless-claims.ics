@@ -75,4 +75,13 @@ SUMMARY:Inscriptions au chômage aux États-Unis
 DESCRIPTION:Semaine terminée le 13 février 2027
 URL:https://instantnews24.net/fr/numbers/us-jobless-claims.html
 END:VEVENT
+BEGIN:VEVENT
+UID:claims-2027-02-25@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270225T133000Z
+DTEND:20270225T134500Z
+SUMMARY:Inscriptions au chômage aux États-Unis
+DESCRIPTION:Semaine terminée le 20 février 2027
+URL:https://instantnews24.net/fr/numbers/us-jobless-claims.html
+END:VEVENT
 END:VCALENDAR

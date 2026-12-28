@@ -75,4 +75,13 @@ SUMMARY:미국 실업수당 청구
 DESCRIPTION:2027년 2월 13일까지 한 주
 URL:https://instantnews24.net/ko/numbers/us-jobless-claims.html
 END:VEVENT
+BEGIN:VEVENT
+UID:claims-2027-02-25@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270225T133000Z
+DTEND:20270225T134500Z
+SUMMARY:미국 실업수당 청구
+DESCRIPTION:2027년 2월 20일까지 한 주
+URL:https://instantnews24.net/ko/numbers/us-jobless-claims.html
+END:VEVENT
 END:VCALENDAR

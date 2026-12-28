@@ -75,4 +75,13 @@ SUMMARY:Peticiones de subsidio por desempleo en EE. UU.
 DESCRIPTION:Semana hasta el 13 de febrero de 2027
 URL:https://instantnews24.net/es/numbers/us-jobless-claims.html
 END:VEVENT
+BEGIN:VEVENT
+UID:claims-2027-02-25@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270225T133000Z
+DTEND:20270225T134500Z
+SUMMARY:Peticiones de subsidio por desempleo en EE. UU.
+DESCRIPTION:Semana hasta el 20 de febrero de 2027
+URL:https://instantnews24.net/es/numbers/us-jobless-claims.html
+END:VEVENT
 END:VCALENDAR

@@ -75,4 +75,13 @@ SUMMARY:Đơn xin trợ cấp thất nghiệp Mỹ
 DESCRIPTION:Tuần tính đến 13 tháng 2\, 2027
 URL:https://instantnews24.net/vi/numbers/us-jobless-claims.html
 END:VEVENT
+BEGIN:VEVENT
+UID:claims-2027-02-25@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270225T133000Z
+DTEND:20270225T134500Z
+SUMMARY:Đơn xin trợ cấp thất nghiệp Mỹ
+DESCRIPTION:Tuần tính đến 20 tháng 2\, 2027
+URL:https://instantnews24.net/vi/numbers/us-jobless-claims.html
+END:VEVENT
 END:VCALENDAR

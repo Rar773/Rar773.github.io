@@ -75,4 +75,13 @@ SUMMARY:米失業保険申請件数
 DESCRIPTION:2027年2月13日までの1週間
 URL:https://instantnews24.net/ja/numbers/us-jobless-claims.html
 END:VEVENT
+BEGIN:VEVENT
+UID:claims-2027-02-25@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270225T133000Z
+DTEND:20270225T134500Z
+SUMMARY:米失業保険申請件数
+DESCRIPTION:2027年2月20日までの1週間
+URL:https://instantnews24.net/ja/numbers/us-jobless-claims.html
+END:VEVENT
 END:VCALENDAR

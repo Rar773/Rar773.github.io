@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 23:57:52 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 23:58:53 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>BOJ summary: cabinet office rep says BOJ must consider impact of rate hike on households with mortgages, smaller firms unable to pass on higher costs</title>
+      <link>https://n.instantnews24.net/n/5578</link>
+      <guid isPermaLink="false">instantnews-5578</guid>
+      <pubDate>Sun, 27 Dec 2026 23:58:53 +0000</pubDate>
+      <category>fed</category>
+      <description>BOJ summary: cabinet office rep says BOJ must consider impact of rate hike on households with mortgages, smaller firms unable to pass on higher costs</description>
+    </item>
     <item>
       <title>BOJ summary: one member said if economy’s momentum changes, central bank must act swiftly including rate cuts</title>
       <link>https://n.instantnews24.net/n/5577</link>
@@ -401,14 +409,6 @@ Bitcoin has also closed two consecutive years in the red for the first time ever
       <pubDate>Sun, 27 Dec 2026 08:54:38 +0000</pubDate>
       <category>crypto</category>
       <description>El Salvador keeps buying BTC, adding at least one coin per day. $BTC</description>
-    </item>
-    <item>
-      <title>North Korean hackers are using US AI models including Gemini, Claude, ChatGPT and Grok to strengthen their operations</title>
-      <link>https://n.instantnews24.net/n/5527</link>
-      <guid isPermaLink="false">instantnews-5527</guid>
-      <pubDate>Sun, 27 Dec 2026 08:51:49 +0000</pubDate>
-      <category>other</category>
-      <description>The tools have been instrumental in their cyber activities, including the theft of sensitive information and cryptocurrency.</description>
     </item>
   </channel>
 </rss>

@@ -84,4 +84,14 @@ SUMMARY:Заявки на допомогу з безробіття в СШ
 DESCRIPTION:Тиждень по 13 лютого 2027 р.
 URL:https://instantnews24.net/uk/numbers/us-jobless-claims.html
 END:VEVENT
+BEGIN:VEVENT
+UID:claims-2027-02-25@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270225T133000Z
+DTEND:20270225T134500Z
+SUMMARY:Заявки на допомогу з безробіття в СШ
+ А
+DESCRIPTION:Тиждень по 20 лютого 2027 р.
+URL:https://instantnews24.net/uk/numbers/us-jobless-claims.html
+END:VEVENT
 END:VCALENDAR

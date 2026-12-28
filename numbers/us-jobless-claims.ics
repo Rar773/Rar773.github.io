@@ -75,4 +75,13 @@ SUMMARY:US jobless claims
 DESCRIPTION:Week to February 13\, 2027
 URL:https://instantnews24.net/numbers/us-jobless-claims.html
 END:VEVENT
+BEGIN:VEVENT
+UID:claims-2027-02-25@instantnews24.net
+DTSTAMP:20261226T120000Z
+DTSTART:20270225T133000Z
+DTEND:20270225T134500Z
+SUMMARY:US jobless claims
+DESCRIPTION:Week to February 20\, 2027
+URL:https://instantnews24.net/numbers/us-jobless-claims.html
+END:VEVENT
 END:VCALENDAR
