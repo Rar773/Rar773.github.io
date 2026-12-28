@@ -6,9 +6,18 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 11:56:25 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 12:03:50 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Zelensky Sends Putin Two Messages via Alexander Stubb</title>
+      <link>https://n.instantnews24.net/n/5677</link>
+      <guid isPermaLink="false">instantnews-5677</guid>
+      <pubDate>Mon, 28 Dec 2026 12:03:50 +0000</pubDate>
+      <category>other</category>
+      <description>The Ukrainian president is asking for a bilateral meeting and calling for a halt to attacks on energy infrastructure.
+The Kremlin still says it is expecting Zelensky to visit Moscow, while he repeatedly insists he will not travel there.</description>
+    </item>
     <item>
       <title>$CRWV and $NBIS each fall 5% as OpenAI revenue growth slows</title>
       <link>https://n.instantnews24.net/n/5676</link>
@@ -404,14 +413,6 @@ The move is viewed as a crucial step in tackling the region&#x27;s ongoing narco
       <pubDate>Mon, 28 Dec 2026 07:50:04 +0000</pubDate>
       <category>geopolitics</category>
       <description>Iran&#x27;s foreign ministry Spokesperson: Iran received a message from US officials three weeks ago, not a letter</description>
-    </item>
-    <item>
-      <title>Those with Trump in Florida during Cuba action included Marco Rubio, Pete Hegseth and chairman of Joint Chiefs of Staff, Dan Caine</title>
-      <link>https://n.instantnews24.net/n/5624</link>
-      <guid isPermaLink="false">instantnews-5624</guid>
-      <pubDate>Mon, 28 Dec 2026 07:50:03 +0000</pubDate>
-      <category>other</category>
-      <description>Those with Trump in Florida during Cuba action included Marco Rubio, Pete Hegseth and chairman of Joint Chiefs of Staff, Dan Caine</description>
     </item>
   </channel>
 </rss>
