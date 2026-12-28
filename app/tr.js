@@ -14,11 +14,11 @@
   const like = (sample, n) => sample.replace(/\d+(?:[.,]\d+)?/, () => n), pct = new Intl.NumberFormat(lang, { style: 'percent' }).format(.5), usd = new Intl.NumberFormat(lang, { style: 'currency', currency: 'USD', currencyDisplay: 'narrowSymbol', maximumFractionDigits: 0 }).format(5);
   const num = s => s.replace(/[.,]/g, c => sep[c]);
   const big = (n, w, money) => { const dec = (n.split('.')[1] || '').length; return new Intl.NumberFormat(lang, { notation: 'compact', compactDisplay: w.length > 1 ? 'long' : 'short', minimumFractionDigits: 0, maximumFractionDigits: Math.max(dec, 1) + (/^(?:ja|ko|zh|hi)/.test(lang) ? 1 : 0), ...(money ? { style: 'currency', currency: 'USD', currencyDisplay: 'narrowSymbol' } : {}) }).format(parseFloat(n.replace(/,/g, '')) * TEN[w]); };
-  const ix = (l, x) => l.findIndex(y => y.slice(0, 3) === x.slice(0, 3)), one = (o, d) => new Intl.DateTimeFormat(lang, { timeZone: 'UTC', ...o }).format(d);
+  const ix = (l, x) => l.findIndex(y => y.slice(0, 3) === x.slice(0, 3)), first = t => lang === 'fr' ? t.replace(/(^|\s)1(?= \p{L})/u, '$11er') : lang === 'pt' ? t.replace(/(^|\s)1(?= de )/, '$11º') : t, one = (o, d) => first(new Intl.DateTimeFormat(lang, { timeZone: 'UTC', ...o }).format(d)); // "1er janvier", "1º de janeiro"
   function dayOf(wd, mo, d, y) { const m = ix(MONTHS, mo), now = new Date().getUTCFullYear(); let year = Number(y) || now; if (!y && wd) year = [now, now + 1, now - 1].find(x => new Date(Date.UTC(x, m, d)).getUTCDay() === ix(DAYS, wd)) ?? now; return one({ day: 'numeric', month: mo.length > 3 || mo === 'May' && wd && wd.length > 3 ? 'long' : 'short', ...(wd ? { weekday: wd.length > 3 ? 'long' : 'short' } : {}), ...(y ? { year: 'numeric' } : {}) }, new Date(Date.UTC(year, m, d, 12))); }
-  const weekday = wd => one({ weekday: wd.length > 3 ? 'long' : 'short' }, new Date(Date.UTC(2026, 10, 1 + ix(DAYS, wd), 12))); // 1 Nov 2026 was a Sunday
+  const short = wd => one({ weekday: wd.length > 3 ? 'long' : 'short' }, new Date(Date.UTC(2026, 10, 1 + ix(DAYS, wd), 12))), weekday = wd => short(wd) + (wd.length > 3 ? '' : lang === 'ja' ? '曜' : lang === 'ko' ? '요일' : ''); // 1 Nov 2026 was a Sunday; "日" alone says little, so "日曜" and "일요일"
   function local(s, a) {
-    if (a[1]) return dayOf(a[0], a[1], a[2], a[3]); if (a[5]) return dayOf(a[4], a[6], a[5]); if (a[7]) return weekday(a[7]); if (a[8]) return one({ month: 'long', year: 'numeric' }, new Date(Date.UTC(Number(a[9]), ix(MONTHS, a[8]), 5))); if (a[10]) return weekday(a[10]) + (a[11] ? ' ' + a[11] + (/^(?:sk|cs|de|hu)$/.test(lang) ? '.' : '') : '');
+    if (a[1]) return dayOf(a[0], a[1], a[2], a[3]); if (a[5]) return dayOf(a[4], a[6], a[5]); if (a[7]) return weekday(a[7]); if (a[8]) return one({ month: 'long', year: 'numeric' }, new Date(Date.UTC(Number(a[9]), ix(MONTHS, a[8]), 5))); if (a[10]) return !a[11] ? weekday(a[10]) : /^(?:ja|ko)$/.test(lang) ? `${a[11]}(${short(a[10])})` : short(a[10]) + ' ' + a[11] + (/^(?:sk|cs|de|hu)$/.test(lang) ? '.' : '');
     let m; if (m = s.match(/^(\d{1,2})(:\d{2}(?::\d{2})?)(?: ?([AP])M)?$/)) return m[3] ? (m[1] % 12 + (m[3] === 'P' ? 12 : 0)) + m[2] : s;
     m = s.match(/^([-+−]?)\u2060?(\$?)([\d.,]+?)([.,]?)(%?)(?: ?(thousand|million|billion|trillion|[KMBT]))?$/); if (!m) return s; const [, sign, cur, n, tail, p, w] = m, k = sign === '-' ? '−' : sign;
     return k + (w ? big(n, w, cur) : cur ? like(usd, num(n)) : p ? like(pct, num(n)) : /^\d+$/.test(n) ? n : num(n)) + tail;
@@ -32,9 +32,13 @@
     }); return [k, v];
   }
   // "January 26 to 27, 2027"
-  const RANGE = new RegExp(`^(${MO}) (\\d{1,2}) to (?:(${MO}) )?(\\d{1,2}), (\\d{4})$`), range = m => new Intl.DateTimeFormat(lang, { timeZone: 'UTC', day: 'numeric', month: 'long', year: 'numeric' }).formatRange(new Date(Date.UTC(m[5], ix(MONTHS, m[1]), m[2], 12)), new Date(Date.UTC(m[5], ix(MONTHS, m[3] || m[1]), m[4], 12)));
+  const RANGE = new RegExp(`^(${MO}) (\\d{1,2}) to (?:(${MO}) )?(\\d{1,2}), (\\d{4})$`), range = m => /^(?:ja|zh)/.test(lang) ? `${m[5]}年${ix(MONTHS, m[1]) + 1}月${m[2]}日${lang === 'ja' ? '～' : '至'}${m[3] ? ix(MONTHS, m[3]) + 1 + '月' : ''}${m[4]}日` : new Intl.DateTimeFormat(lang, { timeZone: 'UTC', day: 'numeric', month: 'long', year: 'numeric' }).formatRange(new Date(Date.UTC(m[5], ix(MONTHS, m[1]), m[2], 12)), new Date(Date.UTC(m[5], ix(MONTHS, m[3] || m[1]), m[4], 12)));
   // {0~ de}: the word stands there only when the number carries a word ("2,07 millions de barils", but "828 000 barils")
   const fill = (t, v) => t.replace(/\{(\d+)(?:~([^}]*))?\}/g, (_, i, w) => { const x = v[i] ? local(v[i].s, v[i].a) : ''; return w && /\p{L}{3}/u.test(x) ? x + w : x; }), raw = (t, v) => t.replace(/\{(\d+)\}/g, (_, i) => v[i] ? v[i].s : '');
+
+  // a text of nothing but days, times and numbers: "Thu, 15:30" is "木曜 15:30", and Vietnamese puts the time first
+  const clock = x => /^\d{1,2}:\d\d/.test(x.s), bare = (k, v) => /^(?:ja|ko|zh)/.test(lang) ? k.replace(/\}, \{(\d+)\}/g, (x, i) => clock(v[i]) ? `} {${i}}` : x).replace(/^, /, lang === 'ko' ? ', ' : lang === 'ja' ? '、' : '，')
+    : lang === 'vi' ? k.replace(/\{(\d+)\} \{(\d+)\}/, (x, a, b) => v[a].a[7] && clock(v[b]) ? `{${b}} {${a}}` : x) : k;
 
   // ---- one text
   // {w1} takes words we know or a name ("Nvidia", "Bank of America"); anything else only where the rest of the text can be nothing but ours
@@ -42,13 +46,13 @@
   for (const k in D) if (/\{[wu]\d\}/.test(k)) { const w = []; P.push([new RegExp('^' + k.split(/(\{[wu]\d\})/).map(x => /^\{[wu]\d\}$/.test(x) ? (w.push(x), '(.+?)') : x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('') + '$'), w, D[k], k.replace(/\{[wu]\d\}/g, '').length, SAFE.test(k), !/[A-Za-z]{4}/.test(k)]); }
   P.sort((a, b) => b[3] - a[3]);
   // "50 000" and a single letter with its word ("v USA") never stand on two lines
-  const LONE = /^(?:sk|cs|pl|uk)$/.test(lang) && /(^|[\s\u00a0(„"«])([aikosuvzAIKOSUVZwWаіоузвйАІОУЗВ]) (?=\S)/g, firm = t => { t = t.replace(/(\d) (?=\d{3}(?!\d)|[%$€])/g, '$1\u00a0'); return LONE ? t.replace(LONE, '$1$2\u00a0').replace(LONE, '$1$2\u00a0') : t; };
+  const LONE = /^(?:sk|cs|pl|uk)$/.test(lang) && /(^|[\s\u00a0(„"«])([aikosuvzAIKOSUVZwWаіоузвйАІОУЗВ]) (?=\S)/g, firm = t => { if (lang === 'fr') t = t.replace(/ (?=[:;!?»])/g, '\u00a0').replace(/« /g, '«\u00a0'); t = t.replace(/(\d) (?=\d{3}(?!\d)|[%$€])/g, '$1\u00a0'); return LONE ? t.replace(LONE, '$1$2\u00a0').replace(LONE, '$1$2\u00a0') : t; };
   const cache = new Map(), need = new Set(), asked = new Set(); let missing = window.TR_MISS;
   const words = s => (s.replace(/<[^>]*>|\{[^}]*\}/g, ' ').match(/[A-Za-z][A-Za-z'’-]+/g) || []).length;
   function tr(s) { // → { t: the text, part: some words inside are still English } or null
     if (cache.has(s)) return cache.get(s); let r = null; const x = D[s] ?? M.get(s) ?? (/^[A-Z][a-z]/.test(s) ? M.get(s[0].toLowerCase() + s.slice(1)) : null), later = []; // the words of the page were checked, so they go first
     let g; if (x != null) r = { t: x }; else if (g = s.match(RANGE)) r = { t: range(g) }; else {
-      const [k, v] = norm(s); if (v.length && D[k] != null) r = { t: fill(D[k], v) }; else if (v.length && !/[A-Za-z]/.test(k.replace(/<[^>]*>/g, ''))) r = { t: fill(k, v) };
+      const [k, v] = norm(s); if (v.length && D[k] != null) r = { t: fill(D[k], v) }; else if (v.length && !/[A-Za-z]/.test(k.replace(/<[^>]*>/g, ''))) r = { t: fill(bare(k, v), v) };
       else for (const [rx, w, out, , safe, bare] of P) { const m = k.match(rx); if (!m) continue; let part = false, odd = false; const t = out.replace(/\{[wu]\d\}/g, y => { const p = m[w.indexOf(y) + 1]; if (y[1] === 'u') return raw(p, v); if (/^\{\d+\}$/.test(p)) return p; const q = raw(p, v); if (DAYS.includes(q)) return weekday(q); const z = q === s ? null : tr(q); if (z) { part ||= z.part; return z.t; } if (bare ? !INDEX.test(q) : words(q) && !NAME.test(q)) { if (!safe) odd = true; else { part = true; if (words(q) > 1) later.push(q); } } return q; }); if (odd) { later.length = 0; continue; } later.forEach(ask); r = { t: fill(t, v), part }; break; }
     }
     if (r && /^[A-Z]/.test(s) && /^\p{Ll}/u.test(r.t)) r.t = r.t[0].toLocaleUpperCase(lang) + r.t.slice(1); // a sentence begins with a big letter if the English one does

@@ -4,13 +4,15 @@
 // L = language of the page, S = its sentences. The page builder uses the same functions, so a fresh result looks like the rest of the page.
 function numFmt(L, S) {
   const q = (t, ...v) => String(t).replace(/\{(\d)\}/g, (_, i) => v[i] ?? ''), LL = L === 'en' ? 'en-US' : L, cap = s => s[0].toLocaleUpperCase(LL) + s.slice(1);
-  const nf = o => { const f = new Intl.NumberFormat(LL, o); return v => f.formatToParts(v).map(p => p.type === 'minusSign' ? '−' : p.value).join('').replace(/(\d)[ \u202f](?=\d{3}(?!\d)|[%$€])/g, '$1\u00a0'); }, df = o => { const f = new Intl.DateTimeFormat(LL, { timeZone: 'UTC', ...o }); return p => f.format(new Date((p.length < 8 ? p + '-15' : p) + 'T12:00:00Z')); };
+  // the first day of a month: "1er janvier" in French, "1º de janeiro" in Portuguese
+  const ONE = { fr: [/(^|[^\d.,:/-])1(?=[ \u00a0](?:janv|févr|mars|avr|mai|juin|juil|août|sept|oct|nov|déc))/g, '$11er'], pt: [/(^|[^\d.,:/-])1(?=[ \u00a0]de[ \u00a0](?:jan|fev|mar|abr|mai|jun|jul|ago|set|out|nov|dez))/g, '$11º'] }[L], first = s => ONE ? s.replace(...ONE) : s;
+  const nf = o => { const f = new Intl.NumberFormat(LL, o); return v => f.formatToParts(v).map(p => p.type === 'minusSign' ? '−' : p.value).join('').replace(/(\d)[ \u202f](?=\d{3}(?!\d)|[%$€])/g, '$1\u00a0'); }, df = o => { const f = new Intl.DateTimeFormat(LL, { timeZone: 'UTC', ...o }); return p => first(f.format(new Date((p.length < 8 ? p + '-15' : p) + 'T12:00:00Z'))); };
   const p1 = nf({ style: 'percent', minimumFractionDigits: 1, maximumFractionDigits: 1 }), p1s = nf({ style: 'percent', minimumFractionDigits: 1, maximumFractionDigits: 1, signDisplay: 'exceptZero' }), p2 = nf({ style: 'percent', minimumFractionDigits: 2, maximumFractionDigits: 2 }), d2 = nf({ minimumFractionDigits: 2, maximumFractionDigits: 2 }), n0 = nf({ maximumFractionDigits: 0 }), n0s = nf({ maximumFractionDigits: 0, signDisplay: 'exceptZero' }), d1 = nf({ minimumFractionDigits: 1, maximumFractionDigits: 1 }), mio = nf({ notation: 'compact', compactDisplay: 'long', maximumFractionDigits: 2 });
   const F = { pct: v => p1(v / 100), pcts: v => p1s(v / 100), rate: v => p2(v / 100), jobs: n0s, n: n0, mio, ix: d1 };
   const my = df({ month: 'long', year: 'numeric' }), ms = df({ month: 'short', year: 'numeric' }), full = df({ day: 'numeric', month: 'long', year: 'numeric' }), ds = df({ day: 'numeric', month: 'short' });
   const small = (t, low) => low && L !== 'de' ? t[0].toLocaleLowerCase(LL) + t.slice(1) : t;
   // the period a result is about: a month, a quarter ("2026-Q3") or the week that ended on a day
-  const per = (p, short, low) => /Q/.test(p) ? q(S.q, p[6], p.slice(0, 4)) : p.length > 7 ? short ? ds(p) : small(q(S.w, full(p)), low) : low ? my(p) : cap((short ? ms : my)(p)); // low: inside a sentence
+  const per = (p, short, low) => /Q/.test(p) ? q(S.q, p[6], p.slice(0, 4)) : p.length > 7 ? short ? ds(p) : small(q(S.w, full(p)), low) : low ? (short ? ms : my)(p) : cap((short ? ms : my)(p)); // low: inside a sentence
   // the Fed's rate is a range, a quarter of a point wide
   const val = (kind, v) => kind !== 'rate' ? F[kind](v) : /^%/.test(p2(.01)) ? p2((v - .25) / 100) + '–' + d2(v) : d2(v - .25) + '–' + p2(v / 100);
   const cmp = r => r.exp == null ? '' : r.v === r.exp ? S.same : r.v > r.exp ? S.more : S.less;
@@ -18,8 +20,8 @@ function numFmt(L, S) {
   // the newest result: the period, the value as large as it fits, expected and before
   const head = (kind, r, prev) => { const v = val(kind, r.v), c = cmp(r); return `<p class="kick"><b>${E(per(r.p))}</b></p>${c ? `<p class="ver">${E(c)}</p>` : ''}<p class="big num" style="--n:${[...v].length}">${E(v)}</p><div class="vs">${r.exp != null ? `<div><span>${E(S.exp)}</span><b class="num">${E(val(kind, r.exp))}</b></div>` : ''}${prev ? `<div><span>${E(per(prev.p))}</span><b class="num">${E(val(kind, prev.v))}</b></div>` : ''}</div>`; };
   // the next date: the day, and the time in New York
-  const ny = o => { const f = new Intl.DateTimeFormat(LL, { timeZone: 'America/New_York', ...o }); return iso => f.format(new Date(iso)); }, dl = ny({ weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }), tl = ny({ hour: 'numeric', minute: '2-digit' }), long = iso => cap(dl(iso)), inNY = iso => q(S.ny, tl(iso));
-  return { q, val, per, head, cap, full, df, LL, cmp, long, inNY, clock: tl };
+  const ny = o => { const f = new Intl.DateTimeFormat(LL, { timeZone: 'America/New_York', ...o }); return iso => first(f.format(new Date(iso))); }, dl = ny({ weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }), tl = ny({ hour: 'numeric', minute: '2-digit' }), long = iso => cap(dl(iso)), inNY = iso => q(S.ny, tl(iso));
+  return { q, val, per, head, cap, full, df, LL, cmp, long, inNY, first, clock: tl };
 }
 /*num:end*/
 (() => {
@@ -27,7 +29,7 @@ function numFmt(L, S) {
   const lf = o => new Intl.DateTimeFormat(LL, o), h12 = N.L === 'en' && /^h1[12]$/.test(new Intl.DateTimeFormat(undefined, { hour: 'numeric' }).resolvedOptions().hourCycle), hm = d => lf(h12 ? { hour: 'numeric', minute: '2-digit' } : { hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(d), /* am and pm only for readers whose browser writes them */ same = (a, b) => a.toDateString() === b.toDateString();
   // ---- the reader's own time next to every date; far from New York the day can be another one
   const own = d => F.q(S.your, hm(d)), nyWall = d => new Date(d.toLocaleString('en-US', { timeZone: 'America/New_York' }));
-  function times(root = document) { for (const t of root.querySelectorAll('time[data-o]')) { const d = new Date(t.dateTime); if (isNaN(d)) continue; const home = same(d, nyWall(d)) && hm(d) === hm(nyWall(d)); t.hidden = home; const other = !same(new Date(d.getFullYear(), d.getMonth(), d.getDate()), new Date(nyWall(d).getFullYear(), nyWall(d).getMonth(), nyWall(d).getDate())); t.textContent = t.dataset.o === 't' ? hm(d) : (t.dataset.p || '') + (other ? lf({ weekday: 'short', day: 'numeric', month: 'short' }).format(d) + ', ' : '') + own(d); } }
+  function times(root = document) { for (const t of root.querySelectorAll('time[data-o]')) { const d = new Date(t.dateTime); if (isNaN(d)) continue; const home = same(d, nyWall(d)) && hm(d) === hm(nyWall(d)); t.hidden = home; const other = !same(new Date(d.getFullYear(), d.getMonth(), d.getDate()), new Date(nyWall(d).getFullYear(), nyWall(d).getMonth(), nyWall(d).getDate())); t.textContent = t.dataset.o === 't' ? hm(d) : (t.dataset.p || '') + (other ? F.first(lf({ weekday: 'short', day: 'numeric', month: 'short' }).format(d)) + ', ' : '') + own(d); } }
   times();
   // ---- countdown to the next result
   const cd = document.getElementById('cd'), two = n => String(n).padStart(2, '0'), days = new Intl.NumberFormat(LL, { style: 'unit', unit: 'day', unitDisplay: 'long' }); let at = N.next ? Date.parse(N.next) : 0;

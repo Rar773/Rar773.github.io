@@ -1,7 +1,7 @@
 // One story: the headline at once, then why it matters, where, and what came before
 const id = Number(new URLSearchParams(location.search).get('id')) || 0; let S = null;
 const go = (() => { try { const g = JSON.parse(sessionStorage.getItem('n:go')); return g && g.id === id ? g : null; } catch { return null; } })();
-const kick = (topic, at) => `<b>${esc(topic)}</b>${at ? ', ' + when(at) + ' your time' : ''}`;
+const kick = (topic, at) => { const d = new Date(at); return `<b>${esc(topic)}</b>${at ? ', ' + when(at) + (dayNo(new Date()) - dayNo(d) < 7 ? '' : ', ' + hm(d)) + ' your time' : ''}`; }; // an older one: "Dec 20, 15:30 your time"
 const M = $('#main'), W = $('#where'), fresh = at => Date.now() - Date.parse(at) < 23 * 36e5; // the price of the last 24 hours belongs to a story of today only
 if (go) { $('#h').textContent = go.title; $('#kick').innerHTML = kick(go.kick, go.at); W.hidden = !go.geo && !(go.kick === 'Crypto' && fresh(go.at)); M.classList.add('known'); }
 // the page appears whole: until then only a grey outline, so nothing jumps while it loads
