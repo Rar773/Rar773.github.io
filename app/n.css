@@ -421,6 +421,12 @@ dialog[open]{animation:rise .3s cubic-bezier(.2,.9,.3,1)}
 .toast{position:fixed;left:50%;bottom:calc(92px + env(safe-area-inset-bottom));z-index:60;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:var(--on);color:var(--ontext);border-radius:14px;padding:12px 18px;font-size:15px;font-weight:600;max-width:calc(100vw - 32px);transition:transform .25s,opacity .25s;text-align:center}
 .toast.show{transform:translate(-50%,0);opacity:1}
 
+/* the question to readers who come from our ad on X (xad.js): both answers look the same */
+.xask{position:fixed;inset-inline:12px;bottom:calc(80px + env(safe-area-inset-bottom));z-index:24;max-width:440px;margin-inline:auto;display:flex;flex-direction:column;gap:10px;padding:16px 18px 10px;border-radius:20px;background:var(--card);border:1px solid var(--line);box-shadow:0 12px 40px rgba(0,0,0,.35);opacity:0;transform:translateY(16px);transition:transform .25s,opacity .25s}
+.xask.in{opacity:1;transform:none}.xask h2{font-size:18px;line-height:23px}.xask p{font-size:15px;line-height:21px;color:var(--ink2)}.xask .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.xask .btn{background:var(--card2);padding-inline:8px}.xask .link{align-self:center}
+#x-ad-now{display:flex;flex-direction:column;gap:10px}
+@media (min-width:980px){.xask{inset-inline:auto 28px;bottom:28px;width:420px}}
+
 /* moving between pages and between light and dark */
 .hd{view-transition-name:hd}.tabs{view-transition-name:tabs}
 ::view-transition-old(root),::view-transition-new(root){animation-duration:.18s}
