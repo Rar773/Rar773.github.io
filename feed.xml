@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 04:55:28 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 05:12:41 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>OpenAI misses expectations for Q4 2026 as revenue growth slows</title>
+      <link>https://n.instantnews24.net/n/5591</link>
+      <guid isPermaLink="false">instantnews-5591</guid>
+      <pubDate>Mon, 28 Dec 2026 05:12:41 +0000</pubDate>
+      <category>other</category>
+      <description>OpenAI misses expectations for Q4 2026 as revenue growth slows</description>
+    </item>
     <item>
       <title>🚨 Bitcoin (BTC) hits new record low relative to its 200-day moving average amid ongoing downturn $BTC</title>
       <link>https://n.instantnews24.net/n/5590</link>
@@ -404,14 +412,6 @@ Democrats have pledged to block Trump&#x27;s potential military plans, though so
       <pubDate>Sun, 27 Dec 2026 12:49:46 +0000</pubDate>
       <category>geopolitics</category>
       <description>Ukraine strikes Russian missile parts factory in Bryansk region, Zelenskiy says</description>
-    </item>
-    <item>
-      <title>Iraq names new navy and air defense chiefs: state news agency</title>
-      <link>https://n.instantnews24.net/n/5540</link>
-      <guid isPermaLink="false">instantnews-5540</guid>
-      <pubDate>Sun, 27 Dec 2026 12:20:17 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Iraq names new navy and air defense chiefs: state news agency</description>
     </item>
   </channel>
 </rss>
