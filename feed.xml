@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 13:09:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 13:09:41 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Trump: Cubans told Rubio they want peace</title>
+      <link>https://n.instantnews24.net/n/5686</link>
+      <guid isPermaLink="false">instantnews-5686</guid>
+      <pubDate>Mon, 28 Dec 2026 13:09:41 +0000</pubDate>
+      <category>other</category>
+      <description>Trump: Cubans told Rubio they want peace</description>
+    </item>
     <item>
       <title>Trump himself says Rubio held talks with Cuba, amid U.S. strikes on the country</title>
       <link>https://n.instantnews24.net/n/5685</link>
@@ -411,14 +419,6 @@ The move is viewed as a crucial step in tackling the region&#x27;s ongoing narco
       <pubDate>Mon, 28 Dec 2026 08:18:07 +0000</pubDate>
       <category>other</category>
       <description>US official to Fox: We are talking to Cuban officials”</description>
-    </item>
-    <item>
-      <title>US official to Fox: We did not enter Cuban airspace</title>
-      <link>https://n.instantnews24.net/n/5634</link>
-      <guid isPermaLink="false">instantnews-5634</guid>
-      <pubDate>Mon, 28 Dec 2026 08:18:05 +0000</pubDate>
-      <category>other</category>
-      <description>US official to Fox: We did not enter Cuban airspace</description>
     </item>
   </channel>
 </rss>
