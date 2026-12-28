@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 05:12:41 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 05:21:16 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Russia-India trade tops $70 billion in just 10 months, Russian Ambassador Aliyev says</title>
+      <link>https://n.instantnews24.net/n/5593</link>
+      <guid isPermaLink="false">instantnews-5593</guid>
+      <pubDate>Mon, 28 Dec 2026 05:21:16 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Russia-India trade tops $70 billion in just 10 months, Russian Ambassador Aliyev says</description>
+    </item>
+    <item>
+      <title>GPU Rental Prices Begin to Fall $NVDA</title>
+      <link>https://n.instantnews24.net/n/5592</link>
+      <guid isPermaLink="false">instantnews-5592</guid>
+      <pubDate>Mon, 28 Dec 2026 05:16:24 +0000</pubDate>
+      <category>markets</category>
+      <description>Nvidia H100 rental cost now $2.66 per hour, down 17% from last month; B200 prices down 21%, according to closed transactions tracked by Ornn.</description>
+    </item>
     <item>
       <title>OpenAI misses expectations for Q4 2026 as revenue growth slows</title>
       <link>https://n.instantnews24.net/n/5591</link>
@@ -396,22 +412,6 @@ Democrats have pledged to block Trump&#x27;s potential military plans, though so
       <pubDate>Sun, 27 Dec 2026 13:09:57 +0000</pubDate>
       <category>energy</category>
       <description>Yemen&#x27;s Houthis strike Pump Station No. 5 on Saudi Arabia&#x27;s East-West pipeline.</description>
-    </item>
-    <item>
-      <title>Israel&#x27;s bank governor Amir Yaron resigns: Bank of Israel statement</title>
-      <link>https://n.instantnews24.net/n/5542</link>
-      <guid isPermaLink="false">instantnews-5542</guid>
-      <pubDate>Sun, 27 Dec 2026 12:51:48 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Israel&#x27;s bank governor Amir Yaron resigns: Bank of Israel statement</description>
-    </item>
-    <item>
-      <title>Ukraine strikes Russian missile parts factory in Bryansk region, Zelenskiy says</title>
-      <link>https://n.instantnews24.net/n/5541</link>
-      <guid isPermaLink="false">instantnews-5541</guid>
-      <pubDate>Sun, 27 Dec 2026 12:49:46 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Ukraine strikes Russian missile parts factory in Bryansk region, Zelenskiy says</description>
     </item>
   </channel>
 </rss>
