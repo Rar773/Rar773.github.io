@@ -6,9 +6,18 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 04:17:57 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 04:28:51 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Kering&#x27;s Gucci faces antitrust investigation after Francesca Bellettini&#x27;s remarks on &quot;deceiving customers&quot;</title>
+      <link>https://n.instantnews24.net/n/5587</link>
+      <guid isPermaLink="false">instantnews-5587</guid>
+      <pubDate>Mon, 28 Dec 2026 04:28:51 +0000</pubDate>
+      <category>other</category>
+      <description>The Creative Director of the French-owned brand indicated in a company meeting video that the GG Marmont bag has gone from €1,700 to €2,300 since its 2016 launch, while the cost of leather used in production fell from €80 to €40 per square foot.
+Retail prices are therefore up about one-third, while raw material costs have halved.</description>
+    </item>
     <item>
       <title>Michael Saylor: &quot;AI may take your job, but it cannot take your BTC.&quot; $BTC</title>
       <link>https://n.instantnews24.net/n/5586</link>
@@ -401,15 +410,6 @@ Democrats have pledged to block Trump&#x27;s potential military plans, though so
       <pubDate>Sun, 27 Dec 2026 09:41:29 +0000</pubDate>
       <category>crypto</category>
       <description>Heavy purchases started in early December and are still ongoing, with &quot;new&quot; whales behind most of the buying activity.</description>
-    </item>
-    <item>
-      <title>Bitcoin mining difficulty posts first-ever yearly decline $BTC</title>
-      <link>https://n.instantnews24.net/n/5536</link>
-      <guid isPermaLink="false">instantnews-5536</guid>
-      <pubDate>Sun, 27 Dec 2026 09:31:37 +0000</pubDate>
-      <category>crypto</category>
-      <description>Miners are shutting down their equipment, a historically bearish trend that has experts concerned.
-Bitcoin has also closed two consecutive years in the red for the first time ever, alarming analysts.</description>
     </item>
   </channel>
 </rss>
