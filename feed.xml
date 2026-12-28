@@ -6,9 +6,41 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 13:09:41 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 13:31:03 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>US Retail Inventories Ex-Auto Adv. Actual -0.3% (Forecast -, Previous 0.6%)</title>
+      <link>https://n.instantnews24.net/n/5690</link>
+      <guid isPermaLink="false">instantnews-5690</guid>
+      <pubDate>Mon, 28 Dec 2026 13:31:03 +0000</pubDate>
+      <category>markets</category>
+      <description>US Retail Inventories Ex-Auto Adv. Actual -0.3% (Forecast -, Previous 0.6%)</description>
+    </item>
+    <item>
+      <title>US Wholesale Inventories MoM Advance Actual 0.2% (Forecast 0.6%, Previous 1.0%)</title>
+      <link>https://n.instantnews24.net/n/5689</link>
+      <guid isPermaLink="false">instantnews-5689</guid>
+      <pubDate>Mon, 28 Dec 2026 13:30:27 +0000</pubDate>
+      <category>markets</category>
+      <description>US Wholesale Inventories MoM Advance Actual 0.2% (Forecast 0.6%, Previous 1.0%)</description>
+    </item>
+    <item>
+      <title>US Advance Goods Trade Balance Actual -162.7B (Forecast -146.4B, Previous -149.68B)</title>
+      <link>https://n.instantnews24.net/n/5688</link>
+      <guid isPermaLink="false">instantnews-5688</guid>
+      <pubDate>Mon, 28 Dec 2026 13:30:27 +0000</pubDate>
+      <category>markets</category>
+      <description>US Advance Goods Trade Balance Actual -162.7B (Forecast -146.4B, Previous -149.68B)</description>
+    </item>
+    <item>
+      <title>US November trade deficit widens to -$162.7 billion, worse than expected</title>
+      <link>https://n.instantnews24.net/n/5687</link>
+      <guid isPermaLink="false">instantnews-5687</guid>
+      <pubDate>Mon, 28 Dec 2026 13:30:23 +0000</pubDate>
+      <category>other</category>
+      <description>Forecast was -$145.7 billion; previous balance was -$149.68 billion.</description>
+    </item>
     <item>
       <title>Trump: Cubans told Rubio they want peace</title>
       <link>https://n.instantnews24.net/n/5686</link>
@@ -386,39 +418,6 @@ Analysts call the scheme a &quot;dream,&quot; but note that additional transit p
       <pubDate>Mon, 28 Dec 2026 08:42:35 +0000</pubDate>
       <category>geopolitics</category>
       <description>Security official says US letter proposing negotiations with Iran was conveyed via Qatar, the UAE and Iraq</description>
-    </item>
-    <item>
-      <title>Colombia next in line, analysts warn, as anti-drug trafficking efforts escalate</title>
-      <link>https://n.instantnews24.net/n/5638</link>
-      <guid isPermaLink="false">instantnews-5638</guid>
-      <pubDate>Mon, 28 Dec 2026 08:34:17 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Authorities are stepping up measures against the illegal drug trade, shifting the country&#x27;s geopolitical landscape.
-The move is viewed as a crucial step in tackling the region&#x27;s ongoing narcotics challenges.</description>
-    </item>
-    <item>
-      <title>Russia&#x27;s IMOEX stock index falls faster after Trump&#x27;s remarks on chip restrictions law and actions against Cuba</title>
-      <link>https://n.instantnews24.net/n/5637</link>
-      <guid isPermaLink="false">instantnews-5637</guid>
-      <pubDate>Mon, 28 Dec 2026 08:28:55 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Russia&#x27;s IMOEX stock index falls faster after Trump&#x27;s remarks on chip restrictions law and actions against Cuba</description>
-    </item>
-    <item>
-      <title>Trump will hold a press conference on Cuba this Monday at 9:30 AM ET</title>
-      <link>https://n.instantnews24.net/n/5636</link>
-      <guid isPermaLink="false">instantnews-5636</guid>
-      <pubDate>Mon, 28 Dec 2026 08:27:24 +0000</pubDate>
-      <category>other</category>
-      <description>Trump will hold a press conference on Cuba this Monday at 9:30 AM ET</description>
-    </item>
-    <item>
-      <title>US official to Fox: We are talking to Cuban officials”</title>
-      <link>https://n.instantnews24.net/n/5635</link>
-      <guid isPermaLink="false">instantnews-5635</guid>
-      <pubDate>Mon, 28 Dec 2026 08:18:07 +0000</pubDate>
-      <category>other</category>
-      <description>US official to Fox: We are talking to Cuban officials”</description>
     </item>
   </channel>
 </rss>

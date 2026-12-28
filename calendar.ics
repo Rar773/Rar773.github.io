@@ -207,4 +207,37 @@ DESCRIPTION:Impact: High\nActual number the second it is out: https://t.me/
 URL:https://instantnews24.net/calendar.html
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:2a43569be91d7529cd09@instantnews24.net
+DTSTAMP:20261230T190000Z
+DTSTART:20270211T133000Z
+DTEND:20270211T134500Z
+SUMMARY:★ 🇺🇸 CPI m/m
+DESCRIPTION:Impact: High\nActual number the second it is out: https://t.me/
+ FastestNewsFeed\nLive calendar: https://instantnews24.net/calendar.html
+URL:https://instantnews24.net/calendar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ab2f92932bb096de5964@instantnews24.net
+DTSTAMP:20261230T190000Z
+DTSTART:20270211T133000Z
+DTEND:20270211T134500Z
+SUMMARY:★ 🇺🇸 CPI y/y
+DESCRIPTION:Impact: High\nActual number the second it is out: https://t.me/
+ FastestNewsFeed\nLive calendar: https://instantnews24.net/calendar.html
+URL:https://instantnews24.net/calendar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d5eb8d62d526aed9fc15@instantnews24.net
+DTSTAMP:20261230T190000Z
+DTSTART:20270211T133000Z
+DTEND:20270211T134500Z
+SUMMARY:★ 🇺🇸 Core CPI m/m
+DESCRIPTION:Impact: High\nActual number the second it is out: https://t.me/
+ FastestNewsFeed\nLive calendar: https://instantnews24.net/calendar.html
+URL:https://instantnews24.net/calendar.html
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
