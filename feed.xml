@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 04:39:10 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 04:43:57 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>El Salvador to scrap crypto citizenship program over weak demand</title>
+      <link>https://n.instantnews24.net/n/5589</link>
+      <guid isPermaLink="false">instantnews-5589</guid>
+      <pubDate>Mon, 28 Dec 2026 04:43:57 +0000</pubDate>
+      <category>crypto</category>
+      <description>The program required a $1 million investment and has sold fewer than 10 passports since its launch.</description>
+    </item>
     <item>
       <title>Lavrov: West using Armenia as a pawn in its campaign against Russia</title>
       <link>https://n.instantnews24.net/n/5588</link>
@@ -403,14 +411,6 @@ Democrats have pledged to block Trump&#x27;s potential military plans, though so
       <pubDate>Sun, 27 Dec 2026 10:01:00 +0000</pubDate>
       <category>geopolitics</category>
       <description>Israel Defence Minister Lieberman: we will act on all fronts to stop enemies from regrouping, strengthening, and threatening Israel again</description>
-    </item>
-    <item>
-      <title>Jieberman: Israel will keep striking foes with iron fist, era of waiting for enemy to hit first is over</title>
-      <link>https://n.instantnews24.net/n/5538</link>
-      <guid isPermaLink="false">instantnews-5538</guid>
-      <pubDate>Sun, 27 Dec 2026 10:01:00 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Jieberman: Israel will keep striking foes with iron fist, era of waiting for enemy to hit first is over</description>
     </item>
   </channel>
 </rss>
