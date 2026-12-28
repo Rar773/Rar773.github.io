@@ -18,6 +18,7 @@ function draw(j) {
   $('#body').innerHTML = [d.note && !(d.facts || []).length ? `<p class="big">${esc(d.note)}.</p>` : '', body(d), d.by ? `<p class="note">According to: ${esc(d.by)}</p>` : ''].join('');
   const land = (d.places || []).some(p => GEO[p]), price = !land && d.coins && fresh(d.at); if (!land && !price || /^(economic|brief|movers)$/.test(d.kind)) W.hidden = true; else if (!W.dataset.on) { W.dataset.on = 1; W.hidden = false; W.classList.toggle('bd', !land); if (!(land ? globe($('canvas', W), d.places) : board($('canvas', W), d))) W.hidden = true; }
   paintWhy(d.why, d.follow, d.ask);
+  const a = d.article, r = $('#read'); r.hidden = !(a && /^[a-z0-9-]{5,120}$/.test(a.slug)); if (!r.hidden) r.innerHTML = `<h2 class="s">Our article about it</h2><a href="${BASE}/articles/${a.slug}.html" style="padding:8px 0;font-size:18px;line-height:26px;font-weight:600;color:var(--ink);text-underline-offset:4px;text-wrap:pretty">${esc(a.title)}</a>`;
   const m = d.more || []; $('#more').innerHTML = m.length ? (d.kind === 'economic' ? `<h2 class="s">The other numbers</h2><div class="lst">${m.map(x => { const k = x.title.lastIndexOf(': '); return `<div class="dl"><span>${esc(k > 0 ? x.title.slice(0, k) : x.title)}</span><b>${esc(k > 0 ? x.title.slice(k + 2) : '')}</b>${x.note ? `<small>${esc(x.note)}</small>` : ''}</div>`; }).join('')}</div>` : '') : '';
   paintPast(d);
   if ((d.tickers || []).length) quotes(d.tickers); if (!$('#talk').children.length) seen($('.acts'), () => Talk.mount($('#talk'), 'n:' + id));
