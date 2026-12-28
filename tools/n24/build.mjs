@@ -202,6 +202,14 @@ async function bell() {
   const title = esc(`MOC imbalance today: S&P 500 ${s(r.sp500)}, Nasdaq ${s(r.nasdaq)} (${day({ month: 'short', day: 'numeric' })}) | InstantNews`), desc = esc(`Market on Close imbalance on ${day()}: S&P 500 ${full(r.sp500)}, Nasdaq 100 ${full(r.nasdaq)}, Dow 30 ${full(r.dow30)}, Mag 7 ${full(r.mag7)}. Every past day, MOO too.`);
   write('moo-moc.html', setHead(h, title, desc)); bellDay = nyDay(all[0].created_at); bellAt = r.created_at.slice(0, 16).replace(/\D/g, ''); return `orders of ${d}`;
 }
+// what big funds hold: the newest weekly report in the page itself, its numbers in the title (28 Dec: people look for "COT report", the page was empty for them)
+async function funds() {
+  const all = (await get('/api/cftc?limit=5')).data || []; if (!all.length) return 'no report of the funds yet';
+  const cftcHtml = new Function(read('app/cftc.js').match(/\/\*cftc:start\*\/([\s\S]*?)\/\*cftc:end\*\//)[1] + '\nreturn cftcHtml;')(), x = cftcHtml(all, 0, H), of = re => x.ms.find(m => re.test(m.name)), n = v => Math.abs(v).toLocaleString('en-US'), sign = m => (m.net < 0 ? '−' : '+') + n(m.net), lean = (t, m) => m ? `${t} ${m.net < 0 ? 'short' : 'long'} ${n(m.net)}` : '';
+  let h = swap(swap(swap(read('cftc.html'), 'FUNDWEEKS', x.weeks), 'FUNDSAY', `<section class="card" id="say"${x.say ? '' : ' hidden'}>${x.say}</section>`), 'FUNDS', x.mk); const nq = of(/^Nasdaq/), es = of(/^S&P/); if (!nq || !es) return 'report of the funds without the big indexes, the page stays';
+  const on = new Date(all[0].week_ending).toLocaleDateString('en-US', { timeZone: 'UTC', month: 'long', day: 'numeric', year: 'numeric' }), desc = `What large funds hold in the CFTC report (COT) of ${on}, in contracts: ${[lean('Nasdaq 100', nq), lean('S&P 500', es), lean('gold', of(/Gold/)), lean('oil', of(/WTI|Crude/)), lean('Bitcoin', of(/Bitcoin/))].filter(Boolean).join(', ')}.`;
+  write('cftc.html', setHead(h, esc(`COT report (${x.day}): Nasdaq ${sign(nq)}, S&P 500 ${sign(es)} | InstantNews`), esc(desc))); return `funds of ${x.day}`;
+}
 // max pain of the next Fridays, once a day after the options of the day ended at 8:00 UTC: people look for "bitcoin max pain today", and the page itself is drawn in the browser (28 Dec)
 async function maxpain() {
   const now = new Date(), day = now.toISOString().slice(0, 10), h = read('crypto-options.html'); if (h.includes(`data-mp="${day}"`) || (now.getUTCHours() < 9 && h.includes('data-mp="'))) return 'max pain stays';
@@ -237,7 +245,7 @@ const lrow = (h, t, s, i) => `<a class="lrow" href="${BASE}${h}"><svg class="i" 
 // an icon that the pages of the browser do not need
 const icon = (n, s) => n === 'left' ? crumbHtml('', '').match(/<svg.*<\/svg>/)[0] : ico(n, s), numberPages = () => numbers({ get, read, write, file, BASE, LIVE, SITE, API, esc, ico: icon, org, loc, sitemap, problems, pic, nowImg });
 const said = []; let bad = 0;
-for (const [n, f] of [['articles', articles], ['tickers', tickers], ['results', results], ['days', days], ['orders', bell], ['week', week], ['maxpain', maxpain], ['numbers', numberPages], ['pictures', pictures]]) if (!process.env.ONLY || process.env.ONLY === n) try { said.push(await f()); } catch (e) { bad++; problems.push(`${n}: ${e.stack || e}`); }
+for (const [n, f] of [['articles', articles], ['tickers', tickers], ['results', results], ['days', days], ['orders', bell], ['week', week], ['funds', funds], ['maxpain', maxpain], ['numbers', numberPages], ['pictures', pictures]]) if (!process.env.ONLY || process.env.ONLY === n) try { said.push(await f()); } catch (e) { bad++; problems.push(`${n}: ${e.stack || e}`); }
 if (LIVE && !bad) { let s = read('sitemap.xml'); for (const k in sitemap) s = swap(s, k, '\n' + sitemap[k].join('\n') + '\n  '); if (bellDay) s = s.replace(/(\/moo-moc\.html<\/loc>)(?:<lastmod>[^<]*<\/lastmod>)?/, `$1<lastmod>${bellDay}</lastmod>`); if (weekDay) s = s.replace(/(\/week-ahead\.html<\/loc>)(?:<lastmod>[^<]*<\/lastmod>)?/, `$1<lastmod>${weekDay}</lastmod>`); write('sitemap.xml', s); }
 if (process.env.TEXTS) writeFileSync(process.env.TEXTS, JSON.stringify([...used], null, 0)); // the list of texts for translators
 console.log(`${said.join(', ')} | changed: ${changed.length ? changed.length > 12 ? changed.length + ' files' : changed.join(', ') : 'nothing'}`); for (const p of problems) console.log('::warning::' + String(p).slice(0, 400));
