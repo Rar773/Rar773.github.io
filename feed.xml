@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 19:45:59 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 19:54:06 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Brent crude futures settle at $90.15/bbl, down 65 cents, 0.72%</title>
+      <link>https://n.instantnews24.net/n/5725</link>
+      <guid isPermaLink="false">instantnews-5725</guid>
+      <pubDate>Mon, 28 Dec 2026 19:54:06 +0000</pubDate>
+      <category>energy</category>
+      <description>Brent crude futures settle at $90.15/bbl, down 65 cents, 0.72%</description>
+    </item>
     <item>
       <title>US turned bulk carrier away from Cuba before strike</title>
       <link>https://n.instantnews24.net/n/5724</link>
@@ -427,14 +435,6 @@ The Kremlin still says it is expecting Zelensky to visit Moscow, while he repeat
       <category>markets</category>
       <description>OpenAI&#x27;s fourth-quarter 2026 results missed expectations.
 The company lost $13.5 billion in the last quarter alone, more than Anthropic&#x27;s total operational loss since its inception in 2021, analysts noted.</description>
-    </item>
-    <item>
-      <title>Nomura to sell crypto arm Laser Digital following recent financial losses</title>
-      <link>https://n.instantnews24.net/n/5675</link>
-      <guid isPermaLink="false">instantnews-5675</guid>
-      <pubDate>Mon, 28 Dec 2026 11:48:12 +0000</pubDate>
-      <category>crypto</category>
-      <description>Nomura to sell crypto arm Laser Digital following recent financial losses</description>
     </item>
   </channel>
 </rss>
