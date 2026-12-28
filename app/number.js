@@ -24,7 +24,7 @@ function numFmt(L, S) {
 /*num:end*/
 (() => {
   const nd = document.getElementById('nd'); if (!nd) return; const N = JSON.parse(nd.textContent), F = numFmt(N.L, N.S), S = N.S, LL = F.LL;
-  const lf = o => new Intl.DateTimeFormat(LL, o), hm = d => lf({ hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(d), same = (a, b) => a.toDateString() === b.toDateString();
+  const lf = o => new Intl.DateTimeFormat(LL, o), h12 = N.L === 'en' && /^h1[12]$/.test(new Intl.DateTimeFormat(undefined, { hour: 'numeric' }).resolvedOptions().hourCycle), hm = d => lf(h12 ? { hour: 'numeric', minute: '2-digit' } : { hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(d), /* am and pm only for readers whose browser writes them */ same = (a, b) => a.toDateString() === b.toDateString();
   // ---- the reader's own time next to every date; far from New York the day can be another one
   const own = d => F.q(S.your, hm(d)), nyWall = d => new Date(d.toLocaleString('en-US', { timeZone: 'America/New_York' }));
   function times(root = document) { for (const t of root.querySelectorAll('time[data-o]')) { const d = new Date(t.dateTime); if (isNaN(d)) continue; const home = same(d, nyWall(d)) && hm(d) === hm(nyWall(d)); t.hidden = home; const other = !same(new Date(d.getFullYear(), d.getMonth(), d.getDate()), new Date(nyWall(d).getFullYear(), nyWall(d).getMonth(), nyWall(d).getDate())); t.textContent = t.dataset.o === 't' ? hm(d) : (t.dataset.p || '') + (other ? lf({ weekday: 'short', day: 'numeric', month: 'short' }).format(d) + ', ' : '') + own(d); } }
@@ -55,13 +55,23 @@ function numFmt(L, S) {
   // days that are over step back
   const today = nyWall(new Date()), z2 = n => String(n).padStart(2, '0'), key0 = today.getFullYear() + '-' + z2(today.getMonth() + 1) + '-' + z2(today.getDate());
   for (const e of document.querySelectorAll('.hr[data-d]')) if (e.dataset.d < key0) e.classList.add('gone'); for (const e of document.querySelectorAll('.cr')) if (Date.parse(e.querySelector('time').dateTime) < Date.now() - 36e5) e.classList.add('gone');
+  // ---- the parts of a trading day on the reader's clock, the one that runs now gets a mark
+  const ses = document.querySelectorAll('.ses');
+  if (ses.length) {
+    const z = n => String(n).padStart(2, '0'), key = d => d.getFullYear() + '-' + z(d.getMonth() + 1) + '-' + z(d.getDate()), trades = d => d.getDay() % 6 !== 0 && !N.off.includes(key(d));
+    const show = () => {
+      const now = new Date(), ny = nyWall(now), m = ny.getHours() * 60 + ny.getMinutes(), base = now.getTime() - (m * 60 + now.getSeconds()) * 1e3 - now.getMilliseconds(), next = new Date(ny); next.setDate(next.getDate() + 1); const end = N.half.includes(key(ny)) ? 780 : 960;
+      const on = m >= 1260 ? (trades(next) ? 'night' : '') : !trades(ny) ? '' : m < 240 ? 'night' : m < 570 ? 'pre' : m < end ? 'main' : m < (end === 780 ? 1020 : 1200) ? 'post' : '';
+      for (const e of ses) { const t = x => hm(new Date(base + x * 6e4)).replace(/^0(?=\d)/, ''), em = e.querySelector('em'); em.textContent = t(+e.dataset.a) + ' – ' + t(+e.dataset.b); const run = e.dataset.s === on; e.classList.toggle('on', run); let n = e.querySelector('.nw'); if (run && !n) { n = document.createElement('i'); n.className = 'nw'; n.textContent = S.now; e.querySelector('b').append(' ', n); } else if (!run && n) n.remove(); }
+    }; show(); setInterval(show, 30e3);
+  }
   // ---- is Wall Street open? hours of New York, days off and short days from the page
   const op = document.getElementById('open');
   if (op && N.off) {
     const show = () => {
       const now = new Date(), ny = nyWall(now), z = n => String(n).padStart(2, '0'), key = d => d.getFullYear() + '-' + z(d.getMonth() + 1) + '-' + z(d.getDate()), free = d => d.getDay() % 6 === 0 || N.off.includes(key(d)), close = d => N.half.includes(key(d)) ? 13 : 16, m = ny.getHours() * 60 + ny.getMinutes(), shift = now - ny; let txt, sub, d = new Date(ny);
       const real = (day, h, mi) => { const guess = new Date(day.getFullYear(), day.getMonth(), day.getDate(), h, mi).getTime() + shift, g = nyWall(new Date(guess)); return new Date(guess - ((g.getHours() - h) * 60 + g.getMinutes() - mi) * 6e4); };
-      if (!free(ny) && m >= 570 && m < close(ny) * 60) { txt = S.isopen; sub = F.q(S.closes, hm(real(ny, close(ny), 0))); } else { txt = S.isclosed; if (!(!free(ny) && m < 570)) do d.setDate(d.getDate() + 1); while (free(d)); const o = real(d, 9, 30); sub = F.q(S.opens, lf({ weekday: 'long', day: 'numeric', month: 'long' }).format(o) + ', ' + hm(o)); }
+      if (!free(ny) && m >= 570 && m < close(ny) * 60) { txt = S.isopen; sub = F.q(S.closes, hm(real(ny, close(ny), 0))); } else { txt = S.isclosed; if (!(!free(ny) && m < 570)) do d.setDate(d.getDate() + 1); while (free(d)); const o = real(d, 9, 30); sub = F.q(S.opens, lf({ weekday: 'long', day: 'numeric', month: 'long' }).format(o) + (N.L === 'ja' ? ' ' : ', ') + hm(o)); }
       op.querySelector('b').textContent = txt; op.querySelector('span').textContent = sub; op.dataset.on = txt === S.isopen ? 1 : 0;
     }; show(); setInterval(show, 30e3);
   }

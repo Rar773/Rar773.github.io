@@ -59,7 +59,7 @@ function articleHtml(a) {
   const src = a.sources || [], cap = a.image_url ? `Photo: ${esc(a.image_credit || 'Unknown author')}, <a href="${esc(a.image_page)}" target="_blank" rel="noopener">Wikimedia Commons</a>, ${a.image_license_url ? `<a href="${esc(a.image_license_url)}" target="_blank" rel="noopener">${esc(a.image_license)}</a>` : esc(a.image_license || '')}. For illustration.` : '';
   return `<div class="intro">${crumbHtml('/articles.html', 'Longer stories')}<p class="kick"><b>${esc(CAT[a.category] || 'News')}</b>, <time datetime="${esc(a.created_at)}">${nyDate(a.created_at)}</time></p><h1>${esc(quo(a.title))}</h1>${a.dek ? `<p class="lede">${esc(a.dek)}</p>` : ''}</div>
 ${a.image_url ? `<figure class="fig"><img src="${esc(artImg(a, 1280))}" alt="Photo for illustration" width="1200" height="675" fetchpriority="high"><figcaption>${cap}</figcaption></figure>` : ''}<div class="prose">${(a.body || []).map(p => `<p>${refs(p)}</p>`).join('')}</div>
-<section id="follow" data-t="${esc(a.tickers || '')}"></section><div class="acts"><button type="button" class="btn quiet" id="copy">${ico('link', 20)}Copy link</button><button type="button" class="btn quiet" id="send">${ico('share', 20)}Share</button></div><section id="talk"></section>
+<section id="follow" data-t="${esc(a.tickers || '')}"></section><div class="acts"><button type="button" class="btn quiet" id="copy">${ico('link', 20)}Copy link</button><button type="button" class="btn quiet" id="send">${ico('share', 20)}Share</button></div>${askHtml('all')}<section id="talk"></section>
 ${src.length ? `<section class="qa"><div><details id="sources"><summary>Sources (${src.length})</summary><ol class="num">${src.map((s, i) => `<li id="src-${i + 1}"><a href="${esc(s.url)}" target="_blank" rel="noopener nofollow" translate="no">${esc(srcName(s.title, s.url))}</a> <small translate="no">${esc(host(s.url))}</small></li>`).join('')}</ol></details></div></section>` : ''}
 <p class="note">News and information only, not financial advice. Our articles are written with the help of AI from confirmed reports and checked against the sources above.</p><section id="next"></section>`;
 }
@@ -70,6 +70,19 @@ function erRow(e, t, has, side) {
   const r = e.result, m = e.move, done = r || m;
   return `<article class="ev"><time datetime="${esc(e.date)}">${done ? `<small>${MO[Number(e.date.slice(5, 7)) - 1]} ${Number(e.date.slice(8))}</small>` : t}</time><div><h3>${has ? `<a class="pl2" href="${BASE}/ticker/${esc(e.symbol)}.html">${esc(firm(e.name))}</a>` : esc(firm(e.name))} <span class="sy">${esc(e.symbol)}</span></h3>${r ? erPart('Profit', r.eps) + erPart('Sales', r.rev) : e.epsForecast && !done ? `<p class="lt">Expected profit: ${esc(e.epsForecast)} a share</p>` : e.epsForecast && done ? `<p class="lt">Expected profit was ${esc(e.epsForecast)} a share</p>` : ''}${m ? `<p class="lt">The share: <b class="${dir(m.pct)}">${chg(m.pct)}</b> ${esc({ 'first day': 'on the first day', 'after hours': 'after the bell', 'pre-market': 'before the bell' }[m.label] || m.label || '')}</p>` : ''}${r && r.id ? `<a class="link sm2" href="${storyUrl(r.id)}">All numbers</a>` : ''}</div>${side || '<span></span>'}</article>`;
 }
+// ---- what a reader can take along from a page: our bot sends it to him, or he follows us on X. 28 Dec: the first ad brought 153 readers, each read one page and left,
+// because there was nothing to press. The first word: the topics of our Telegram bot, empty = the channel with everything
+const ASK = {
+  all: ['', 'Get the headlines on your phone', 'Every headline on Telegram, in English. Or only what you pick, in your language. Free, seconds after it breaks.', 'Join Telegram'],
+  data: ['data|fed', 'Get these numbers seconds after they are out', 'US numbers and Fed news as a message, with what was expected. Free, in your language.', 'Send me US numbers on Telegram'],
+  week: ['week|data|fed', 'Get the next outlook and these numbers', 'The outlook every Sunday, US numbers and Fed news seconds after they are out. Free, in your language.', 'Get it on Telegram'],
+  bell: ['imbalance', 'Get these orders every trading day', 'One message at the open and one before the close, with what it means. Free, in your language.', 'Get it on Telegram'],
+  funds: ['funds', 'Get the next report as a message', 'Once a week, in plain words: what big funds bought and sold. Free, in your language.', 'Get it on Telegram'],
+  five: ['five', 'Get the five stories every evening', 'One message a day with what mattered and why. Free, in your language.', 'Get it on Telegram'],
+  crypto: ['crypto', 'Get crypto news as a message', 'News about Bitcoin and Ether, and sharp moves with the likely reason. Free, in your language.', 'Get it on Telegram']
+};
+const followX = `<a class="btn" target="_blank" rel="noopener" href="https://x.com/intent/follow?screen_name=InstantNews73">Follow us on X</a>`;
+const askHtml = (k, cls = '') => { const [terms, h, p, b] = ASK[k]; return `<section class="card ask${cls ? ' ' + cls : ''}"><h2 class="s">${h}</h2><p class="note">${p}</p><div class="acts stack">${terms ? `<button type="button" class="btn go" data-tgterms="${terms}">${ico('tg', 20)}${b}</button>` : `<a class="btn go" target="_blank" rel="noopener" href="https://t.me/FastestNewsFeed">${ico('tg', 20)}${b}</a>`}${followX}</div>${terms ? '' : `<a class="link" href="${BASE}/alerts.html">Only my picks, in my language</a>`}</section>`; };
 /*shared:end*/
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const calm = matchMedia('(prefers-reduced-motion: reduce)'), wide = matchMedia('(min-width: 980px)');
@@ -163,7 +176,7 @@ function paintStrip(m) {
 async function loadMarkets() { await show('/api/markets', j => { MKT = j.data; paintStrip(MKT); mktSubs.forEach(f => f(MKT)); }); }
 
 // ---- what the reader follows (the same list as on the watchlist page, plus topics and words)
-const TOPICS = { fed: 'Fed', data: 'US data', oil: 'Oil', crypto: 'Crypto', earnings: 'Earnings', geopolitics: 'World politics', moves: 'Sharp moves', alerts: 'Big news', brief: 'Morning brief', movers: 'Movers before the open', imbalance: 'MOO and MOC' };
+const TOPICS = { fed: 'Fed', data: 'US data', oil: 'Oil', crypto: 'Crypto', earnings: 'Earnings', geopolitics: 'World politics', moves: 'Sharp moves', alerts: 'Big news', brief: 'Morning brief', movers: 'Movers before the open', imbalance: 'MOO and MOC', five: 'The day in five stories', week: 'The week ahead', funds: 'What big funds hold' };
 const COINS = new Set(['BTC', 'ETH', 'SOL', 'XRP', 'DOGE', 'BNB']);
 const Picks = {
   get() { const t = store.get('in_watchlist', []), w = store.get('in_topics', []); return [...(Array.isArray(t) ? t : []).filter(x => /^[A-Z]{1,5}$/.test(x)).map(x => '$' + x), ...(Array.isArray(w) ? w : []).filter(x => typeof x === 'string' && x)]; },

@@ -4,7 +4,7 @@ const row = e => { const past = !e.allDay && Date.parse(e.at) < Date.now(); retu
 const dayOf = e => e.allDay || e.kind === 'earnings' && !e.at ? new Date(e.day + 'T12:00:00') : new Date(e.at);
 function draw() {
   const l = list.filter(e => kind === 'all' || e.kind === kind), by = new Map(); for (const e of l) { const d = dayOf(e), k = dayNo(d); if (k < dayNo(new Date())) continue; by.set(k, [...(by.get(k) || []), e]); }
-  box.style.minHeight = 0; box.innerHTML = by.size ? [...by.values()].map(x => `<section class="dsec"><h2 class="s">${dayName(dayOf(x[0]))}</h2><div>${x.map(row).join('')}</div></section>`).join('') : '<p class="empty">Nothing of this kind in the next weeks.</p>';
+  box.style.minHeight = 0; box.innerHTML = by.size ? [...by.values()].map((x, i) => `<section class="dsec"><h2 class="s">${dayName(dayOf(x[0]))}</h2><div>${x.map(row).join('')}</div></section>${i === Math.min(1, by.size - 1) && /^(all|data|fed)$/.test(kind) ? askHtml('data') : ''}`).join('') : '<p class="empty">Nothing of this kind in the next weeks.</p>';
 }
 function next() {
   const e = list.find(x => !x.allDay && Date.parse(x.at) > Date.now() && (x.big || x.kind === 'hours') && x.kind !== 'options'), n = $('#next'); if (!e) { n.hidden = true; return; } n.hidden = false; const d = new Date(e.at);
