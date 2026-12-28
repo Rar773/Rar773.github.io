@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 06:10:30 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 06:24:11 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Samsung Electronics systems breached by hackers, employees&#x27; personal data leaked</title>
+      <link>https://n.instantnews24.net/n/5598</link>
+      <guid isPermaLink="false">instantnews-5598</guid>
+      <pubDate>Mon, 28 Dec 2026 06:24:11 +0000</pubDate>
+      <category>other</category>
+      <description>Separately, a cyberattack on the Singapore branch of Malaysian bank Maybank affected approximately 1,160 customers, with 227,000 Singapore dollars stolen through unauthorized transfers.</description>
+    </item>
+    <item>
+      <title>Google adds new restrictions to latest Gemini models to stop users from undermining widely used cryptography $GOOGL</title>
+      <link>https://n.instantnews24.net/n/5597</link>
+      <guid isPermaLink="false">instantnews-5597</guid>
+      <pubDate>Mon, 28 Dec 2026 06:18:53 +0000</pubDate>
+      <category>markets</category>
+      <description>The step is intended to strengthen security and safeguard sensitive information against potential breaches.</description>
+    </item>
+    <item>
+      <title>Gold Among 2026&#x27;s Most Unprofitable Assets After Leading Profitability Rankings a Year Ago $BTC</title>
+      <link>https://n.instantnews24.net/n/5596</link>
+      <guid isPermaLink="false">instantnews-5596</guid>
+      <pubDate>Mon, 28 Dec 2026 06:14:48 +0000</pubDate>
+      <category>crypto</category>
+      <description>BTC posted even worse results.</description>
+    </item>
     <item>
       <title>Most global markets enter &quot;New Year sideways&quot; phase</title>
       <link>https://n.instantnews24.net/n/5595</link>
@@ -388,30 +412,6 @@ Democrats have pledged to block Trump&#x27;s potential military plans, though so
       <pubDate>Sun, 27 Dec 2026 18:03:37 +0000</pubDate>
       <category>other</category>
       <description>Trump unveils executive order barring money transfers from the US to Somalia</description>
-    </item>
-    <item>
-      <title>Cyberattack strikes Vodafone, Europe&#x27;s second-largest telecom company.</title>
-      <link>https://n.instantnews24.net/n/5548</link>
-      <guid isPermaLink="false">instantnews-5548</guid>
-      <pubDate>Sun, 27 Dec 2026 17:14:23 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Cyberattack strikes Vodafone, Europe&#x27;s second-largest telecom company.</description>
-    </item>
-    <item>
-      <title>Cyberattack hits Bank of Cyprus, forcing suspension of web banking and other services.</title>
-      <link>https://n.instantnews24.net/n/5547</link>
-      <guid isPermaLink="false">instantnews-5547</guid>
-      <pubDate>Sun, 27 Dec 2026 16:40:41 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Cyberattack hits Bank of Cyprus, forcing suspension of web banking and other services.</description>
-    </item>
-    <item>
-      <title>Yemen&#x27;s Houthi-run Al Masirah: 11 killed, 21 wounded in Saudi strike on market in Taiz; Saudi Arabia has no comment</title>
-      <link>https://n.instantnews24.net/n/5545</link>
-      <guid isPermaLink="false">instantnews-5545</guid>
-      <pubDate>Sun, 27 Dec 2026 15:00:55 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Yemen&#x27;s Houthi-run Al Masirah: 11 killed, 21 wounded in Saudi strike on market in Taiz; Saudi Arabia has no comment</description>
     </item>
   </channel>
 </rss>
