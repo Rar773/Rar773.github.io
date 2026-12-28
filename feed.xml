@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 15:07:04 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 15:09:20 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>US General Caine: At 1:57 AM ET, the US conducted strikes.</title>
+      <link>https://n.instantnews24.net/n/5704</link>
+      <guid isPermaLink="false">instantnews-5704</guid>
+      <pubDate>Mon, 28 Dec 2026 15:09:20 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>US General Caine: At 1:57 AM ET, the US conducted strikes.</description>
+    </item>
     <item>
       <title>US stock market falls at the open after US strikes on Cuba</title>
       <link>https://n.instantnews24.net/n/5703</link>
@@ -415,14 +423,6 @@ Analysts call the scheme a &quot;dream,&quot; but note that additional transit p
       <pubDate>Mon, 28 Dec 2026 09:48:26 +0000</pubDate>
       <category>geopolitics</category>
       <description>Russian Foreign Ministry: US strike on Cuba violated international law</description>
-    </item>
-    <item>
-      <title>Japan&#x27;s PM Takaichi: No plans for phone call with President Trump</title>
-      <link>https://n.instantnews24.net/n/5652</link>
-      <guid isPermaLink="false">instantnews-5652</guid>
-      <pubDate>Mon, 28 Dec 2026 09:20:22 +0000</pubDate>
-      <category>other</category>
-      <description>Japan&#x27;s PM Takaichi: No plans for phone call with President Trump</description>
     </item>
   </channel>
 </rss>
