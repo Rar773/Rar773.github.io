@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 19:54:06 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 21:08:24 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Cuba Strike and China Trade Tensions Rattle Markets - US Market Wrap</title>
+      <link>https://n.instantnews24.net/n/5726</link>
+      <guid isPermaLink="false">instantnews-5726</guid>
+      <pubDate>Mon, 28 Dec 2026 21:08:24 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Cuba Strike and China Trade Tensions Rattle Markets - US Market Wrap</description>
+    </item>
     <item>
       <title>Brent crude futures settle at $90.15/bbl, down 65 cents, 0.72%</title>
       <link>https://n.instantnews24.net/n/5725</link>
@@ -426,15 +434,6 @@ Oil $80.88 (−0.1%) · Gold $3,609 · 10Y 5.03% · BTC $48,296 (−1.9%)
       <category>other</category>
       <description>The Ukrainian president is asking for a bilateral meeting and calling for a halt to attacks on energy infrastructure.
 The Kremlin still says it is expecting Zelensky to visit Moscow, while he repeatedly insists he will not travel there.</description>
-    </item>
-    <item>
-      <title>$CRWV and $NBIS each fall 5% as OpenAI revenue growth slows</title>
-      <link>https://n.instantnews24.net/n/5676</link>
-      <guid isPermaLink="false">instantnews-5676</guid>
-      <pubDate>Mon, 28 Dec 2026 11:56:25 +0000</pubDate>
-      <category>markets</category>
-      <description>OpenAI&#x27;s fourth-quarter 2026 results missed expectations.
-The company lost $13.5 billion in the last quarter alone, more than Anthropic&#x27;s total operational loss since its inception in 2021, analysts noted.</description>
     </item>
   </channel>
 </rss>
