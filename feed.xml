@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 05:21:16 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 05:34:26 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Trump to let 2026 Export Control Modernization Act become law without his signature</title>
+      <link>https://n.instantnews24.net/n/5594</link>
+      <guid isPermaLink="false">instantnews-5594</guid>
+      <pubDate>Mon, 28 Dec 2026 05:34:26 +0000</pubDate>
+      <category>other</category>
+      <description>President Donald Trump said he considers the bill unnecessary but will allow it to take effect without his endorsement.</description>
+    </item>
     <item>
       <title>Russia-India trade tops $70 billion in just 10 months, Russian Ambassador Aliyev says</title>
       <link>https://n.instantnews24.net/n/5593</link>
@@ -404,14 +412,6 @@ Democrats have pledged to block Trump&#x27;s potential military plans, though so
       <pubDate>Sun, 27 Dec 2026 13:32:28 +0000</pubDate>
       <category>geopolitics</category>
       <description>Saudi-led coalition: Yemen&#x27;s Houthis hit transformer at Jeddah power station</description>
-    </item>
-    <item>
-      <title>Yemen&#x27;s Houthis strike Pump Station No. 5 on Saudi Arabia&#x27;s East-West pipeline.</title>
-      <link>https://n.instantnews24.net/n/5543</link>
-      <guid isPermaLink="false">instantnews-5543</guid>
-      <pubDate>Sun, 27 Dec 2026 13:09:57 +0000</pubDate>
-      <category>energy</category>
-      <description>Yemen&#x27;s Houthis strike Pump Station No. 5 on Saudi Arabia&#x27;s East-West pipeline.</description>
     </item>
   </channel>
 </rss>
