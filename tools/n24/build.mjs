@@ -90,7 +90,7 @@ const COIN = new Set(['BTC', 'ETH', 'SOL', 'XRP', 'DOGE', 'BNB', 'WLFI']);
 const plainWhy = (t, sym, name) => t.replace(new RegExp(`(${name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')})\\s*\\(?\\$?${sym}\\b\\)?`, 'g'), '$1').replace(new RegExp(`\\$${sym}\\b${sym.length > 2 ? `|\\b${sym}\\b` : ''}`, 'g'), name).replace(/\$([A-Z]{1,5})\b/g, (_, x) => NAMES[x] || x);
 let tickerPages = [];
 // below the reason for a move: the same reason next to the reader's own chart (the texts are those of the page of our extension, so they exist in every language)
-const onChart = `<a class="notice" href="${BASE}/extension.html">${ico('markets', 24)}<span><strong>News on your TradingView chart</strong>See why a stock is moving without leaving your chart. Live headlines sit in a small panel on top of it.</span>${ico('right', 20)}</a>`;
+const onChart = `<a class="notice" href="${BASE}/extension.html">${ico('chart', 24)}<span><strong>News on your TradingView chart</strong>See why a stock is moving without leaving your chart. Live headlines sit in a small panel on top of it.</span>${ico('right', 20)}</a>`;
 async function tickers() {
   const about = {}, why = {};
   try { for (const a of (await get('/api/ticker-about')).data) if ((a.about || '').trim()) about[a.ticker] = a; } catch (e) { problems.push('about: ' + e.message); }
