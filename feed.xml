@@ -6,9 +6,26 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 11:46:13 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 11:56:25 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>$CRWV and $NBIS each fall 5% as OpenAI revenue growth slows</title>
+      <link>https://n.instantnews24.net/n/5676</link>
+      <guid isPermaLink="false">instantnews-5676</guid>
+      <pubDate>Mon, 28 Dec 2026 11:56:25 +0000</pubDate>
+      <category>markets</category>
+      <description>OpenAI&#x27;s fourth-quarter 2026 results missed expectations.
+The company lost $13.5 billion in the last quarter alone, more than Anthropic&#x27;s total operational loss since its inception in 2021, analysts noted.</description>
+    </item>
+    <item>
+      <title>Nomura to sell crypto arm Laser Digital following recent financial losses</title>
+      <link>https://n.instantnews24.net/n/5675</link>
+      <guid isPermaLink="false">instantnews-5675</guid>
+      <pubDate>Mon, 28 Dec 2026 11:48:12 +0000</pubDate>
+      <category>crypto</category>
+      <description>Nomura to sell crypto arm Laser Digital following recent financial losses</description>
+    </item>
     <item>
       <title>Michael Burry Buys Shares in Barratt Redrow Plc Amid Negative UK Housing Sentiment</title>
       <link>https://n.instantnews24.net/n/5674</link>
@@ -395,22 +412,6 @@ The move is viewed as a crucial step in tackling the region&#x27;s ongoing narco
       <pubDate>Mon, 28 Dec 2026 07:50:03 +0000</pubDate>
       <category>other</category>
       <description>Those with Trump in Florida during Cuba action included Marco Rubio, Pete Hegseth and chairman of Joint Chiefs of Staff, Dan Caine</description>
-    </item>
-    <item>
-      <title>Russia’s Deputy PM Novak: Russian diesel production exceeds domestic demand</title>
-      <link>https://n.instantnews24.net/n/5623</link>
-      <guid isPermaLink="false">instantnews-5623</guid>
-      <pubDate>Mon, 28 Dec 2026 07:50:03 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Russia’s Deputy PM Novak: Russian diesel production exceeds domestic demand</description>
-    </item>
-    <item>
-      <title>Russia facing slight gasoline shortage, Deputy Prime Minister Alexander Novak says</title>
-      <link>https://n.instantnews24.net/n/5622</link>
-      <guid isPermaLink="false">instantnews-5622</guid>
-      <pubDate>Mon, 28 Dec 2026 07:47:53 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Novak said imports are covering the deficit to meet domestic demand.</description>
     </item>
   </channel>
 </rss>
