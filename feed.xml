@@ -6,9 +6,41 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 07:47:53 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 07:53:35 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Novak: Unclear how EU will replace Russian LNG imports once embargo begins January 1</title>
+      <link>https://n.instantnews24.net/n/5626</link>
+      <guid isPermaLink="false">instantnews-5626</guid>
+      <pubDate>Mon, 28 Dec 2026 07:53:35 +0000</pubDate>
+      <category>energy</category>
+      <description>Novak: Unclear how EU will replace Russian LNG imports once embargo begins January 1</description>
+    </item>
+    <item>
+      <title>Iran&#x27;s foreign ministry Spokesperson: Iran received a message from US officials three weeks ago, not a letter</title>
+      <link>https://n.instantnews24.net/n/5625</link>
+      <guid isPermaLink="false">instantnews-5625</guid>
+      <pubDate>Mon, 28 Dec 2026 07:50:04 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Iran&#x27;s foreign ministry Spokesperson: Iran received a message from US officials three weeks ago, not a letter</description>
+    </item>
+    <item>
+      <title>Those with Trump in Florida during Cuba action included Marco Rubio, Pete Hegseth and chairman of Joint Chiefs of Staff, Dan Caine</title>
+      <link>https://n.instantnews24.net/n/5624</link>
+      <guid isPermaLink="false">instantnews-5624</guid>
+      <pubDate>Mon, 28 Dec 2026 07:50:03 +0000</pubDate>
+      <category>other</category>
+      <description>Those with Trump in Florida during Cuba action included Marco Rubio, Pete Hegseth and chairman of Joint Chiefs of Staff, Dan Caine</description>
+    </item>
+    <item>
+      <title>Russia’s Deputy PM Novak: Russian diesel production exceeds domestic demand</title>
+      <link>https://n.instantnews24.net/n/5623</link>
+      <guid isPermaLink="false">instantnews-5623</guid>
+      <pubDate>Mon, 28 Dec 2026 07:50:03 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Russia’s Deputy PM Novak: Russian diesel production exceeds domestic demand</description>
+    </item>
     <item>
       <title>Russia facing slight gasoline shortage, Deputy Prime Minister Alexander Novak says</title>
       <link>https://n.instantnews24.net/n/5622</link>
@@ -386,38 +418,6 @@ Democrats have pledged to block Trump&#x27;s potential military plans, though so
       <pubDate>Sun, 27 Dec 2026 23:57:52 +0000</pubDate>
       <category>fed</category>
       <description>BOJ summary: one member said if economy’s momentum changes, central bank must act swiftly including rate cuts</description>
-    </item>
-    <item>
-      <title>One member: yen&#x27;s steeper-than-expected drop allows firms, especially large ones, to increase investment and wages</title>
-      <link>https://n.instantnews24.net/n/5576</link>
-      <guid isPermaLink="false">instantnews-5576</guid>
-      <pubDate>Sun, 27 Dec 2026 23:56:51 +0000</pubDate>
-      <category>other</category>
-      <description>One member: yen&#x27;s steeper-than-expected drop allows firms, especially large ones, to increase investment and wages</description>
-    </item>
-    <item>
-      <title>BOJ summary: One member said central bank shouldn’t have fixed views on timing, speed of rate hikes</title>
-      <link>https://n.instantnews24.net/n/5575</link>
-      <guid isPermaLink="false">instantnews-5575</guid>
-      <pubDate>Sun, 27 Dec 2026 23:55:50 +0000</pubDate>
-      <category>fed</category>
-      <description>BOJ summary: One member said central bank shouldn’t have fixed views on timing, speed of rate hikes</description>
-    </item>
-    <item>
-      <title>One member says must prioritise curbing inflation to stimulate consumption</title>
-      <link>https://n.instantnews24.net/n/5574</link>
-      <guid isPermaLink="false">instantnews-5574</guid>
-      <pubDate>Sun, 27 Dec 2026 23:53:48 +0000</pubDate>
-      <category>other</category>
-      <description>One member says must prioritise curbing inflation to stimulate consumption</description>
-    </item>
-    <item>
-      <title>BOJ summary: one member said focus on whether global rate hike outlooks persist next year</title>
-      <link>https://n.instantnews24.net/n/5573</link>
-      <guid isPermaLink="false">instantnews-5573</guid>
-      <pubDate>Sun, 27 Dec 2026 23:53:48 +0000</pubDate>
-      <category>fed</category>
-      <description>BOJ summary: one member said focus on whether global rate hike outlooks persist next year</description>
     </item>
   </channel>
 </rss>
