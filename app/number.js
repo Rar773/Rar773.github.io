@@ -62,7 +62,7 @@ function numFmt(L, S) {
     const show = () => {
       const now = new Date(), ny = nyWall(now), m = ny.getHours() * 60 + ny.getMinutes(), base = now.getTime() - (m * 60 + now.getSeconds()) * 1e3 - now.getMilliseconds(), next = new Date(ny); next.setDate(next.getDate() + 1); const end = N.half.includes(key(ny)) ? 780 : 960;
       const on = m >= 1260 ? (trades(next) ? 'night' : '') : !trades(ny) ? '' : m < 240 ? 'night' : m < 570 ? 'pre' : m < end ? 'main' : m < (end === 780 ? 1020 : 1200) ? 'post' : '';
-      for (const e of ses) { const t = x => hm(new Date(base + x * 6e4)).replace(/^0(?=\d)/, ''), em = e.querySelector('em'); em.textContent = t(+e.dataset.a) + ' – ' + t(+e.dataset.b); const run = e.dataset.s === on; e.classList.toggle('on', run); let n = e.querySelector('.nw'); if (run && !n) { n = document.createElement('i'); n.className = 'nw'; n.textContent = S.now; e.querySelector('b').append(' ', n); } else if (!run && n) n.remove(); }
+      for (const e of ses) { const k = e.dataset.s, a = k === 'moc' ? end - 10 : +e.dataset.a, b = k === 'moc' ? end : +e.dataset.b, /* the orders for the closing price come earlier on short days */ t = x => hm(new Date(base + x * 6e4)).replace(/^0(?=\d)/, ''), em = e.querySelector('em'); em.textContent = t(a) + ' – ' + t(b); const run = /^mo[oc]$/.test(k) ? trades(ny) && m >= a && m < b : k === on; e.classList.toggle('on', run); let n = e.querySelector('.nw'); if (run && !n) { n = document.createElement('i'); n.className = 'nw'; n.textContent = S.now; e.querySelector('b').append(' ', n); } else if (!run && n) n.remove(); }
     }; show(); setInterval(show, 30e3);
   }
   // ---- is Wall Street open? hours of New York, days off and short days from the page
