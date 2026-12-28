@@ -21,8 +21,10 @@ function weekHtml(w, h, time, on) {
 }
 /*week:end*/
 // the text that came with the page stands until the fresh one is here (hidden for a moment when the reader has another language)
-const weekBox = $('#week'), weekDone = () => { weekBox.classList.remove('room'); delete weekBox.dataset.still; };
+const weekBox = $('#week'), had = 'still' in weekBox.dataset, mine = t => `<span>${t.toLocaleDateString('en-US', { weekday: 'long' })}</span>, ${hm(t)} your time`, weekDone = () => { weekBox.classList.remove('room'); delete weekBox.dataset.still; };
+for (const e of $$('[data-at]', weekBox)) { e.removeAttribute('translate'); e.innerHTML = mine(new Date(e.dataset.at)); } // the reader's own time at once
+if (had) setTimeout(weekDone, 1500); // the answer is slow: the text of the page is enough
 show('/api/weekly?limit=1', j => {
-  const w = (j.data || [])[0]; if (!w) { if (!('still' in weekBox.dataset)) weekBox.innerHTML = '<p class="empty">The first look at the week comes on Saturday.</p>'; return weekDone(); }
-  weekBox.innerHTML = weekHtml(w, { esc, clear, numName, nyDate, nyDay, askHtml }, t => `<span>${t.toLocaleDateString('en-US', { weekday: 'long' })}</span>, ${hm(t)} your time`, longDay(new Date(w.created_at))); weekDone();
-}, () => { if (!('still' in weekBox.dataset)) weekBox.innerHTML = '<p class="empty">The text is not loading. Try again in a moment.</p>'; weekDone(); });
+  const w = (j.data || [])[0]; if (!w) { if (!had) weekBox.innerHTML = '<p class="empty">The first look at the week comes on Saturday.</p>'; return weekDone(); }
+  weekBox.innerHTML = weekHtml(w, { esc, clear, numName, nyDate, nyDay, askHtml }, mine, longDay(new Date(w.created_at))); weekDone();
+}, () => { if (!had) weekBox.innerHTML = '<p class="empty">The text is not loading. Try again in a moment.</p>'; weekDone(); });

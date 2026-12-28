@@ -251,7 +251,7 @@ async function maxpain() {
 async function week() {
   const w = (await get('/api/weekly?limit=1')).data?.[0]; if (!w) return 'no weekly text yet';
   const weekHtml = new Function(read('app/week.js').match(/\/\*week:start\*\/([\s\S]*?)\/\*week:end\*\//)[1] + '\nreturn weekHtml;')(), at = o => t => new Date(t).toLocaleString('en-US', { timeZone: NY, ...o }), clock = at({ hour: 'numeric', minute: '2-digit' }), wd = at({ weekday: 'long' });
-  const html = weekHtml(w, H, t => `<span>${wd(t)}</span>, ${clock(t)} in New York`, at({ weekday: 'long', month: 'long', day: 'numeric' })(w.created_at));
+  const html = weekHtml(w, H, t => `<span data-at="${t.toISOString()}" translate="no"><span>${wd(t)}</span>, ${clock(t)} in New York</span>`, at({ weekday: 'long', month: 'long', day: 'numeric' })(w.created_at));
   const d = new Date(nyDay(w.created_at) + 'T17:00:00Z'), n = d.getUTCDay(), mon = new Date(+d + (n === 6 ? 2 : n === 0 ? 1 : 1 - n) * 864e5), fri = new Date(+mon + 4 * 864e5), md = at({ month: 'long', day: 'numeric' }), days = `${md(mon)} to ${md(fri)}`;
   const text = html.replace(/<h2[^>]*>[^<]*<\/h2>/g, '').match(/<section class="card">(.*?)<\/section>/)?.[1].replace(/<[^>]+>/g, '') || '', un = s => s.replace(/&amp;/g, '&').replace(/&#39;/g, "'").replace(/&quot;/g, '"');
   let h = swap(read('week-ahead.html'), 'WEEK', `<div id="week" data-still>${html}</div>`); if (text) h = setHead(h, esc(`Nasdaq week ahead, ${days} | InstantNews`), esc(clip(un(text))));

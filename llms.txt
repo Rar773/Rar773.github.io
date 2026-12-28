@@ -1,0 +1,43 @@
+# InstantNews
+
+> Free news for people who trade stocks and crypto: every headline seconds after it breaks, why it matters in one sentence, and the dates of the US numbers that move prices. Plain words, 18 languages, no account.
+
+Pages are in English at the address below. The pages about US numbers also have their own address in 17 languages, for example https://instantnews24.net/de/numbers/ or https://instantnews24.net/sk/numbers/. Times in the text are New York time unless a page says otherwise. If you use a number, please name the day it is from and link to the page.
+
+## Every day
+
+- [The day in five stories](https://instantnews24.net/brief.html): the five stories that mattered most for markets, each with one sentence why. One page for every evening, for example https://instantnews24.net/brief/2026-12-27.html
+- [Latest news](https://instantnews24.net/news.html): live headlines
+- [Longer stories](https://instantnews24.net/articles.html): one event explained in a few minutes, facts checked against the sources
+- [The week ahead](https://instantnews24.net/week-ahead.html): every Saturday, what to expect from US tech stocks
+
+## US numbers and dates
+
+- [All US numbers](https://instantnews24.net/numbers/): newest result, what was expected, history and the next date of inflation, jobs, growth, retail sales and more
+- [Calendar of coming numbers and company results](https://instantnews24.net/calendar.html), also as a file: https://instantnews24.net/calendar.ics
+- [US economic calendar 2027](https://instantnews24.net/numbers/us-economic-calendar-2027.html)
+- [Fed meetings 2027](https://instantnews24.net/numbers/fed-meetings-2027.html): seven decisions, after the change of the plan in November 2026
+- [Fed interest rate](https://instantnews24.net/numbers/us-fed-interest-rate.html) and [what Fed officials say](https://instantnews24.net/fed.html)
+- [US stock market holidays 2027](https://instantnews24.net/numbers/us-stock-market-holidays-2027.html) and [trading hours](https://instantnews24.net/numbers/us-stock-market-hours.html)
+- [Options expiration 2027](https://instantnews24.net/numbers/us-options-expiration-2027.html): monthly dates and triple witching
+- [What was released on each past day](https://instantnews24.net/data/)
+
+## Orders, funds and options
+
+- [MOC and MOO imbalance today](https://instantnews24.net/moo-moc.html): orders at the close and at the open of the S&P 500, Nasdaq 100, Dow 30 and the big 7, with every past day
+- [What a MOC imbalance is](https://instantnews24.net/numbers/moc-imbalance.html): meaning, times and typical size
+- [What big funds hold](https://instantnews24.net/cftc.html): the weekly COT report in plain words
+- [Bitcoin and Ether options](https://instantnews24.net/crypto-options.html): max pain, put/call ratio and the chance of each price
+- [Company results](https://instantnews24.net/earnings.html): who reports next, what is expected and how it went
+
+## Use it elsewhere
+
+- [Browser extension](https://instantnews24.net/extension.html): headlines next to a TradingView chart
+- [Telegram channel](https://t.me/FastestNewsFeed) and [bot for your own tickers](https://t.me/InstantNewsLiveBot)
+- [Discord feed](https://instantnews24.net/discord.html) and [news widget for a website](https://instantnews24.net/widget.html)
+- RSS: https://instantnews24.net/feed.xml and https://instantnews24.net/alerts.xml
+
+## About
+
+- [How we work](https://instantnews24.net/about.html): where the news comes from, how fast it is and how AI is used
+- [Privacy](https://instantnews24.net/privacy.html) and [terms](https://instantnews24.net/terms.html). Nothing here is investment advice.
