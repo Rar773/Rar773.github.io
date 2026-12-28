@@ -104,5 +104,100 @@
     "title": "Cuba rompe relaciones diplomáticas con Estados Unidos tras el ataque militar en La Habana"
    }
   ]
+ },
+ {
+  "id": "cxmt-page-1",
+  "until": "2026-12-28T15:23:23Z",
+  "page": "cxmt",
+  "news": 5692,
+  "title": "US takes CXMT off its military list: what it means for Micron, SK Hynix and Apple",
+  "dek": "China's biggest maker of memory chips is no longer a Chinese military company for the Pentagon. The list was never a ban, but the stocks of its rivals fell within minutes.",
+  "category": "markets",
+  "tickers": "$MU, $AAPL, $SNDK, $WDC",
+  "body": [
+   "The United States has taken ChangXin Memory Technologies, or CXMT, off its list of Chinese military companies. The notice of the Defense Department came out on Monday at 8:45 a.m. in New York. [[1]] CXMT is China's biggest maker of memory chips and number four in the world. [[2]]",
+   "Memory stocks reacted within minutes. Micron was already lower in the morning. After the notice its loss grew to about 5% before the open, and the US shares of SK Hynix fell just as much. Sandisk and Western Digital were down too. [[3]]",
+   "The reason is a court, not a change of heart. In August a US appeals court ruled in the case of the sensor maker Hesai that the Pentagon has to give a company a real chance to answer before it puts it on this list. [[4]] The Pentagon says it follows that ruling now, and that it can put CXMT back on the list. [[1]] CXMT had sued the Pentagon at the end of August. In February there was already a notice that takes it off the list, but it was withdrawn on the same day. [[5]]",
+   "The list is a label, not a ban. It limits business with the US government and it hurts a company's name. [[5]] Other US companies may still buy from CXMT. But many of them stay away, because they fear that stricter limits will follow.",
+   "That is why Apple matters here. It has been asking Washington for a green light to buy memory from CXMT, because prices for memory have jumped. It wants to be sure that no tighter limits come later. [[6]] One obstacle is gone now. But in August the government was still urging Apple not to buy from Chinese makers of memory. [[7]] The notice does not change that.",
+   "How big is CXMT? In the third quarter it made 9% of the world's sales of computer memory, the kind called DRAM. A year earlier it was 5%. Samsung has 38%, SK Hynix 29% and Micron 21%. [[8]]",
+   "One more big seller means more competition and lower prices. That is good for companies that buy a lot of memory, such as makers of phones and computers. It is bad for those that sell it. New factories take time, so this will not happen overnight.",
+   "This is no softer line on China. The law that limits the sale of strong AI chips and of machines that make chips still starts on January 1, and China has promised an answer. What to watch now: whether the Pentagon lists CXMT again with better reasons, and whether Apple signs a deal."
+  ],
+  "sources": [
+   {
+    "url": "https://www.federalregister.gov/public-inspection/2026-26493/removal-of-designated-chinese-military-company",
+    "title": "Removal of Designated Chinese Military Company, Defense Department"
+   },
+   {
+    "url": "https://voltgridnews.com/story/samsung-holds-38-of-q3-dram-revenue-as-sk-hynix-gains-to-29",
+    "title": "Samsung Holds 38% of Q3 DRAM Revenue as SK hynix Gains to 29%"
+   },
+   {
+    "url": "https://globaleye24.com/news/us-removes-chinas-cxmt-from-military-company-list-7385",
+    "title": "US removes China's CXMT from military company list"
+   },
+   {
+    "url": "https://news.bloomberglaw.com/litigation/chinese-self-driving-firm-hesai-wins-chance-to-fight-dod-ban",
+    "title": "Chinese Self-Driving Firm Hesai Wins Chance to Fight DOD Ban"
+   },
+   {
+    "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/chipmaker-cxmt-sues-pentagon-over-chinese-military-company-label",
+    "title": "Chipmaker CXMT sues Pentagon over 'Chinese military company' label"
+   },
+   {
+    "url": "https://techwireasia.com/2026/06/apple-china-memory-chips-cxmt/",
+    "title": "Why Apple is lobbying Washington to buy China's memory chips?"
+   },
+   {
+    "url": "https://startupfortune.com/apple-is-testing-chinese-memory-chips-from-cxmt-for-iphones-and-macbooks/",
+    "title": "Apple Is Testing Chinese Memory Chips From CXMT for iPhones and MacBooks"
+   },
+   {
+    "url": "https://iphonewired.com/industry/1200626/",
+    "title": "Counterpoint: Global DRAM revenue jumped 369% YoY in Q3 2026"
+   }
+  ],
+  "figures": [
+   {
+    "after": 6,
+    "cap": "Counterpoint Research, share of sales",
+    "parts": [
+     {
+      "k": "bars",
+      "title": "Who makes the world's computer memory, third quarter",
+      "rows": [
+       [
+        "Samsung",
+        38,
+        "38%"
+       ],
+       [
+        "SK Hynix",
+        29,
+        "29%"
+       ],
+       [
+        "Micron",
+        21,
+        "21%"
+       ],
+       [
+        "CXMT",
+        9,
+        "9%"
+       ]
+      ]
+     },
+     {
+      "k": "big",
+      "title": "Micron before the open",
+      "value": "−5%",
+      "text": "From Thursday's close, minutes after the notice came out"
+     }
+    ]
+   }
+  ],
+  "photo": "DRAM memory module | computer memory RAM | memory chip"
  }
 ]
