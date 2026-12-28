@@ -6,9 +6,39 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 15:35:45 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 16:34:00 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>US 2-Year Note Auction</title>
+      <link>https://n.instantnews24.net/n/5713</link>
+      <guid isPermaLink="false">instantnews-5713</guid>
+      <pubDate>Mon, 28 Dec 2026 16:34:00 +0000</pubDate>
+      <category>markets</category>
+      <description>High yield 4.864%, 0.4bp tail (WI 4.860%)
+Bid-to-cover 2.47
+Sells $69B
+Awarded at high 82.0%
+Primary dealers 9.86%
+Direct 34.14%
+Indirect 56.01%</description>
+    </item>
+    <item>
+      <title>US 2-Year Note High Yield Actual 4.864% (Forecast -, Previous 4.700%)</title>
+      <link>https://n.instantnews24.net/n/5712</link>
+      <guid isPermaLink="false">instantnews-5712</guid>
+      <pubDate>Mon, 28 Dec 2026 16:31:57 +0000</pubDate>
+      <category>markets</category>
+      <description>US 2-Year Note High Yield Actual 4.864% (Forecast -, Previous 4.700%)</description>
+    </item>
+    <item>
+      <title>US 6-Month Bill High Yield Actual 4.51% (Forecast -, Previous 4.500%)</title>
+      <link>https://n.instantnews24.net/n/5711</link>
+      <guid isPermaLink="false">instantnews-5711</guid>
+      <pubDate>Mon, 28 Dec 2026 16:31:57 +0000</pubDate>
+      <category>markets</category>
+      <description>US 6-Month Bill High Yield Actual 4.51% (Forecast -, Previous 4.500%)</description>
+    </item>
     <item>
       <title>Trump on Cuba: Phase one starts now, but it&#x27;s not the end</title>
       <link>https://n.instantnews24.net/n/5710</link>
@@ -399,30 +429,6 @@ Analysts call the scheme a &quot;dream,&quot; but note that additional transit p
       <pubDate>Mon, 28 Dec 2026 10:14:55 +0000</pubDate>
       <category>geopolitics</category>
       <description>Russia and Iran have both condemned the US attacks on Cuba</description>
-    </item>
-    <item>
-      <title>Deputy PM Tajani: Italy says the US should cease Cuba attacks</title>
-      <link>https://n.instantnews24.net/n/5661</link>
-      <guid isPermaLink="false">instantnews-5661</guid>
-      <pubDate>Mon, 28 Dec 2026 10:14:47 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Deputy PM Tajani: Italy says the US should cease Cuba attacks</description>
-    </item>
-    <item>
-      <title>Kremlin aide Ushakov rules out new Ukraine talks round this year; Putin hints at restoring Russia-EU relations after meeting Fico</title>
-      <link>https://n.instantnews24.net/n/5660</link>
-      <guid isPermaLink="false">instantnews-5660</guid>
-      <pubDate>Mon, 28 Dec 2026 10:13:31 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Kremlin aide Ushakov rules out new Ukraine talks round this year; Putin hints at restoring Russia-EU relations after meeting Fico</description>
-    </item>
-    <item>
-      <title>France&#x27;s TotalEnergies plans to redirect Russian Yamal LNG from Europe to third countries after EU embargo, using exemption</title>
-      <link>https://n.instantnews24.net/n/5659</link>
-      <guid isPermaLink="false">instantnews-5659</guid>
-      <pubDate>Mon, 28 Dec 2026 10:13:21 +0000</pubDate>
-      <category>energy</category>
-      <description>France&#x27;s TotalEnergies plans to redirect Russian Yamal LNG from Europe to third countries after EU embargo, using exemption</description>
     </item>
   </channel>
 </rss>
