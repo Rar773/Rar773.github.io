@@ -289,5 +289,30 @@
    }
   ],
   "photo": "DRAM memory module | computer memory RAM | memory chip"
+ },
+ {
+  "id": "trump-cuba-talk",
+  "until": "2026-12-28T15:26:41Z",
+  "text": "🎙️ Trump on Cuba: no more strikes needed, if Cuba does not hit back\n\nWhat he just told reporters in Florida\n• More strikes: he does not think they will be necessary.\n• If Cuba answers with force: that would be foolish, and a crippling attack would follow.\n• Talks: Secretary of State Marco Rubio spoke to Cuba's leaders last night and gave them the outline of a US plan for the island. The US is willing to talk, but only for a short while.\n• Why the strike: he says Cuba was secretly testing missiles, air drones and underwater drones, and had modern torpedoes.\n\nWhat Cuba says\nAn hour earlier it cut its diplomatic ties with the US. It says that it has no weapons meant for the US and that the two governments did not talk, not before the strike and not after it.\n\nMarkets half an hour after the open\n• S&P 500: −0.6%. Nasdaq: −0.9%, chip stocks pull it down too.\n• Cruise lines fall the most: Norwegian $NCLH −4.6%, Royal Caribbean $RCL −3.4%, Carnival $CCL −2.6%\n• $BTC: about $48,500, almost unchanged since he began to speak\n\nWhat to watch: whether Cuba takes the offer to talk. If it does, travel stocks could win back part of the losses. If it hits back, they and Bitcoin would probably be the first to fall.\n\nNot financial advice.",
+  "reply": "What we know about the strike, in your language: {url}",
+  "more": "What we know about the strike, in your language: {url}",
+  "wait": "cuba",
+  "card": {
+   "tag": "December 28, 2026",
+   "foot": "US stocks at 10 AM in New York",
+   "title": "Trump on Cuba: no more strikes needed, if Cuba does not hit back",
+   "box": "What he told reporters",
+   "lines": [
+    "Cuba would be foolish to hit back",
+    "Rubio spoke to its leaders last night",
+    "The US will talk, but not for long"
+   ],
+   "side": {
+    "title": "S&P 500",
+    "big": "−0.6%",
+    "tone": "down",
+    "sub": "half an hour after the open"
+   }
+  }
  }
 ]
