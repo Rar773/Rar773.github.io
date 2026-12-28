@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 10:38:08 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 21:37:35 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 TANKER HIT BY UNKNOWN PROJECTILE ON OUTBOUND TRANSIT OF STRAIT OF HORMUZ, 7 NAUTICAL MILES OFF KHASAB, OMAN; CREW SAFE, NO ENVIRONMENTAL IMPACT REPORTED</title>
+      <link>https://n.instantnews24.net/n/5727</link>
+      <guid isPermaLink="false">instantnews-5727</guid>
+      <pubDate>Mon, 28 Dec 2026 21:37:35 +0000</pubDate>
+      <category>other</category>
+      <description>TANKER HIT BY UNKNOWN PROJECTILE ON OUTBOUND TRANSIT OF STRAIT OF HORMUZ, 7 NAUTICAL MILES OFF KHASAB, OMAN; CREW SAFE, NO ENVIRONMENTAL IMPACT REPORTED</description>
+    </item>
     <item>
       <title>🚨 Arthur Hayes: Bitcoin (BTC) will struggle if stock market bubble bursts $BTC</title>
       <link>https://n.instantnews24.net/n/5666</link>
@@ -243,14 +251,6 @@ Bears, citing new historical negative phenomena, say this could be only the begi
       <pubDate>Fri, 18 Dec 2026 12:16:27 +0000</pubDate>
       <category>fed</category>
       <description>Russia&#x27;s Central Bank Governor Elvira Nabiullina said the bank may continue lowering interest rates if upcoming meetings confirm that the inflation acceleration is temporary. If there are no signs of inflation slowing in the near term, that could point to no room for rate cuts in 2027, or even a need for hikes.</description>
-    </item>
-    <item>
-      <title>🚨 Russian Interest Rate Decision Actual 14.00% (Forecast 14%, Previous 14.00%)</title>
-      <link>https://n.instantnews24.net/n/4758</link>
-      <guid isPermaLink="false">instantnews-4758</guid>
-      <pubDate>Fri, 18 Dec 2026 10:30:31 +0000</pubDate>
-      <category>markets</category>
-      <description>Russian Interest Rate Decision Actual 14.00% (Forecast 14%, Previous 14.00%)</description>
     </item>
   </channel>
 </rss>

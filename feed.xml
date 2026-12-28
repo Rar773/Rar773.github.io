@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 21:08:24 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 21:37:35 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 TANKER HIT BY UNKNOWN PROJECTILE ON OUTBOUND TRANSIT OF STRAIT OF HORMUZ, 7 NAUTICAL MILES OFF KHASAB, OMAN; CREW SAFE, NO ENVIRONMENTAL IMPACT REPORTED</title>
+      <link>https://n.instantnews24.net/n/5727</link>
+      <guid isPermaLink="false">instantnews-5727</guid>
+      <pubDate>Mon, 28 Dec 2026 21:37:35 +0000</pubDate>
+      <category>other</category>
+      <description>TANKER HIT BY UNKNOWN PROJECTILE ON OUTBOUND TRANSIT OF STRAIT OF HORMUZ, 7 NAUTICAL MILES OFF KHASAB, OMAN; CREW SAFE, NO ENVIRONMENTAL IMPACT REPORTED</description>
+    </item>
     <item>
       <title>Cuba Strike and China Trade Tensions Rattle Markets - US Market Wrap</title>
       <link>https://n.instantnews24.net/n/5726</link>
@@ -425,15 +433,6 @@ Oil $80.88 (−0.1%) · Gold $3,609 · 10Y 5.03% · BTC $48,296 (−1.9%)
       <pubDate>Mon, 28 Dec 2026 12:21:47 +0000</pubDate>
       <category>crypto</category>
       <description>The approval falls under a five-year pilot project and marks a notable step in the country&#x27;s embrace of digital currencies.</description>
-    </item>
-    <item>
-      <title>Zelensky Sends Putin Two Messages via Alexander Stubb</title>
-      <link>https://n.instantnews24.net/n/5677</link>
-      <guid isPermaLink="false">instantnews-5677</guid>
-      <pubDate>Mon, 28 Dec 2026 12:03:50 +0000</pubDate>
-      <category>other</category>
-      <description>The Ukrainian president is asking for a bilateral meeting and calling for a halt to attacks on energy infrastructure.
-The Kremlin still says it is expecting Zelensky to visit Moscow, while he repeatedly insists he will not travel there.</description>
     </item>
   </channel>
 </rss>
