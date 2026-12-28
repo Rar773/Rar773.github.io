@@ -202,6 +202,16 @@ async function bell() {
   const title = esc(`MOC imbalance today: S&P 500 ${s(r.sp500)}, Nasdaq ${s(r.nasdaq)} (${day({ month: 'short', day: 'numeric' })}) | InstantNews`), desc = esc(`Market on Close imbalance on ${day()}: S&P 500 ${full(r.sp500)}, Nasdaq 100 ${full(r.nasdaq)}, Dow 30 ${full(r.dow30)}, Mag 7 ${full(r.mag7)}. Every past day, MOO too.`);
   write('moo-moc.html', setHead(h, title, desc)); bellDay = nyDay(all[0].created_at); bellAt = r.created_at.slice(0, 16).replace(/\D/g, ''); return `orders of ${d}`;
 }
+// max pain of the next Fridays, once a day after the options of the day ended at 8:00 UTC: people look for "bitcoin max pain today", and the page itself is drawn in the browser (28 Dec)
+async function maxpain() {
+  const now = new Date(), day = now.toISOString().slice(0, 10), h = read('crypto-options.html'); if (h.includes(`data-mp="${day}"`) || (now.getUTCHours() < 9 && h.includes('data-mp="'))) return 'max pain stays';
+  const { btc, eth } = (await get('/api/options')).data, px = v => v == null ? '–' : '$' + Math.round(v).toLocaleString('en-US'), at = (d, o) => new Date(d).toLocaleDateString('en-US', { timeZone: 'UTC', ...o }), of = e => eth.expiries.find(x => x.code === e.code)?.maxPain;
+  const list = btc.expiries.filter(e => e.friday && Date.parse(e.date) > now.getTime() && of(e) != null).slice(0, 7); if (list.length < 3) return 'max pain not ready';
+  const kind = e => e.quarterly ? 'End of the quarter' : e.monthly ? 'End of the month' : 'Weekly', first = list[0], md = { month: 'short', day: 'numeric' };
+  const box = `<h2 class="s" data-mp="${day}">Max pain for the next Fridays</h2><p class="note" style="margin-top:6px">The price at which most open options would end worthless. Numbers of ${at(now, { month: 'long', day: 'numeric' })}.</p><div style="margin-top:6px"><div class="tr th w3"><span>Day</span><span>Bitcoin</span><span>Ether</span></div>${list.map(e => `<div class="tr w3"><span>${at(e.date, { weekday: 'short', ...md })}<small>${kind(e)}</small></span><b>${px(e.maxPain)}</b><b>${px(of(e))}</b></div>`).join('')}</div>`;
+  const title = `Bitcoin max pain today: ${px(first.maxPain)} for ${at(first.date, md)}, Ether ${px(of(first))} | InstantNews`, desc = `Max pain on ${at(now, { month: 'long', day: 'numeric', year: 'numeric' })}: Bitcoin ${px(first.maxPain)} and Ether ${px(of(first))} for ${at(first.date, { month: 'long', day: 'numeric' })}. Next dates, put/call ratio, the range for this week and the chance of each price.`;
+  write('crypto-options.html', setHead(swap(h, 'MAXPAIN', box), esc(title), esc(desc))); return `max pain of ${day}`;
+}
 // ---------------------------------------------------------------- the week ahead: our text itself in the page, its dates in the title
 let weekDay = '';
 async function week() {
@@ -227,7 +237,7 @@ const lrow = (h, t, s, i) => `<a class="lrow" href="${BASE}${h}"><svg class="i" 
 // an icon that the pages of the browser do not need
 const icon = (n, s) => n === 'left' ? crumbHtml('', '').match(/<svg.*<\/svg>/)[0] : ico(n, s), numberPages = () => numbers({ get, read, write, file, BASE, LIVE, SITE, API, esc, ico: icon, org, loc, sitemap, problems, pic, nowImg });
 const said = []; let bad = 0;
-for (const [n, f] of [['articles', articles], ['tickers', tickers], ['results', results], ['days', days], ['orders', bell], ['week', week], ['numbers', numberPages], ['pictures', pictures]]) if (!process.env.ONLY || process.env.ONLY === n) try { said.push(await f()); } catch (e) { bad++; problems.push(`${n}: ${e.stack || e}`); }
+for (const [n, f] of [['articles', articles], ['tickers', tickers], ['results', results], ['days', days], ['orders', bell], ['week', week], ['maxpain', maxpain], ['numbers', numberPages], ['pictures', pictures]]) if (!process.env.ONLY || process.env.ONLY === n) try { said.push(await f()); } catch (e) { bad++; problems.push(`${n}: ${e.stack || e}`); }
 if (LIVE && !bad) { let s = read('sitemap.xml'); for (const k in sitemap) s = swap(s, k, '\n' + sitemap[k].join('\n') + '\n  '); if (bellDay) s = s.replace(/(\/moo-moc\.html<\/loc>)(?:<lastmod>[^<]*<\/lastmod>)?/, `$1<lastmod>${bellDay}</lastmod>`); if (weekDay) s = s.replace(/(\/week-ahead\.html<\/loc>)(?:<lastmod>[^<]*<\/lastmod>)?/, `$1<lastmod>${weekDay}</lastmod>`); write('sitemap.xml', s); }
 if (process.env.TEXTS) writeFileSync(process.env.TEXTS, JSON.stringify([...used], null, 0)); // the list of texts for translators
 console.log(`${said.join(', ')} | changed: ${changed.length ? changed.length > 12 ? changed.length + ' files' : changed.join(', ') : 'nothing'}`); for (const p of problems) console.log('::warning::' + String(p).slice(0, 400));
