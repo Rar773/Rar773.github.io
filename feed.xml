@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 01:47:19 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 02:36:41 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Trump calls the Federal Reserve the &quot;most dangerous enemy&quot; of the United States</title>
+      <link>https://n.instantnews24.net/n/5582</link>
+      <guid isPermaLink="false">instantnews-5582</guid>
+      <pubDate>Mon, 28 Dec 2026 02:36:41 +0000</pubDate>
+      <category>other</category>
+      <description>Trump calls the Federal Reserve the &quot;most dangerous enemy&quot; of the United States</description>
+    </item>
     <item>
       <title>Sen. Bernie Sanders claims billionaires including OpenAI CEO Sam Altman are building bunkers and &quot;preparing for doomsday&quot;</title>
       <link>https://n.instantnews24.net/n/5581</link>
@@ -401,14 +409,6 @@ Bitcoin has also closed two consecutive years in the red for the first time ever
       <pubDate>Sun, 27 Dec 2026 09:10:56 +0000</pubDate>
       <category>energy</category>
       <description>Saxony&#x27;s Prime Minister Michael Kretschmer calls on Germany to restart buying Russian gas and oil</description>
-    </item>
-    <item>
-      <title>China to reveal findings of probe into two trade barriers against US: Chinese commerce ministry</title>
-      <link>https://n.instantnews24.net/n/5531</link>
-      <guid isPermaLink="false">instantnews-5531</guid>
-      <pubDate>Sun, 27 Dec 2026 09:10:10 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China to reveal findings of probe into two trade barriers against US: Chinese commerce ministry</description>
     </item>
   </channel>
 </rss>
