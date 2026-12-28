@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 07:27:16 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 10:38:08 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Arthur Hayes: Bitcoin (BTC) will struggle if stock market bubble bursts $BTC</title>
+      <link>https://n.instantnews24.net/n/5666</link>
+      <guid isPermaLink="false">instantnews-5666</guid>
+      <pubDate>Mon, 28 Dec 2026 10:38:08 +0000</pubDate>
+      <category>crypto</category>
+      <description>A significant equities downturn could weigh on cryptocurrency values, he suggests. The potential for a stock market crash is raising concerns among digital asset investors as the correlation between traditional and crypto markets becomes increasingly evident. Caution is advised, with uncertainties looming in both sectors.</description>
+    </item>
     <item>
       <title>🚨 U.S. launches airstrikes on Cuba targeting offensive missiles and drones</title>
       <link>https://n.instantnews24.net/n/5611</link>
@@ -243,14 +251,6 @@ Bears, citing new historical negative phenomena, say this could be only the begi
       <pubDate>Fri, 18 Dec 2026 10:30:31 +0000</pubDate>
       <category>markets</category>
       <description>Russian Interest Rate Decision Actual 14.00% (Forecast 14%, Previous 14.00%)</description>
-    </item>
-    <item>
-      <title>🚨 US Southcom: operation kills three narco-terrorists</title>
-      <link>https://n.instantnews24.net/n/4712</link>
-      <guid isPermaLink="false">instantnews-4712</guid>
-      <pubDate>Fri, 18 Dec 2026 03:14:28 +0000</pubDate>
-      <category>other</category>
-      <description>US Southcom: operation kills three narco-terrorists</description>
     </item>
   </channel>
 </rss>
