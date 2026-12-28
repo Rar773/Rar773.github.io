@@ -6,9 +6,26 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 04:04:25 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 04:17:57 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Michael Saylor: &quot;AI may take your job, but it cannot take your BTC.&quot; $BTC</title>
+      <link>https://n.instantnews24.net/n/5586</link>
+      <guid isPermaLink="false">instantnews-5586</guid>
+      <pubDate>Mon, 28 Dec 2026 04:17:57 +0000</pubDate>
+      <category>crypto</category>
+      <description>Michael Saylor: &quot;AI may take your job, but it cannot take your BTC.&quot; $BTC</description>
+    </item>
+    <item>
+      <title>Jamaica, Antigua and Barbuda tell students to leave Cuba as U.S. military presence grows near the island</title>
+      <link>https://n.instantnews24.net/n/5585</link>
+      <guid isPermaLink="false">instantnews-5585</guid>
+      <pubDate>Mon, 28 Dec 2026 04:13:19 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Donald Trump said the U.S. has a chance to &quot;liberate&quot; Cuba. Many experts expect military operations against Cuba could begin in early January.
+Democrats have pledged to block Trump&#x27;s potential military plans, though some geopolitical analysts believe they may secretly back intervention, letting them distance themselves from any failure while gaining from a successful operation.</description>
+    </item>
     <item>
       <title>More than a quarter of industrial companies in Germany plan layoffs in 2027.</title>
       <link>https://n.instantnews24.net/n/5584</link>
@@ -393,22 +410,6 @@
       <category>crypto</category>
       <description>Miners are shutting down their equipment, a historically bearish trend that has experts concerned.
 Bitcoin has also closed two consecutive years in the red for the first time ever, alarming analysts.</description>
-    </item>
-    <item>
-      <title>China&#x27;s industrial profits jump 14.8% since the start of the year on sustained AI demand</title>
-      <link>https://n.instantnews24.net/n/5535</link>
-      <guid isPermaLink="false">instantnews-5535</guid>
-      <pubDate>Sun, 27 Dec 2026 09:17:50 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>The increase points to the resilience of the Chinese economy as interest in artificial intelligence technologies continues.</description>
-    </item>
-    <item>
-      <title>Iran&#x27;s nuclear chief says there are no plans to slow the pace or cut the scale of Tehran&#x27;s nuclear activities</title>
-      <link>https://n.instantnews24.net/n/5534</link>
-      <guid isPermaLink="false">instantnews-5534</guid>
-      <pubDate>Sun, 27 Dec 2026 09:13:05 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>He asserted that Iran will keep following its own path.</description>
     </item>
   </channel>
 </rss>
