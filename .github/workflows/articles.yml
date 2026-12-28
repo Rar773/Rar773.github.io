@@ -31,7 +31,10 @@ jobs:
           while :; do
             # a page that the builder changes but nobody listed below must not block the next round (27 Dec)
             # 28 Dec: the languages were listed by name and the Chinese pages stayed behind; now every folder with a language's name counts
-            git checkout -q -- . 2>/dev/null; git pull -q --rebase --autostash origin main || true
+            # 28 Dec: a build had written the new Chinese pages, main got the same files from another run, and from then on every pull failed ("untracked files would be
+            # overwritten") and nothing was published for 40 minutes; now the folder is clean before the pull, and a pull that fails starts again from main
+            git checkout -q -- . 2>/dev/null; git clean -fdq
+            git pull -q --rebase --autostash origin main || { git rebase --abort 2>/dev/null; git fetch -q origin main && git reset -q --hard origin/main; }
             if OUT=. BASE= LIVE=1 node tools/n24/build.mjs; then
               # a failure in the feeds must not stop the articles from going out
               python3 tools/build_feeds.py || echo "::warning::feeds failed"
