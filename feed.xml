@@ -6,9 +6,18 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 08:28:55 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 08:34:17 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Colombia next in line, analysts warn, as anti-drug trafficking efforts escalate</title>
+      <link>https://n.instantnews24.net/n/5638</link>
+      <guid isPermaLink="false">instantnews-5638</guid>
+      <pubDate>Mon, 28 Dec 2026 08:34:17 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Authorities are stepping up measures against the illegal drug trade, shifting the country&#x27;s geopolitical landscape.
+The move is viewed as a crucial step in tackling the region&#x27;s ongoing narcotics challenges.</description>
+    </item>
     <item>
       <title>Russia&#x27;s IMOEX stock index falls faster after Trump&#x27;s remarks on chip restrictions law and actions against Cuba</title>
       <link>https://n.instantnews24.net/n/5637</link>
@@ -384,15 +393,6 @@ Bears, citing new historical negative phenomena, say this could be only the begi
       <category>geopolitics</category>
       <description>Russian Foreign Minister Sergey Lavrov warned that Armenia stands to lose many benefits tied to its EAEU membership and close ties with Russia if it chooses to leave the bloc.
 Sergey Naryshkin, head of Russia&#x27;s Foreign Intelligence Service, earlier said the West seeks to repeat Ukraine&#x27;s fate in Armenia, with the EU prioritizing the involvement of South Caucasian states.</description>
-    </item>
-    <item>
-      <title>Kering&#x27;s Gucci faces antitrust investigation after Francesca Bellettini&#x27;s remarks on &quot;deceiving customers&quot;</title>
-      <link>https://n.instantnews24.net/n/5587</link>
-      <guid isPermaLink="false">instantnews-5587</guid>
-      <pubDate>Mon, 28 Dec 2026 04:28:51 +0000</pubDate>
-      <category>other</category>
-      <description>The Creative Director of the French-owned brand indicated in a company meeting video that the GG Marmont bag has gone from €1,700 to €2,300 since its 2016 launch, while the cost of leather used in production fell from €80 to €40 per square foot.
-Retail prices are therefore up about one-third, while raw material costs have halved.</description>
     </item>
   </channel>
 </rss>
