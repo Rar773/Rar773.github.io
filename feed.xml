@@ -6,9 +6,41 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 10:43:26 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 11:11:18 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Chinese Ministry of Foreign Affairs strongly condemns the US strikes on Cuba</title>
+      <link>https://n.instantnews24.net/n/5671</link>
+      <guid isPermaLink="false">instantnews-5671</guid>
+      <pubDate>Mon, 28 Dec 2026 11:11:18 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Chinese Ministry of Foreign Affairs strongly condemns the US strikes on Cuba</description>
+    </item>
+    <item>
+      <title>Cuba&#x27;s Díaz-Canel: Cuba will do everything possible to avoid a military escalation</title>
+      <link>https://n.instantnews24.net/n/5670</link>
+      <guid isPermaLink="false">instantnews-5670</guid>
+      <pubDate>Mon, 28 Dec 2026 11:11:14 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Cuba&#x27;s Díaz-Canel: Cuba will do everything possible to avoid a military escalation</description>
+    </item>
+    <item>
+      <title>Cuba&#x27;s Díaz-Canel: Armed forces remain ready to repel any aggression</title>
+      <link>https://n.instantnews24.net/n/5669</link>
+      <guid isPermaLink="false">instantnews-5669</guid>
+      <pubDate>Mon, 28 Dec 2026 11:07:59 +0000</pubDate>
+      <category>other</category>
+      <description>Cuba&#x27;s Díaz-Canel: Armed forces remain ready to repel any aggression</description>
+    </item>
+    <item>
+      <title>Cuba&#x27;s Díaz-Canel: It was a limited strike that left one person injured, and units of the Cuban fire department extinguished the small fire</title>
+      <link>https://n.instantnews24.net/n/5668</link>
+      <guid isPermaLink="false">instantnews-5668</guid>
+      <pubDate>Mon, 28 Dec 2026 11:07:35 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Cuba&#x27;s Díaz-Canel: It was a limited strike that left one person injured, and units of the Cuban fire department extinguished the small fire</description>
+    </item>
     <item>
       <title>Kushner proposal would restart Russian gas transit through Ukraine</title>
       <link>https://n.instantnews24.net/n/5667</link>
@@ -379,39 +411,6 @@ The move is viewed as a crucial step in tackling the region&#x27;s ongoing narco
       <pubDate>Mon, 28 Dec 2026 07:38:04 +0000</pubDate>
       <category>geopolitics</category>
       <description>US Sec. of Defense Hegseth: Know Cuba has been covertly procuring, assembling, storing, and testing attack drones</description>
-    </item>
-    <item>
-      <title>US Sec. of Defense Hegseth: The US will not tolerate such weapons in reach of our shores and homeland</title>
-      <link>https://n.instantnews24.net/n/5618</link>
-      <guid isPermaLink="false">instantnews-5618</guid>
-      <pubDate>Mon, 28 Dec 2026 07:38:02 +0000</pubDate>
-      <category>other</category>
-      <description>US Sec. of Defense Hegseth: The US will not tolerate such weapons in reach of our shores and homeland</description>
-    </item>
-    <item>
-      <title>US operation in Cuba was limited, with no further strikes planned</title>
-      <link>https://n.instantnews24.net/n/5617</link>
-      <guid isPermaLink="false">instantnews-5617</guid>
-      <pubDate>Mon, 28 Dec 2026 07:36:05 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>US operation in Cuba was limited, with no further strikes planned</description>
-    </item>
-    <item>
-      <title>Rubio says president orders strike on Cuban regime&#x27;s drone program</title>
-      <link>https://n.instantnews24.net/n/5616</link>
-      <guid isPermaLink="false">instantnews-5616</guid>
-      <pubDate>Mon, 28 Dec 2026 07:35:40 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>The president has ordered a strike on the drone program developed by the regime in Cuba, which Rubio cites as a threat to U.S. national security.</description>
-    </item>
-    <item>
-      <title>Trump says U.S. ready to help Cuba become &quot;free and successful&quot;</title>
-      <link>https://n.instantnews24.net/n/5615</link>
-      <guid isPermaLink="false">instantnews-5615</guid>
-      <pubDate>Mon, 28 Dec 2026 07:32:58 +0000</pubDate>
-      <category>other</category>
-      <description>Analysts note the U.S. is tightening its control over the Western Hemisphere under a new strategy, pointing to Cuba&#x27;s abundant nickel and cobalt reserves, which are essential for AI infrastructure.
-The move is also intended to protect against Russia and prevent a possible repeat of crises similar to the Caribbean Crisis.</description>
     </item>
   </channel>
 </rss>
