@@ -219,6 +219,16 @@ async function fives() {
   }
   lastmod['brief.html'] = day(two[0]); sitemap.FIVE = days.map(d => loc(`brief/${d}.html`, d, '0.6')); return `five stories of ${days.length} days`;
 }
+// four pages live in the browser: for readers without JavaScript, AI assistants among them, their content of the day as plain text (28 Dec). Once a day, a browser never shows it
+async function plain() {
+  const today = new Date().toISOString().slice(0, 10), H2 = t => `<h2 class="s">${esc(t)}</h2>`, done = [], at = e => nyDate(e.allDay ? e.day + 'T17:00:00Z' : e.at, { weekday: 'long', month: 'long', day: 'numeric' }) + (e.allDay || e.kind === 'earnings' ? '' : ', ' + new Date(e.at).toLocaleTimeString('en-US', { timeZone: NY, hour: 'numeric', minute: '2-digit' }) + ' in New York');
+  const put = async (p, key, body) => { const h = read(p); if (h.includes(`data-plain="${key}"`)) return; const b = await body(); if (b) { write(p, swap(h, 'PLAIN', `<noscript data-plain="${key}"><section>${b}</section></noscript>`)); done.push(p); } };
+  const [five] = (await get('/api/five?limit=1')).data || [];
+  if (five) for (const p of ['index.html', 'news.html']) await put(p, five.at.slice(0, 10), () => `${H2('The day in five stories, ' + H.fiveDay(five))}${H.fiveList(five)}<p class="note"><a href="${BASE}/brief.html">All evenings</a>, <a href="${BASE}/articles.html">longer stories</a>, <a href="${BASE}/numbers/">US numbers explained</a></p>`);
+  await put('calendar.html', today, async () => { const l = ((await get('/api/coming')).data || []).filter(e => Date.parse(e.allDay ? e.day + 'T23:00:00Z' : e.at) > Date.now()).slice(0, 20); return l.length ? H2(`Coming up, as of ${nyDate(new Date().toISOString(), { month: 'long', day: 'numeric' })}`) + `<ul>${l.map(e => `<li><p><b>${esc(at(e))}: ${esc(e.title)}.</b> ${esc(e.text || '')}${e.exp ? ` Expected: ${esc(e.exp)}.` : ''}${e.last ? ` Last time: ${esc(e.last)}.` : ''}</p></li>`).join('')}</ul>` : ''; });
+  await put('fed.html', today, async () => { const f = (await get('/api/fed')).data || {}, day = d => nyDate(d + 'T17:00:00Z', { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' }), lean = { hawkish: 'leans to higher rates', dovish: 'leans to lower rates' }; return (f.meetings || []).length ? H2('The next decisions on interest rates') + `<ul>${f.meetings.filter(m => m.decision).map(m => `<li>${esc(day(m.end))}, 2:00 PM in New York</li>`).join('')}</ul>` + ((f.statements || []).length ? H2('What was said lately') + `<ul>${f.statements.slice(0, 8).map(s => `<li>${esc(nyDate(s.created_at, { month: 'long', day: 'numeric' }))}: ${esc(s.headline)}${lean[s.tone] ? ` (${lean[s.tone]})` : ''}</li>`).join('')}</ul>` : '') : ''; });
+  return done.length ? `plain text in ${done.join(' ')}` : 'plain text stays';
+}
 // what big funds hold: the newest weekly report in the page itself, its numbers in the title (28 Dec: people look for "COT report", the page was empty for them)
 async function funds() {
   const all = (await get('/api/cftc?limit=5')).data || []; if (!all.length) return 'no report of the funds yet';
@@ -261,7 +271,7 @@ const lrow = (h, t, s, i) => `<a class="lrow" href="${BASE}${h}"><svg class="i" 
 // an icon that the pages of the browser do not need
 const icon = (n, s) => n === 'left' ? crumbHtml('', '').match(/<svg.*<\/svg>/)[0] : ico(n, s), numberPages = () => numbers({ get, read, write, file, BASE, LIVE, SITE, API, esc, ico: icon, org, loc, sitemap, problems, pic, nowImg });
 const said = []; let bad = 0;
-for (const [n, f] of [['articles', articles], ['tickers', tickers], ['results', results], ['days', days], ['fives', fives], ['orders', bell], ['week', week], ['funds', funds], ['maxpain', maxpain], ['numbers', numberPages], ['pictures', pictures]]) if (!process.env.ONLY || process.env.ONLY === n) try { said.push(await f()); } catch (e) { bad++; problems.push(`${n}: ${e.stack || e}`); }
+for (const [n, f] of [['articles', articles], ['tickers', tickers], ['results', results], ['days', days], ['fives', fives], ['orders', bell], ['week', week], ['funds', funds], ['plain', plain], ['maxpain', maxpain], ['numbers', numberPages], ['pictures', pictures]]) if (!process.env.ONLY || process.env.ONLY === n) try { said.push(await f()); } catch (e) { bad++; problems.push(`${n}: ${e.stack || e}`); }
 if (LIVE && !bad) { let s = read('sitemap.xml'); for (const k in sitemap) { if (!s.includes(`<!-- ${k}:START -->`)) s = s.replace('</urlset>', `  <!-- ${k}:START --><!-- ${k}:END -->\n</urlset>`); s = swap(s, k, '\n' + sitemap[k].join('\n') + '\n  '); } for (const p in lastmod) if (lastmod[p]) s = s.replace(new RegExp(`(/${p.replace('.', '\\.')}</loc>)(?:<lastmod>[^<]*</lastmod>)?`), (_, a) => `${a}<lastmod>${lastmod[p]}</lastmod>`); write('sitemap.xml', s); }
 if (process.env.TEXTS) writeFileSync(process.env.TEXTS, JSON.stringify([...used], null, 0)); // the list of texts for translators
 console.log(`${said.join(', ')} | changed: ${changed.length ? changed.length > 12 ? changed.length + ' files' : changed.join(', ') : 'nothing'}`); for (const p of problems) console.log('::warning::' + String(p).slice(0, 400));

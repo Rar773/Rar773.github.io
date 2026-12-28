@@ -221,6 +221,7 @@ h2.s{font-size:19px}
 .past a{color:var(--ink);text-decoration:none;font-size:16px;line-height:24px;font-weight:500}
 .past .now span{font-size:16px;line-height:24px;font-weight:600}
 section:empty,.bars:empty,#body:empty{display:none}
+noscript li{padding:7px 0}noscript h2:not(:first-child){margin-top:22px}
 .acts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.acts .btn{padding-inline:8px;white-space:nowrap}@media (max-width:359px){.acts{grid-template-columns:minmax(0,1fr)}}
 .quote{display:flex;align-items:baseline;justify-content:space-between;gap:12px;font-size:17px;font-weight:600;text-decoration:none}
 .quote+.quote{border-top:1px solid var(--line);padding-top:12px}
