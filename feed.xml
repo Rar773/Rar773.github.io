@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 06:24:11 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 06:34:37 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Global house prices post longest stretch of declines since 2008</title>
+      <link>https://n.instantnews24.net/n/5599</link>
+      <guid isPermaLink="false">instantnews-5599</guid>
+      <pubDate>Mon, 28 Dec 2026 06:34:37 +0000</pubDate>
+      <category>other</category>
+      <description>Higher borrowing costs, driven by high interest rates, and rising inflation are weighing on overall real estate values.</description>
+    </item>
     <item>
       <title>Samsung Electronics systems breached by hackers, employees&#x27; personal data leaked</title>
       <link>https://n.instantnews24.net/n/5598</link>
@@ -404,14 +412,6 @@ Democrats have pledged to block Trump&#x27;s potential military plans, though so
       <pubDate>Sun, 27 Dec 2026 19:11:02 +0000</pubDate>
       <category>geopolitics</category>
       <description>Yemen&#x27;s Houthis claim attack on power transmission station in Saudi Arabia&#x27;s Jeddah</description>
-    </item>
-    <item>
-      <title>Trump unveils executive order barring money transfers from the US to Somalia</title>
-      <link>https://n.instantnews24.net/n/5549</link>
-      <guid isPermaLink="false">instantnews-5549</guid>
-      <pubDate>Sun, 27 Dec 2026 18:03:37 +0000</pubDate>
-      <category>other</category>
-      <description>Trump unveils executive order barring money transfers from the US to Somalia</description>
     </item>
   </channel>
 </rss>
