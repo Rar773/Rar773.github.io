@@ -6,9 +6,18 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 04:28:51 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 04:39:10 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Lavrov: West using Armenia as a pawn in its campaign against Russia</title>
+      <link>https://n.instantnews24.net/n/5588</link>
+      <guid isPermaLink="false">instantnews-5588</guid>
+      <pubDate>Mon, 28 Dec 2026 04:39:10 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Russian Foreign Minister Sergey Lavrov warned that Armenia stands to lose many benefits tied to its EAEU membership and close ties with Russia if it chooses to leave the bloc.
+Sergey Naryshkin, head of Russia&#x27;s Foreign Intelligence Service, earlier said the West seeks to repeat Ukraine&#x27;s fate in Armenia, with the EU prioritizing the involvement of South Caucasian states.</description>
+    </item>
     <item>
       <title>Kering&#x27;s Gucci faces antitrust investigation after Francesca Bellettini&#x27;s remarks on &quot;deceiving customers&quot;</title>
       <link>https://n.instantnews24.net/n/5587</link>
@@ -402,14 +411,6 @@ Democrats have pledged to block Trump&#x27;s potential military plans, though so
       <pubDate>Sun, 27 Dec 2026 10:01:00 +0000</pubDate>
       <category>geopolitics</category>
       <description>Jieberman: Israel will keep striking foes with iron fist, era of waiting for enemy to hit first is over</description>
-    </item>
-    <item>
-      <title>Whales are scooping up BTC at a record pace despite worrying macro signals $BTC</title>
-      <link>https://n.instantnews24.net/n/5537</link>
-      <guid isPermaLink="false">instantnews-5537</guid>
-      <pubDate>Sun, 27 Dec 2026 09:41:29 +0000</pubDate>
-      <category>crypto</category>
-      <description>Heavy purchases started in early December and are still ongoing, with &quot;new&quot; whales behind most of the buying activity.</description>
     </item>
   </channel>
 </rss>
