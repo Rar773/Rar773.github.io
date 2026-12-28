@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 16:34:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 17:16:52 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Sen. Coons: Will call Rubio to testify in January before Senate panel</title>
+      <link>https://n.instantnews24.net/n/5714</link>
+      <guid isPermaLink="false">instantnews-5714</guid>
+      <pubDate>Mon, 28 Dec 2026 17:16:52 +0000</pubDate>
+      <category>other</category>
+      <description>Sen. Coons: Will call Rubio to testify in January before Senate panel</description>
+    </item>
     <item>
       <title>US 2-Year Note Auction</title>
       <link>https://n.instantnews24.net/n/5713</link>
@@ -421,14 +429,6 @@ Analysts call the scheme a &quot;dream,&quot; but note that additional transit p
       <pubDate>Mon, 28 Dec 2026 10:22:45 +0000</pubDate>
       <category>geopolitics</category>
       <description>Cuban Foreign Ministry: US attack on Cuba is an unjustified act of aggression and a flagrant violation of international law and the Charter of the United Nations</description>
-    </item>
-    <item>
-      <title>Russia and Iran have both condemned the US attacks on Cuba</title>
-      <link>https://n.instantnews24.net/n/5662</link>
-      <guid isPermaLink="false">instantnews-5662</guid>
-      <pubDate>Mon, 28 Dec 2026 10:14:55 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Russia and Iran have both condemned the US attacks on Cuba</description>
     </item>
   </channel>
 </rss>
