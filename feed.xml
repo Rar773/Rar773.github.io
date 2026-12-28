@@ -6,9 +6,42 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 10:13:31 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 10:22:45 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Cuban Foreign Ministry: US attack on Cuba is an unjustified act of aggression and a flagrant violation of international law and the Charter of the United Nations</title>
+      <link>https://n.instantnews24.net/n/5664</link>
+      <guid isPermaLink="false">instantnews-5664</guid>
+      <pubDate>Mon, 28 Dec 2026 10:22:45 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Cuban Foreign Ministry: US attack on Cuba is an unjustified act of aggression and a flagrant violation of international law and the Charter of the United Nations</description>
+    </item>
+    <item>
+      <title>US stocks, already in a precarious position, face challenges in 2027 from AI uncertainty, rising interest rates and slowing corporate profit growth</title>
+      <link>https://n.instantnews24.net/n/5663</link>
+      <guid isPermaLink="false">instantnews-5663</guid>
+      <pubDate>Mon, 28 Dec 2026 10:17:20 +0000</pubDate>
+      <category>markets</category>
+      <description>BlackRock has already sold off its stock holdings.
+Billionaire investor Paul Tudor Jones said he is preparing to short US stocks throughout 2027.</description>
+    </item>
+    <item>
+      <title>Russia and Iran have both condemned the US attacks on Cuba</title>
+      <link>https://n.instantnews24.net/n/5662</link>
+      <guid isPermaLink="false">instantnews-5662</guid>
+      <pubDate>Mon, 28 Dec 2026 10:14:55 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Russia and Iran have both condemned the US attacks on Cuba</description>
+    </item>
+    <item>
+      <title>Deputy PM Tajani: Italy says the US should cease Cuba attacks</title>
+      <link>https://n.instantnews24.net/n/5661</link>
+      <guid isPermaLink="false">instantnews-5661</guid>
+      <pubDate>Mon, 28 Dec 2026 10:14:47 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Deputy PM Tajani: Italy says the US should cease Cuba attacks</description>
+    </item>
     <item>
       <title>Kremlin aide Ushakov rules out new Ukraine talks round this year; Putin hints at restoring Russia-EU relations after meeting Fico</title>
       <link>https://n.instantnews24.net/n/5660</link>
@@ -370,24 +403,6 @@ The move is viewed as a crucial step in tackling the region&#x27;s ongoing narco
       <category>other</category>
       <description>Analysts note the U.S. is tightening its control over the Western Hemisphere under a new strategy, pointing to Cuba&#x27;s abundant nickel and cobalt reserves, which are essential for AI infrastructure.
 The move is also intended to protect against Russia and prevent a possible repeat of crises similar to the Caribbean Crisis.</description>
-    </item>
-    <item>
-      <title>🚨 U.S. launches airstrikes on Cuba targeting offensive missiles and drones</title>
-      <link>https://n.instantnews24.net/n/5611</link>
-      <guid isPermaLink="false">instantnews-5611</guid>
-      <pubDate>Mon, 28 Dec 2026 07:27:16 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>The strikes began at 2 a.m. and hit four storage facilities in Havana.
-President Trump warned that any Cuban retaliation will be met with a more severe attack.
-No additional strikes or operations are currently planned.</description>
-    </item>
-    <item>
-      <title>Bitcoin (BTC) slips below $48,000 as crypto market trends lower $BTC</title>
-      <link>https://n.instantnews24.net/n/5610</link>
-      <guid isPermaLink="false">instantnews-5610</guid>
-      <pubDate>Mon, 28 Dec 2026 07:21:38 +0000</pubDate>
-      <category>crypto</category>
-      <description>The NASDAQ is also down, losing 1%. Investors are watching closely as market dynamics shift.</description>
     </item>
   </channel>
 </rss>
