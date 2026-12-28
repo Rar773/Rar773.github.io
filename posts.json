@@ -528,5 +528,57 @@
     "title": "Cuba rompe relaciones diplomáticas con Estados Unidos tras el ataque militar en La Habana"
    }
   ]
+ },
+ {
+  "id": "chip-law-winners",
+  "until": "2026-12-28T16:00:42Z",
+  "text": "⛏️ US chip law for China: the big winners do not make chips\n\nThe law starts on January 1. This is what stocks have done since December 18, the last close before Congress voted.\n\nWinners: rare earth companies outside China\n• Critical Metals $CRML: +35%\n• USA Rare Earth $USAR: +29%\n• MP Materials $MP: +20%\n\nLosers: makers of the machines that make chips\n• KLA $KLAC: −9%\n• Applied Materials $AMAT: −9%\n• Lam Research $LRCX: −8%\n• ASML $ASML: −4%\n\nNvidia $NVDA is almost back where it was: −1%.\n\nWhy rare earths\nChina has promised to answer the law and is reported to be weighing new limits on these metals. On December 23 it also set stricter penalties for its miners that produce more than allowed. The metals are in car motors, phones and wind turbines, and China refines about 90% of them. If it sells less, companies elsewhere could sell more and ask for higher prices.\n\nToday\nAn hour after the open the machine makers win a little back: ASML +2.7%, Lam Research +1.9%, Applied Materials +0.7%.\n\nKeep in mind\nThese are small companies that jump a lot in both directions. When the US and China extended their trade truce on December 23, they lost a good part of that day's gains within hours.\n\nNot financial advice.",
+  "reply": "What markets did when China hit back before, in your language: {url}",
+  "more": "What markets did when China hit back before, in your language: {url}",
+  "wait": "china",
+  "card": {
+   "tag": "December 28, 2026",
+   "foot": "Prices one hour after the open in New York",
+   "title": "US chip law for China: the big winners do not make chips",
+   "box": "Since December 18, before Congress voted",
+   "rows": [
+    [
+     "Critical Metals",
+     "+35%",
+     1.0,
+     true
+    ],
+    [
+     "USA Rare Earth",
+     "+29%",
+     0.83,
+     true
+    ],
+    [
+     "MP Materials",
+     "+20%",
+     0.57,
+     true
+    ],
+    [
+     "KLA",
+     "−9%",
+     0.25,
+     true
+    ],
+    [
+     "Applied Materials",
+     "−9%",
+     0.25,
+     true
+    ]
+   ],
+   "side": {
+    "title": "Nvidia",
+    "big": "−1%",
+    "tone": "flat",
+    "sub": "almost back where it was before the vote"
+   }
+  }
  }
 ]
