@@ -723,5 +723,41 @@
   "id": "putin-finland",
   "until": "2026-12-28T17:54:37Z",
   "text": "⚡ Putin admits that the missile shot down over Finland last week was Russian\n\nHe told Finland's president by phone that it crossed the border because of a technical malfunction. Finland, a member of NATO, wants Russia to explain in full what happened."
+ },
+ {
+  "id": "w-tanker-2",
+  "until": "2026-12-28T18:22:02Z",
+  "text": "",
+  "tg": false,
+  "x": false,
+  "news": {
+   "title": "Second tanker in a day hit in the Strait of Hormuz, one crew member hurt",
+   "content": "An unknown projectile struck it east of Kumzar in Oman, at the end of its way out of the strait.\nThe ship sailed on under its own power. No oil spill has been reported.",
+   "at": "2026-12-28T17:11:40Z"
+  }
+ },
+ {
+  "id": "w-putin-finland",
+  "until": "2026-12-28T18:22:02Z",
+  "text": "",
+  "tg": false,
+  "x": false,
+  "news": {
+   "title": "Putin admits that the missile shot down over Finland last week was Russian",
+   "content": "He told Finland's president by phone that it crossed the border because of a technical malfunction. Finland, a member of NATO, wants Russia to explain in full what happened.",
+   "at": "2026-12-28T17:24:48Z"
+  }
+ },
+ {
+  "id": "w-rare-earth",
+  "until": "2026-12-28T18:22:02Z",
+  "text": "",
+  "tg": false,
+  "x": false,
+  "news": {
+   "title": "Rare earth stocks jump: Critical Metals up more than 25%, USA Rare Earth more than 10%, MP Materials about 3%",
+   "content": "Traders expect China to answer the new US chip law with limits on these metals. China refines about 90% of them, so companies elsewhere could sell more and ask for higher prices.\nThe law starts on January 1.",
+   "at": "2026-12-28T17:41:02Z"
+  }
  }
 ]
