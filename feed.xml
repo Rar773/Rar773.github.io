@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 21:49:13 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 22:43:09 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Yemen&#x27;s Houthi-run Saba news agency: At least 10 killed in Saudi strike on Yemen&#x27;s Mocha, no immediate Riyadh response</title>
+      <link>https://n.instantnews24.net/n/5729</link>
+      <guid isPermaLink="false">instantnews-5729</guid>
+      <pubDate>Mon, 28 Dec 2026 22:43:09 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Yemen&#x27;s Houthi-run Saba news agency: At least 10 killed in Saudi strike on Yemen&#x27;s Mocha, no immediate Riyadh response</description>
+    </item>
     <item>
       <title>Nvidia CEO Huang gifts 933,000 shares on Dec 22 to his and his wife&#x27;s foundation. $NVDA</title>
       <link>https://n.instantnews24.net/n/5728</link>
@@ -425,14 +433,6 @@ Oil $80.88 (−0.1%) · Gold $3,609 · 10Y 5.03% · BTC $48,296 (−1.9%)
       <pubDate>Mon, 28 Dec 2026 12:43:53 +0000</pubDate>
       <category>geopolitics</category>
       <description>U.S. urges Americans in Cuba to shelter in place and &quot;stay out of public view&quot; after U.S. strikes</description>
-    </item>
-    <item>
-      <title>Nvidia stock drops 3% as market analysts keep weighing how recent economic developments are affecting the tech giant. $NVDA</title>
-      <link>https://n.instantnews24.net/n/5679</link>
-      <guid isPermaLink="false">instantnews-5679</guid>
-      <pubDate>Mon, 28 Dec 2026 12:22:56 +0000</pubDate>
-      <category>markets</category>
-      <description>Nvidia stock drops 3% as market analysts keep weighing how recent economic developments are affecting the tech giant. $NVDA</description>
     </item>
   </channel>
 </rss>
