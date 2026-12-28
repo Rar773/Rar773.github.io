@@ -6,9 +6,41 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 09:50:02 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 10:13:31 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Kremlin aide Ushakov rules out new Ukraine talks round this year; Putin hints at restoring Russia-EU relations after meeting Fico</title>
+      <link>https://n.instantnews24.net/n/5660</link>
+      <guid isPermaLink="false">instantnews-5660</guid>
+      <pubDate>Mon, 28 Dec 2026 10:13:31 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Kremlin aide Ushakov rules out new Ukraine talks round this year; Putin hints at restoring Russia-EU relations after meeting Fico</description>
+    </item>
+    <item>
+      <title>France&#x27;s TotalEnergies plans to redirect Russian Yamal LNG from Europe to third countries after EU embargo, using exemption</title>
+      <link>https://n.instantnews24.net/n/5659</link>
+      <guid isPermaLink="false">instantnews-5659</guid>
+      <pubDate>Mon, 28 Dec 2026 10:13:21 +0000</pubDate>
+      <category>energy</category>
+      <description>France&#x27;s TotalEnergies plans to redirect Russian Yamal LNG from Europe to third countries after EU embargo, using exemption</description>
+    </item>
+    <item>
+      <title>American analysts say Cuba&#x27;s leadership remains united and plans Vietnam-style &quot;guerrilla war&quot; in response to U.S. attack</title>
+      <link>https://n.instantnews24.net/n/5658</link>
+      <guid isPermaLink="false">instantnews-5658</guid>
+      <pubDate>Mon, 28 Dec 2026 10:12:59 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>American analysts say Cuba&#x27;s leadership remains united and plans Vietnam-style &quot;guerrilla war&quot; in response to U.S. attack</description>
+    </item>
+    <item>
+      <title>Trump administration informed some Congressional leaders ahead of US strikes on Cuba, according to a report</title>
+      <link>https://n.instantnews24.net/n/5657</link>
+      <guid isPermaLink="false">instantnews-5657</guid>
+      <pubDate>Mon, 28 Dec 2026 10:12:46 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Trump administration informed some Congressional leaders ahead of US strikes on Cuba, according to a report</description>
+    </item>
     <item>
       <title>Russian Foreign Ministry: It&#x27;s clear the US wants to destroy Cuba&#x27;s political system</title>
       <link>https://n.instantnews24.net/n/5656</link>
@@ -356,38 +388,6 @@ No additional strikes or operations are currently planned.</description>
       <pubDate>Mon, 28 Dec 2026 07:21:38 +0000</pubDate>
       <category>crypto</category>
       <description>The NASDAQ is also down, losing 1%. Investors are watching closely as market dynamics shift.</description>
-    </item>
-    <item>
-      <title>Bitcoin drops below $48,000 after President Trump announces a US military strike on Cuba $BTC</title>
-      <link>https://n.instantnews24.net/n/5609</link>
-      <guid isPermaLink="false">instantnews-5609</guid>
-      <pubDate>Mon, 28 Dec 2026 07:20:50 +0000</pubDate>
-      <category>crypto</category>
-      <description>Bitcoin drops below $48,000 after President Trump announces a US military strike on Cuba $BTC</description>
-    </item>
-    <item>
-      <title>🚨 US armed forces hit Cuba in strikes aimed at drone and missile facility.</title>
-      <link>https://n.instantnews24.net/n/5608</link>
-      <guid isPermaLink="false">instantnews-5608</guid>
-      <pubDate>Mon, 28 Dec 2026 07:17:03 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>US armed forces hit Cuba in strikes aimed at drone and missile facility.</description>
-    </item>
-    <item>
-      <title>China&#x27;s Mao: US chip bills contradict understanding of Xi and Trump</title>
-      <link>https://n.instantnews24.net/n/5607</link>
-      <guid isPermaLink="false">instantnews-5607</guid>
-      <pubDate>Mon, 28 Dec 2026 07:15:21 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China&#x27;s Mao: US chip bills contradict understanding of Xi and Trump</description>
-    </item>
-    <item>
-      <title>Trump: Destroyed military facility and naval shipyard in Havana</title>
-      <link>https://n.instantnews24.net/n/5606</link>
-      <guid isPermaLink="false">instantnews-5606</guid>
-      <pubDate>Mon, 28 Dec 2026 07:14:20 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Trump: Destroyed military facility and naval shipyard in Havana</description>
     </item>
   </channel>
 </rss>
