@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 15:09:20 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 15:24:42 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Crypto Fear and Greed Index: 13/100 = Extreme Fear</title>
+      <link>https://n.instantnews24.net/n/5707</link>
+      <guid isPermaLink="false">instantnews-5707</guid>
+      <pubDate>Mon, 28 Dec 2026 15:24:42 +0000</pubDate>
+      <category>crypto</category>
+      <description>Crypto Fear and Greed Index: 13/100 = Extreme Fear</description>
+    </item>
+    <item>
+      <title>Fear and Greed Index: 51/100 = Neutral</title>
+      <link>https://n.instantnews24.net/n/5706</link>
+      <guid isPermaLink="false">instantnews-5706</guid>
+      <pubDate>Mon, 28 Dec 2026 15:23:37 +0000</pubDate>
+      <category>other</category>
+      <description>Fear and Greed Index: 51/100 = Neutral</description>
+    </item>
+    <item>
+      <title>Trump on Cuba: We may go &#x27;all the way&#x27;</title>
+      <link>https://n.instantnews24.net/n/5705</link>
+      <guid isPermaLink="false">instantnews-5705</guid>
+      <pubDate>Mon, 28 Dec 2026 15:23:22 +0000</pubDate>
+      <category>other</category>
+      <description>Trump on Cuba: We may go &#x27;all the way&#x27;</description>
+    </item>
     <item>
       <title>US General Caine: At 1:57 AM ET, the US conducted strikes.</title>
       <link>https://n.instantnews24.net/n/5704</link>
@@ -399,30 +423,6 @@ Analysts call the scheme a &quot;dream,&quot; but note that additional transit p
       <pubDate>Mon, 28 Dec 2026 09:50:02 +0000</pubDate>
       <category>geopolitics</category>
       <description>Russian Foreign Ministry: It&#x27;s clear the US wants to destroy Cuba&#x27;s political system</description>
-    </item>
-    <item>
-      <title>Russia: US wants EU in Ukraine talks, stalling next round - IFX</title>
-      <link>https://n.instantnews24.net/n/5655</link>
-      <guid isPermaLink="false">instantnews-5655</guid>
-      <pubDate>Mon, 28 Dec 2026 09:49:12 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Russia: US wants EU in Ukraine talks, stalling next round - IFX</description>
-    </item>
-    <item>
-      <title>Russian Foreign Ministry: US strike was irresponsible and aimed at undermining stability and security in Latin America</title>
-      <link>https://n.instantnews24.net/n/5654</link>
-      <guid isPermaLink="false">instantnews-5654</guid>
-      <pubDate>Mon, 28 Dec 2026 09:48:56 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Russian Foreign Ministry: US strike was irresponsible and aimed at undermining stability and security in Latin America</description>
-    </item>
-    <item>
-      <title>Russian Foreign Ministry: US strike on Cuba violated international law</title>
-      <link>https://n.instantnews24.net/n/5653</link>
-      <guid isPermaLink="false">instantnews-5653</guid>
-      <pubDate>Mon, 28 Dec 2026 09:48:26 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Russian Foreign Ministry: US strike on Cuba violated international law</description>
     </item>
   </channel>
 </rss>
