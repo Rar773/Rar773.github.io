@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 08:59:17 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 09:11:13 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Kremlin aide: US strike on Cuba could affect Russia-US relations to some degree</title>
+      <link>https://n.instantnews24.net/n/5650</link>
+      <guid isPermaLink="false">instantnews-5650</guid>
+      <pubDate>Mon, 28 Dec 2026 09:11:13 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Kremlin aide: US strike on Cuba could affect Russia-US relations to some degree</description>
+    </item>
+    <item>
+      <title>Iran says direct negotiations with the United States are pointless until the issue of sanctions is resolved</title>
+      <link>https://n.instantnews24.net/n/5649</link>
+      <guid isPermaLink="false">instantnews-5649</guid>
+      <pubDate>Mon, 28 Dec 2026 09:06:31 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Iran says direct negotiations with the United States are pointless until the issue of sanctions is resolved</description>
+    </item>
     <item>
       <title>Trump says Cuba is &quot;ready for negotiations&quot; following U.S. strikes on the country</title>
       <link>https://n.instantnews24.net/n/5648</link>
@@ -375,22 +391,6 @@ China&#x27;s Foreign Ministry reiterated its commitment to protecting its legiti
       <pubDate>Mon, 28 Dec 2026 06:35:37 +0000</pubDate>
       <category>other</category>
       <description>Germany clears record €20.71 billion in arms exports for 2026</description>
-    </item>
-    <item>
-      <title>Global house prices post longest stretch of declines since 2008</title>
-      <link>https://n.instantnews24.net/n/5599</link>
-      <guid isPermaLink="false">instantnews-5599</guid>
-      <pubDate>Mon, 28 Dec 2026 06:34:37 +0000</pubDate>
-      <category>other</category>
-      <description>Higher borrowing costs, driven by high interest rates, and rising inflation are weighing on overall real estate values.</description>
-    </item>
-    <item>
-      <title>Samsung Electronics systems breached by hackers, employees&#x27; personal data leaked</title>
-      <link>https://n.instantnews24.net/n/5598</link>
-      <guid isPermaLink="false">instantnews-5598</guid>
-      <pubDate>Mon, 28 Dec 2026 06:24:11 +0000</pubDate>
-      <category>other</category>
-      <description>Separately, a cyberattack on the Singapore branch of Malaysian bank Maybank affected approximately 1,160 customers, with 227,000 Singapore dollars stolen through unauthorized transfers.</description>
     </item>
   </channel>
 </rss>
