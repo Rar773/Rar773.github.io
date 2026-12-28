@@ -19,7 +19,7 @@
     d.addEventListener('click', e => { const b = e.target.closest('[data-x]'); if (!b) return; say(Number(b.dataset.x)); d.remove(); if (b.dataset.x === '1') load(); });
   }
   const box = $('#x-ad-now'), v = said();
-  if (v === 1) load(); else if (v === null && ad && !box) setTimeout(ask, 1800);
+  if (v === 1) load(); else if (v === null && ad && !box && !/\/extension(?:\.html)?$/.test(location.pathname)) setTimeout(ask, 1800); // not on the page of the extension: a reader from its ad is there for one button, and we count that press ourselves
   // the privacy page: what holds now, and the way back
   if (box) { const draw = () => { const yes = said() === 1; box.innerHTML = `<p><b>${yes ? 'You said yes: X may learn about your visit.' : 'Right now X learns nothing about your visit.'}</b></p>${yes ? '<button type="button" class="btn quiet" style="align-self:flex-start">Take back my yes</button>' : ''}`; const b = $('button', box); if (b) b.onclick = () => { say(0); for (const c of ['_twpid', '_twclid', '_twsid']) document.cookie = c + '=;Max-Age=0;path=/;domain=.instantnews24.net'; if (window.twq) location.reload(); else draw(); }; }; draw(); }
 })();
