@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 23:32:59 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 23:53:13 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>American Airlines suspends flights to Cuba through January 1 amid US military strikes</title>
+      <link>https://n.instantnews24.net/n/5731</link>
+      <guid isPermaLink="false">instantnews-5731</guid>
+      <pubDate>Mon, 28 Dec 2026 23:53:13 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>American Airlines suspends flights to Cuba through January 1 amid US military strikes</description>
+    </item>
     <item>
       <title>U.S. Central Command: destroyed iranian sea drone suspected of planting mines in Strait of Hormuz</title>
       <link>https://n.instantnews24.net/n/5730</link>
@@ -425,14 +433,6 @@ Oil $80.88 (−0.1%) · Gold $3,609 · 10Y 5.03% · BTC $48,296 (−1.9%)
 1️⃣ US airstrikes on Cuba missile and drone sites - geopolitical shock favors risk-off trading, pressuring US stocks broadly; Bitcoin already slipped below $48,000 after the announcement.
 2️⃣ Tanker hit by projectile in Strait of Hormuz - threatens a key oil shipping route, pointing crude and energy shares up, airlines and broader stocks down.
 3️⃣ OpenAI revenue growth slows, GPU rental prices begin falling - AI demand worries weigh on AI stocks; CRWV and NBIS each fell 5%, Nvidia 3%.</description>
-    </item>
-    <item>
-      <title>MicroStrategy made no Bitcoin purchases or sales last week $BTC $MSTR</title>
-      <link>https://n.instantnews24.net/n/5681</link>
-      <guid isPermaLink="false">instantnews-5681</guid>
-      <pubDate>Mon, 28 Dec 2026 13:02:38 +0000</pubDate>
-      <category>crypto</category>
-      <description>The investment firm held off on any transactions as the cryptocurrency market continues to fluctuate. Bitcoin remains a focal point for many, with investors still watching developments closely.</description>
     </item>
   </channel>
 </rss>
