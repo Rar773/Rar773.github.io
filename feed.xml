@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 11:33:09 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 11:46:13 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Michael Burry Buys Shares in Barratt Redrow Plc Amid Negative UK Housing Sentiment</title>
+      <link>https://n.instantnews24.net/n/5674</link>
+      <guid isPermaLink="false">instantnews-5674</guid>
+      <pubDate>Mon, 28 Dec 2026 11:46:13 +0000</pubDate>
+      <category>markets</category>
+      <description>The investor, known for &quot;The Big Short,&quot; has invested in the company as many voice concerns about the current state of British real estate.</description>
+    </item>
     <item>
       <title>Value Stocks Beat Growth Stocks by Widest Margin in a Century in 2026</title>
       <link>https://n.instantnews24.net/n/5673</link>
@@ -403,14 +411,6 @@ The move is viewed as a crucial step in tackling the region&#x27;s ongoing narco
       <pubDate>Mon, 28 Dec 2026 07:47:53 +0000</pubDate>
       <category>geopolitics</category>
       <description>Novak said imports are covering the deficit to meet domestic demand.</description>
-    </item>
-    <item>
-      <title>Markets show no significant further drop after initial reaction to US strike on Cuba, monitoring reports say</title>
-      <link>https://n.instantnews24.net/n/5621</link>
-      <guid isPermaLink="false">instantnews-5621</guid>
-      <pubDate>Mon, 28 Dec 2026 07:47:19 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Markets show no significant further drop after initial reaction to US strike on Cuba, monitoring reports say</description>
     </item>
   </channel>
 </rss>
