@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 04:55:28 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 07:17:03 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 US armed forces hit Cuba in strikes aimed at drone and missile facility.</title>
+      <link>https://n.instantnews24.net/n/5608</link>
+      <guid isPermaLink="false">instantnews-5608</guid>
+      <pubDate>Mon, 28 Dec 2026 07:17:03 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>US armed forces hit Cuba in strikes aimed at drone and missile facility.</description>
+    </item>
     <item>
       <title>🚨 Bitcoin (BTC) hits new record low relative to its 200-day moving average amid ongoing downturn $BTC</title>
       <link>https://n.instantnews24.net/n/5590</link>
@@ -241,14 +249,6 @@ Bears, citing new historical negative phenomena, say this could be only the begi
       <pubDate>Fri, 18 Dec 2026 02:54:08 +0000</pubDate>
       <category>markets</category>
       <description>BoJ Rate Decision Actual 1.5% (Forecast 1.5%, Previous 1.25%)</description>
-    </item>
-    <item>
-      <title>🚨 Super extreme fear&quot; continues to grip the cryptocurrency market, even as signs of a rebound emerge.</title>
-      <link>https://n.instantnews24.net/n/4608</link>
-      <guid isPermaLink="false">instantnews-4608</guid>
-      <pubDate>Thu, 17 Dec 2026 16:09:33 +0000</pubDate>
-      <category>crypto</category>
-      <description>Historically, such conditions have often preceded bullish trends, since there is considerable room for a rally. Experts caution, however, that outcomes remain uncertain.</description>
     </item>
   </channel>
 </rss>
