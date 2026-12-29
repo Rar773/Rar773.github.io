@@ -960,5 +960,31 @@
   "edit": 10924,
   "old": "TRUMP SAYS U.S. IS \"ON THE ONE YARD LINE\" WITH IRAN",
   "now": "Trump says U.S. is \"on the one yard line\" with Iran"
+ },
+ {
+  "id": "stock-perps-judge",
+  "until": "2026-12-29T19:02:27Z",
+  "text": "🚨 US judge blocks stock perpetuals on Coinbase and Kalshi $COIN\n\nThese contracts let traders bet on single stocks with borrowed money, and they never expire. The US regulator CFTC approved them only on November 3.\n\nWhat the order says\n• The approvals for Coinbase, Kalshi and Bitnomial are frozen until the court decides the case.\n• The judge thinks the contracts are most likely swaps, and those belong under the SEC, not the CFTC.\n• The CFTC has until January 5 to comply.\n\nStill open: what happens to positions that people already hold.\n\nWhat it means for crypto\nPerpetuals on $BTC and $ETH are not part of this order. But the exchange operator CME is suing over those too, and it also says that they are swaps.\n\nThe stock\nCoinbase $COIN is down 2.9% today, 1.2% of it since the ruling. The Nasdaq 100 is down 0.6%.\n\nNot financial advice.",
+  "tg": false,
+  "x": true,
+  "card": {
+   "tag": "December 29",
+   "foot": "Source: order of the US court in New York. Prices at 1:30 PM in New York.",
+   "title": "US judge blocks stock perpetuals on Coinbase and Kalshi",
+   "box": "What we know",
+   "lines": [
+    "Approved by the CFTC only on November 3",
+    "Frozen until the court decides the case",
+    "The CFTC has until January 5 to comply",
+    "Not part of it: Bitcoin and Ether perpetuals"
+   ],
+   "side": {
+    "title": "Coinbase today",
+    "big": "−2.9%",
+    "tone": "down",
+    "sub": "Nasdaq 100: −0.6%"
+   }
+  },
+  "reply": "The whole story, in your language: https://n.instantnews24.net/n/5833"
  }
 ]
