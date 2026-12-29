@@ -6,16 +6,24 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 19:31:19 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 19:41:08 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
     <item>
-      <title>US (WTI) crude settles at $78.93 a barrel, down 96 cents, 1.20%</title>
+      <title>Brent crude settles at $89.37 a barrel, down 78 cents, 0.87%</title>
+      <link>https://n.instantnews24.net/n/5837</link>
+      <guid isPermaLink="false">instantnews-5837</guid>
+      <pubDate>Tue, 29 Dec 2026 19:41:08 +0000</pubDate>
+      <category>energy</category>
+      <description>Brent crude settles at $89.37 a barrel, down 78 cents, 0.87%</description>
+    </item>
+    <item>
+      <title>NYMEX WTI crude futures settle at $78.93 a barrel, down 96 cents, 1.20%</title>
       <link>https://n.instantnews24.net/n/5836</link>
       <guid isPermaLink="false">instantnews-5836</guid>
       <pubDate>Tue, 29 Dec 2026 19:31:19 +0000</pubDate>
       <category>energy</category>
-      <description>US (WTI) crude settles at $78.93 a barrel, down 96 cents, 1.20%</description>
+      <description>NYMEX WTI crude futures settle at $78.93 a barrel, down 96 cents, 1.20%</description>
     </item>
     <item>
       <title>FBI investigates theft of Google’s state-of-the-art AI model</title>
@@ -414,14 +422,6 @@ Oil $79.89 (+0.0%) · Gold $3,601 · 10Y 5.04% · BTC $48,272 (−1.4%)
       <pubDate>Tue, 29 Dec 2026 11:28:01 +0000</pubDate>
       <category>other</category>
       <description>UK government working with Teneo on contingency plans for Capita</description>
-    </item>
-    <item>
-      <title>RBI: full auction result of state government securities</title>
-      <link>https://n.instantnews24.net/n/5783</link>
-      <guid isPermaLink="false">instantnews-5783</guid>
-      <pubDate>Tue, 29 Dec 2026 11:22:11 +0000</pubDate>
-      <category>markets</category>
-      <description>RBI: full auction result of state government securities</description>
     </item>
   </channel>
 </rss>
