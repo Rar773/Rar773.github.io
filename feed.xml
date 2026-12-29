@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 12:33:53 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 12:54:20 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>US has no current plans to take control of Cuba using a Venezuela-style approach</title>
+      <link>https://n.instantnews24.net/n/5791</link>
+      <guid isPermaLink="false">instantnews-5791</guid>
+      <pubDate>Tue, 29 Dec 2026 12:54:20 +0000</pubDate>
+      <category>other</category>
+      <description>US has no current plans to take control of Cuba using a Venezuela-style approach</description>
+    </item>
     <item>
       <title>🚨 In 2026, crypto projects faced constant reports of hacks and bankruptcies. Analysts predict 2027 will bring even more challenges to the industry</title>
       <link>https://n.instantnews24.net/n/5790</link>
@@ -401,14 +409,6 @@ A separate law introduces fines for breaching mining regulations, including pena
       <pubDate>Tue, 29 Dec 2026 04:21:06 +0000</pubDate>
       <category>crypto</category>
       <description>Experts caution this is not definitive due to alarming &quot;macro signals&quot; never seen before.</description>
-    </item>
-    <item>
-      <title>US State Department: rethink travel to Cuba over unrest, crime, unreliable power and US travel ban</title>
-      <link>https://n.instantnews24.net/n/5739</link>
-      <guid isPermaLink="false">instantnews-5739</guid>
-      <pubDate>Tue, 29 Dec 2026 04:20:16 +0000</pubDate>
-      <category>other</category>
-      <description>US State Department: rethink travel to Cuba over unrest, crime, unreliable power and US travel ban</description>
     </item>
   </channel>
 </rss>
