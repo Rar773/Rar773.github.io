@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 20:53:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 20:59:39 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>President Donald Trump has raised the possibility of a &quot;Cuba rally&quot; in US stocks</title>
+      <link>https://n.instantnews24.net/n/5841</link>
+      <guid isPermaLink="false">instantnews-5841</guid>
+      <pubDate>Tue, 29 Dec 2026 20:59:39 +0000</pubDate>
+      <category>markets</category>
+      <description>President Donald Trump has raised the possibility of a &quot;Cuba rally&quot; in US stocks</description>
+    </item>
     <item>
       <title>The US Commodity Futures Trading Commission is appealing the court ruling that halted US stock perpetual futures trading</title>
       <link>https://n.instantnews24.net/n/5840</link>
@@ -414,14 +422,6 @@ Oil $79.89 (+0.0%) · Gold $3,601 · 10Y 5.04% · BTC $48,272 (−1.4%)
       <pubDate>Tue, 29 Dec 2026 12:33:53 +0000</pubDate>
       <category>crypto</category>
       <description>In 2026, crypto projects faced constant reports of hacks and bankruptcies. Analysts predict 2027 will bring even more challenges to the industry</description>
-    </item>
-    <item>
-      <title>Projectile explodes next to a tanker in the Persian Gulf off Iraq, UK maritime agency says</title>
-      <link>https://n.instantnews24.net/n/5789</link>
-      <guid isPermaLink="false">instantnews-5789</guid>
-      <pubDate>Tue, 29 Dec 2026 12:02:19 +0000</pubDate>
-      <category>other</category>
-      <description>No damage or casualties. It happened 42 nautical miles south of Al Faw. Two tankers have been hit in the Strait of Hormuz since Sunday night.</description>
     </item>
   </channel>
 </rss>
