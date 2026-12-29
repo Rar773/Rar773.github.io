@@ -449,6 +449,8 @@ dialog[open]{animation:rise .3s cubic-bezier(.2,.9,.3,1)}
 html[data-trwait] body{visibility:hidden}
 html[data-tr] main{transition:opacity .2s}html[data-trbusy] main{opacity:.72}
 html[data-tr] :is(h1,h2,h3,.t,.lrow,.btn,.chip,.seg button,summary,.dl,.tr,.bar,.kick){overflow-wrap:break-word;hyphens:auto;hyphenate-limit-chars:12 5 4}
+/* a heading is cut with a hyphen only on the smallest phones (Firefox cut "predá-vajúcich" although it did not have to) */
+@media (min-width:360px){html[data-tr][lang] :is(h1,h2,h3,.t){hyphens:manual}}
 /* Chinese and Japanese characters need more air than letters; the short title of a page is not cut inside a word */
 :is(h1,h2):lang(zh),:is(h1,h2):lang(ja){letter-spacing:0;line-height:1.28}
 h1:lang(zh){word-break:keep-all;overflow-wrap:anywhere}:is(.story,.art) h1:lang(zh){word-break:normal}
