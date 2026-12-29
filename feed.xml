@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 22:04:41 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 22:13:05 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Port Authority of New York: threat considered noncredible but PAPD, EMS, FDNY and other law enforcement ready to intercept aircraft on landing</title>
+      <link>https://n.instantnews24.net/n/5855</link>
+      <guid isPermaLink="false">instantnews-5855</guid>
+      <pubDate>Tue, 29 Dec 2026 22:13:05 +0000</pubDate>
+      <category>other</category>
+      <description>Port Authority of New York: threat considered noncredible but PAPD, EMS, FDNY and other law enforcement ready to intercept aircraft on landing</description>
+    </item>
+    <item>
+      <title>Port Authority of New York and New Jersey: passengers to be deboarded from Frontier Airlines plane for explosive sweep</title>
+      <link>https://n.instantnews24.net/n/5854</link>
+      <guid isPermaLink="false">instantnews-5854</guid>
+      <pubDate>Tue, 29 Dec 2026 22:12:02 +0000</pubDate>
+      <category>other</category>
+      <description>Port Authority of New York and New Jersey: passengers to be deboarded from Frontier Airlines plane for explosive sweep</description>
+    </item>
+    <item>
+      <title>Port Authority of New York and New Jersey: Frontier Airlines flight to LGA reports possible bomb on board at 4pm on Dec 29</title>
+      <link>https://n.instantnews24.net/n/5853</link>
+      <guid isPermaLink="false">instantnews-5853</guid>
+      <pubDate>Tue, 29 Dec 2026 22:10:41 +0000</pubDate>
+      <category>other</category>
+      <description>Port Authority of New York and New Jersey: Frontier Airlines flight to LGA reports possible bomb on board at 4pm on Dec 29</description>
+    </item>
     <item>
       <title>Yemen&#x27;s Houthi-run humanitarian operations coordination centre: these ports will become a &#x27;military operations zone&#x27; by Houthis</title>
       <link>https://n.instantnews24.net/n/5852</link>
@@ -390,32 +414,6 @@ Indirect 50.53%</description>
       <pubDate>Tue, 29 Dec 2026 14:05:24 +0000</pubDate>
       <category>geopolitics</category>
       <description>Russia&#x27;s Finance Ministry mulls adjusting fuel subsidy mechanism</description>
-    </item>
-    <item>
-      <title>Biggest moves before the opening bell</title>
-      <link>https://n.instantnews24.net/n/5803</link>
-      <guid isPermaLink="false">instantnews-5803</guid>
-      <pubDate>Tue, 29 Dec 2026 14:01:23 +0000</pubDate>
-      <category>markets</category>
-      <description>📈 $CRML +5.9%
-📈 $USAR +2.8%
-Nasdaq futures −0.3% · S&amp;P futures −0.0%</description>
-    </item>
-    <item>
-      <title>US home prices in a year: 1.5%</title>
-      <link>https://n.instantnews24.net/n/5802</link>
-      <guid isPermaLink="false">instantnews-5802</guid>
-      <pubDate>Tue, 29 Dec 2026 14:01:20 +0000</pubDate>
-      <category>markets</category>
-      <description>US home prices in a year: 1.5%</description>
-    </item>
-    <item>
-      <title>US House Price Index MoM Actual -0.6% (Forecast 0.1%, Previous 0.0%)</title>
-      <link>https://n.instantnews24.net/n/5801</link>
-      <guid isPermaLink="false">instantnews-5801</guid>
-      <pubDate>Tue, 29 Dec 2026 14:00:17 +0000</pubDate>
-      <category>markets</category>
-      <description>US House Price Index MoM Actual -0.6% (Forecast 0.1%, Previous 0.0%)</description>
     </item>
   </channel>
 </rss>
