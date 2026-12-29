@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 19:41:08 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 20:42:36 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Yemen&#x27;s Houthis: Attacked Aramco pumping station east of Yanbu</title>
+      <link>https://n.instantnews24.net/n/5839</link>
+      <guid isPermaLink="false">instantnews-5839</guid>
+      <pubDate>Tue, 29 Dec 2026 20:42:36 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Yemen&#x27;s Houthis: Attacked Aramco pumping station east of Yanbu</description>
+    </item>
+    <item>
+      <title>Yemen&#x27;s Houthis: Attacked energy storage facility in Saudi Arabia&#x27;s Najran and Jazan</title>
+      <link>https://n.instantnews24.net/n/5838</link>
+      <guid isPermaLink="false">instantnews-5838</guid>
+      <pubDate>Tue, 29 Dec 2026 20:42:05 +0000</pubDate>
+      <category>energy</category>
+      <description>Yemen&#x27;s Houthis: Attacked energy storage facility in Saudi Arabia&#x27;s Najran and Jazan</description>
+    </item>
     <item>
       <title>Brent crude settles at $89.37 a barrel, down 78 cents, 0.87%</title>
       <link>https://n.instantnews24.net/n/5837</link>
@@ -406,22 +422,6 @@ Oil $79.89 (+0.0%) · Gold $3,601 · 10Y 5.04% · BTC $48,272 (−1.4%)
       <pubDate>Tue, 29 Dec 2026 11:50:41 +0000</pubDate>
       <category>other</category>
       <description>UK maritime agency received a report of an incident 42 nautical miles south of Al Faw, Iraq. No damage, casualties or environmental impact reported</description>
-    </item>
-    <item>
-      <title>Shengyi Tech to allocate 6.88 billion yuan for Suzhou factory expansion</title>
-      <link>https://n.instantnews24.net/n/5785</link>
-      <guid isPermaLink="false">instantnews-5785</guid>
-      <pubDate>Tue, 29 Dec 2026 11:28:26 +0000</pubDate>
-      <category>other</category>
-      <description>Shengyi Tech to allocate 6.88 billion yuan for Suzhou factory expansion</description>
-    </item>
-    <item>
-      <title>UK government working with Teneo on contingency plans for Capita</title>
-      <link>https://n.instantnews24.net/n/5784</link>
-      <guid isPermaLink="false">instantnews-5784</guid>
-      <pubDate>Tue, 29 Dec 2026 11:28:01 +0000</pubDate>
-      <category>other</category>
-      <description>UK government working with Teneo on contingency plans for Capita</description>
     </item>
   </channel>
 </rss>
