@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 04:28:18 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:38:13 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Lithuanian Prime Minister Skvernelis says Europe will eventually have to hold dialogue with Russia</title>
+      <link>https://n.instantnews24.net/n/5743</link>
+      <guid isPermaLink="false">instantnews-5743</guid>
+      <pubDate>Tue, 29 Dec 2026 04:38:13 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Some experts caution that the statement is understood differently in Europe and Russia. For Europe, the phrase &quot;sooner or later, dialogue will be necessary&quot; currently means talks will take place only after Russia&#x27;s complete capitulation.</description>
+    </item>
     <item>
       <title>One Indian sailor killed in drone strike on Antigua &amp; Barbuda-flagged ship on Dec. 28: India shipping minister</title>
       <link>https://n.instantnews24.net/n/5742</link>
@@ -420,14 +428,6 @@ Indirect 56.01%</description>
 📉 $ARM −3.8%
 📉 $MSTR −3.5%
 Nasdaq futures −0.8% · S&amp;P futures −0.5%</description>
-    </item>
-    <item>
-      <title>Belarus has condemned the U.S. strikes on Cuba</title>
-      <link>https://n.instantnews24.net/n/5693</link>
-      <guid isPermaLink="false">instantnews-5693</guid>
-      <pubDate>Mon, 28 Dec 2026 13:57:15 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Belarus has condemned the U.S. strikes on Cuba</description>
     </item>
   </channel>
 </rss>
