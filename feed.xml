@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 01:48:04 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 02:01:25 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Italo-Japanese auto parts supplier Marelli: US bankruptcy court confirms chapter 11 restructuring plan</title>
+      <link>https://n.instantnews24.net/n/5736</link>
+      <guid isPermaLink="false">instantnews-5736</guid>
+      <pubDate>Tue, 29 Dec 2026 02:01:25 +0000</pubDate>
+      <category>other</category>
+      <description>Italo-Japanese auto parts supplier Marelli: US bankruptcy court confirms chapter 11 restructuring plan</description>
+    </item>
     <item>
       <title>China&#x27;s foreign minister: coordination and collaboration among major nations vital to tackle global challenges</title>
       <link>https://n.instantnews24.net/n/5735</link>
@@ -419,14 +427,6 @@ Nasdaq futures −0.8% · S&amp;P futures −0.5%</description>
       <pubDate>Mon, 28 Dec 2026 13:30:23 +0000</pubDate>
       <category>other</category>
       <description>Forecast was -$145.7 billion; previous balance was -$149.68 billion.</description>
-    </item>
-    <item>
-      <title>Trump: Cubans told Rubio they want peace</title>
-      <link>https://n.instantnews24.net/n/5686</link>
-      <guid isPermaLink="false">instantnews-5686</guid>
-      <pubDate>Mon, 28 Dec 2026 13:09:41 +0000</pubDate>
-      <category>other</category>
-      <description>Trump: Cubans told Rubio they want peace</description>
     </item>
   </channel>
 </rss>
