@@ -6,9 +6,49 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 21:10:20 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:44:03 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>US gasoline stocks in a week (API estimate): −2.1 million barrels</title>
+      <link>https://n.instantnews24.net/n/5848</link>
+      <guid isPermaLink="false">instantnews-5848</guid>
+      <pubDate>Tue, 29 Dec 2026 21:44:03 +0000</pubDate>
+      <category>markets</category>
+      <description>US gasoline stocks in a week (API estimate): −2.1 million barrels</description>
+    </item>
+    <item>
+      <title>US API Cushing Stock Change Actual -0.4M (Forecast -, Previous 1.7M)</title>
+      <link>https://n.instantnews24.net/n/5847</link>
+      <guid isPermaLink="false">instantnews-5847</guid>
+      <pubDate>Tue, 29 Dec 2026 21:44:03 +0000</pubDate>
+      <category>markets</category>
+      <description>US API Cushing Stock Change Actual -0.4M (Forecast -, Previous 1.7M)</description>
+    </item>
+    <item>
+      <title>US API Distillate Stock Change Actual 1.1M (Forecast -, Previous 3.8M)</title>
+      <link>https://n.instantnews24.net/n/5846</link>
+      <guid isPermaLink="false">instantnews-5846</guid>
+      <pubDate>Tue, 29 Dec 2026 21:43:02 +0000</pubDate>
+      <category>markets</category>
+      <description>US API Distillate Stock Change Actual 1.1M (Forecast -, Previous 3.8M)</description>
+    </item>
+    <item>
+      <title>US API Crude Stock Change Actual 8.5M (Forecast -2.1M, Previous 2.484M)</title>
+      <link>https://n.instantnews24.net/n/5845</link>
+      <guid isPermaLink="false">instantnews-5845</guid>
+      <pubDate>Tue, 29 Dec 2026 21:43:02 +0000</pubDate>
+      <category>markets</category>
+      <description>US API Crude Stock Change Actual 8.5M (Forecast -2.1M, Previous 2.484M)</description>
+    </item>
+    <item>
+      <title>🚨 API: Crude Oil Stockpiles Up 8.508 million Barrels vs. Expected 2.1M Draw</title>
+      <link>https://n.instantnews24.net/n/5844</link>
+      <guid isPermaLink="false">instantnews-5844</guid>
+      <pubDate>Tue, 29 Dec 2026 21:40:23 +0000</pubDate>
+      <category>energy</category>
+      <description>The previous build was 2.484M barrels.</description>
+    </item>
     <item>
       <title>Federal judge says President Trump is likely breaching the Constitution by selling Wall Street early access to his Truth Social posts for $100,000 per month</title>
       <link>https://n.instantnews24.net/n/5843</link>
@@ -376,52 +416,6 @@ Nasdaq futures −0.3% · S&amp;P futures −0.0%</description>
       <pubDate>Tue, 29 Dec 2026 13:49:10 +0000</pubDate>
       <category>crypto</category>
       <description>South Korea proposes allowing crypto market makers in a bid to curb volatility of newly listed tokens</description>
-    </item>
-    <item>
-      <title>Claude users begin canceling subscriptions after finding a hidden activity tracking tool in the Windows and macOS app</title>
-      <link>https://n.instantnews24.net/n/5796</link>
-      <guid isPermaLink="false">instantnews-5796</guid>
-      <pubDate>Tue, 29 Dec 2026 13:25:32 +0000</pubDate>
-      <category>markets</category>
-      <description>Claude users begin canceling subscriptions after finding a hidden activity tracking tool in the Windows and macOS app</description>
-    </item>
-    <item>
-      <title>Cybersecurity threats prompt three Dutch banks to block access to some online services</title>
-      <link>https://n.instantnews24.net/n/5795</link>
-      <guid isPermaLink="false">instantnews-5795</guid>
-      <pubDate>Tue, 29 Dec 2026 13:24:00 +0000</pubDate>
-      <category>other</category>
-      <description>Cybersecurity threats prompt three Dutch banks to block access to some online services</description>
-    </item>
-    <item>
-      <title>Kazakhstan starts adding locally mined Bitcoin to its state crypto reserve</title>
-      <link>https://n.instantnews24.net/n/5794</link>
-      <guid isPermaLink="false">instantnews-5794</guid>
-      <pubDate>Tue, 29 Dec 2026 13:08:03 +0000</pubDate>
-      <category>crypto</category>
-      <description>Part of the coins from the first state-backed mining project goes into the reserve, the deputy prime minister said today. He did not say how many.</description>
-    </item>
-    <item>
-      <title>Morning brief: what to know before the opening bell</title>
-      <link>https://n.instantnews24.net/n/5793</link>
-      <guid isPermaLink="false">instantnews-5793</guid>
-      <pubDate>Tue, 29 Dec 2026 13:05:07 +0000</pubDate>
-      <category>markets</category>
-      <description>Futures: NQ −0.2% · S&amp;P −0.1%
-Oil $79.89 (+0.0%) · Gold $3,601 · 10Y 5.04% · BTC $48,272 (−1.4%)
-📅 No major US data today
-📰 Overnight:
-1️⃣ Tanker hit by projectile near Strait of Hormuz - supply-risk fears could push oil and energy stocks up, while pressuring airlines and broader US equities.
-2️⃣ U.S. military actions in Cuba - rising geopolitical risk could weigh on US stocks and lift safe havens; Trump Media shares already fell 10%.
-3️⃣ China to direct central state-owned enterprises to step up buybacks - supportive for Chinese equities, potentially lifting US-listed China names such as Alibaba and Baidu.</description>
-    </item>
-    <item>
-      <title>UK maritime agency gets report of an incident in Hormuz on December 28th</title>
-      <link>https://n.instantnews24.net/n/5792</link>
-      <guid isPermaLink="false">instantnews-5792</guid>
-      <pubDate>Tue, 29 Dec 2026 12:58:52 +0000</pubDate>
-      <category>other</category>
-      <description>UK maritime agency gets report of an incident in Hormuz on December 28th</description>
     </item>
   </channel>
 </rss>
