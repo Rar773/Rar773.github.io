@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 13:25:32 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 13:57:15 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>US extends ban on American flights over Cuba until 7pm GMT</title>
+      <link>https://n.instantnews24.net/n/5798</link>
+      <guid isPermaLink="false">instantnews-5798</guid>
+      <pubDate>Tue, 29 Dec 2026 13:57:15 +0000</pubDate>
+      <category>other</category>
+      <description>US extends ban on American flights over Cuba until 7pm GMT</description>
+    </item>
+    <item>
+      <title>South Korea proposes allowing crypto market makers in a bid to curb volatility of newly listed tokens</title>
+      <link>https://n.instantnews24.net/n/5797</link>
+      <guid isPermaLink="false">instantnews-5797</guid>
+      <pubDate>Tue, 29 Dec 2026 13:49:10 +0000</pubDate>
+      <category>crypto</category>
+      <description>South Korea proposes allowing crypto market makers in a bid to curb volatility of newly listed tokens</description>
+    </item>
     <item>
       <title>Claude users begin canceling subscriptions after finding a hidden activity tracking tool in the Windows and macOS app</title>
       <link>https://n.instantnews24.net/n/5796</link>
@@ -398,23 +414,6 @@ Oil $79.89 (+0.0%) · Gold $3,601 · 10Y 5.04% · BTC $48,272 (−1.4%)
       <pubDate>Tue, 29 Dec 2026 05:08:06 +0000</pubDate>
       <category>geopolitics</category>
       <description>China&#x27;s foreign minister says strategic interaction between China and Russia continues to deepen</description>
-    </item>
-    <item>
-      <title>Kingdom Holding: disposed shares in Citigroup, Meta Platforms, Uber, Lyft, JD.com, Alibaba, Baidu, Tencent, Didi, Rio Tinto, BHP, Telefonica</title>
-      <link>https://n.instantnews24.net/n/5746</link>
-      <guid isPermaLink="false">instantnews-5746</guid>
-      <pubDate>Tue, 29 Dec 2026 05:02:07 +0000</pubDate>
-      <category>markets</category>
-      <description>Kingdom Holding: disposed shares in Citigroup, Meta Platforms, Uber, Lyft, JD.com, Alibaba, Baidu, Tencent, Didi, Rio Tinto, BHP, Telefonica</description>
-    </item>
-    <item>
-      <title>Putin signs law setting prison terms of up to five years for illegal mining</title>
-      <link>https://n.instantnews24.net/n/5745</link>
-      <guid isPermaLink="false">instantnews-5745</guid>
-      <pubDate>Tue, 29 Dec 2026 04:54:05 +0000</pubDate>
-      <category>other</category>
-      <description>The Russian president&#x27;s measure adds a new article on the offense to the country&#x27;s Criminal Code.
-A separate law introduces fines for breaching mining regulations, including penalties of up to 10 million rubles for mining in regions where it is prohibited.</description>
     </item>
   </channel>
 </rss>
