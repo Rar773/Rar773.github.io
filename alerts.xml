@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 10:30:48 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 12:33:53 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 In 2026, crypto projects faced constant reports of hacks and bankruptcies. Analysts predict 2027 will bring even more challenges to the industry</title>
+      <link>https://n.instantnews24.net/n/5790</link>
+      <guid isPermaLink="false">instantnews-5790</guid>
+      <pubDate>Tue, 29 Dec 2026 12:33:53 +0000</pubDate>
+      <category>crypto</category>
+      <description>In 2026, crypto projects faced constant reports of hacks and bankruptcies. Analysts predict 2027 will bring even more challenges to the industry</description>
+    </item>
     <item>
       <title>🚨 China to direct central state-owned enterprises to step up their stock buybacks</title>
       <link>https://n.instantnews24.net/n/5771</link>
@@ -243,14 +251,6 @@ Bears, citing new historical negative phenomena, say this could be only the begi
       <pubDate>Sun, 20 Dec 2026 14:03:32 +0000</pubDate>
       <category>other</category>
       <description>Several injured in shooting near Hezbollah protesters as rally ends, security sources say</description>
-    </item>
-    <item>
-      <title>🚨 US Southcom: operation killed four drug cartel terrorists</title>
-      <link>https://n.instantnews24.net/n/4926</link>
-      <guid isPermaLink="false">instantnews-4926</guid>
-      <pubDate>Sun, 20 Dec 2026 03:05:45 +0000</pubDate>
-      <category>other</category>
-      <description>US Southcom: operation killed four drug cartel terrorists</description>
     </item>
   </channel>
 </rss>
