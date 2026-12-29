@@ -864,5 +864,16 @@
   "until": "2026-12-29T12:23:35Z",
   "drop": 10900,
   "words": "Citi cuts 12-month Bitcoin forecast"
+ },
+ {
+  "id": "tanker-iraq-1",
+  "until": "2026-12-29T12:27:02Z",
+  "text": "⚡ Projectile explodes next to a tanker in the Persian Gulf off Iraq, UKMTO says\n\nNo damage or casualties. It happened 42 nautical miles south of Al Faw. Two tankers have been hit in the Strait of Hormuz since Sunday night.",
+  "x": false,
+  "news": {
+   "title": "Projectile explodes next to a tanker in the Persian Gulf off Iraq, UKMTO says",
+   "content": "No damage or casualties. It happened 42 nautical miles south of Al Faw. Two tankers have been hit in the Strait of Hormuz since Sunday night.",
+   "high": false
+  }
  }
 ]
