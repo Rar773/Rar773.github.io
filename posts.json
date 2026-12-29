@@ -892,5 +892,30 @@
    "content": "Part of the coins from the first state-backed mining project goes into the reserve, the deputy prime minister said today. He did not say how many.",
    "high": false
   }
+ },
+ {
+  "id": "google-gemini-code",
+  "until": "2026-12-29T16:41:40Z",
+  "text": "🚨 Hacker stole code from two Google Gemini AI models $GOOGL\n\nWhat Alphabet told the US market regulator today\n• It happened on December 24 and 25, through a weak spot around an employee's login.\n• The attacker copied code of Gemini 4 Hydrogen and Gemini 4 Carbon, two models that are already on the market.\n• There is no sign of access to user or training data, or to models that are still in development.\n• Google has blocked the access and works with law enforcement. Its products run normally.\n\nStill open: how much was copied and who did it.\n\nWhy it matters\nIt is said to be the first time that an AI company admits such a theft from a model of its own. This code is some of the most valuable property these companies have, and it could help others to copy how the models work.\n\nThe stock\nAlphabet $GOOGL is down 1.9% after a hundred minutes of trading, the Nasdaq 100 only 0.2%.\n\nNot financial advice.",
+  "tg": false,
+  "x": true,
+  "card": {
+   "tag": "December 29",
+   "foot": "Source: Alphabet's filing with the SEC. Prices at 11:10 AM in New York.",
+   "title": "Hacker stole code from two Google Gemini AI models",
+   "box": "What we know",
+   "lines": [
+    "It happened on December 24 and 25",
+    "Gemini 4 Hydrogen and Gemini 4 Carbon",
+    "No sign that user data was taken",
+    "Google has blocked the access"
+   ],
+   "side": {
+    "title": "Alphabet today",
+    "big": "−1.9%",
+    "tone": "down",
+    "sub": "Nasdaq 100: −0.2%"
+   }
+  }
  }
 ]
