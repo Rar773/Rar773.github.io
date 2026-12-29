@@ -350,7 +350,7 @@
 "From ten minutes before the close until the bell. The number can still change in this time.": "Od deseti minut před uzavřením až po zvonění. Číslo se v té době ještě může změnit.",
 "In the last minutes before the opening bell.": "V posledních minutách před otevřením burzy.",
 "How big is big?": "Kolik je hodně?",
-"S&P 500, orders at the close on the last {0} trading days. Above the line more to buy, below it more to sell.": "S&P 500, pokyny na závěr za posledních {0} obchodních dní. Nad čárou víc k nákupu, pod ní víc k prodeji.",
+"S&P 500, orders at the close on the last {0} trading days. Above the line more to buy, below it more to sell.": "S&P 500, pokyny pro závěrečnou aukci za posledních {0} obchodních dní. Nad čárou víc k nákupu, pod ní víc k prodeji.",
 "Usual size": "Obvykle",
 "Big 7 tech": "Velká technologická sedmička",
 "Usual size is the middle value of the last {0} trading days, no matter if more to buy or to sell. The largest in our records, which begin on {1}: {2} in the S&P 500 on {3}.": "Obvyklá velikost je prostřední hodnota za posledních {0} obchodních dní, bez ohledu na to, jestli bylo víc k nákupu, nebo k prodeji. Nejvíc v našich záznamech, které začínají {1}, je {2} v S&P 500 ({3}).",
@@ -364,7 +364,7 @@
 "It means that at the closing price more people want to sell than buy, so prices can slip in the last minutes. It says little about the next day.": "Znamená, že za závěrečnou cenu chce víc lidí prodat než koupit, takže ceny mohou v posledních minutách klesnout. O dalším dni říká málo.",
 "What is a large MOC imbalance?": "Jaká MOC imbalance je velká?",
 "Where can I see the MOC imbalance for free?": "Kde najdu MOC imbalance zdarma?",
-"On our page with the orders at the bell, about a minute after it comes out, with every past day. Our bot also sends it on Telegram.": "Na naší stránce s pokyny na otevření a závěr, asi minutu po zveřejnění, i se všemi minulými dny. Náš bot ji posílá i na Telegram.",
+"On our page with the orders at the bell, about a minute after it comes out, with every past day. Our bot also sends it on Telegram.": "Na naší stránce s pokyny pro otevírací a závěrečnou aukci, asi minutu po zveřejnění, i se všemi minulými dny. Náš bot ji posílá i na Telegram.",
 "Today's numbers and every past day": "Dnešní čísla a všechny minulé dny",
 "The meaning, the times and the usual size": "Význam, časy a obvyklá velikost",
 "We send the number about a minute after the opening.": "Číslo posíláme asi minutu po otevření.",
@@ -427,5 +427,7 @@
 "All dates and triple witching": "Všechny termíny a triple witching",
 "US stock options expire": "Expirace opcí v USA",
 "Crypto options": "Opce na kryptoměny",
-"Where traders expect Bitcoin and Ether": "Kde obchodníci čekají bitcoin a ether"
+"Where traders expect Bitcoin and Ether": "Kde obchodníci čekají bitcoin a ether",
+"Get these numbers every trading day": "Tato čísla každý obchodní den",
+"Where traders think Bitcoin and Ether will go": "Kam podle obchodníků půjde bitcoin a ether"
 }

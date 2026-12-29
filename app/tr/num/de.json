@@ -372,7 +372,7 @@
 "The same for the opening price: how much more people want to buy than sell when trading starts. It is much smaller than at the close. For the S&P 500, about {0} is usual.": "Dasselbe für den Eröffnungskurs: wie viel mehr zu Handelsbeginn gekauft als verkauft werden soll. Sie ist viel kleiner als zum Handelsschluss. Im S&P 500 sind etwa {0} üblich.",
 "For the S&P 500, about {0} is usual at the close. More than twice that is a lot. The largest in our records is {1} on {2}.": "Zum Handelsschluss sind es im S&P 500 üblicherweise etwa {0}. Mehr als das Doppelte ist viel. Der größte Wert in unseren Aufzeichnungen: {1} am {2}.",
 "At the open": "Zur Eröffnung",
-"At the close": "Zum Schluss",
+"At the close": "Zum Handelsschluss",
 "MOC and MOO imbalance today": "MOC- und MOO-Imbalance heute",
 "Get these orders every trading day": "Diese Orders an jedem Handelstag erhalten",
 "One message at the open and one before the close, with what it means. Free, in your language.": "Eine Nachricht zur Eröffnung und eine vor Handelsschluss, mit Erklärung. Kostenlos, in deiner Sprache.",
@@ -427,5 +427,7 @@
 "All dates and triple witching": "Alle Termine und der Hexensabbat",
 "US stock options expire": "US-Optionsverfall",
 "Crypto options": "Krypto-Optionen",
-"Where traders expect Bitcoin and Ether": "Wo Händler Bitcoin und Ether erwarten"
+"Where traders expect Bitcoin and Ether": "Wo Händler Bitcoin und Ether erwarten",
+"Get these numbers every trading day": "Diese Zahlen an jedem Handelstag erhalten",
+"Where traders think Bitcoin and Ether will go": "Wohin Bitcoin und Ether laut Händlern gehen"
 }
