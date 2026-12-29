@@ -6,9 +6,41 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 21:44:03 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 22:04:41 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Yemen&#x27;s Houthi-run humanitarian operations coordination centre: these ports will become a &#x27;military operations zone&#x27; by Houthis</title>
+      <link>https://n.instantnews24.net/n/5852</link>
+      <guid isPermaLink="false">instantnews-5852</guid>
+      <pubDate>Tue, 29 Dec 2026 22:04:41 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Yemen&#x27;s Houthi-run humanitarian operations coordination centre: these ports will become a &#x27;military operations zone&#x27; by Houthis</description>
+    </item>
+    <item>
+      <title>🚨 UK maritime agency: confirmed source says tanker hit by unknown projectile during inbound transit; crew safe</title>
+      <link>https://n.instantnews24.net/n/5851</link>
+      <guid isPermaLink="false">instantnews-5851</guid>
+      <pubDate>Tue, 29 Dec 2026 22:04:13 +0000</pubDate>
+      <category>other</category>
+      <description>UK maritime agency: confirmed source says tanker hit by unknown projectile during inbound transit; crew safe</description>
+    </item>
+    <item>
+      <title>UKMTO reports incident in Strait of Hormuz</title>
+      <link>https://n.instantnews24.net/n/5850</link>
+      <guid isPermaLink="false">instantnews-5850</guid>
+      <pubDate>Tue, 29 Dec 2026 22:03:22 +0000</pubDate>
+      <category>other</category>
+      <description>UKMTO reports incident in Strait of Hormuz</description>
+    </item>
+    <item>
+      <title>Yemen’s Houthi-run humanitarian operations coordination centre calls for immediate evacuation of all Saudi ports on Red Sea: statement</title>
+      <link>https://n.instantnews24.net/n/5849</link>
+      <guid isPermaLink="false">instantnews-5849</guid>
+      <pubDate>Tue, 29 Dec 2026 22:03:14 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Yemen’s Houthi-run humanitarian operations coordination centre calls for immediate evacuation of all Saudi ports on Red Sea: statement</description>
+    </item>
     <item>
       <title>US gasoline stocks in a week (API estimate): −2.1 million barrels</title>
       <link>https://n.instantnews24.net/n/5848</link>
@@ -384,38 +416,6 @@ Nasdaq futures −0.3% · S&amp;P futures −0.0%</description>
       <pubDate>Tue, 29 Dec 2026 14:00:17 +0000</pubDate>
       <category>markets</category>
       <description>US House Price Index MoM Actual -0.6% (Forecast 0.1%, Previous 0.0%)</description>
-    </item>
-    <item>
-      <title>US CaseShiller 20 YoY Actual 2.45% (Forecast 2.4%, Previous 2.6%)</title>
-      <link>https://n.instantnews24.net/n/5800</link>
-      <guid isPermaLink="false">instantnews-5800</guid>
-      <pubDate>Tue, 29 Dec 2026 14:00:17 +0000</pubDate>
-      <category>markets</category>
-      <description>US CaseShiller 20 YoY Actual 2.45% (Forecast 2.4%, Previous 2.6%)</description>
-    </item>
-    <item>
-      <title>Cuba and the USA are not holding negotiations at present, Cuban Ambassador to Russia Enrique Orta Gonzalez said</title>
-      <link>https://n.instantnews24.net/n/5799</link>
-      <guid isPermaLink="false">instantnews-5799</guid>
-      <pubDate>Tue, 29 Dec 2026 13:59:18 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Cuba and the USA are not holding negotiations at present, Cuban Ambassador to Russia Enrique Orta Gonzalez said</description>
-    </item>
-    <item>
-      <title>US extends ban on American flights over Cuba until 7pm GMT</title>
-      <link>https://n.instantnews24.net/n/5798</link>
-      <guid isPermaLink="false">instantnews-5798</guid>
-      <pubDate>Tue, 29 Dec 2026 13:57:15 +0000</pubDate>
-      <category>other</category>
-      <description>US extends ban on American flights over Cuba until 7pm GMT</description>
-    </item>
-    <item>
-      <title>South Korea proposes allowing crypto market makers in a bid to curb volatility of newly listed tokens</title>
-      <link>https://n.instantnews24.net/n/5797</link>
-      <guid isPermaLink="false">instantnews-5797</guid>
-      <pubDate>Tue, 29 Dec 2026 13:49:10 +0000</pubDate>
-      <category>crypto</category>
-      <description>South Korea proposes allowing crypto market makers in a bid to curb volatility of newly listed tokens</description>
     </item>
   </channel>
 </rss>
