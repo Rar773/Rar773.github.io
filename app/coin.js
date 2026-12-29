@@ -12,8 +12,8 @@
   // the days below the picture stand at midnight of the reader, the hours at full hours
   function marks() {
     const l = [], d = new Date(S.t), wide = plot.clientWidth > 520; if (days === 1) { d.setMinutes(0, 0, 0); while (+d <= S.now) { if (+d >= S.t && d.getHours() % (wide ? 3 : 6) === 0) l.push([+d, hm(d)]); d.setHours(d.getHours() + 1); } }
-    else { d.setHours(0, 0, 0, 0); const every = days === 7 ? wide ? 1 : 2 : wide ? 4 : 8, end = new Date(S.now); while (+d <= S.now) { const back = dayNo(end) - dayNo(d); if (+d >= S.t && back % every === (days === 7 ? 0 : 1)) l.push([+d, days === 7 ? WD[d.getDay()] : MO[d.getMonth()] + ' ' + d.getDate()]); d.setDate(d.getDate() + 1); } }
-    return l;
+    else { d.setHours(0, 0, 0, 0); const every = days === 7 ? wide ? 1 : 2 : wide ? 4 : 8, end = new Date(S.now); while (+d <= S.now) { const back = dayNo(end) - dayNo(d); if (+d >= S.t && back % every === (days === 7 ? 0 : every / 2)) l.push([+d, days === 7 ? WD[d.getDay()] : MO[d.getMonth()] + ' ' + d.getDate()]); d.setDate(d.getDate() + 1); } }
+    return days === 7 ? l : l.filter(([t]) => x(t) > 6 && x(t) < 94); // "12:00 AM" at the edge would run into the next one
   }
   function draw() {
     const lo0 = Math.min(...S.c), hi0 = Math.max(...S.c), room = Math.max(hi0 - lo0, hi0 * .004); S.lo = lo0 - room * .1; S.hi = hi0 + room * .1; const [tk, k] = ticks(S.lo, S.hi), dec = places(k), pts = S.c.map((v, i) => x(at(i)).toFixed(2) + ' ' + y(v).toFixed(2)), new1 = drawn !== days; drawn = days;

@@ -14,5 +14,5 @@ function mini(cv) {
   if (lit < 7 || names.some(n => n !== 'Europe' && !LAND.names.includes(n))) for (const v of use) { const [x, y, z] = at(v); if (z < .1) continue; g.beginPath(); g.arc(x, y, 5.4, 0, 7); g.fillStyle = C('--card'); g.fill(); g.beginPath(); g.arc(x, y, 3.6, 0, 7); g.fillStyle = C('--logored'); g.fill(); } // too small for the dots of the land
   cv.dataset.on = 1;
 }
-const minis = again => { for (const cv of $$('canvas.fp')) if (again || !cv.dataset.on) mini(cv); };
+const minis = again => { for (const cv of $$('canvas.fp')) { if (again) delete cv.dataset.on; if (!cv.dataset.on && !cv.closest('details:not([open])')) mini(cv); } };
 minis(); document.addEventListener('theme', () => minis(true)); document.addEventListener('toggle', () => minis(), true); // earlier days are drawn when they are opened
