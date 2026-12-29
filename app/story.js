@@ -9,14 +9,21 @@ if (go) { $('#h').textContent = go.title; $('#kick').innerHTML = kick(go.kick, g
 const ready = () => { M.classList.remove('load', 'known'); M.removeAttribute('aria-busy'); const w = $('#wait'); if (w) w.remove(); };
 const li = (x, now, off) => { const d = new Date(x.at); return `<li${now ? ' class="now"' : ''}${off ? ' hidden' : ''}><time datetime="${x.at}">${dayNo(d) === dayNo(new Date()) ? hm(d) : shortDay(d) + `<small>${hm(d)}</small>`}</time>${now ? `<span>${esc(x.title)}</span>` : `<a href="${storyUrl(x.id)}" data-k="${esc(x.topic)}" data-at="${x.at}"${x.geo ? ' data-g' : ''}>${esc(x.title)}</a>`}</li>`; };
 const fact = f => { const d = f.at && new Date(f.at); return `<div class="dl"><span>${d ? `<b style="margin-right:10px">${hm(d)}</b>` : ''}${esc(f.name)}${f.big && f.at ? ' <span class="tag">Big mover</span>' : ''}</span>${f.value ? `<b>${esc(f.value)}</b>` : f.at && f.note ? `<span style="color:var(--ink3);font-size:15px">${esc(f.note)}</span>` : '<b></b>'}${f.note && !f.at ? `<small>${/^[−+]/.test(f.note) ? `<span class="${f.note[0] === '−' ? 'down' : 'up'}">${esc(f.note)}</span> in a day` : esc(f.note)}</small>` : ''}</div>`; };
+// the summary of a speech, a press conference or the Fed's minutes: the points and, beside them, what the markets did meanwhile (29 Dec, Marian: words only on X and Telegram, the graphic here)
+const recap = r => {
+  const pc = v => Math.abs(v) < .05 ? '0.0%' : (v < 0 ? '−' : '+') + Math.abs(v).toFixed(1) + '%', cl = v => Math.abs(v) < .05 ? '' : v < 0 ? 'down' : 'up', [a, ...rest] = r.moves || [], next = r.next && new Date(r.next + 'T12:00:00');
+  const box = a ? `<h2 class="s">Markets meanwhile</h2><p class="rn num ${cl(a.pct)}">${pc(a.pct)}</p><p>${esc(a.name)}</p>${rest.map(x => `<div class="dl"><span>${esc(x.name)}</span><b class="${cl(x.pct)}">${pc(x.pct)}</b></div>`).join('')}` : r.rate ? `<h2 class="s">Key rate now</h2><p class="rn num">${esc(r.rate)}</p>${next ? `<p>${'Next decision ' + next.toLocaleDateString('en-US', { month: 'long', day: 'numeric' })}</p>` : ''}` : '';
+  return `<div class="recap"><ul class="card">${(r.text || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul>${box ? `<div class="card">${box}</div>` : ''}</div>`;
+};
 function body(d) {
+  if (d.recap && (d.recap.text || []).length) return recap(d.recap);
   const f = d.kind === 'economic' && (d.more || []).length ? [] : d.facts || [], t = d.text || [], h = d.heads || {};
   const txt = t.length ? (h.text ? `<h2 class="s" style="margin-top:10px">${esc(h.text)}</h2>` : '') + `<div class="lines"${h.text ? '' : ' style="font-size:18px"'}>${t.map(x => `<p>${esc(x)}</p>`).join('')}</div>` : '';
   return txt + (f.length ? (h.facts ? `<h2 class="s" style="margin-top:10px">${esc(h.facts)}</h2>` : '') + `<div>${f.map(fact).join('')}</div>` : '');
 }
 function draw(j) {
   const d = S = j.data; ready(); document.title = d.title + ' | InstantNews'; $('#h').textContent = d.title; $('#kick').innerHTML = kick(d.topic, d.at);
-  $('#body').innerHTML = [d.note && !(d.facts || []).length ? `<p class="big">${esc(d.note)}.</p>` : '', body(d), d.by ? `<p class="note">According to: ${esc(d.by)}</p>` : ''].join('');
+  $('#body').innerHTML = [d.note && !d.recap && !(d.facts || []).length ? `<p class="big">${esc(d.note)}.</p>` : '', body(d), d.by ? `<p class="note">According to: ${esc(d.by)}</p>` : ''].join('');
   const land = (d.places || []).some(p => GEO[p]), price = !land && d.coins && fresh(d.at); if (!land && !price || /^(economic|brief|movers)$/.test(d.kind)) W.hidden = true; else if (!W.dataset.on) { W.dataset.on = 1; W.hidden = false; W.classList.toggle('bd', !land); if (!(land ? globe($('canvas', W), d.places) : board($('canvas', W), d))) W.hidden = true; }
   paintWhy(d.why, d.follow, d.ask);
   const a = d.article, r = $('#read'); r.hidden = !(a && /^[a-z0-9-]{5,120}$/.test(a.slug)); if (!r.hidden) r.innerHTML = `<h2 class="s">Our article about it</h2><a href="${BASE}/articles/${a.slug}.html" style="padding:8px 0;font-size:18px;line-height:26px;font-weight:600;color:var(--ink);text-underline-offset:4px;text-wrap:pretty">${esc(a.title)}</a>`;
