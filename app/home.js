@@ -45,7 +45,7 @@ const card = t => { const n = document.createElement('div'); n.className = 'n'; 
 const place = () => [...nt.children].forEach((n, k) => { n.style.transform = `translateY(${k * 77}px)`; n.style.opacity = k > 2 ? 0 : 1; const i = $('i', n); if (i) i.textContent = k ? k + ' min' : 'now'; });
 function push() { const n = card(ph[at++ % ph.length]); n.style.transform = 'translateY(-70px) scale(.94)'; n.style.opacity = 0; nt.prepend(n); while (nt.children.length > 4) nt.lastChild.remove(); void n.offsetWidth; place(); }
 function start() { for (let k = 0; k < 3; k++) nt.append(card(ph[at++ % ph.length])); at = 3; place(); if (calm.matches) return; new IntersectionObserver(x => { clearInterval(timer); if (x[0].isIntersecting) timer = setInterval(() => { if (!document.hidden) push(); }, 3200); }, { threshold: .3 }).observe(nt); }
-const tickClock = () => { $('#pclock').textContent = hm(new Date()); }; tickClock(); setInterval(tickClock, 1e4);
+const tickClock = () => { $('#pclock').textContent = hm(new Date()).replace(/ [AP]M$/, ''); }; tickClock(); setInterval(tickClock, 1e4);
 
 // ---- three longer stories with pictures
 show('/api/articles?limit=3', j => { const l = j.data || []; $('#reads').hidden = l.length < 3; $('#readlist').innerHTML = l.map(a => picHtml(a)).join(''); });

@@ -108,7 +108,9 @@ const store = { get(k, d) { try { const v = localStorage.getItem(k); return v ==
 const bolt = '<span class="bolt"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 2L4.5 13.5h6L9.5 22l9-12h-6z"/></svg></span>';
 
 // ---- time: always the reader's own
-const pad = n => String(n).padStart(2, '0'), hm = d => pad(d.getHours()) + ':' + pad(d.getMinutes());
+// English readers in America, Canada, India or Australia read "9:30 PM"; everybody else 21:30. The pages about US numbers did so already (29 Dec 2026)
+const H12 = document.documentElement.lang === 'en' && /^h1[12]$/.test(new Intl.DateTimeFormat(undefined, { hour: 'numeric' }).resolvedOptions().hourCycle || ''); if (H12) document.documentElement.dataset.h12 = '';
+const pad = n => String(n).padStart(2, '0'), clock12 = (h, m) => (h % 12 || 12) + ':' + m + (h < 12 ? ' AM' : ' PM'), hm = d => H12 ? clock12(d.getHours(), pad(d.getMinutes())) : pad(d.getHours()) + ':' + pad(d.getMinutes());
 const dayNo = d => Math.round(new Date(d.getFullYear(), d.getMonth(), d.getDate(), 12) / 864e5);
 const longDay = d => d.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' });
 function when(iso) { const d = new Date(iso), n = dayNo(new Date()) - dayNo(d); return n === 0 ? 'today ' + hm(d) : n === 1 ? 'yesterday ' + hm(d) : n > 1 && n < 7 ? WD[d.getDay()] + ' ' + hm(d) : MO[d.getMonth()] + ' ' + d.getDate(); }
@@ -270,6 +272,8 @@ async function toTelegram(terms, btn) {
   btn.disabled = true; try { const r = await fetch(API + '/api/follow-preset', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ terms, lang: langNow }) }).then(x => x.json()); if (!r.url) throw 0; location.href = r.url; } catch { toast('Telegram could not be opened. Try again in a moment.'); } finally { btn.disabled = false; }
 }
 // times written by the page builder become the reader's own
+// times in the text of the questions and answers ("the opening bell at 9:30 in New York")
+if (H12) for (const p of document.querySelectorAll('.qa p')) for (const w = document.createTreeWalker(p, 4); w.nextNode();) w.currentNode.data = w.currentNode.data.replace(/\b([01]?\d|2[0-3]):([0-5]\d)\b(?!:| ?(?:[AP]M|UTC))/g, (_, h, m) => clock12(+h, m));
 function localTimes(root = document) { for (const t of $$('time[data-w]', root)) { const d = new Date(t.dateTime), w = t.dataset.w; if (!isNaN(d)) t.textContent = w === 'when' ? when(t.dateTime) : w === 'hm' ? hm(d) + ' your time' : shortDay(d); } }
 const cdText = ms => { let s = Math.max(0, Math.floor(ms / 1000)); const d = Math.floor(s / 86400); s %= 86400; const t = pad(Math.floor(s / 3600)) + ':' + pad(Math.floor(s % 3600 / 60)) + ':' + pad(s % 60); return d ? `${d} ${d === 1 ? 'day' : 'days'} ${t}` : t; };
 // "15:30", for company results "before 15:30" or "after 22:00" (the exact minute is never known)
