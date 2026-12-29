@@ -6,9 +6,41 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 15:36:18 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 15:52:23 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Moderna wins appeal in patent dispute with Arbutus Biopharma and Genevant Sciences</title>
+      <link>https://n.instantnews24.net/n/5821</link>
+      <guid isPermaLink="false">instantnews-5821</guid>
+      <pubDate>Tue, 29 Dec 2026 15:52:23 +0000</pubDate>
+      <category>other</category>
+      <description>The US company will avoid a $1.3 billion fine.</description>
+    </item>
+    <item>
+      <title>Zcash set to be fully quantum-resistant by the end of January</title>
+      <link>https://n.instantnews24.net/n/5820</link>
+      <guid isPermaLink="false">instantnews-5820</guid>
+      <pubDate>Tue, 29 Dec 2026 15:51:55 +0000</pubDate>
+      <category>markets</category>
+      <description>Zcash set to be fully quantum-resistant by the end of January</description>
+    </item>
+    <item>
+      <title>Solana publishes its annual &quot;Network Health Report&quot; for 2026, which indicates all is well</title>
+      <link>https://n.instantnews24.net/n/5819</link>
+      <guid isPermaLink="false">instantnews-5819</guid>
+      <pubDate>Tue, 29 Dec 2026 15:48:19 +0000</pubDate>
+      <category>crypto</category>
+      <description>Solana publishes its annual &quot;Network Health Report&quot; for 2026, which indicates all is well</description>
+    </item>
+    <item>
+      <title>World suspends retinal verification in Argentina</title>
+      <link>https://n.instantnews24.net/n/5818</link>
+      <guid isPermaLink="false">instantnews-5818</guid>
+      <pubDate>Tue, 29 Dec 2026 15:42:48 +0000</pubDate>
+      <category>other</category>
+      <description>World suspends retinal verification in Argentina</description>
+    </item>
     <item>
       <title>Rep. Pallone: Dario Amodei, Pichai, Zuckerberg to testify Feb 9. Musk and Altman to also testify</title>
       <link>https://n.instantnews24.net/n/5817</link>
@@ -384,38 +416,6 @@ Oil $79.89 (+0.0%) · Gold $3,601 · 10Y 5.04% · BTC $48,272 (−1.4%)
       <pubDate>Tue, 29 Dec 2026 10:28:17 +0000</pubDate>
       <category>crypto</category>
       <description>The law creates a single legal framework governing crypto asset circulation and the supervision of related service providers in the country.</description>
-    </item>
-    <item>
-      <title>Putin tells Volodin in meeting that Russia&#x27;s economy and political system are showing resilience</title>
-      <link>https://n.instantnews24.net/n/5769</link>
-      <guid isPermaLink="false">instantnews-5769</guid>
-      <pubDate>Tue, 29 Dec 2026 10:23:43 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Putin tells Volodin in meeting that Russia&#x27;s economy and political system are showing resilience</description>
-    </item>
-    <item>
-      <title>China&#x27;s economic support for Cuba faces a test after recent US actions</title>
-      <link>https://n.instantnews24.net/n/5768</link>
-      <guid isPermaLink="false">instantnews-5768</guid>
-      <pubDate>Tue, 29 Dec 2026 09:20:21 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Trump has earlier boasted that the US successfully pushed China out of Panama and Venezuela.</description>
-    </item>
-    <item>
-      <title>Platinum jumps 5% to a new local high</title>
-      <link>https://n.instantnews24.net/n/5767</link>
-      <guid isPermaLink="false">instantnews-5767</guid>
-      <pubDate>Tue, 29 Dec 2026 08:49:25 +0000</pubDate>
-      <category>other</category>
-      <description>Gold stays flat, showing little movement.</description>
-    </item>
-    <item>
-      <title>Iran&#x27;s Foreign Minister: Misunderstandings occurred between Tehran and Baghdad but Iran&#x27;s position is clear</title>
-      <link>https://n.instantnews24.net/n/5766</link>
-      <guid isPermaLink="false">instantnews-5766</guid>
-      <pubDate>Tue, 29 Dec 2026 08:41:54 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Iran&#x27;s Foreign Minister: Misunderstandings occurred between Tehran and Baghdad but Iran&#x27;s position is clear</description>
     </item>
   </channel>
 </rss>
