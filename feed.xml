@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 04:21:06 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:28:18 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>One Indian sailor killed in drone strike on Antigua &amp; Barbuda-flagged ship on Dec. 28: India shipping minister</title>
+      <link>https://n.instantnews24.net/n/5742</link>
+      <guid isPermaLink="false">instantnews-5742</guid>
+      <pubDate>Tue, 29 Dec 2026 04:28:18 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>One Indian sailor killed in drone strike on Antigua &amp; Barbuda-flagged ship on Dec. 28: India shipping minister</description>
+    </item>
+    <item>
+      <title>Former Israeli PM Benjamin Netanyahu refuses to leave official residence, citing home renovations</title>
+      <link>https://n.instantnews24.net/n/5741</link>
+      <guid isPermaLink="false">instantnews-5741</guid>
+      <pubDate>Tue, 29 Dec 2026 04:28:03 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Former Israeli PM Benjamin Netanyahu refuses to leave official residence, citing home renovations</description>
+    </item>
     <item>
       <title>BTC nears cyclical bottom, still tracking price movements between halvings in previous cycles, historical data shows</title>
       <link>https://n.instantnews24.net/n/5740</link>
@@ -412,22 +428,6 @@ Nasdaq futures −0.8% · S&amp;P futures −0.5%</description>
       <pubDate>Mon, 28 Dec 2026 13:57:15 +0000</pubDate>
       <category>geopolitics</category>
       <description>Belarus has condemned the U.S. strikes on Cuba</description>
-    </item>
-    <item>
-      <title>US removes Changxin Memory Technologies from China 1260H list</title>
-      <link>https://n.instantnews24.net/n/5692</link>
-      <guid isPermaLink="false">instantnews-5692</guid>
-      <pubDate>Mon, 28 Dec 2026 13:49:21 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>US removes Changxin Memory Technologies from China 1260H list</description>
-    </item>
-    <item>
-      <title>Europe&#x27;s imports of Russian LNG rise significantly to a record high ahead of January 1, 2027 ban</title>
-      <link>https://n.instantnews24.net/n/5691</link>
-      <guid isPermaLink="false">instantnews-5691</guid>
-      <pubDate>Mon, 28 Dec 2026 13:49:13 +0000</pubDate>
-      <category>energy</category>
-      <description>Europe&#x27;s imports of Russian LNG rise significantly to a record high ahead of January 1, 2027 ban</description>
     </item>
   </channel>
 </rss>
