@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 05:08:06 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 05:21:06 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Kremlin spokesperson Dmitry Peskov says Russian President Vladimir Putin will give his traditional New Year&#x27;s address to the nation from the Kremlin</title>
+      <link>https://n.instantnews24.net/n/5750</link>
+      <guid isPermaLink="false">instantnews-5750</guid>
+      <pubDate>Tue, 29 Dec 2026 05:21:06 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Kremlin spokesperson Dmitry Peskov says Russian President Vladimir Putin will give his traditional New Year&#x27;s address to the nation from the Kremlin</description>
+    </item>
+    <item>
+      <title>Russian Urals oil discounts top $40 per barrel for first time since 2022, hitting all-time high in Novorossiysk</title>
+      <link>https://n.instantnews24.net/n/5749</link>
+      <guid isPermaLink="false">instantnews-5749</guid>
+      <pubDate>Tue, 29 Dec 2026 05:17:57 +0000</pubDate>
+      <category>energy</category>
+      <description>Russian Urals oil discounts top $40 per barrel for first time since 2022, hitting all-time high in Novorossiysk</description>
+    </item>
+    <item>
+      <title>🚨 Trump Media shares fall 10% after US military actions in Cuba</title>
+      <link>https://n.instantnews24.net/n/5748</link>
+      <guid isPermaLink="false">instantnews-5748</guid>
+      <pubDate>Tue, 29 Dec 2026 05:15:33 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>The TRUMP token rose 5%.</description>
+    </item>
     <item>
       <title>China&#x27;s foreign minister says strategic interaction between China and Russia continues to deepen</title>
       <link>https://n.instantnews24.net/n/5747</link>
@@ -400,30 +424,6 @@ Indirect 56.01%</description>
       <pubDate>Mon, 28 Dec 2026 14:59:40 +0000</pubDate>
       <category>other</category>
       <description>Trump on Cuba: Willing to talk to them for a short while</description>
-    </item>
-    <item>
-      <title>US natural gas futures plunge 11% as forecasts turn warmer</title>
-      <link>https://n.instantnews24.net/n/5700</link>
-      <guid isPermaLink="false">instantnews-5700</guid>
-      <pubDate>Mon, 28 Dec 2026 14:32:50 +0000</pubDate>
-      <category>energy</category>
-      <description>US natural gas futures plunge 11% as forecasts turn warmer</description>
-    </item>
-    <item>
-      <title>Trump: Some Congress leaders were contacted before strikes</title>
-      <link>https://n.instantnews24.net/n/5699</link>
-      <guid isPermaLink="false">instantnews-5699</guid>
-      <pubDate>Mon, 28 Dec 2026 14:13:45 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Trump: Some Congress leaders were contacted before strikes</description>
-    </item>
-    <item>
-      <title>Trump tells NBC nobody was shot in strikes against Cuba</title>
-      <link>https://n.instantnews24.net/n/5698</link>
-      <guid isPermaLink="false">instantnews-5698</guid>
-      <pubDate>Mon, 28 Dec 2026 14:11:14 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Trump tells NBC nobody was shot in strikes against Cuba</description>
     </item>
   </channel>
 </rss>
