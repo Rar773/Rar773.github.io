@@ -251,4 +251,15 @@ DESCRIPTION:Impact: High\nActual number the second it is out: https://t.me/
 URL:https://instantnews24.net/calendar.html
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:d841be17d1a6a40a129c@instantnews24.net
+DTSTAMP:20261228T143000Z
+DTSTART:20270212T133000Z
+DTEND:20270212T134500Z
+SUMMARY:★ 🇺🇸 PPI m/m
+DESCRIPTION:Impact: High\nActual number the second it is out: https://t.me/
+ FastestNewsFeed\nLive calendar: https://instantnews24.net/calendar.html
+URL:https://instantnews24.net/calendar.html
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
