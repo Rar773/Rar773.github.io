@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 20:42:36 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 20:53:00 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>The US Commodity Futures Trading Commission is appealing the court ruling that halted US stock perpetual futures trading</title>
+      <link>https://n.instantnews24.net/n/5840</link>
+      <guid isPermaLink="false">instantnews-5840</guid>
+      <pubDate>Tue, 29 Dec 2026 20:53:00 +0000</pubDate>
+      <category>markets</category>
+      <description>The US Commodity Futures Trading Commission is appealing the court ruling that halted US stock perpetual futures trading</description>
+    </item>
     <item>
       <title>Yemen&#x27;s Houthis: Attacked Aramco pumping station east of Yanbu</title>
       <link>https://n.instantnews24.net/n/5839</link>
@@ -414,14 +422,6 @@ Oil $79.89 (+0.0%) · Gold $3,601 · 10Y 5.04% · BTC $48,272 (−1.4%)
       <pubDate>Tue, 29 Dec 2026 12:02:19 +0000</pubDate>
       <category>other</category>
       <description>No damage or casualties. It happened 42 nautical miles south of Al Faw. Two tankers have been hit in the Strait of Hormuz since Sunday night.</description>
-    </item>
-    <item>
-      <title>UK maritime agency received a report of an incident 42 nautical miles south of Al Faw, Iraq. No damage, casualties or environmental impact reported</title>
-      <link>https://n.instantnews24.net/n/5788</link>
-      <guid isPermaLink="false">instantnews-5788</guid>
-      <pubDate>Tue, 29 Dec 2026 11:50:41 +0000</pubDate>
-      <category>other</category>
-      <description>UK maritime agency received a report of an incident 42 nautical miles south of Al Faw, Iraq. No damage, casualties or environmental impact reported</description>
     </item>
   </channel>
 </rss>
