@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 06:28:01 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 06:38:30 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Sen. Marco Rubio held secret meeting with Cuban representatives in February</title>
+      <link>https://n.instantnews24.net/n/5757</link>
+      <guid isPermaLink="false">instantnews-5757</guid>
+      <pubDate>Tue, 29 Dec 2026 06:38:30 +0000</pubDate>
+      <category>other</category>
+      <description>Experts predict 2027 will bring numerous Cuba headlines, alongside ongoing news on Iran and Ukraine.</description>
+    </item>
     <item>
       <title>US posts largest trade balance deficit in history</title>
       <link>https://n.instantnews24.net/n/5756</link>
@@ -416,14 +424,6 @@ Indirect 56.01%</description>
       <pubDate>Mon, 28 Dec 2026 15:30:23 +0000</pubDate>
       <category>geopolitics</category>
       <description>Trump: Haven&#x27;t seen activity at Iran&#x27;s Pickaxe Mountain</description>
-    </item>
-    <item>
-      <title>Crypto Fear and Greed Index: 13/100 = Extreme Fear</title>
-      <link>https://n.instantnews24.net/n/5707</link>
-      <guid isPermaLink="false">instantnews-5707</guid>
-      <pubDate>Mon, 28 Dec 2026 15:24:42 +0000</pubDate>
-      <category>crypto</category>
-      <description>Crypto Fear and Greed Index: 13/100 = Extreme Fear</description>
     </item>
   </channel>
 </rss>
