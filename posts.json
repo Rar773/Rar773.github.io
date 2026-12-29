@@ -809,5 +809,29 @@
     "sub": "−0.5% after the open"
    }
   }
+ },
+ {
+  "id": "brasil-bitcoin-x",
+  "until": "2026-12-29T11:40:01Z",
+  "text": "🚨 Suspected hack at Brazilian crypto exchange Brasil Bitcoin $BTC $ETH\n\nOver $4 million moved out of its wallets today across 15 blockchains, security firms say. That includes 26.42 BTC.\n\nThe exchange has not confirmed a hack so far.",
+  "tg": false,
+  "card": {
+   "tag": "December 29",
+   "foot": "Estimates of blockchain security firms.",
+   "title": "Suspected hack at crypto exchange Brasil Bitcoin",
+   "box": "What we know",
+   "lines": [
+    "Over $4 million left its wallets",
+    "15 blockchains were used",
+    "26.42 BTC, 39% of its declared BTC",
+    "The exchange has not confirmed it"
+   ],
+   "side": {
+    "title": "Moved out today",
+    "big": "$4M+",
+    "tone": "down",
+    "sub": "estimate, not confirmed"
+   }
+  }
  }
 ]
