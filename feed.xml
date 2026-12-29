@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 14:16:19 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 14:28:43 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Trump: Iran desperately wants a deal that would be legendary for the United States</title>
+      <link>https://n.instantnews24.net/n/5809</link>
+      <guid isPermaLink="false">instantnews-5809</guid>
+      <pubDate>Tue, 29 Dec 2026 14:28:43 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Trump: Iran desperately wants a deal that would be legendary for the United States</description>
+    </item>
+    <item>
+      <title>Trump: Russia-Ukraine New Year&#x27;s ceasefire to start Dec 31</title>
+      <link>https://n.instantnews24.net/n/5808</link>
+      <guid isPermaLink="false">instantnews-5808</guid>
+      <pubDate>Tue, 29 Dec 2026 14:23:30 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Trump: Russia-Ukraine New Year&#x27;s ceasefire to start Dec 31</description>
+    </item>
     <item>
       <title>Google says attacker used employee credential vulnerability to copy code of two widely available AI models in December breach</title>
       <link>https://n.instantnews24.net/n/5807</link>
@@ -400,22 +416,6 @@ Oil $79.89 (+0.0%) · Gold $3,601 · 10Y 5.04% · BTC $48,272 (−1.4%)
       <pubDate>Tue, 29 Dec 2026 06:53:03 +0000</pubDate>
       <category>other</category>
       <description>Raúl Castro has reportedly given orders that he be killed if the US invades</description>
-    </item>
-    <item>
-      <title>Secretary of State Marco Rubio held a secret meeting with Cuban representatives in February</title>
-      <link>https://n.instantnews24.net/n/5757</link>
-      <guid isPermaLink="false">instantnews-5757</guid>
-      <pubDate>Tue, 29 Dec 2026 06:38:30 +0000</pubDate>
-      <category>other</category>
-      <description>Experts predict 2027 will bring numerous Cuba headlines, alongside ongoing news on Iran and Ukraine.</description>
-    </item>
-    <item>
-      <title>US posts largest trade balance deficit in history</title>
-      <link>https://n.instantnews24.net/n/5756</link>
-      <guid isPermaLink="false">instantnews-5756</guid>
-      <pubDate>Tue, 29 Dec 2026 06:28:01 +0000</pubDate>
-      <category>other</category>
-      <description>US posts largest trade balance deficit in history</description>
     </item>
   </channel>
 </rss>
