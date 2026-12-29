@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 08:35:01 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 08:49:25 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Platinum jumps 5% to a new local high</title>
+      <link>https://n.instantnews24.net/n/5767</link>
+      <guid isPermaLink="false">instantnews-5767</guid>
+      <pubDate>Tue, 29 Dec 2026 08:49:25 +0000</pubDate>
+      <category>other</category>
+      <description>Gold stays flat, showing little movement.</description>
+    </item>
+    <item>
+      <title>Iran&#x27;s Foreign Minister: Misunderstandings occurred between Tehran and Baghdad but Iran&#x27;s position is clear</title>
+      <link>https://n.instantnews24.net/n/5766</link>
+      <guid isPermaLink="false">instantnews-5766</guid>
+      <pubDate>Tue, 29 Dec 2026 08:41:54 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Iran&#x27;s Foreign Minister: Misunderstandings occurred between Tehran and Baghdad but Iran&#x27;s position is clear</description>
+    </item>
     <item>
       <title>Standard Chartered forecasts gold averaging $4,500 in the first quarter of 2027</title>
       <link>https://n.instantnews24.net/n/5765</link>
@@ -400,23 +416,6 @@ Indirect 61.38%</description>
       <pubDate>Mon, 28 Dec 2026 18:02:33 +0000</pubDate>
       <category>markets</category>
       <description>US 5-Year Note High Yield Actual 4.888% (Forecast -, Previous 4.719%)</description>
-    </item>
-    <item>
-      <title>Rare earth stocks jump: Critical Metals up more than 25%, USA Rare Earth more than 10%, MP Materials about 3%</title>
-      <link>https://n.instantnews24.net/n/5717</link>
-      <guid isPermaLink="false">instantnews-5717</guid>
-      <pubDate>Mon, 28 Dec 2026 17:41:02 +0000</pubDate>
-      <category>markets</category>
-      <description>Traders expect China to answer the new US chip law with limits on these metals. China refines about 90% of them, so companies elsewhere could sell more and ask for higher prices.
-The law starts on January 1.</description>
-    </item>
-    <item>
-      <title>Putin admits that the missile shot down over Finland last week was Russian</title>
-      <link>https://n.instantnews24.net/n/5716</link>
-      <guid isPermaLink="false">instantnews-5716</guid>
-      <pubDate>Mon, 28 Dec 2026 17:24:48 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>He told Finland&#x27;s president by phone that it crossed the border because of a technical malfunction. Finland, a member of NATO, wants Russia to explain in full what happened.</description>
     </item>
   </channel>
 </rss>
