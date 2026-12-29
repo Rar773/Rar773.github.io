@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 01:47:27 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 01:48:04 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>China&#x27;s foreign minister: coordination and collaboration among major nations vital to tackle global challenges</title>
+      <link>https://n.instantnews24.net/n/5735</link>
+      <guid isPermaLink="false">instantnews-5735</guid>
+      <pubDate>Tue, 29 Dec 2026 01:48:04 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China&#x27;s foreign minister: coordination and collaboration among major nations vital to tackle global challenges</description>
+    </item>
     <item>
       <title>China’s foreign minister: China-US summit was unprecedented, shaping new model for major power relations</title>
       <link>https://n.instantnews24.net/n/5734</link>
@@ -42,12 +50,12 @@
       <description>American Airlines suspends flights to Cuba through January 1 amid US military strikes</description>
     </item>
     <item>
-      <title>US Central Command: destroyed iranian sea drone suspected of planting mines in Strait of Hormuz</title>
+      <title>US Central Command: destroyed Iranian sea drone suspected of planting mines in Strait of Hormuz</title>
       <link>https://n.instantnews24.net/n/5730</link>
       <guid isPermaLink="false">instantnews-5730</guid>
       <pubDate>Mon, 28 Dec 2026 23:32:59 +0000</pubDate>
       <category>geopolitics</category>
-      <description>US Central Command: destroyed iranian sea drone suspected of planting mines in Strait of Hormuz</description>
+      <description>US Central Command: destroyed Iranian sea drone suspected of planting mines in Strait of Hormuz</description>
     </item>
     <item>
       <title>Yemen&#x27;s Houthi-run Saba news agency: At least 10 killed in Saudi strike on Yemen&#x27;s Mocha, no immediate Riyadh response</title>
@@ -74,12 +82,12 @@
       <description>Tanker hit by unknown projectile on outbound transit of Strait of Hormuz, 7 nautical miles off Khasab, Oman; crew safe, no environmental impact reported</description>
     </item>
     <item>
-      <title>Cuba Strike and China Trade Tensions Rattle Markets - US Market Wrap</title>
+      <title>Cuba Strike and China Trade Tensions Rattle Markets</title>
       <link>https://n.instantnews24.net/n/5726</link>
       <guid isPermaLink="false">instantnews-5726</guid>
       <pubDate>Mon, 28 Dec 2026 21:08:24 +0000</pubDate>
       <category>geopolitics</category>
-      <description>Cuba Strike and China Trade Tensions Rattle Markets - US Market Wrap</description>
+      <description>Cuba Strike and China Trade Tensions Rattle Markets</description>
     </item>
     <item>
       <title>Brent crude settles at $90.15 a barrel, down 65 cents, 0.72%</title>
@@ -419,14 +427,6 @@ Nasdaq futures −0.8% · S&amp;P futures −0.5%</description>
       <pubDate>Mon, 28 Dec 2026 13:09:41 +0000</pubDate>
       <category>other</category>
       <description>Trump: Cubans told Rubio they want peace</description>
-    </item>
-    <item>
-      <title>Trump himself says Rubio held talks with Cuba, amid U.S. strikes on the country</title>
-      <link>https://n.instantnews24.net/n/5685</link>
-      <guid isPermaLink="false">instantnews-5685</guid>
-      <pubDate>Mon, 28 Dec 2026 13:09:00 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Trump himself says Rubio held talks with Cuba, amid U.S. strikes on the country</description>
     </item>
   </channel>
 </rss>
