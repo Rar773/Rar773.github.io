@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 18:15:29 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 18:38:29 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>SpaceX says it is building Lunarlink, a communication network for the Moon</title>
+      <link>https://n.instantnews24.net/n/5834</link>
+      <guid isPermaLink="false">instantnews-5834</guid>
+      <pubDate>Tue, 29 Dec 2026 18:38:29 +0000</pubDate>
+      <category>other</category>
+      <description>SpaceX says it is building Lunarlink, a communication network for the Moon</description>
+    </item>
     <item>
       <title>US federal judge blocks stock perps from Coinbase and Kalshi just weeks after their launch</title>
       <link>https://n.instantnews24.net/n/5833</link>
@@ -414,14 +422,6 @@ Oil $79.89 (+0.0%) · Gold $3,601 · 10Y 5.04% · BTC $48,272 (−1.4%)
       <pubDate>Tue, 29 Dec 2026 11:18:36 +0000</pubDate>
       <category>geopolitics</category>
       <description>Tusk: Poland prepared to host US military base at any time</description>
-    </item>
-    <item>
-      <title>Tusk expresses concern that Russia aims to divide NATO members</title>
-      <link>https://n.instantnews24.net/n/5780</link>
-      <guid isPermaLink="false">instantnews-5780</guid>
-      <pubDate>Tue, 29 Dec 2026 11:14:05 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Tusk expresses concern that Russia aims to divide NATO members</description>
     </item>
   </channel>
 </rss>
