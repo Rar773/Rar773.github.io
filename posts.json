@@ -875,5 +875,11 @@
    "content": "No damage or casualties. It happened 42 nautical miles south of Al Faw. Two tankers have been hit in the Strait of Hormuz since Sunday night.",
    "high": false
   }
+ },
+ {
+  "id": "drop-10896",
+  "until": "2026-12-29T12:53:29Z",
+  "drop": 10896,
+  "words": "The source provides only the headline and category"
  }
 ]
