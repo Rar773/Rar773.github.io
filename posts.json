@@ -852,5 +852,17 @@
   "id": "hide-5786",
   "until": "2026-12-29T12:21:32Z",
   "hide": 5786
+ },
+ {
+  "id": "drop-10899",
+  "until": "2026-12-29T12:23:35Z",
+  "drop": 10899,
+  "words": "KAMAZ exports rose 20%"
+ },
+ {
+  "id": "drop-10900",
+  "until": "2026-12-29T12:23:35Z",
+  "drop": 10900,
+  "words": "Citi cuts 12-month Bitcoin forecast"
  }
 ]
