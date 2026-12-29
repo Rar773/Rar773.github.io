@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 08:08:10 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 08:29:55 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Put-call ratio in US stock options falls to new six-year lows as optimism keeps rising</title>
+      <link>https://n.instantnews24.net/n/5764</link>
+      <guid isPermaLink="false">instantnews-5764</guid>
+      <pubDate>Tue, 29 Dec 2026 08:29:55 +0000</pubDate>
+      <category>markets</category>
+      <description>Put-call ratio in US stock options falls to new six-year lows as optimism keeps rising</description>
+    </item>
+    <item>
+      <title>UK Foreign Secretary: UK not going to be involved in military action vs Cuba</title>
+      <link>https://n.instantnews24.net/n/5763</link>
+      <guid isPermaLink="false">instantnews-5763</guid>
+      <pubDate>Tue, 29 Dec 2026 08:27:31 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>UK Foreign Secretary: UK not going to be involved in military action vs Cuba</description>
+    </item>
+    <item>
+      <title>European stocks rally on year-end liquidity</title>
+      <link>https://n.instantnews24.net/n/5762</link>
+      <guid isPermaLink="false">instantnews-5762</guid>
+      <pubDate>Tue, 29 Dec 2026 08:27:20 +0000</pubDate>
+      <category>markets</category>
+      <description>European stocks rally on year-end liquidity</description>
+    </item>
     <item>
       <title>EUR/USD drops to its weakest level since March 2025</title>
       <link>https://n.instantnews24.net/n/5761</link>
@@ -394,36 +418,6 @@ The law starts on January 1.</description>
       <category>other</category>
       <description>An unknown projectile struck it east of Kumzar in Oman, at the end of its way out of the strait.
 The ship sailed on under its own power. No oil spill has been reported.</description>
-    </item>
-    <item>
-      <title>Sen. Coons: Will call Rubio to testify in January before Senate panel</title>
-      <link>https://n.instantnews24.net/n/5714</link>
-      <guid isPermaLink="false">instantnews-5714</guid>
-      <pubDate>Mon, 28 Dec 2026 17:16:52 +0000</pubDate>
-      <category>other</category>
-      <description>Sen. Coons: Will call Rubio to testify in January before Senate panel</description>
-    </item>
-    <item>
-      <title>US 2-Year Note Auction</title>
-      <link>https://n.instantnews24.net/n/5713</link>
-      <guid isPermaLink="false">instantnews-5713</guid>
-      <pubDate>Mon, 28 Dec 2026 16:34:00 +0000</pubDate>
-      <category>markets</category>
-      <description>High yield 4.864%, 0.4bp tail (WI 4.860%)
-Bid-to-cover 2.47
-Sells $69B
-Awarded at high 82.0%
-Primary dealers 9.86%
-Direct 34.14%
-Indirect 56.01%</description>
-    </item>
-    <item>
-      <title>US 2-Year Note High Yield Actual 4.864% (Forecast -, Previous 4.700%)</title>
-      <link>https://n.instantnews24.net/n/5712</link>
-      <guid isPermaLink="false">instantnews-5712</guid>
-      <pubDate>Mon, 28 Dec 2026 16:31:57 +0000</pubDate>
-      <category>markets</category>
-      <description>US 2-Year Note High Yield Actual 4.864% (Forecast -, Previous 4.700%)</description>
     </item>
   </channel>
 </rss>
