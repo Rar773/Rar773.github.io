@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 10:30:48 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 10:50:08 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Brazilian crypto exchange Brasil Bitcoin hacked; interest fades ahead of New Year</title>
+      <link>https://n.instantnews24.net/n/5773</link>
+      <guid isPermaLink="false">instantnews-5773</guid>
+      <pubDate>Tue, 29 Dec 2026 10:50:08 +0000</pubDate>
+      <category>crypto</category>
+      <description>Brazilian crypto exchange Brasil Bitcoin hacked; interest fades ahead of New Year</description>
+    </item>
+    <item>
+      <title>China to improve approaches on consumer goods trade-in</title>
+      <link>https://n.instantnews24.net/n/5772</link>
+      <guid isPermaLink="false">instantnews-5772</guid>
+      <pubDate>Tue, 29 Dec 2026 10:49:39 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China to improve approaches on consumer goods trade-in</description>
+    </item>
     <item>
       <title>🚨 China to direct central state-owned enterprises to step up their stock buybacks</title>
       <link>https://n.instantnews24.net/n/5771</link>
@@ -394,22 +410,6 @@ Cuban President Miguel Díaz-Canel said Washington&#x27;s actions will not force
       <pubDate>Mon, 28 Dec 2026 19:45:59 +0000</pubDate>
       <category>geopolitics</category>
       <description>US turned bulk carrier away from Cuba before strike</description>
-    </item>
-    <item>
-      <title>NYMEX WTI crude futures settle at $79.89 a barrel, down $1.04, 1.29%</title>
-      <link>https://n.instantnews24.net/n/5723</link>
-      <guid isPermaLink="false">instantnews-5723</guid>
-      <pubDate>Mon, 28 Dec 2026 19:31:48 +0000</pubDate>
-      <category>energy</category>
-      <description>NYMEX WTI crude futures settle at $79.89 a barrel, down $1.04, 1.29%</description>
-    </item>
-    <item>
-      <title>Russia and China ask for an emergency UN Security Council meeting on Cuba</title>
-      <link>https://n.instantnews24.net/n/5722</link>
-      <guid isPermaLink="false">instantnews-5722</guid>
-      <pubDate>Mon, 28 Dec 2026 19:29:07 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>It could take place as early as Tuesday, but that is not confirmed yet. Cuba has asked for one too. Its president says the country is willing to hold a constructive dialogue with the US, between equals.</description>
     </item>
   </channel>
 </rss>
