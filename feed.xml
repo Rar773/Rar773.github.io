@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 04:10:58 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:21:06 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>BTC nears cyclical bottom, still tracking price movements between halvings in previous cycles, historical data shows</title>
+      <link>https://n.instantnews24.net/n/5740</link>
+      <guid isPermaLink="false">instantnews-5740</guid>
+      <pubDate>Tue, 29 Dec 2026 04:21:06 +0000</pubDate>
+      <category>crypto</category>
+      <description>Experts caution this is not definitive due to alarming &quot;macro signals&quot; never seen before.</description>
+    </item>
+    <item>
+      <title>US State Department: rethink travel to Cuba over unrest, crime, unreliable power and US travel ban</title>
+      <link>https://n.instantnews24.net/n/5739</link>
+      <guid isPermaLink="false">instantnews-5739</guid>
+      <pubDate>Tue, 29 Dec 2026 04:20:16 +0000</pubDate>
+      <category>other</category>
+      <description>US State Department: rethink travel to Cuba over unrest, crime, unreliable power and US travel ban</description>
+    </item>
     <item>
       <title>🚨 Trump again says US has full control of the Strait of Hormuz</title>
       <link>https://n.instantnews24.net/n/5738</link>
@@ -412,22 +428,6 @@ Nasdaq futures −0.8% · S&amp;P futures −0.5%</description>
       <pubDate>Mon, 28 Dec 2026 13:49:13 +0000</pubDate>
       <category>energy</category>
       <description>Europe&#x27;s imports of Russian LNG rise significantly to a record high ahead of January 1, 2027 ban</description>
-    </item>
-    <item>
-      <title>US shop inventories without cars in a month: −0.3%</title>
-      <link>https://n.instantnews24.net/n/5690</link>
-      <guid isPermaLink="false">instantnews-5690</guid>
-      <pubDate>Mon, 28 Dec 2026 13:31:03 +0000</pubDate>
-      <category>markets</category>
-      <description>US shop inventories without cars in a month: −0.3%</description>
-    </item>
-    <item>
-      <title>US Wholesale Inventories MoM Advance Actual 0.2% (Forecast 0.6%, Previous 1.0%)</title>
-      <link>https://n.instantnews24.net/n/5689</link>
-      <guid isPermaLink="false">instantnews-5689</guid>
-      <pubDate>Mon, 28 Dec 2026 13:30:27 +0000</pubDate>
-      <category>markets</category>
-      <description>US Wholesale Inventories MoM Advance Actual 0.2% (Forecast 0.6%, Previous 1.0%)</description>
     </item>
   </channel>
 </rss>
