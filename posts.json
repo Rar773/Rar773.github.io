@@ -833,5 +833,19 @@
     "sub": "estimate, not confirmed"
    }
   }
+ },
+ {
+  "id": "edit-10886",
+  "until": "2026-12-29T11:59:12Z",
+  "edit": 10886,
+  "old": "Brazilian crypto exchange Brasil Bitcoin hacked; interest fades ahead of New Year",
+  "now": "Suspected hack at Brazilian crypto exchange Brasil Bitcoin, over $4 million moved out"
+ },
+ {
+  "id": "edit-10888",
+  "until": "2026-12-29T11:59:12Z",
+  "edit": 10888,
+  "old": "est. 0.37%|FJ",
+  "now": "est. 0.37%"
  }
 ]
