@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 05:02:07 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 05:08:06 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>China&#x27;s foreign minister says strategic interaction between China and Russia continues to deepen</title>
+      <link>https://n.instantnews24.net/n/5747</link>
+      <guid isPermaLink="false">instantnews-5747</guid>
+      <pubDate>Tue, 29 Dec 2026 05:08:06 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China&#x27;s foreign minister says strategic interaction between China and Russia continues to deepen</description>
+    </item>
     <item>
       <title>Kingdom Holding: disposed shares in Citigroup, Meta Platforms, Uber, Lyft, JD.com, Alibaba, Baidu, Tencent, Didi, Rio Tinto, BHP, Telefonica</title>
       <link>https://n.instantnews24.net/n/5746</link>
@@ -416,14 +424,6 @@ Indirect 56.01%</description>
       <pubDate>Mon, 28 Dec 2026 14:11:14 +0000</pubDate>
       <category>geopolitics</category>
       <description>Trump tells NBC nobody was shot in strikes against Cuba</description>
-    </item>
-    <item>
-      <title>U.S. President Trump does not rule out new strikes against Cuba after the U.S. attack on the island</title>
-      <link>https://n.instantnews24.net/n/5697</link>
-      <guid isPermaLink="false">instantnews-5697</guid>
-      <pubDate>Mon, 28 Dec 2026 14:09:49 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>U.S. President Trump does not rule out new strikes against Cuba after the U.S. attack on the island</description>
     </item>
   </channel>
 </rss>
