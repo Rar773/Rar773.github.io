@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 13:08:03 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 13:25:32 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Claude users begin canceling subscriptions after finding a hidden activity tracking tool in the Windows and macOS app</title>
+      <link>https://n.instantnews24.net/n/5796</link>
+      <guid isPermaLink="false">instantnews-5796</guid>
+      <pubDate>Tue, 29 Dec 2026 13:25:32 +0000</pubDate>
+      <category>markets</category>
+      <description>Claude users begin canceling subscriptions after finding a hidden activity tracking tool in the Windows and macOS app</description>
+    </item>
+    <item>
+      <title>Cybersecurity threats prompt three Dutch banks to block access to some online services</title>
+      <link>https://n.instantnews24.net/n/5795</link>
+      <guid isPermaLink="false">instantnews-5795</guid>
+      <pubDate>Tue, 29 Dec 2026 13:24:00 +0000</pubDate>
+      <category>other</category>
+      <description>Cybersecurity threats prompt three Dutch banks to block access to some online services</description>
+    </item>
     <item>
       <title>Kazakhstan starts adding locally mined Bitcoin to its state crypto reserve</title>
       <link>https://n.instantnews24.net/n/5794</link>
@@ -399,22 +415,6 @@ Oil $79.89 (+0.0%) · Gold $3,601 · 10Y 5.04% · BTC $48,272 (−1.4%)
       <category>other</category>
       <description>The Russian president&#x27;s measure adds a new article on the offense to the country&#x27;s Criminal Code.
 A separate law introduces fines for breaching mining regulations, including penalties of up to 10 million rubles for mining in regions where it is prohibited.</description>
-    </item>
-    <item>
-      <title>Financial gurus often leave followers worse off instead of helping them earn</title>
-      <link>https://n.instantnews24.net/n/5744</link>
-      <guid isPermaLink="false">instantnews-5744</guid>
-      <pubDate>Tue, 29 Dec 2026 04:46:29 +0000</pubDate>
-      <category>other</category>
-      <description>Financial gurus often leave followers worse off instead of helping them earn</description>
-    </item>
-    <item>
-      <title>Lithuanian Prime Minister Skvernelis says Europe will eventually have to hold dialogue with Russia</title>
-      <link>https://n.instantnews24.net/n/5743</link>
-      <guid isPermaLink="false">instantnews-5743</guid>
-      <pubDate>Tue, 29 Dec 2026 04:38:13 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Some experts caution that the statement is understood differently in Europe and Russia. For Europe, the phrase &quot;sooner or later, dialogue will be necessary&quot; currently means talks will take place only after Russia&#x27;s complete capitulation.</description>
     </item>
   </channel>
 </rss>
