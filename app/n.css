@@ -345,6 +345,7 @@ ol.num{margin:0;padding:0 0 14px 22px;font-size:16px;line-height:1.5;color:var(-
 .five{list-style:none;margin:0;padding:0;counter-reset:f}
 .five li{display:grid;grid-template-columns:30px minmax(0,1fr);gap:8px;padding:16px 0;border-top:1px solid var(--line);counter-increment:f}
 .five li::before{content:counter(f);font-size:21px;line-height:26px;font-weight:700;color:var(--redtext);font-variant-numeric:tabular-nums}
+.five.pics li{grid-template-columns:76px minmax(0,1fr);gap:14px;position:relative}.five.pics .fp{width:76px;height:76px;border-radius:18px;background:var(--card);display:grid;place-items:center;overflow:hidden}.fp svg{width:34px;height:34px;color:var(--logored);stroke-width:1.7}.five.pics li>div{display:contents}.five.pics h3{align-self:center;margin:0}.five.pics li p{grid-column:1/-1}.five.pics li::before{position:absolute;left:-7px;top:9px;z-index:1;width:26px;height:26px;border-radius:50%;background:var(--on);color:var(--ontext);display:grid;place-items:center;font-size:15px;line-height:1}@media(min-width:760px){.five.pics li>div{display:block}.five.pics h3{margin-bottom:4px}.five.pics li{grid-template-columns:104px minmax(0,1fr);gap:20px}.five.pics .fp{width:104px;height:104px;border-radius:22px}.fp svg{width:44px;height:44px}}
 .five li:first-child{border-top:0}.five h3{font-size:18px;line-height:25px;font-weight:600;margin-bottom:4px;text-wrap:pretty}.five h3 a{text-decoration:none}.five h3 a:hover{text-decoration:underline}
 .mini li a{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.mini{list-style:none;margin:0;padding:0}.mini li{padding:10px 0;border-top:1px solid var(--line);font-size:16px;line-height:22px}.mini li:first-child{border-top:0;padding-top:0}.mini a{text-decoration:none}.mini a:hover{text-decoration:underline}
 /* orders day by day, tables */
@@ -532,6 +533,23 @@ html[data-tr] .mk span{overflow:hidden;text-overflow:ellipsis}html[data-tr] .car
   ::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}
 }
 @media print{.tabs,.hbtns,.band,.topnav{display:none}body{padding:0}}
+
+/* days as small boxes: the calendar and the week ahead (dayBox) */
+.wk7{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px}.wk5{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin:12px 0 8px}.wk5>div{display:grid;gap:5px}.dw{font-size:13px;line-height:18px;color:var(--ink3);text-align:center;white-space:nowrap;overflow:hidden}
+.db{position:relative;display:grid;place-items:center;height:46px;padding:0;border:0;border-radius:13px;background:none;color:var(--ink2);font-size:16px;font-variant-numeric:tabular-nums}.wk5 .db{height:52px;font-size:18px;background:var(--card)}.db b{font-weight:500}.db .mo{font-size:12px;line-height:14px;text-align:center;letter-spacing:-.01em}
+.db.off{color:var(--ink3)}.db.some,.wk5 .db.some{background:var(--card2);color:var(--ink)}.db.some b,.db.big b{font-weight:700}.db.shut,.wk5 .db.shut{background:repeating-linear-gradient(-45deg,color-mix(in srgb,var(--ink3) 42%,transparent) 0 3px,transparent 3px 9px);color:var(--ink)}.db.big,.wk5 .db.big{background:var(--red);color:#fff}.db.shut b{background:var(--card);border-radius:7px;padding:1px 5px}.db.big.shut b{background:none}.db.big.shut{background:repeating-linear-gradient(-45deg,var(--red) 0 7px,var(--reddeep) 7px 14px)}.db.over{opacity:.34}.db.today{box-shadow:inset 0 0 0 2px var(--ink)}
+button.db{cursor:pointer}@media(hover:hover){button.db:hover{filter:brightness(1.18)}:root[data-theme=light] button.db:hover{filter:brightness(.93)}}
+.lgd{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;line-height:20px;color:var(--ink2)}.lgd>span{display:flex;align-items:center;gap:8px}.lgd .db{width:16px;height:16px;border-radius:5px;flex:none}
+.dsec.hit h2{animation:dhit 1.8s}@keyframes dhit{0%,55%{color:var(--redtext)}}
+/* the week ahead: how the funds stand, how the week closed */
+#week .fnd,#week .part .card{margin:12px 0 4px}#week .fnd .hold:first-child{border-top:0;padding-top:0}#week .fnd .hold{padding:12px 0 10px}#week .fnd .scale i{box-shadow:0 0 0 3px var(--card)}#week .fnd p.note{font-size:14px;line-height:20px;color:var(--ink3);margin-top:4px}
+
+/* the price of a coin with our headlines as red dots (coin.js) */
+.cc{gap:14px;transition:opacity .2s}.cc.busy{opacity:.6}.cch{display:grid;gap:12px}.cc .nc{margin:0}.cc .nc .pl,.cc .yl{height:210px}.cc .nc .pl{margin-right:9px}.cc .xl{margin-right:9px}.cc .seg button{min-height:44px}
+.cc .nc .pl .dot{width:10px;height:10px;margin:-5px 0 0 -5px;transition:transform .16s}.cc .nc .pl .dot.big{width:14px;height:14px;margin:-7px 0 0 -7px}.cc .nc .pl .dot.on{transform:scale(1.35);box-shadow:0 0 0 2px var(--card),0 0 0 4.5px var(--ink);z-index:2}.cc .nc .pl .dot.now{width:8px;height:8px;margin:-4px 0 0 -4px;background:var(--ink)}
+.cc svg.run{animation:ccrun 1s cubic-bezier(.4,.1,.3,1) both}@keyframes ccrun{from{clip-path:inset(-9px 100% -9px -9px)}to{clip-path:inset(-9px)}}.cc .dot.pop{animation:ccpop .34s cubic-bezier(.3,1.5,.5,1) var(--d) both}@keyframes ccpop{from{transform:scale(0)}}
+.ccn{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;gap:6px;align-items:center;margin:0 -8px}.ccn .ib{background:none}.ccn .ib:disabled{opacity:.3}.ccl{min-height:74px;display:flex;flex-direction:column;justify-content:center;gap:2px;text-align:center}.ccl .sk{margin:4px auto}.ccl .kick{font-size:14px;line-height:20px}.ccl a{font-size:17px;line-height:24px;font-weight:600;text-decoration:none;text-wrap:balance;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}.ccl a:hover{text-decoration:underline}.ccw{font-size:14px;text-align:center;text-wrap:balance}:is(.ccw,.ccl a):lang(ja){word-break:auto-phrase}
+@media(min-width:760px){.cch{display:flex;justify-content:space-between;align-items:center}.cch .seg{min-width:330px}.cc .nc .pl,.cc .yl{height:260px}}
 
 /* pages of the important US numbers (tools/numbers.mjs, number.js) */
 main.numb{gap:26px}.numb .side{display:contents}.numb .oth{order:9}.numb .body{display:flex;flex-direction:column;gap:30px}
