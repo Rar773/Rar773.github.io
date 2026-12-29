@@ -6,16 +6,32 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 10:50:08 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 11:03:21 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
     <item>
-      <title>Brazilian crypto exchange Brasil Bitcoin hacked; interest fades ahead of New Year</title>
+      <title>Brazil Dec. IGP-M price gauge increases 6.73% from a year ago; est. 6.66%</title>
+      <link>https://n.instantnews24.net/n/5775</link>
+      <guid isPermaLink="false">instantnews-5775</guid>
+      <pubDate>Tue, 29 Dec 2026 11:03:21 +0000</pubDate>
+      <category>other</category>
+      <description>Brazil Dec. IGP-M price index climbs 0.43% m/m; est. 0.37%|FJ</description>
+    </item>
+    <item>
+      <title>Senate summons Secretary of State Marco Rubio to testify on Cuba-related issues</title>
+      <link>https://n.instantnews24.net/n/5774</link>
+      <guid isPermaLink="false">instantnews-5774</guid>
+      <pubDate>Tue, 29 Dec 2026 10:59:28 +0000</pubDate>
+      <category>other</category>
+      <description>Senate summons Secretary of State Marco Rubio to testify on Cuba-related issues</description>
+    </item>
+    <item>
+      <title>Brazilian crypto exchange Brasil Bitcoin hacked</title>
       <link>https://n.instantnews24.net/n/5773</link>
       <guid isPermaLink="false">instantnews-5773</guid>
       <pubDate>Tue, 29 Dec 2026 10:50:08 +0000</pubDate>
       <category>crypto</category>
-      <description>Brazilian crypto exchange Brasil Bitcoin hacked; interest fades ahead of New Year</description>
+      <description>Brazilian crypto exchange Brasil Bitcoin hacked</description>
     </item>
     <item>
       <title>China to improve approaches on consumer goods trade-in</title>
@@ -394,22 +410,6 @@ Cuban President Miguel Díaz-Canel said Washington&#x27;s actions will not force
       <pubDate>Mon, 28 Dec 2026 21:08:24 +0000</pubDate>
       <category>geopolitics</category>
       <description>Cuba Strike and China Trade Tensions Rattle Markets</description>
-    </item>
-    <item>
-      <title>Brent crude settles at $90.15 a barrel, down 65 cents, 0.72%</title>
-      <link>https://n.instantnews24.net/n/5725</link>
-      <guid isPermaLink="false">instantnews-5725</guid>
-      <pubDate>Mon, 28 Dec 2026 19:54:06 +0000</pubDate>
-      <category>energy</category>
-      <description>Brent crude settles at $90.15 a barrel, down 65 cents, 0.72%</description>
-    </item>
-    <item>
-      <title>US turned bulk carrier away from Cuba before strike</title>
-      <link>https://n.instantnews24.net/n/5724</link>
-      <guid isPermaLink="false">instantnews-5724</guid>
-      <pubDate>Mon, 28 Dec 2026 19:45:59 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>US turned bulk carrier away from Cuba before strike</description>
     </item>
   </channel>
 </rss>
