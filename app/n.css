@@ -452,8 +452,10 @@ html[data-tr] :is(h1,h2,h3,.t,.lrow,.btn,.chip,.seg button,summary,.dl,.tr,.bar,
 /* Chinese and Japanese characters need more air than letters; the short title of a page is not cut inside a word */
 :is(h1,h2):lang(zh),:is(h1,h2):lang(ja){letter-spacing:0;line-height:1.28}
 h1:lang(zh){word-break:keep-all;overflow-wrap:anywhere}:is(.story,.art) h1:lang(zh){word-break:normal}
-:is(h1,h2,h3):lang(ja){word-break:auto-phrase}
-html[data-tr] .bar{grid-template-columns:88px minmax(0,1fr) 86px}html[data-tr] #hist .bar{grid-template-columns:40px minmax(0,1fr) 86px!important}.bar b{white-space:nowrap}
+:is(h1,h2,h3,button,.btn,.chip,summary,label,legend,th,.tabs a):lang(ja){word-break:auto-phrase}.seg button:lang(ja){font-size:14px;padding-inline:3px}
+/* Korean puts spaces between words: a line may end only there (29 Dec 2026: "금요|일") */
+:lang(ko){word-break:keep-all;overflow-wrap:break-word}
+html[data-tr] .bar{grid-template-columns:88px minmax(0,1fr) 86px}html[data-tr] #hist .bar{grid-template-columns:47px minmax(0,1fr) 86px!important}.bar b{white-space:nowrap}
 html[data-tr] .mk span{overflow:hidden;text-overflow:ellipsis}html[data-tr] .card :not(.chips)>.chip{flex:0 1 auto;text-align:start}html[data-tr] .chips.wrap .chip{max-width:100%;text-align:start;line-height:19px;padding-block:5px}html[data-tr] .acts .btn{white-space:normal}
 @media (max-width:699px){html[data-tr] .strip{grid-template-columns:repeat(3,minmax(0,1fr)) minmax(0,1.32fr);gap:8px}html[data-tr] .tabs a{font-size:12px;letter-spacing:-.01em}}
 .ib.wd{display:none}.flang{padding:2px 0 4px}.flang .chip{display:inline-flex}.langb{padding-inline:20px}

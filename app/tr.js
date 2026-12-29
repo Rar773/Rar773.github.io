@@ -46,7 +46,8 @@
   for (const k in D) if (/\{[wu]\d\}/.test(k)) { const w = []; P.push([new RegExp('^' + k.split(/(\{[wu]\d\})/).map(x => /^\{[wu]\d\}$/.test(x) ? (w.push(x), '(.+?)') : x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('') + '$'), w, D[k], k.replace(/\{[wu]\d\}/g, '').length, SAFE.test(k), !/[A-Za-z]{4}/.test(k)]); }
   P.sort((a, b) => b[3] - a[3]);
   // "50 000" and a single letter with its word ("v USA") never stand on two lines
-  const LONE = /^(?:sk|cs|pl|uk)$/.test(lang) && /(^|[\s\u00a0(„"«])([aikosuvzAIKOSUVZwWаіоузвйАІОУЗВ]) (?=\S)/g, firm = t => { if (lang === 'fr') t = t.replace(/ (?=[:;!?»])/g, '\u00a0').replace(/« /g, '«\u00a0'); t = t.replace(/(\d) (?=\d{3}(?!\d)|[%$€])/g, '$1\u00a0'); return LONE ? t.replace(LONE, '$1$2\u00a0').replace(LONE, '$1$2\u00a0') : t; };
+  // "{w1} 现报" keeps its space next to "Nvidia", but not next to "比特币"
+  const CJK = /^(?:ja|zh)/.test(lang), LONE = /^(?:sk|cs|pl|uk)$/.test(lang) && /(^|[\s\u00a0(„"«])([aikosuvzAIKOSUVZwWаіоузвйАІОУЗВ]) (?=\S)/g, firm = t => { if (lang === 'fr') t = t.replace(/ (?=[:;!?»])/g, '\u00a0').replace(/« /g, '«\u00a0'); if (CJK) t = t.replace(/([\u3040-\u30ff\u3400-\u9fff]) (?=[\u3040-\u30ff\u3400-\u9fff])/g, '$1'); t = t.replace(/(\d) (?=\d{3}(?!\d)|[%$€])/g, '$1\u00a0'); return LONE ? t.replace(LONE, '$1$2\u00a0').replace(LONE, '$1$2\u00a0') : t; };
   const cache = new Map(), need = new Set(), asked = new Set(); let missing = window.TR_MISS;
   const words = s => (s.replace(/<[^>]*>|\{[^}]*\}/g, ' ').match(/[A-Za-z][A-Za-z'’-]+/g) || []).length;
   function tr(s) { // → { t: the text, part: some words inside are still English } or null
