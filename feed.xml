@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 20:59:39 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:10:20 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Federal judge says President Trump is likely breaching the Constitution by selling Wall Street early access to his Truth Social posts for $100,000 per month</title>
+      <link>https://n.instantnews24.net/n/5843</link>
+      <guid isPermaLink="false">instantnews-5843</guid>
+      <pubDate>Tue, 29 Dec 2026 21:10:20 +0000</pubDate>
+      <category>other</category>
+      <description>Federal judge says President Trump is likely breaching the Constitution by selling Wall Street early access to his Truth Social posts for $100,000 per month</description>
+    </item>
+    <item>
+      <title>Russia&#x27;s Putin sends letter to North Korean leader Kim Jong Un</title>
+      <link>https://n.instantnews24.net/n/5842</link>
+      <guid isPermaLink="false">instantnews-5842</guid>
+      <pubDate>Tue, 29 Dec 2026 21:09:03 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Russia&#x27;s Putin sends letter to North Korean leader Kim Jong Un</description>
+    </item>
     <item>
       <title>President Donald Trump has raised the possibility of a &quot;Cuba rally&quot; in US stocks</title>
       <link>https://n.instantnews24.net/n/5841</link>
@@ -406,22 +422,6 @@ Oil $79.89 (+0.0%) · Gold $3,601 · 10Y 5.04% · BTC $48,272 (−1.4%)
       <pubDate>Tue, 29 Dec 2026 12:58:52 +0000</pubDate>
       <category>other</category>
       <description>UK maritime agency gets report of an incident in Hormuz on December 28th</description>
-    </item>
-    <item>
-      <title>US has no current plans to take control of Cuba using a Venezuela-style approach</title>
-      <link>https://n.instantnews24.net/n/5791</link>
-      <guid isPermaLink="false">instantnews-5791</guid>
-      <pubDate>Tue, 29 Dec 2026 12:54:20 +0000</pubDate>
-      <category>other</category>
-      <description>US has no current plans to take control of Cuba using a Venezuela-style approach</description>
-    </item>
-    <item>
-      <title>🚨 In 2026, crypto projects faced constant reports of hacks and bankruptcies. Analysts predict 2027 will bring even more challenges to the industry</title>
-      <link>https://n.instantnews24.net/n/5790</link>
-      <guid isPermaLink="false">instantnews-5790</guid>
-      <pubDate>Tue, 29 Dec 2026 12:33:53 +0000</pubDate>
-      <category>crypto</category>
-      <description>In 2026, crypto projects faced constant reports of hacks and bankruptcies. Analysts predict 2027 will bring even more challenges to the industry</description>
     </item>
   </channel>
 </rss>
