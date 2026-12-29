@@ -50,12 +50,12 @@
   const cache = new Map(), need = new Set(), asked = new Set(); let missing = window.TR_MISS;
   const words = s => (s.replace(/<[^>]*>|\{[^}]*\}/g, ' ').match(/[A-Za-z][A-Za-z'’-]+/g) || []).length;
   function tr(s) { // → { t: the text, part: some words inside are still English } or null
-    if (cache.has(s)) return cache.get(s); let r = null; const x = D[s] ?? M.get(s) ?? (/^[A-Z][a-z]/.test(s) ? M.get(s[0].toLowerCase() + s.slice(1)) : null), later = []; // the words of the page were checked, so they go first
-    let g; if (x != null) r = { t: x }; else if (g = s.match(RANGE)) r = { t: range(g) }; else {
-      const [k, v] = norm(s); if (v.length && D[k] != null) r = { t: fill(D[k], v) }; else if (v.length && !/[A-Za-z]/.test(k.replace(/<[^>]*>/g, ''))) r = { t: fill(bare(k, v), v) };
-      else for (const [rx, w, out, , safe, bare] of P) { const m = k.match(rx); if (!m) continue; let part = false, odd = false; const t = out.replace(/\{[wu]\d\}/g, y => { const p = m[w.indexOf(y) + 1]; if (y[1] === 'u') return raw(p, v); if (/^\{\d+\}$/.test(p)) return p; const q = raw(p, v); if (DAYS.includes(q)) return weekday(q); const z = q === s ? null : tr(q); if (z) { part ||= z.part; return z.t; } if (bare ? !INDEX.test(q) : words(q) && !NAME.test(q)) { if (!safe) odd = true; else { part = true; if (words(q) > 1) later.push(q); } } return q; }); if (odd) { later.length = 0; continue; } later.forEach(ask); r = { t: fill(t, v), part }; break; }
+    if (cache.has(s)) return cache.get(s); let r = null; let g = s.match(RANGE); const [k, v] = D[s] != null ? [s, []] : norm(s), own = D[s] ?? (g ? range(g) : v.length && D[k] != null ? fill(D[k], v) : null), x = own ?? M.get(s) ?? (/^[A-Z][a-z]/.test(s) ? M.get(s[0].toLowerCase() + s.slice(1)) : null), later = []; // the words of the page were checked, so they go first, also with other numbers in them
+    if (x != null) r = { t: x }; else {
+      if (v.length && !/[A-Za-z]/.test(k.replace(/<[^>]*>/g, ''))) r = { t: fill(bare(k, v), v) };
+      else for (const [rx, w, out, , safe, bare] of P) { const m = k.match(rx); if (!m) continue; let part = false, odd = false; const t = out.replace(/\{[wu]\d\}/g, y => { const p = m[w.indexOf(y) + 1]; if (y[1] === 'u') return raw(p, v); if (/^\{\d+\}$/.test(p)) return p; const q = raw(p, v); if (DAYS.includes(q)) return weekday(q); const z = q === s ? null : tr(q); if (z) { part ||= z.part; return z.t; } if (bare ? !INDEX.test(q) : words(q) && !NAME.test(q)) { if (!safe) odd = true; else { part = true; if (words(q) > 1) later.push(q); } } return q; }); if (odd) { later.length = 0; continue; } later.forEach(ask); r = { t: fill(t, v).replace(/(\p{L})\.\.(?=\s|$)/u, '$1.'), part }; break; }
     }
-    if (r && /^[A-Z]/.test(s) && /^\p{Ll}/u.test(r.t)) r.t = r.t[0].toLocaleUpperCase(lang) + r.t.slice(1); // a sentence begins with a big letter if the English one does
+    if (r && /^[A-Z]/.test(s) && /^\p{Ll}/u.test(r.t)) { r.low = firm(r.t); r.t = r.t[0].toLocaleUpperCase(lang) + r.t.slice(1); } // a sentence begins with a big letter if the English one does
     if (r) r.t = firm(r.t);
     if (!r || !r.part) cache.set(s, r); return r;
   }
@@ -64,7 +64,8 @@
   const SRC = new WeakMap(), OUT = new WeakMap(), PART = new Set(), tidy = s => s.replace(/\s+/g, ' ').trim();
   function text(n) {
     const s = n.data; if (OUT.get(n) === s || !/[A-Za-z0-9]/.test(s)) return; const core = tidy(s), r = tr(core); if (!r) return miss(core, n);
-    put(n, s.match(/^\s*/)[0] + r.t + s.match(/\s*$/)[0], s, r.part);
+    const p = r.low && (n.previousSibling || n.parentElement.previousSibling); // "Markets, <time>Monday, December 28</time>": after a comma "pondelok", not "Pondelok"
+    put(n, s.match(/^\s*/)[0] + (p && p.nodeType === 3 && /,\s*$/.test(p.data) ? r.low : r.t) + s.match(/\s*$/)[0], s, r.part);
   }
   function put(n, v, src, part) { SRC.set(n, src); OUT.set(n, v); part ? PART.add(n) : PART.delete(n); if (n.data !== v) n.data = v; }
   const inner = e => { const l = [], w = document.createTreeWalker(e, 4); while (w.nextNode()) if (w.currentNode.data.trim()) l.push(w.currentNode); return l; };
@@ -86,7 +87,7 @@
     const w = document.createTreeWalker(e, 5, n => n.nodeType === 3 ? 1 : n.matches(SKIP) || held.has(n) ? 2 : 3), l = []; while (w.nextNode()) l.push(w.currentNode); l.forEach(text);
   }
   const spot = e => { const p = []; for (let x = e; x && x !== document.body && p.length < 3; x = x.parentElement) p.unshift(x.tagName.toLowerCase() + (x.id ? '#' + x.id : x.classList[0] ? '.' + x.classList[0] : '')); return p.join('>'); };
-  function miss(s, n) { const e = n.parentElement; if (missing) missing.push(['text', s, spot(e)]); if (words(s) > 1 && e && e.closest('main,dialog,title') && (!e.closest('.pick,.chip') || e.closest('#follow'))) ask(s); }
+  function miss(s, n) { const e = n.parentElement; if (missing) missing.push(['text', s, spot(e)]); if ((words(s) > 1 || e && e.closest('.figs')) && e && e.closest('main,dialog,title') && (!e.closest('.pick,.chip') || e.closest('#follow'))) ask(s); }
 
   // ---- words the page does not know: our server translates them, but only texts of our own news and pages
   let timer = 0, busy = 0; const PROSE = '.art p,.art li,.legal p,.legal li', live = /^\/api\/(?:top|feed|story|story-why|coming|five|articles|fed|brief|why|day)\b/;
@@ -102,7 +103,7 @@
     let fresh = 0; for (const k in map) { const s = tidy(k); if (M.get(s) !== map[k]) { M.set(s, map[k]); cache.delete(s); fresh++; } } if (!fresh || root.dataset.tron == null) return;
     for (const n of [...PART]) { if (!n.isConnected) { PART.delete(n); continue; } const s = SRC.get(n); OUT.delete(n); n.data = s; text(n); } for (const x of [...held]) x.isConnected ? 0 : held.delete(x); walk(root);
   }
-  window.TR = { lang, add, norm: s => norm(s)[0], path: p => live.test(p) ? p + (p.includes('?') ? '&' : '?') + 'lang=' + lang : p, say: s => (tr(s) || { t: s }).t, sweep: () => walk(root) };
+  window.TR = { lang, add, norm: s => norm(s)[0], path: p => live.test(p) ? p + (p.includes('?') ? '&' : '?') + 'lang=' + lang : p, say: s => (tr(s) || { t: s }).t, sweep: () => walk(root), orig: e => tidy(inner(e).map(n => OUT.get(n) === n.data ? SRC.get(n) ?? n.data : n.data).join('')) };
 
   // a page that has its own address in this language (html[data-fix]) comes with its words in place; only what the scripts add still needs us
   if (root.dataset.fix) { const w = document.createTreeWalker(root, 4); while (w.nextNode()) OUT.set(w.currentNode, w.currentNode.data); for (const e of document.querySelectorAll('[aria-label],[title],[placeholder],[alt]')) { const o = {}; for (const a of ATTR) if (e.hasAttribute(a)) o[a] = e.getAttribute(a); AT.set(e, o); } }

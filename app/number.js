@@ -33,7 +33,7 @@ function numFmt(L, S) {
   times();
   // ---- countdown to the next result
   const cd = document.getElementById('cd'), two = n => String(n).padStart(2, '0'), days = new Intl.NumberFormat(LL, { style: 'unit', unit: 'day', unitDisplay: 'long' }); let at = N.next ? Date.parse(N.next) : 0;
-  function tick() { if (!cd || !at) return; const ms = at - Date.now(); cd.hidden = ms < -3600e3; if (ms <= 0) { cd.textContent = S.soon; return; } const s = Math.floor(ms / 1e3), d = Math.floor(s / 86400), t = two(Math.floor(s % 86400 / 3600)) + ':' + two(Math.floor(s % 3600 / 60)) + ':' + two(s % 60); cd.textContent = d ? days.format(d) + ' ' + t : t; }
+  function tick() { if (!cd || !at) return; const ms = at - Date.now(); cd.hidden = ms < -3600e3; if (ms <= 0) { cd.textContent = S.soon; return; } const s = Math.floor(ms / 1e3), d = Math.floor(s / 86400), t = two(Math.floor(s % 86400 / 3600)) + ':' + two(Math.floor(s % 3600 / 60)) + ':' + two(s % 60); cd.textContent = d ? days.format(d).replace(/ (?=日)/, '') + ' ' + t : t; }
   if (cd && at) { cd.hidden = false; tick(); setInterval(tick, 1000); }
   // ---- the values of the chart under the finger, the mouse or the arrow keys
   const plot = document.querySelector('.nc .pl');

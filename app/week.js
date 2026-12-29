@@ -10,7 +10,8 @@ function weekHtml(w, h, time, on) {
   // "Wed 8:30 AM ET — Core PCE Price Index m/m (fc 0.2%, prev 0.3%)" → a line with the day and time: the first such day in New York after the text was written
   const moment = (wd, h, m, ap) => { h = Number(h); if (ap) h = h % 12 + (ap === 'P' ? 12 : 0); else if (h < 7) h += 12; for (let i = 0; i < 9; i++) { const d = new Date(Date.parse(w.created_at) + i * 864e5); if (nyDate(d, { weekday: 'short' }) !== wd) continue; const [y, mo, da] = nyDay(d).split('-').map(Number); for (const off of [4, 5]) { const t = new Date(Date.UTC(y, mo - 1, da, h + off, m)); if (Number(t.toLocaleString('en-US', { timeZone: 'America/New_York', hour: 'numeric', hourCycle: 'h23' })) === h && t > new Date(w.created_at)) return t; } } return null; };
   const LONG = { Mon: 'Monday', Tue: 'Tuesday', Wed: 'Wednesday', Thu: 'Thursday', Fri: 'Friday', Sat: 'Saturday', Sun: 'Sunday' };
-  const small = t => t ? `<small>${esc(t.replace(/\bfc\b/, 'expected').replace(/\bprev\b/, 'last time'))}</small>` : '';
+  const full = t => t.replace(/(\d[\d.,]*)([KMBT])\b/g, (x, n, u) => u === 'K' ? Math.round(Number(n.replace(/,/g, '')) * 1e3).toLocaleString('en-US') : `${n} ${{ M: 'million', B: 'billion', T: 'trillion' }[u]}`); // 189K → 189,000, as in the calendar
+  const small = t => t ? `<small>${esc(full(t.replace(/\bfc\b/, 'expected').replace(/\bprev\b/, 'last time')))}</small>` : '';
   const line = s => {
     let m = s.match(/^(\w{3})(?:,? \w{3} \d{1,2})?,? (\d{1,2}):(\d{2})(?: ?([AP])\.?M\.?)? ET\s*[—–-]\s*(.+?)(?:\s*\((.*)\))?$/); const t = m && moment(m[1], m[2], Number(m[3]), m[4]);
     if (t) return `<li><b>${time(t)}</b><span>${esc(numName(m[5]))}${small(m[6])}</span></li>`;
