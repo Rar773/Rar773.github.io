@@ -881,5 +881,16 @@
   "until": "2026-12-29T12:53:29Z",
   "drop": 10896,
   "words": "The source provides only the headline and category"
+ },
+ {
+  "id": "kazakh-btc-1",
+  "until": "2026-12-29T13:32:46Z",
+  "text": "⚡ Kazakhstan starts adding locally mined bitcoin to its state crypto reserve $BTC\n\nPart of the coins from the first state-backed mining project goes into the reserve, the deputy prime minister said today. He did not say how many.",
+  "x": false,
+  "news": {
+   "title": "Kazakhstan starts adding locally mined bitcoin to its state crypto reserve $BTC",
+   "content": "Part of the coins from the first state-backed mining project goes into the reserve, the deputy prime minister said today. He did not say how many.",
+   "high": false
+  }
  }
 ]
