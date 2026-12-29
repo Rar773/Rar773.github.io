@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 06:26:37 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 06:28:01 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>US posts largest trade balance deficit in history</title>
+      <link>https://n.instantnews24.net/n/5756</link>
+      <guid isPermaLink="false">instantnews-5756</guid>
+      <pubDate>Tue, 29 Dec 2026 06:28:01 +0000</pubDate>
+      <category>other</category>
+      <description>US posts largest trade balance deficit in history</description>
+    </item>
     <item>
       <title>Unrecognized losses at the largest US banks are rising again</title>
       <link>https://n.instantnews24.net/n/5755</link>
@@ -416,14 +424,6 @@ Indirect 56.01%</description>
       <pubDate>Mon, 28 Dec 2026 15:24:42 +0000</pubDate>
       <category>crypto</category>
       <description>Crypto Fear and Greed Index: 13/100 = Extreme Fear</description>
-    </item>
-    <item>
-      <title>Fear and Greed Index: 51/100 = Neutral</title>
-      <link>https://n.instantnews24.net/n/5706</link>
-      <guid isPermaLink="false">instantnews-5706</guid>
-      <pubDate>Mon, 28 Dec 2026 15:23:37 +0000</pubDate>
-      <category>other</category>
-      <description>Fear and Greed Index: 51/100 = Neutral</description>
     </item>
   </channel>
 </rss>
