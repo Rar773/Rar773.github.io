@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 07:25:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 08:08:10 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>EUR/USD drops to its weakest level since March 2025</title>
+      <link>https://n.instantnews24.net/n/5761</link>
+      <guid isPermaLink="false">instantnews-5761</guid>
+      <pubDate>Tue, 29 Dec 2026 08:08:10 +0000</pubDate>
+      <category>other</category>
+      <description>EUR/USD drops to its weakest level since March 2025</description>
+    </item>
+    <item>
+      <title>Britain to ban tobacco sales to anyone born on or after January 1, 2009, under a new Tobacco and E-Cigarette Act taking effect January 1, 2027</title>
+      <link>https://n.instantnews24.net/n/5760</link>
+      <guid isPermaLink="false">instantnews-5760</guid>
+      <pubDate>Tue, 29 Dec 2026 08:00:16 +0000</pubDate>
+      <category>other</category>
+      <description>Britain to ban tobacco sales to anyone born on or after January 1, 2009, under a new Tobacco and E-Cigarette Act taking effect January 1, 2027</description>
+    </item>
     <item>
       <title>Russia&#x27;s demands that NATO return to its 1997 borders remain relevant, Foreign Minister Sergey Lavrov said</title>
       <link>https://n.instantnews24.net/n/5759</link>
@@ -408,22 +424,6 @@ Indirect 56.01%</description>
       <pubDate>Mon, 28 Dec 2026 16:31:57 +0000</pubDate>
       <category>markets</category>
       <description>US 2-Year Note High Yield Actual 4.864% (Forecast -, Previous 4.700%)</description>
-    </item>
-    <item>
-      <title>US 6-Month Bill High Yield Actual 4.51% (Forecast -, Previous 4.500%)</title>
-      <link>https://n.instantnews24.net/n/5711</link>
-      <guid isPermaLink="false">instantnews-5711</guid>
-      <pubDate>Mon, 28 Dec 2026 16:31:57 +0000</pubDate>
-      <category>markets</category>
-      <description>US 6-Month Bill High Yield Actual 4.51% (Forecast -, Previous 4.500%)</description>
-    </item>
-    <item>
-      <title>Trump on Cuba: Phase one starts now, but it&#x27;s not the end</title>
-      <link>https://n.instantnews24.net/n/5710</link>
-      <guid isPermaLink="false">instantnews-5710</guid>
-      <pubDate>Mon, 28 Dec 2026 15:35:45 +0000</pubDate>
-      <category>other</category>
-      <description>Trump on Cuba: Phase one starts now, but it&#x27;s not the end</description>
     </item>
   </channel>
 </rss>
