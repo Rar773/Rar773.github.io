@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 08:49:25 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 09:20:21 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>China&#x27;s economic support for Cuba faces a test after recent US actions</title>
+      <link>https://n.instantnews24.net/n/5768</link>
+      <guid isPermaLink="false">instantnews-5768</guid>
+      <pubDate>Tue, 29 Dec 2026 09:20:21 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Trump has earlier boasted that the US successfully pushed China out of Panama and Venezuela.</description>
+    </item>
     <item>
       <title>Platinum jumps 5% to a new local high</title>
       <link>https://n.instantnews24.net/n/5767</link>
@@ -408,14 +416,6 @@ Indirect 61.38%</description>
       <pubDate>Mon, 28 Dec 2026 18:02:33 +0000</pubDate>
       <category>markets</category>
       <description>US 3-Month Bill High Yield Actual 4.365% (Forecast -, Previous 4.345%)</description>
-    </item>
-    <item>
-      <title>US 5-Year Note High Yield Actual 4.888% (Forecast -, Previous 4.719%)</title>
-      <link>https://n.instantnews24.net/n/5718</link>
-      <guid isPermaLink="false">instantnews-5718</guid>
-      <pubDate>Mon, 28 Dec 2026 18:02:33 +0000</pubDate>
-      <category>markets</category>
-      <description>US 5-Year Note High Yield Actual 4.888% (Forecast -, Previous 4.719%)</description>
     </item>
   </channel>
 </rss>
