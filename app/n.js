@@ -250,7 +250,7 @@ async function loadQuotes(list) {
 }
 
 // buttons to follow the tickers and words of a story
-function followHtml(l) { const f = [...new Set(l)].slice(0, 4); return f.length ? `<h2 class="s">Follow this story</h2><div class="chips wrap">${f.map(x => { const p = Picks.parse(x) || x, on = Picks.has(p); return `<button type="button" class="chip" data-p="${esc(p)}" aria-pressed="${on}">${ico(on ? 'check' : 'plus', 17)}${esc(Picks.label(p))}</button>`; }).join('')}</div>` : ''; }
+function followHtml(l) { const name = x => Picks.label(Picks.parse(x) || x).toLowerCase(), f = l.filter((x, i) => l.findIndex(y => name(y) === name(x)) === i).slice(0, 4); return f.length ? `<h2 class="s">Follow this story</h2><div class="chips wrap">${f.map(x => { const p = Picks.parse(x) || x, on = Picks.has(p); return `<button type="button" class="chip" data-p="${esc(p)}" aria-pressed="${on}">${ico(on ? 'check' : 'plus', 17)}${esc(Picks.label(p))}</button>`; }).join('')}</div>` : ''; }
 document.addEventListener('click', e => { const b = e.target.closest && e.target.closest('.chip[data-p]'); if (!b) return; const p = b.dataset.p, on = !Picks.has(p); if (on ? !Picks.add(p) : (Picks.drop(p), false)) return; b.setAttribute('aria-pressed', on); $('svg', b).outerHTML = ico(on ? 'check' : 'plus', 17); toast(on ? Picks.label(p) + ' is on your list.' : Picks.label(p) + ' is off your list.'); });
 document.addEventListener('click', async e => { const b = e.target.closest && e.target.closest('[data-copy]'); if (b) toast(await copy(b.dataset.copy) ? 'Copied.' : 'Could not copy.'); });
 
