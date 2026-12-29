@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 13:05:07 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 13:08:03 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Kazakhstan starts adding locally mined Bitcoin to its state crypto reserve</title>
+      <link>https://n.instantnews24.net/n/5794</link>
+      <guid isPermaLink="false">instantnews-5794</guid>
+      <pubDate>Tue, 29 Dec 2026 13:08:03 +0000</pubDate>
+      <category>crypto</category>
+      <description>Part of the coins from the first state-backed mining project goes into the reserve, the deputy prime minister said today. He did not say how many.</description>
+    </item>
     <item>
       <title>Morning brief: what to know before the opening bell</title>
       <link>https://n.instantnews24.net/n/5793</link>
@@ -407,14 +415,6 @@ A separate law introduces fines for breaching mining regulations, including pena
       <pubDate>Tue, 29 Dec 2026 04:38:13 +0000</pubDate>
       <category>geopolitics</category>
       <description>Some experts caution that the statement is understood differently in Europe and Russia. For Europe, the phrase &quot;sooner or later, dialogue will be necessary&quot; currently means talks will take place only after Russia&#x27;s complete capitulation.</description>
-    </item>
-    <item>
-      <title>One Indian sailor killed in drone strike on Antigua &amp; Barbuda-flagged ship on Dec. 28: India shipping minister</title>
-      <link>https://n.instantnews24.net/n/5742</link>
-      <guid isPermaLink="false">instantnews-5742</guid>
-      <pubDate>Tue, 29 Dec 2026 04:28:18 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>One Indian sailor killed in drone strike on Antigua &amp; Barbuda-flagged ship on Dec. 28: India shipping minister</description>
     </item>
   </channel>
 </rss>
