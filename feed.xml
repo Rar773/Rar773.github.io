@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 06:38:30 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 06:53:03 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Raúl Castro has reportedly given orders that he be killed if the US invades</title>
+      <link>https://n.instantnews24.net/n/5758</link>
+      <guid isPermaLink="false">instantnews-5758</guid>
+      <pubDate>Tue, 29 Dec 2026 06:53:03 +0000</pubDate>
+      <category>other</category>
+      <description>Raúl Castro has reportedly given orders that he be killed if the US invades</description>
+    </item>
     <item>
       <title>Sen. Marco Rubio held secret meeting with Cuban representatives in February</title>
       <link>https://n.instantnews24.net/n/5757</link>
@@ -416,14 +424,6 @@ Indirect 56.01%</description>
       <pubDate>Mon, 28 Dec 2026 15:31:47 +0000</pubDate>
       <category>markets</category>
       <description>Factories in Texas (Fed survey): −1.9</description>
-    </item>
-    <item>
-      <title>Trump: Haven&#x27;t seen activity at Iran&#x27;s Pickaxe Mountain</title>
-      <link>https://n.instantnews24.net/n/5708</link>
-      <guid isPermaLink="false">instantnews-5708</guid>
-      <pubDate>Mon, 28 Dec 2026 15:30:23 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Trump: Haven&#x27;t seen activity at Iran&#x27;s Pickaxe Mountain</description>
     </item>
   </channel>
 </rss>

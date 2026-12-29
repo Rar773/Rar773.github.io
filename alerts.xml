@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 05:15:33 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 06:53:03 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Raúl Castro has reportedly given orders that he be killed if the US invades</title>
+      <link>https://n.instantnews24.net/n/5758</link>
+      <guid isPermaLink="false">instantnews-5758</guid>
+      <pubDate>Tue, 29 Dec 2026 06:53:03 +0000</pubDate>
+      <category>other</category>
+      <description>Raúl Castro has reportedly given orders that he be killed if the US invades</description>
+    </item>
     <item>
       <title>🚨 Trump Media shares fall 10% after US military actions in Cuba</title>
       <link>https://n.instantnews24.net/n/5748</link>
@@ -243,14 +251,6 @@ Bears, citing new historical negative phenomena, say this could be only the begi
       <pubDate>Sat, 19 Dec 2026 15:53:01 +0000</pubDate>
       <category>geopolitics</category>
       <description>Iran&#x27;s Revolutionary Guards navy: four tankers ablaze after explosions in Strait of Hormuz since Saturday morning</description>
-    </item>
-    <item>
-      <title>🚨 Zelensky says US envoy Witkoff will raise with Moscow the prospect of a continuous ceasefire running from December 24 to January 8</title>
-      <link>https://n.instantnews24.net/n/4806</link>
-      <guid isPermaLink="false">instantnews-4806</guid>
-      <pubDate>Fri, 18 Dec 2026 14:37:04 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Zelensky says US envoy Witkoff will raise with Moscow the prospect of a continuous ceasefire running from December 24 to January 8</description>
     </item>
   </channel>
 </rss>
