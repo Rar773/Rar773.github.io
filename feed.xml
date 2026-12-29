@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 17:01:45 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 17:42:39 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Judge rules CFTC likely broke the law in approving US stock perpetuals, orders firms offering them in the US to stop trading</title>
+      <link>https://n.instantnews24.net/n/5828</link>
+      <guid isPermaLink="false">instantnews-5828</guid>
+      <pubDate>Tue, 29 Dec 2026 17:42:39 +0000</pubDate>
+      <category>markets</category>
+      <description>Judge rules CFTC likely broke the law in approving US stock perpetuals, orders firms offering them in the US to stop trading</description>
+    </item>
     <item>
       <title>Nvidia chip customers increasingly willing to discuss Google and Advanced Micro Devices as alternatives</title>
       <link>https://n.instantnews24.net/n/5827</link>
@@ -408,14 +416,6 @@ Oil $79.89 (+0.0%) · Gold $3,601 · 10Y 5.04% · BTC $48,272 (−1.4%)
       <pubDate>Tue, 29 Dec 2026 11:03:21 +0000</pubDate>
       <category>other</category>
       <description>Brazil Dec. IGP-M price index climbs 0.43% m/m; est. 0.37%</description>
-    </item>
-    <item>
-      <title>Senate summons Secretary of State Marco Rubio to testify on Cuba-related issues</title>
-      <link>https://n.instantnews24.net/n/5774</link>
-      <guid isPermaLink="false">instantnews-5774</guid>
-      <pubDate>Tue, 29 Dec 2026 10:59:28 +0000</pubDate>
-      <category>other</category>
-      <description>Senate summons Secretary of State Marco Rubio to testify on Cuba-related issues</description>
     </item>
   </channel>
 </rss>
