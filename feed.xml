@@ -6,9 +6,31 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 12:54:20 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 13:05:07 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Morning brief: what to know before the opening bell</title>
+      <link>https://n.instantnews24.net/n/5793</link>
+      <guid isPermaLink="false">instantnews-5793</guid>
+      <pubDate>Tue, 29 Dec 2026 13:05:07 +0000</pubDate>
+      <category>markets</category>
+      <description>Futures: NQ −0.2% · S&amp;P −0.1%
+Oil $79.89 (+0.0%) · Gold $3,601 · 10Y 5.04% · BTC $48,272 (−1.4%)
+📅 No major US data today
+📰 Overnight:
+1️⃣ Tanker hit by projectile near Strait of Hormuz - supply-risk fears could push oil and energy stocks up, while pressuring airlines and broader US equities.
+2️⃣ U.S. military actions in Cuba - rising geopolitical risk could weigh on US stocks and lift safe havens; Trump Media shares already fell 10%.
+3️⃣ China to direct central state-owned enterprises to step up buybacks - supportive for Chinese equities, potentially lifting US-listed China names such as Alibaba and Baidu.</description>
+    </item>
+    <item>
+      <title>UK maritime agency gets report of an incident in Hormuz on December 28th</title>
+      <link>https://n.instantnews24.net/n/5792</link>
+      <guid isPermaLink="false">instantnews-5792</guid>
+      <pubDate>Tue, 29 Dec 2026 12:58:52 +0000</pubDate>
+      <category>other</category>
+      <description>UK maritime agency gets report of an incident in Hormuz on December 28th</description>
+    </item>
     <item>
       <title>US has no current plans to take control of Cuba using a Venezuela-style approach</title>
       <link>https://n.instantnews24.net/n/5791</link>
@@ -393,22 +415,6 @@ A separate law introduces fines for breaching mining regulations, including pena
       <pubDate>Tue, 29 Dec 2026 04:28:18 +0000</pubDate>
       <category>geopolitics</category>
       <description>One Indian sailor killed in drone strike on Antigua &amp; Barbuda-flagged ship on Dec. 28: India shipping minister</description>
-    </item>
-    <item>
-      <title>Former Israeli PM Benjamin Netanyahu refuses to leave official residence, citing home renovations</title>
-      <link>https://n.instantnews24.net/n/5741</link>
-      <guid isPermaLink="false">instantnews-5741</guid>
-      <pubDate>Tue, 29 Dec 2026 04:28:03 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Former Israeli PM Benjamin Netanyahu refuses to leave official residence, citing home renovations</description>
-    </item>
-    <item>
-      <title>BTC nears cyclical bottom, still tracking price movements between halvings in previous cycles, historical data shows</title>
-      <link>https://n.instantnews24.net/n/5740</link>
-      <guid isPermaLink="false">instantnews-5740</guid>
-      <pubDate>Tue, 29 Dec 2026 04:21:06 +0000</pubDate>
-      <category>crypto</category>
-      <description>Experts caution this is not definitive due to alarming &quot;macro signals&quot; never seen before.</description>
     </item>
   </channel>
 </rss>
