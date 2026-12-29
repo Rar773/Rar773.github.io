@@ -6,25 +6,9 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 11:34:53 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 11:28:26 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
-    <item>
-      <title>Citi has lowered its 12-month forecast for BTC to $72,600 from the previous estimate of $99,500</title>
-      <link>https://n.instantnews24.net/n/5787</link>
-      <guid isPermaLink="false">instantnews-5787</guid>
-      <pubDate>Tue, 29 Dec 2026 11:34:53 +0000</pubDate>
-      <category>markets</category>
-      <description>Citi has lowered its 12-month forecast for BTC to $72,600 from the previous estimate of $99,500</description>
-    </item>
-    <item>
-      <title>KAMAZ exports rose 20% in the first nine months of 2026, the company&#x27;s general director said</title>
-      <link>https://n.instantnews24.net/n/5786</link>
-      <guid isPermaLink="false">instantnews-5786</guid>
-      <pubDate>Tue, 29 Dec 2026 11:28:27 +0000</pubDate>
-      <category>other</category>
-      <description>KAMAZ exports rose 20% in the first nine months of 2026, the company&#x27;s general director said</description>
-    </item>
     <item>
       <title>Shengyi Tech to allocate 6.88 billion yuan for Suzhou factory expansion</title>
       <link>https://n.instantnews24.net/n/5785</link>
@@ -409,6 +393,23 @@ A separate law introduces fines for breaching mining regulations, including pena
       <pubDate>Tue, 29 Dec 2026 04:10:58 +0000</pubDate>
       <category>other</category>
       <description>Iran&#x27;s military reports new explosions involving tankers in the strait.</description>
+    </item>
+    <item>
+      <title>US intelligence does not see Cuban drones as a serious threat</title>
+      <link>https://n.instantnews24.net/n/5737</link>
+      <guid isPermaLink="false">instantnews-5737</guid>
+      <pubDate>Tue, 29 Dec 2026 04:08:53 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Cuba has not produced technically advanced drones. Some current and former U.S. officials question whether Cuba had weapons capable of posing a significant threat or was preparing an attack, stressing that U.S. intelligence lacked convincing evidence of an immediate threat from Havana.
+Cuban President Miguel Díaz-Canel said Washington&#x27;s actions will not force Havana into concessions.</description>
+    </item>
+    <item>
+      <title>Italo-Japanese auto parts supplier Marelli: US bankruptcy court confirms chapter 11 restructuring plan</title>
+      <link>https://n.instantnews24.net/n/5736</link>
+      <guid isPermaLink="false">instantnews-5736</guid>
+      <pubDate>Tue, 29 Dec 2026 02:01:25 +0000</pubDate>
+      <category>other</category>
+      <description>Italo-Japanese auto parts supplier Marelli: US bankruptcy court confirms chapter 11 restructuring plan</description>
     </item>
   </channel>
 </rss>
