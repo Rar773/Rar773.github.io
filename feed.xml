@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 23:53:13 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 00:20:39 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>China PBOC likely to set yuan midpoint at 6.6821 per dollar: estimate</title>
+      <link>https://n.instantnews24.net/n/5732</link>
+      <guid isPermaLink="false">instantnews-5732</guid>
+      <pubDate>Tue, 29 Dec 2026 00:20:39 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China PBOC likely to set yuan midpoint at 6.6821 per dollar: estimate</description>
+    </item>
     <item>
       <title>American Airlines suspends flights to Cuba through January 1 amid US military strikes</title>
       <link>https://n.instantnews24.net/n/5731</link>
@@ -419,20 +427,6 @@ Nasdaq futures −0.8% · S&amp;P futures −0.5%</description>
       <pubDate>Mon, 28 Dec 2026 13:06:44 +0000</pubDate>
       <category>energy</category>
       <description>Stocks of Crude oil in the US Strategic Petroleum Reserve fell to 255.7 mln barrels last week, the lowest level on record.</description>
-    </item>
-    <item>
-      <title>☀️ PRE-MARKET BRIEF — Mon, Dec 28</title>
-      <link>https://n.instantnews24.net/n/5682</link>
-      <guid isPermaLink="false">instantnews-5682</guid>
-      <pubDate>Mon, 28 Dec 2026 13:05:17 +0000</pubDate>
-      <category>markets</category>
-      <description>Futures: NQ −1.0% · S&amp;P −0.6%
-Oil $80.88 (−0.1%) · Gold $3,609 · 10Y 5.03% · BTC $48,296 (−1.9%)
-📅 No major US data today
-📰 Overnight:
-1️⃣ US airstrikes on Cuba missile and drone sites - geopolitical shock favors risk-off trading, pressuring US stocks broadly; Bitcoin already slipped below $48,000 after the announcement.
-2️⃣ Tanker hit by projectile in Strait of Hormuz - threatens a key oil shipping route, pointing crude and energy shares up, airlines and broader stocks down.
-3️⃣ OpenAI revenue growth slows, GPU rental prices begin falling - AI demand worries weigh on AI stocks; CRWV and NBIS each fell 5%, Nvidia 3%.</description>
     </item>
   </channel>
 </rss>
