@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 15:54:32 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 16:22:24 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>US lawmakers have passed a bill eliminating taxes on BTC network transaction fees that do not exceed $10</title>
+      <link>https://n.instantnews24.net/n/5825</link>
+      <guid isPermaLink="false">instantnews-5825</guid>
+      <pubDate>Tue, 29 Dec 2026 16:22:24 +0000</pubDate>
+      <category>crypto</category>
+      <description>US lawmakers have passed a bill eliminating taxes on BTC network transaction fees that do not exceed $10</description>
+    </item>
     <item>
       <title>Trump is still weighing combat ops in Iran in the next few weeks</title>
       <link>https://n.instantnews24.net/n/5824</link>
@@ -408,14 +416,6 @@ Oil $79.89 (+0.0%) · Gold $3,601 · 10Y 5.04% · BTC $48,272 (−1.4%)
       <pubDate>Tue, 29 Dec 2026 10:59:28 +0000</pubDate>
       <category>other</category>
       <description>Senate summons Secretary of State Marco Rubio to testify on Cuba-related issues</description>
-    </item>
-    <item>
-      <title>Suspected hack at Brazilian crypto exchange Brasil Bitcoin, over $4 million moved out</title>
-      <link>https://n.instantnews24.net/n/5773</link>
-      <guid isPermaLink="false">instantnews-5773</guid>
-      <pubDate>Tue, 29 Dec 2026 10:50:08 +0000</pubDate>
-      <category>crypto</category>
-      <description>Suspected hack at Brazilian crypto exchange Brasil Bitcoin, over $4 million moved out</description>
     </item>
   </channel>
 </rss>
