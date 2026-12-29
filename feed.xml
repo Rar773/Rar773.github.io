@@ -6,9 +6,31 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 17:55:18 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 18:03:29 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>US 7-Year Note Auction</title>
+      <link>https://n.instantnews24.net/n/5832</link>
+      <guid isPermaLink="false">instantnews-5832</guid>
+      <pubDate>Tue, 29 Dec 2026 18:03:29 +0000</pubDate>
+      <category>markets</category>
+      <description>High yield 4.985%, 1.5bp tail (WI 4.970%)
+Bid-to-cover 2.30
+Sells $44B
+Awarded at high 88.76%
+Primary dealers 15.46%
+Direct 34.01%
+Indirect 50.53%</description>
+    </item>
+    <item>
+      <title>US 7-Year High Yield Actual 4.985% (Forecast -, Previous 4.708%)</title>
+      <link>https://n.instantnews24.net/n/5831</link>
+      <guid isPermaLink="false">instantnews-5831</guid>
+      <pubDate>Tue, 29 Dec 2026 18:02:27 +0000</pubDate>
+      <category>markets</category>
+      <description>US 7-Year High Yield Actual 4.985% (Forecast -, Previous 4.708%)</description>
+    </item>
     <item>
       <title>Unless China approves the appointment of consul general in Chongqing, no approval for successor to consul general in Osaka</title>
       <link>https://n.instantnews24.net/n/5830</link>
@@ -400,22 +422,6 @@ Oil $79.89 (+0.0%) · Gold $3,601 · 10Y 5.04% · BTC $48,272 (−1.4%)
       <pubDate>Tue, 29 Dec 2026 11:11:10 +0000</pubDate>
       <category>geopolitics</category>
       <description>Polish Premier Tusk addresses audience in Warsaw</description>
-    </item>
-    <item>
-      <title>Poland to provide evidence of drone incident to Russia: Tusk</title>
-      <link>https://n.instantnews24.net/n/5778</link>
-      <guid isPermaLink="false">instantnews-5778</guid>
-      <pubDate>Tue, 29 Dec 2026 11:10:48 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Poland to provide evidence of drone incident to Russia: Tusk</description>
-    </item>
-    <item>
-      <title>Tusk: drone that crashed in Poland was Russian</title>
-      <link>https://n.instantnews24.net/n/5777</link>
-      <guid isPermaLink="false">instantnews-5777</guid>
-      <pubDate>Tue, 29 Dec 2026 11:10:09 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Tusk: drone that crashed in Poland was Russian</description>
     </item>
   </channel>
 </rss>
