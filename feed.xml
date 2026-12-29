@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 19:13:19 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 19:31:19 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>US (WTI) crude settles at $78.93 a barrel, down 96 cents, 1.20%</title>
+      <link>https://n.instantnews24.net/n/5836</link>
+      <guid isPermaLink="false">instantnews-5836</guid>
+      <pubDate>Tue, 29 Dec 2026 19:31:19 +0000</pubDate>
+      <category>energy</category>
+      <description>US (WTI) crude settles at $78.93 a barrel, down 96 cents, 1.20%</description>
+    </item>
     <item>
       <title>FBI investigates theft of Google’s state-of-the-art AI model</title>
       <link>https://n.instantnews24.net/n/5835</link>
@@ -414,14 +422,6 @@ Oil $79.89 (+0.0%) · Gold $3,601 · 10Y 5.04% · BTC $48,272 (−1.4%)
       <pubDate>Tue, 29 Dec 2026 11:22:11 +0000</pubDate>
       <category>markets</category>
       <description>RBI: full auction result of state government securities</description>
-    </item>
-    <item>
-      <title>Diaz-Canel holds phone call with Sheinbaum</title>
-      <link>https://n.instantnews24.net/n/5782</link>
-      <guid isPermaLink="false">instantnews-5782</guid>
-      <pubDate>Tue, 29 Dec 2026 11:19:56 +0000</pubDate>
-      <category>other</category>
-      <description>Diaz-Canel holds phone call with Sheinbaum</description>
     </item>
   </channel>
 </rss>
