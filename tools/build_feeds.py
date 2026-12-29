@@ -18,11 +18,18 @@ def dt(iso):
     return datetime.datetime.fromisoformat(iso.replace("Z", "+00:00"))
 
 
+PLAIN = {}
+
+
 def rss(rows, path, title, desc):
     items = []
     for r in rows:
-        h = re.sub(r"\s+", " ", r["headline"]).strip()
+        raw = re.sub(r"\s+", " ", r["headline"]).strip()
+        # the headline as the website shows it (29 Dec 2026): no capitals, no $BTC at the end; an older one that the website no longer lists only loses its symbols
+        h = PLAIN.get(r["id"]) or re.sub(r"(?:\s*\$[A-Z]{1,5})+\s*\.?$|(?<!\.)\.$", "", raw).strip()
         body = "\n".join(l for l in (r.get("content") or "").split("\n") if l.strip())[:1200]
+        if body == raw or body.isupper():
+            body = h
         link = f"{SHARE}/n/{r['id']}"
         items.append(f"""    <item>
       <title>{esc(("🚨 " if r.get("high_alert") else "") + h)}</title>
@@ -95,6 +102,11 @@ def ics(events):
 
 def main():
     changed = []
+    for f in ("all", "big"):
+        try:
+            PLAIN.update({x["id"]: x["title"] for x in bd.get(f"/api/feed?limit=60&f={f}")})
+        except Exception as e:
+            print("plain headlines skipped:", e)
     news = bd.get("/api/news?limit=50")
     bd.write("feed.xml", rss(news, "feed.xml", "InstantNews — Breaking Financial News", "Market-moving headlines, US economic data and HIGH ALERTs within seconds."), changed)
     alerts = bd.get("/api/news?alert=1&limit=30")
