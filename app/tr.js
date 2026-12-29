@@ -88,7 +88,7 @@
     const w = document.createTreeWalker(e, 5, n => n.nodeType === 3 ? 1 : n.matches(SKIP) || held.has(n) ? 2 : 3), l = []; while (w.nextNode()) l.push(w.currentNode); l.forEach(text);
   }
   const spot = e => { const p = []; for (let x = e; x && x !== document.body && p.length < 3; x = x.parentElement) p.unshift(x.tagName.toLowerCase() + (x.id ? '#' + x.id : x.classList[0] ? '.' + x.classList[0] : '')); return p.join('>'); };
-  function miss(s, n) { const e = n.parentElement; if (missing) missing.push(['text', s, spot(e)]); if ((words(s) > 1 || e && e.closest('.figs')) && e && e.closest('main,dialog,title') && (!e.closest('.pick,.chip') || e.closest('#follow'))) ask(s); }
+  function miss(s, n) { const e = n.parentElement; if (e && e.localName === 'title' && /\/data\//.test(location.pathname)) return; if (missing) missing.push(['text', s, spot(e)]); if ((words(s) > 1 || e && e.closest('.figs')) && e && e.closest('main,dialog,title') && (!e.closest('.pick,.chip') || e.closest('#follow'))) ask(s); }
 
   // ---- words the page does not know: our server translates them, but only texts of our own news and pages
   let timer = 0, busy = 0; const PROSE = '.art p,.art li,.legal p,.legal li', live = /^\/api\/(?:top|feed|story|story-why|coming|five|articles|fed|brief|why|day)\b/;
