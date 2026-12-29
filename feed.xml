@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 05:21:06 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 05:30:49 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Copper stocks across China&#x27;s major markets have dropped more than fourfold in the past year</title>
+      <link>https://n.instantnews24.net/n/5751</link>
+      <guid isPermaLink="false">instantnews-5751</guid>
+      <pubDate>Tue, 29 Dec 2026 05:30:49 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Copper stocks across China&#x27;s major markets have dropped more than fourfold in the past year</description>
+    </item>
     <item>
       <title>Kremlin spokesperson Dmitry Peskov says Russian President Vladimir Putin will give his traditional New Year&#x27;s address to the nation from the Kremlin</title>
       <link>https://n.instantnews24.net/n/5750</link>
@@ -416,14 +424,6 @@ Indirect 56.01%</description>
       <pubDate>Mon, 28 Dec 2026 15:00:21 +0000</pubDate>
       <category>geopolitics</category>
       <description>Trump: Iran is in final period</description>
-    </item>
-    <item>
-      <title>Trump on Cuba: Willing to talk to them for a short while</title>
-      <link>https://n.instantnews24.net/n/5701</link>
-      <guid isPermaLink="false">instantnews-5701</guid>
-      <pubDate>Mon, 28 Dec 2026 14:59:40 +0000</pubDate>
-      <category>other</category>
-      <description>Trump on Cuba: Willing to talk to them for a short while</description>
     </item>
   </channel>
 </rss>
