@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 15:07:45 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 15:20:17 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Manchester United explores bringing in Elon Musk as a potential future investor within a broader investment consortium</title>
+      <link>https://n.instantnews24.net/n/5816</link>
+      <guid isPermaLink="false">instantnews-5816</guid>
+      <pubDate>Tue, 29 Dec 2026 15:20:17 +0000</pubDate>
+      <category>other</category>
+      <description>The club&#x27;s shares rose 2% following the news.</description>
+    </item>
+    <item>
+      <title>Crypto Fear and Greed Index: 12/100 = Extreme Fear</title>
+      <link>https://n.instantnews24.net/n/5815</link>
+      <guid isPermaLink="false">instantnews-5815</guid>
+      <pubDate>Tue, 29 Dec 2026 15:18:57 +0000</pubDate>
+      <category>crypto</category>
+      <description>Crypto Fear and Greed Index: 12/100 = Extreme Fear</description>
+    </item>
+    <item>
+      <title>Fear and Greed Index: 52/100 = Neutral</title>
+      <link>https://n.instantnews24.net/n/5814</link>
+      <guid isPermaLink="false">instantnews-5814</guid>
+      <pubDate>Tue, 29 Dec 2026 15:18:56 +0000</pubDate>
+      <category>other</category>
+      <description>Fear and Greed Index: 52/100 = Neutral</description>
+    </item>
     <item>
       <title>Italy drops planned EU AI data center bid on demand concerns</title>
       <link>https://n.instantnews24.net/n/5813</link>
@@ -392,30 +416,6 @@ Oil $79.89 (+0.0%) · Gold $3,601 · 10Y 5.04% · BTC $48,272 (−1.4%)
       <pubDate>Tue, 29 Dec 2026 08:35:01 +0000</pubDate>
       <category>other</category>
       <description>Standard Chartered forecasts gold averaging $4,500 in the first quarter of 2027</description>
-    </item>
-    <item>
-      <title>Put-call ratio in US stock options falls to new six-year lows as optimism keeps rising</title>
-      <link>https://n.instantnews24.net/n/5764</link>
-      <guid isPermaLink="false">instantnews-5764</guid>
-      <pubDate>Tue, 29 Dec 2026 08:29:55 +0000</pubDate>
-      <category>markets</category>
-      <description>Put-call ratio in US stock options falls to new six-year lows as optimism keeps rising</description>
-    </item>
-    <item>
-      <title>UK Foreign Secretary: UK not going to be involved in military action vs Cuba</title>
-      <link>https://n.instantnews24.net/n/5763</link>
-      <guid isPermaLink="false">instantnews-5763</guid>
-      <pubDate>Tue, 29 Dec 2026 08:27:31 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>UK Foreign Secretary: UK not going to be involved in military action vs Cuba</description>
-    </item>
-    <item>
-      <title>European stocks rally on year-end liquidity</title>
-      <link>https://n.instantnews24.net/n/5762</link>
-      <guid isPermaLink="false">instantnews-5762</guid>
-      <pubDate>Tue, 29 Dec 2026 08:27:20 +0000</pubDate>
-      <category>markets</category>
-      <description>European stocks rally on year-end liquidity</description>
     </item>
   </channel>
 </rss>
