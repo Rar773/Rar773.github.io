@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 04:38:13 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:46:29 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Financial gurus often leave followers worse off instead of helping them earn</title>
+      <link>https://n.instantnews24.net/n/5744</link>
+      <guid isPermaLink="false">instantnews-5744</guid>
+      <pubDate>Tue, 29 Dec 2026 04:46:29 +0000</pubDate>
+      <category>other</category>
+      <description>Financial gurus often leave followers worse off instead of helping them earn</description>
+    </item>
     <item>
       <title>Lithuanian Prime Minister Skvernelis says Europe will eventually have to hold dialogue with Russia</title>
       <link>https://n.instantnews24.net/n/5743</link>
@@ -415,19 +423,6 @@ Indirect 56.01%</description>
       <pubDate>Mon, 28 Dec 2026 14:00:53 +0000</pubDate>
       <category>other</category>
       <description>UAZ plans to restart vehicle assembly in Cuba</description>
-    </item>
-    <item>
-      <title>Biggest moves before the opening bell</title>
-      <link>https://n.instantnews24.net/n/5694</link>
-      <guid isPermaLink="false">instantnews-5694</guid>
-      <pubDate>Mon, 28 Dec 2026 14:00:48 +0000</pubDate>
-      <category>markets</category>
-      <description>📉 $MU −4.8%
-📉 $SMCI −4.4%
-📉 $CRWV −3.9% — Falls alongside $NBIS as OpenAI revenue growth slows
-📉 $ARM −3.8%
-📉 $MSTR −3.5%
-Nasdaq futures −0.8% · S&amp;P futures −0.5%</description>
     </item>
   </channel>
 </rss>
