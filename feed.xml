@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 09:20:21 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 10:30:48 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 China to direct central state-owned enterprises to step up their stock buybacks</title>
+      <link>https://n.instantnews24.net/n/5771</link>
+      <guid isPermaLink="false">instantnews-5771</guid>
+      <pubDate>Tue, 29 Dec 2026 10:30:48 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China to direct central state-owned enterprises to step up their stock buybacks</description>
+    </item>
+    <item>
+      <title>Azerbaijan&#x27;s Parliament passes bill &quot;On the Market of Crypto Assets&quot; in third reading</title>
+      <link>https://n.instantnews24.net/n/5770</link>
+      <guid isPermaLink="false">instantnews-5770</guid>
+      <pubDate>Tue, 29 Dec 2026 10:28:17 +0000</pubDate>
+      <category>crypto</category>
+      <description>The law creates a single legal framework governing crypto asset circulation and the supervision of related service providers in the country.</description>
+    </item>
+    <item>
+      <title>Putin tells Volodin in meeting that Russia&#x27;s economy and political system are showing resilience</title>
+      <link>https://n.instantnews24.net/n/5769</link>
+      <guid isPermaLink="false">instantnews-5769</guid>
+      <pubDate>Tue, 29 Dec 2026 10:23:43 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Putin tells Volodin in meeting that Russia&#x27;s economy and political system are showing resilience</description>
+    </item>
     <item>
       <title>China&#x27;s economic support for Cuba faces a test after recent US actions</title>
       <link>https://n.instantnews24.net/n/5768</link>
@@ -386,36 +410,6 @@ Cuban President Miguel Díaz-Canel said Washington&#x27;s actions will not force
       <pubDate>Mon, 28 Dec 2026 19:29:07 +0000</pubDate>
       <category>geopolitics</category>
       <description>It could take place as early as Tuesday, but that is not confirmed yet. Cuba has asked for one too. Its president says the country is willing to hold a constructive dialogue with the US, between equals.</description>
-    </item>
-    <item>
-      <title>Cuba&#x27;s Diaz-Canel: Cuba willing to establish constructive dialogue with US</title>
-      <link>https://n.instantnews24.net/n/5721</link>
-      <guid isPermaLink="false">instantnews-5721</guid>
-      <pubDate>Mon, 28 Dec 2026 18:29:16 +0000</pubDate>
-      <category>other</category>
-      <description>Cuba&#x27;s Diaz-Canel: Cuba willing to establish constructive dialogue with US</description>
-    </item>
-    <item>
-      <title>US 5-Year Note Auction</title>
-      <link>https://n.instantnews24.net/n/5720</link>
-      <guid isPermaLink="false">instantnews-5720</guid>
-      <pubDate>Mon, 28 Dec 2026 18:03:35 +0000</pubDate>
-      <category>markets</category>
-      <description>High yield 4.888%, 0.8bp tail (WI 4.880%)
-Bid-to-cover 2.26
-Sells $70B
-Awarded at high 49.19%
-Primary dealers 9.83%
-Direct 28.79%
-Indirect 61.38%</description>
-    </item>
-    <item>
-      <title>US 3-Month Bill High Yield Actual 4.365% (Forecast -, Previous 4.345%)</title>
-      <link>https://n.instantnews24.net/n/5719</link>
-      <guid isPermaLink="false">instantnews-5719</guid>
-      <pubDate>Mon, 28 Dec 2026 18:02:33 +0000</pubDate>
-      <category>markets</category>
-      <description>US 3-Month Bill High Yield Actual 4.365% (Forecast -, Previous 4.345%)</description>
     </item>
   </channel>
 </rss>

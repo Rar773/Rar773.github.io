@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 06:53:03 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 10:30:48 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 China to direct central state-owned enterprises to step up their stock buybacks</title>
+      <link>https://n.instantnews24.net/n/5771</link>
+      <guid isPermaLink="false">instantnews-5771</guid>
+      <pubDate>Tue, 29 Dec 2026 10:30:48 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China to direct central state-owned enterprises to step up their stock buybacks</description>
+    </item>
     <item>
       <title>🚨 Raúl Castro has reportedly given orders that he be killed if the US invades</title>
       <link>https://n.instantnews24.net/n/5758</link>
@@ -243,14 +251,6 @@ Bears, citing new historical negative phenomena, say this could be only the begi
       <pubDate>Sun, 20 Dec 2026 03:05:45 +0000</pubDate>
       <category>other</category>
       <description>US Southcom: operation killed four drug cartel terrorists</description>
-    </item>
-    <item>
-      <title>🚨 Iran&#x27;s Revolutionary Guards navy: four tankers ablaze after explosions in Strait of Hormuz since Saturday morning</title>
-      <link>https://n.instantnews24.net/n/4911</link>
-      <guid isPermaLink="false">instantnews-4911</guid>
-      <pubDate>Sat, 19 Dec 2026 15:53:01 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Iran&#x27;s Revolutionary Guards navy: four tankers ablaze after explosions in Strait of Hormuz since Saturday morning</description>
     </item>
   </channel>
 </rss>
