@@ -6,16 +6,32 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 19:31:22 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 19:43:38 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
     <item>
-      <title>US (WTI) crude settles at $76.36 a barrel, down $2.57, 3.26%</title>
+      <title>Brent crude settles at $87.03 a barrel, down $2.34, 2.62%</title>
+      <link>https://n.instantnews24.net/n/5958</link>
+      <guid isPermaLink="false">instantnews-5958</guid>
+      <pubDate>Wed, 30 Dec 2026 19:43:38 +0000</pubDate>
+      <category>energy</category>
+      <description>Brent crude settles at $87.03 a barrel, down $2.34, 2.62%</description>
+    </item>
+    <item>
+      <title>US Federal Reserve officials warn that cyberattacks could threaten the US economy</title>
+      <link>https://n.instantnews24.net/n/5957</link>
+      <guid isPermaLink="false">instantnews-5957</guid>
+      <pubDate>Wed, 30 Dec 2026 19:36:16 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>US Federal Reserve officials warn that cyberattacks could threaten the US economy</description>
+    </item>
+    <item>
+      <title>NYMEX WTI crude futures settle at $76.36 a barrel, down $2.57, 3.26%</title>
       <link>https://n.instantnews24.net/n/5956</link>
       <guid isPermaLink="false">instantnews-5956</guid>
       <pubDate>Wed, 30 Dec 2026 19:31:22 +0000</pubDate>
       <category>energy</category>
-      <description>US (WTI) crude settles at $76.36 a barrel, down $2.57, 3.26%</description>
+      <description>NYMEX WTI crude futures settle at $76.36 a barrel, down $2.57, 3.26%</description>
     </item>
     <item>
       <title>Fed staff inflation forecast was higher than the one prepared for October meeting; outlook for GDP growth in 2026 and 2027 was a little stronger</title>
@@ -404,22 +420,6 @@ Oil $76.76 (−2.7%) · Gold $3,538 · 10Y 5.06% · BTC $48,585 (+1.1%)
       <pubDate>Wed, 30 Dec 2026 10:30:17 +0000</pubDate>
       <category>geopolitics</category>
       <description>Two killed, six wounded in Ukrainian strike on Russian-held Luhansk region</description>
-    </item>
-    <item>
-      <title>Tsingtao Brew announcement on ongoing related-party deals with Tsingtao Brewery Group, subsidiaries</title>
-      <link>https://n.instantnews24.net/n/5908</link>
-      <guid isPermaLink="false">instantnews-5908</guid>
-      <pubDate>Wed, 30 Dec 2026 10:27:42 +0000</pubDate>
-      <category>other</category>
-      <description>Tsingtao Brew announcement on ongoing related-party deals with Tsingtao Brewery Group, subsidiaries</description>
-    </item>
-    <item>
-      <title>ECB: 174 million euros borrowed through overnight loan facility, 1.85 trillion euros deposited</title>
-      <link>https://n.instantnews24.net/n/5907</link>
-      <guid isPermaLink="false">instantnews-5907</guid>
-      <pubDate>Wed, 30 Dec 2026 10:25:40 +0000</pubDate>
-      <category>fed</category>
-      <description>ECB: 174 million euros borrowed through overnight loan facility, 1.85 trillion euros deposited</description>
     </item>
   </channel>
 </rss>
