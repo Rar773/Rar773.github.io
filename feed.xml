@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 16:24:32 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 17:03:15 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>US Intel assesses that the Cuban regime remains deeply entrenched</title>
+      <link>https://n.instantnews24.net/n/5944</link>
+      <guid isPermaLink="false">instantnews-5944</guid>
+      <pubDate>Wed, 30 Dec 2026 17:03:15 +0000</pubDate>
+      <category>markets</category>
+      <description>US Intel assesses that the Cuban regime remains deeply entrenched</description>
+    </item>
     <item>
       <title>Vitalik Buterin: proposal to shield Ethereum accounts from quantum and AI threats has been &quot;very significantly updated&quot;</title>
       <link>https://n.instantnews24.net/n/5943</link>
@@ -409,14 +417,6 @@ Kering&#x27;s luxury brands include Gucci, Yves Saint Laurent and Balenciaga.</d
       <pubDate>Wed, 30 Dec 2026 08:08:56 +0000</pubDate>
       <category>other</category>
       <description>DASH and ALGO each rose 12%, while NEAR added 7%.</description>
-    </item>
-    <item>
-      <title>Trump: US will keep working to liberate Cuba until it is free 🇨🇺</title>
-      <link>https://n.instantnews24.net/n/5894</link>
-      <guid isPermaLink="false">instantnews-5894</guid>
-      <pubDate>Wed, 30 Dec 2026 07:35:56 +0000</pubDate>
-      <category>other</category>
-      <description>Trump: US will keep working to liberate Cuba until it is free 🇨🇺</description>
     </item>
   </channel>
 </rss>
