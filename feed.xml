@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 21:52:07 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 22:01:37 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>NIST issues guidance on migrating to post-quantum cryptography</title>
+      <link>https://n.instantnews24.net/n/5965</link>
+      <guid isPermaLink="false">instantnews-5965</guid>
+      <pubDate>Wed, 30 Dec 2026 22:01:37 +0000</pubDate>
+      <category>other</category>
+      <description>NIST issues guidance on migrating to post-quantum cryptography</description>
+    </item>
     <item>
       <title>Bitcoin developers release Waystone BIPs adding stronger cryptography options while keeping secp256k1 optional, as uncertainty grows over the curve&#x27;s long-term security</title>
       <link>https://n.instantnews24.net/n/5964</link>
@@ -412,14 +420,6 @@ Oil $76.76 (−2.7%) · Gold $3,538 · 10Y 5.06% · BTC $48,585 (+1.1%)
       <pubDate>Wed, 30 Dec 2026 10:35:49 +0000</pubDate>
       <category>other</category>
       <description>Astra Group&#x27;s major shareholder sells 18.7% stake in the company to a specialized strategist</description>
-    </item>
-    <item>
-      <title>CHJ industry cites current economy, market conditions</title>
-      <link>https://n.instantnews24.net/n/5915</link>
-      <guid isPermaLink="false">instantnews-5915</guid>
-      <pubDate>Wed, 30 Dec 2026 10:35:37 +0000</pubDate>
-      <category>other</category>
-      <description>CHJ industry cites current economy, market conditions</description>
     </item>
   </channel>
 </rss>
