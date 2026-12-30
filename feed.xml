@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 04:04:11 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 04:23:53 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Huawei hits record 1 trillion yuan ($150 billion) in 2026 sales</title>
+      <link>https://n.instantnews24.net/n/5876</link>
+      <guid isPermaLink="false">instantnews-5876</guid>
+      <pubDate>Wed, 30 Dec 2026 04:23:53 +0000</pubDate>
+      <category>other</category>
+      <description>Artificial intelligence (AI) is the main growth driver, and the company plans significant AI investments through 2027.</description>
+    </item>
     <item>
       <title>Microsoft AI CEO expects a &quot;serious loss of control&quot; over AI in 2027, saying a major disaster will force world leaders to pause AI development</title>
       <link>https://n.instantnews24.net/n/5875</link>
@@ -406,14 +414,6 @@ Indirect 50.53%</description>
       <pubDate>Tue, 29 Dec 2026 17:01:45 +0000</pubDate>
       <category>markets</category>
       <description>Nvidia chip customers increasingly willing to discuss Google and Advanced Micro Devices as alternatives</description>
-    </item>
-    <item>
-      <title>Alphabet&#x27;s Google expects to match Nvidia chip production volumes in 2027</title>
-      <link>https://n.instantnews24.net/n/5826</link>
-      <guid isPermaLink="false">instantnews-5826</guid>
-      <pubDate>Tue, 29 Dec 2026 17:01:26 +0000</pubDate>
-      <category>markets</category>
-      <description>Alphabet&#x27;s Google expects to match Nvidia chip production volumes in 2027</description>
     </item>
   </channel>
 </rss>
