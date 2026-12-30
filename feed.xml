@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 20:11:44 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 20:30:34 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Fujitsu plans to invest 300 billion yen in quantum computing over 5 years</title>
+      <link>https://n.instantnews24.net/n/5961</link>
+      <guid isPermaLink="false">instantnews-5961</guid>
+      <pubDate>Wed, 30 Dec 2026 20:30:34 +0000</pubDate>
+      <category>other</category>
+      <description>Fujitsu plans to invest 300 billion yen in quantum computing over 5 years</description>
+    </item>
+    <item>
+      <title>Trump signs bill extending foreign intelligence authority - White House</title>
+      <link>https://n.instantnews24.net/n/5960</link>
+      <guid isPermaLink="false">instantnews-5960</guid>
+      <pubDate>Wed, 30 Dec 2026 20:29:27 +0000</pubDate>
+      <category>other</category>
+      <description>Trump signs bill extending foreign intelligence authority - White House</description>
+    </item>
     <item>
       <title>Trump cabinet-level meeting on Iran today</title>
       <link>https://n.instantnews24.net/n/5959</link>
@@ -404,22 +420,6 @@ Oil $76.76 (−2.7%) · Gold $3,538 · 10Y 5.06% · BTC $48,585 (+1.1%)
       <pubDate>Wed, 30 Dec 2026 10:31:47 +0000</pubDate>
       <category>other</category>
       <description>RBI report: predicts 46 banks’ capital to risk-weighted assets ratio at 15.6% in March 2028 under baseline scenario</description>
-    </item>
-    <item>
-      <title>Hungary sells HUF 70 billion in 10-year bonds; average yield at 5.39%</title>
-      <link>https://n.instantnews24.net/n/5911</link>
-      <guid isPermaLink="false">instantnews-5911</guid>
-      <pubDate>Wed, 30 Dec 2026 10:31:47 +0000</pubDate>
-      <category>markets</category>
-      <description>Hungary sells HUF 70 billion in 10-year bonds; average yield at 5.39%</description>
-    </item>
-    <item>
-      <title>India&#x27;s central bank report: forecasts gross bad loan ratio of 1.6% for 46 banks in March 2028 under baseline scenario</title>
-      <link>https://n.instantnews24.net/n/5910</link>
-      <guid isPermaLink="false">instantnews-5910</guid>
-      <pubDate>Wed, 30 Dec 2026 10:31:23 +0000</pubDate>
-      <category>other</category>
-      <description>India&#x27;s central bank report: forecasts gross bad loan ratio of 1.6% for 46 banks in March 2028 under baseline scenario</description>
     </item>
   </channel>
 </rss>
