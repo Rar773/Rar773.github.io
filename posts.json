@@ -986,5 +986,33 @@
    }
   },
   "reply": "The whole story, in your language: https://n.instantnews24.net/n/5833"
+ },
+ {
+  "id": "jazan-tanker-1",
+  "until": "2026-12-30T09:58:27Z",
+  "text": "🛢️ Tanker hit at a Saudi oil refinery\n\nAn unknown projectile struck a tanker at Saudi Aramco's Jazan refinery early on Wednesday, the British shipping monitor UKMTO says. The crew is safe.\n\n• Hours earlier Yemen's Houthis had called for the evacuation of seven Saudi ports on the Red Sea. Jazan is one of them.\n• The refinery can process 400,000 barrels of oil a day.\n• UKMTO does not say who fired it.\n\nOil fell all the same: Brent was down 1.4% this morning, after US crude stocks rose.",
+  "news": {
+   "title": "Tanker hit at Saudi Aramco's Jazan refinery on the Red Sea early on Wednesday, UKMTO says",
+   "content": "The crew is safe. Hours earlier Yemen's Houthis had called for the evacuation of seven Saudi ports on the Red Sea, Jazan among them. UKMTO does not say who fired the projectile."
+  },
+  "reply": "The whole story, in your language: {story}",
+  "card": {
+   "tag": "December 30",
+   "foot": "Jazan, on the Red Sea, about 4:46 AM local time. Source: UKMTO.",
+   "title": "Tanker hit at a Saudi oil refinery",
+   "box": "What we know",
+   "lines": [
+    "Struck by an unknown projectile",
+    "The crew is safe",
+    "Houthis had warned 7 Saudi ports",
+    "Not known who fired it"
+   ],
+   "side": {
+    "title": "Jazan refinery",
+    "big": "400,000",
+    "tone": "flat",
+    "sub": "barrels of oil a day"
+   }
+  }
  }
 ]
