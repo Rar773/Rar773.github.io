@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 10:46:41 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:04:49 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Analysts say the Russian Ruble faces devaluation, raising concern among economic experts over Russia&#x27;s financial stability</title>
+      <link>https://n.instantnews24.net/n/5918</link>
+      <guid isPermaLink="false">instantnews-5918</guid>
+      <pubDate>Wed, 30 Dec 2026 11:04:49 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Analysts say the Russian Ruble faces devaluation, raising concern among economic experts over Russia&#x27;s financial stability</description>
+    </item>
     <item>
       <title>Kremlin&#x27;s Peskov says Putin may have a phone call Wednesday evening</title>
       <link>https://n.instantnews24.net/n/5917</link>
@@ -401,14 +409,6 @@ Kering&#x27;s luxury brands include Gucci, Yves Saint Laurent and Balenciaga.</d
       <pubDate>Wed, 30 Dec 2026 02:44:55 +0000</pubDate>
       <category>geopolitics</category>
       <description>China state planner: initial batch of 2027 equipment upgrade project lists and funds for consumer goods trade-in program released</description>
-    </item>
-    <item>
-      <title>Oracle&#x27;s loan comes from Broadcom, OpenAI&#x27;s partner in developing AI chip Jalapeno</title>
-      <link>https://n.instantnews24.net/n/5868</link>
-      <guid isPermaLink="false">instantnews-5868</guid>
-      <pubDate>Wed, 30 Dec 2026 02:41:54 +0000</pubDate>
-      <category>markets</category>
-      <description>Oracle&#x27;s loan comes from Broadcom, OpenAI&#x27;s partner in developing AI chip Jalapeno</description>
     </item>
   </channel>
 </rss>
