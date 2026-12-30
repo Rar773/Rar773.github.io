@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 14:45:17 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 15:09:18 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Kremlin: US envoy Witkoff and Kushner will work to organise a new round of talks in Abu Dhabi as early as January</title>
+      <link>https://n.instantnews24.net/n/5934</link>
+      <guid isPermaLink="false">instantnews-5934</guid>
+      <pubDate>Wed, 30 Dec 2026 15:09:18 +0000</pubDate>
+      <category>other</category>
+      <description>Kremlin: US envoy Witkoff and Kushner will work to organise a new round of talks in Abu Dhabi as early as January</description>
+    </item>
+    <item>
+      <title>Kremlin: Russia&#x27;s aim is not a short-term ceasefire, but a comprehensive settlement</title>
+      <link>https://n.instantnews24.net/n/5933</link>
+      <guid isPermaLink="false">instantnews-5933</guid>
+      <pubDate>Wed, 30 Dec 2026 15:08:57 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Kremlin: Russia&#x27;s aim is not a short-term ceasefire, but a comprehensive settlement</description>
+    </item>
+    <item>
+      <title>US restaurant bankruptcies reach record high in 2026</title>
+      <link>https://n.instantnews24.net/n/5932</link>
+      <guid isPermaLink="false">instantnews-5932</guid>
+      <pubDate>Wed, 30 Dec 2026 15:04:57 +0000</pubDate>
+      <category>other</category>
+      <description>US restaurant bankruptcies reach record high in 2026</description>
+    </item>
     <item>
       <title>Companies around Chicago (PMI): 53.9</title>
       <link>https://n.instantnews24.net/n/5931</link>
@@ -392,30 +416,6 @@ Kering&#x27;s luxury brands include Gucci, Yves Saint Laurent and Balenciaga.</d
       <pubDate>Wed, 30 Dec 2026 05:38:46 +0000</pubDate>
       <category>fed</category>
       <description>The DXY is nearing critical levels.</description>
-    </item>
-    <item>
-      <title>21Shares to close its DOGE, ETH and SOL ETFs, sharply cutting its US crypto ETF lineup on weak demand</title>
-      <link>https://n.instantnews24.net/n/5884</link>
-      <guid isPermaLink="false">instantnews-5884</guid>
-      <pubDate>Wed, 30 Dec 2026 05:35:34 +0000</pubDate>
-      <category>crypto</category>
-      <description>21Shares to close its DOGE, ETH and SOL ETFs, sharply cutting its US crypto ETF lineup on weak demand</description>
-    </item>
-    <item>
-      <title>🚨 Iran says four tankers have hit mines in eastern Hormuz since last night</title>
-      <link>https://n.instantnews24.net/n/5883</link>
-      <guid isPermaLink="false">instantnews-5883</guid>
-      <pubDate>Wed, 30 Dec 2026 05:33:33 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Iran says four tankers have hit mines in eastern Hormuz since last night</description>
-    </item>
-    <item>
-      <title>Brent crude drops below $86 for the first time since December 16</title>
-      <link>https://n.instantnews24.net/n/5882</link>
-      <guid isPermaLink="false">instantnews-5882</guid>
-      <pubDate>Wed, 30 Dec 2026 05:30:24 +0000</pubDate>
-      <category>energy</category>
-      <description>Brent crude drops below $86 for the first time since December 16</description>
     </item>
   </channel>
 </rss>
