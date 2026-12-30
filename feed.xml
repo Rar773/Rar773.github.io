@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 15:18:37 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 15:30:17 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>US crude oil stocks in a week: +4.96 million barrels</title>
+      <link>https://n.instantnews24.net/n/5939</link>
+      <guid isPermaLink="false">instantnews-5939</guid>
+      <pubDate>Wed, 30 Dec 2026 15:30:17 +0000</pubDate>
+      <category>markets</category>
+      <description>US crude oil stocks in a week: +4.96 million barrels</description>
+    </item>
+    <item>
+      <title>EIA Distillate Inventories Actual 4.383M (Forecast 2M, Previous 1.661M)</title>
+      <link>https://n.instantnews24.net/n/5938</link>
+      <guid isPermaLink="false">instantnews-5938</guid>
+      <pubDate>Wed, 30 Dec 2026 15:30:17 +0000</pubDate>
+      <category>markets</category>
+      <description>EIA Distillate Inventories Actual 4.383M (Forecast 2M, Previous 1.661M)</description>
+    </item>
+    <item>
+      <title>EIA Gasoline Inventories Actual -0.463M (Forecast 2M, Previous 0.877M)</title>
+      <link>https://n.instantnews24.net/n/5937</link>
+      <guid isPermaLink="false">instantnews-5937</guid>
+      <pubDate>Wed, 30 Dec 2026 15:30:17 +0000</pubDate>
+      <category>markets</category>
+      <description>EIA Gasoline Inventories Actual -0.463M (Forecast 2M, Previous 0.877M)</description>
+    </item>
     <item>
       <title>Crypto Fear and Greed Index: 10/100 = Extreme Fear</title>
       <link>https://n.instantnews24.net/n/5936</link>
@@ -392,30 +416,6 @@ Kering&#x27;s luxury brands include Gucci, Yves Saint Laurent and Balenciaga.</d
       <pubDate>Wed, 30 Dec 2026 06:40:21 +0000</pubDate>
       <category>other</category>
       <description>Japan&#x27;s PM Takaichi: Important to bring out Japanese economy&#x27;s potential</description>
-    </item>
-    <item>
-      <title>Physical gold-backed stablecoins emerge as new source of gold demand</title>
-      <link>https://n.instantnews24.net/n/5889</link>
-      <guid isPermaLink="false">instantnews-5889</guid>
-      <pubDate>Wed, 30 Dec 2026 06:35:41 +0000</pubDate>
-      <category>crypto</category>
-      <description>Issuers of &quot;golden stablecoins&quot; had significantly stepped up their gold purchases by 2026 in response to the growing stablecoin market.</description>
-    </item>
-    <item>
-      <title>South Korea&#x27;s antitrust regulator blocks Naver&#x27;s $11 billion acquisition of Upbit operator Dunamu</title>
-      <link>https://n.instantnews24.net/n/5888</link>
-      <guid isPermaLink="false">instantnews-5888</guid>
-      <pubDate>Wed, 30 Dec 2026 06:26:16 +0000</pubDate>
-      <category>other</category>
-      <description>South Korea&#x27;s antitrust regulator blocks Naver&#x27;s $11 billion acquisition of Upbit operator Dunamu</description>
-    </item>
-    <item>
-      <title>Trump says US will use all means against perceived Western Hemisphere adversaries after Cuba strikes</title>
-      <link>https://n.instantnews24.net/n/5887</link>
-      <guid isPermaLink="false">instantnews-5887</guid>
-      <pubDate>Wed, 30 Dec 2026 06:00:55 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Trump says US will use all means against perceived Western Hemisphere adversaries after Cuba strikes</description>
     </item>
   </channel>
 </rss>
