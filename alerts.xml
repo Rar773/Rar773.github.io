@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 22:04:13 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 05:38:46 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 US dollar index (DXY) extends its rise as markets expect more Federal Reserve interest rate hikes</title>
+      <link>https://n.instantnews24.net/n/5885</link>
+      <guid isPermaLink="false">instantnews-5885</guid>
+      <pubDate>Wed, 30 Dec 2026 05:38:46 +0000</pubDate>
+      <category>fed</category>
+      <description>The DXY is nearing critical levels.</description>
+    </item>
+    <item>
+      <title>🚨 21Shares to close its DOGE, ETH and SOL ETFs, sharply cutting its US crypto ETF lineup on weak demand</title>
+      <link>https://n.instantnews24.net/n/5884</link>
+      <guid isPermaLink="false">instantnews-5884</guid>
+      <pubDate>Wed, 30 Dec 2026 05:35:34 +0000</pubDate>
+      <category>crypto</category>
+      <description>21Shares to close its DOGE, ETH and SOL ETFs, sharply cutting its US crypto ETF lineup on weak demand</description>
+    </item>
+    <item>
+      <title>🚨 Iran says four tankers have hit mines in eastern Hormuz since last night</title>
+      <link>https://n.instantnews24.net/n/5883</link>
+      <guid isPermaLink="false">instantnews-5883</guid>
+      <pubDate>Wed, 30 Dec 2026 05:33:33 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Iran says four tankers have hit mines in eastern Hormuz since last night</description>
+    </item>
     <item>
       <title>🚨 UK maritime agency: confirmed source says tanker hit by unknown projectile during inbound transit; crew safe</title>
       <link>https://n.instantnews24.net/n/5851</link>
@@ -227,30 +251,6 @@ Bears, citing new historical negative phenomena, say this could be only the begi
       <pubDate>Mon, 21 Dec 2026 12:57:09 +0000</pubDate>
       <category>markets</category>
       <description>Activist investors at NVIDIA are urging changes to the company&#x27;s charter that would make it easier to remove directors. They are also calling for transparency on the company&#x27;s lobbying expenditures</description>
-    </item>
-    <item>
-      <title>🚨 Bitcoin Slips Below $45,000, Unsettling Investors</title>
-      <link>https://n.instantnews24.net/n/5013</link>
-      <guid isPermaLink="false">instantnews-5013</guid>
-      <pubDate>Mon, 21 Dec 2026 11:38:14 +0000</pubDate>
-      <category>crypto</category>
-      <description>The leading cryptocurrency&#x27;s recent drop has fueled debate over market trends and possible recovery strategies. Traders are watching price moves closely as they weigh their next steps in a volatile market.</description>
-    </item>
-    <item>
-      <title>🚨 Iran&#x27;s Revolutionary Guards: We will soon break US naval blockade</title>
-      <link>https://n.instantnews24.net/n/5011</link>
-      <guid isPermaLink="false">instantnews-5011</guid>
-      <pubDate>Mon, 21 Dec 2026 11:03:00 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Iran&#x27;s Revolutionary Guards: We will soon break US naval blockade</description>
-    </item>
-    <item>
-      <title>🚨 Steel prices in Russia seen rising modestly by 2027</title>
-      <link>https://n.instantnews24.net/n/4992</link>
-      <guid isPermaLink="false">instantnews-4992</guid>
-      <pubDate>Mon, 21 Dec 2026 05:21:10 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Analysts expect a modest increase in Russian steel prices by 2027, with optimistic estimates pointing to an average rise of 5%. Ongoing export challenges limit the potential for price hikes.</description>
     </item>
   </channel>
 </rss>

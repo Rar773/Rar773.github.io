@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 05:30:24 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 05:38:46 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 US dollar index (DXY) extends its rise as markets expect more Federal Reserve interest rate hikes</title>
+      <link>https://n.instantnews24.net/n/5885</link>
+      <guid isPermaLink="false">instantnews-5885</guid>
+      <pubDate>Wed, 30 Dec 2026 05:38:46 +0000</pubDate>
+      <category>fed</category>
+      <description>The DXY is nearing critical levels.</description>
+    </item>
+    <item>
+      <title>🚨 21Shares to close its DOGE, ETH and SOL ETFs, sharply cutting its US crypto ETF lineup on weak demand</title>
+      <link>https://n.instantnews24.net/n/5884</link>
+      <guid isPermaLink="false">instantnews-5884</guid>
+      <pubDate>Wed, 30 Dec 2026 05:35:34 +0000</pubDate>
+      <category>crypto</category>
+      <description>21Shares to close its DOGE, ETH and SOL ETFs, sharply cutting its US crypto ETF lineup on weak demand</description>
+    </item>
+    <item>
+      <title>🚨 Iran says four tankers have hit mines in eastern Hormuz since last night</title>
+      <link>https://n.instantnews24.net/n/5883</link>
+      <guid isPermaLink="false">instantnews-5883</guid>
+      <pubDate>Wed, 30 Dec 2026 05:33:33 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Iran says four tankers have hit mines in eastern Hormuz since last night</description>
+    </item>
     <item>
       <title>Brent crude drops below $86 for the first time since December 16</title>
       <link>https://n.instantnews24.net/n/5882</link>
@@ -384,30 +408,6 @@
       <pubDate>Tue, 29 Dec 2026 19:31:19 +0000</pubDate>
       <category>energy</category>
       <description>NYMEX WTI crude futures settle at $78.93 a barrel, down 96 cents, 1.20%</description>
-    </item>
-    <item>
-      <title>FBI investigates theft of Google’s state-of-the-art AI model</title>
-      <link>https://n.instantnews24.net/n/5835</link>
-      <guid isPermaLink="false">instantnews-5835</guid>
-      <pubDate>Tue, 29 Dec 2026 19:13:19 +0000</pubDate>
-      <category>markets</category>
-      <description>FBI investigates theft of Google’s state-of-the-art AI model</description>
-    </item>
-    <item>
-      <title>SpaceX says it is building Lunarlink, a communication network for the Moon</title>
-      <link>https://n.instantnews24.net/n/5834</link>
-      <guid isPermaLink="false">instantnews-5834</guid>
-      <pubDate>Tue, 29 Dec 2026 18:38:29 +0000</pubDate>
-      <category>other</category>
-      <description>SpaceX says it is building Lunarlink, a communication network for the Moon</description>
-    </item>
-    <item>
-      <title>US federal judge blocks stock perps from Coinbase and Kalshi just weeks after their launch.</title>
-      <link>https://n.instantnews24.net/n/5833</link>
-      <guid isPermaLink="false">instantnews-5833</guid>
-      <pubDate>Tue, 29 Dec 2026 18:15:29 +0000</pubDate>
-      <category>markets</category>
-      <description>US federal judge blocks stock perps from Coinbase and Kalshi just weeks after their launch.</description>
     </item>
   </channel>
 </rss>
