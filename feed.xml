@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 04:23:53 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 04:33:02 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Coinbase Bitcoin Premium Index stays negative for 98 consecutive days, its longest negative streak in history</title>
+      <link>https://n.instantnews24.net/n/5877</link>
+      <guid isPermaLink="false">instantnews-5877</guid>
+      <pubDate>Wed, 30 Dec 2026 04:33:02 +0000</pubDate>
+      <category>crypto</category>
+      <description>The persistently negative reading indicates that institutional investors are still actively selling BTC on the Coinbase exchange.</description>
+    </item>
     <item>
       <title>Huawei hits record 1 trillion yuan ($150 billion) in 2026 sales</title>
       <link>https://n.instantnews24.net/n/5876</link>
@@ -406,14 +414,6 @@ Indirect 50.53%</description>
       <pubDate>Tue, 29 Dec 2026 17:42:39 +0000</pubDate>
       <category>markets</category>
       <description>Judge rules CFTC likely broke the law in approving US stock perpetuals, orders firms offering them in the US to stop trading</description>
-    </item>
-    <item>
-      <title>Nvidia chip customers increasingly willing to discuss Google and Advanced Micro Devices as alternatives</title>
-      <link>https://n.instantnews24.net/n/5827</link>
-      <guid isPermaLink="false">instantnews-5827</guid>
-      <pubDate>Tue, 29 Dec 2026 17:01:45 +0000</pubDate>
-      <category>markets</category>
-      <description>Nvidia chip customers increasingly willing to discuss Google and Advanced Micro Devices as alternatives</description>
     </item>
   </channel>
 </rss>
