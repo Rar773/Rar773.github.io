@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 23:26:30 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:44:55 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Rose parade in California delayed from New Year&#x27;s Day due to weather</title>
+      <link>https://n.instantnews24.net/n/5976</link>
+      <guid isPermaLink="false">instantnews-5976</guid>
+      <pubDate>Wed, 30 Dec 2026 23:44:55 +0000</pubDate>
+      <category>other</category>
+      <description>Rose parade in California delayed from New Year&#x27;s Day due to weather</description>
+    </item>
     <item>
       <title>Cyberattack strikes dozens of Italian financial firms, Deutsche Bank Italy among them</title>
       <link>https://n.instantnews24.net/n/5975</link>
@@ -410,14 +418,6 @@ Tensions complicate Anthropic&#x27;s planned $3B/month data-center lease from Sp
       <pubDate>Wed, 30 Dec 2026 13:51:17 +0000</pubDate>
       <category>geopolitics</category>
       <description>Trump: I just spoke to President Vladimir Putin concerning the war between Russia and Ukraine. I get a strong feeling Putin would like to end the war</description>
-    </item>
-    <item>
-      <title>Trump Says He Recently Spoke With Putin About Russia-Ukraine Conflict</title>
-      <link>https://n.instantnews24.net/n/5926</link>
-      <guid isPermaLink="false">instantnews-5926</guid>
-      <pubDate>Wed, 30 Dec 2026 13:50:47 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>President Donald Trump said President Vladimir Putin has just released 1,000 prisoners.</description>
     </item>
   </channel>
 </rss>
