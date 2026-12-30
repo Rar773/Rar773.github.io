@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 05:44:43 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 06:00:55 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Trump says US will use all means against perceived Western Hemisphere adversaries after Cuba strikes</title>
+      <link>https://n.instantnews24.net/n/5887</link>
+      <guid isPermaLink="false">instantnews-5887</guid>
+      <pubDate>Wed, 30 Dec 2026 06:00:55 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Trump says US will use all means against perceived Western Hemisphere adversaries after Cuba strikes</description>
+    </item>
     <item>
       <title>CryptoQuant data shows strong BTC spot demand while futures demand stays negative</title>
       <link>https://n.instantnews24.net/n/5886</link>
@@ -400,14 +408,6 @@
       <pubDate>Tue, 29 Dec 2026 20:42:05 +0000</pubDate>
       <category>energy</category>
       <description>Yemen&#x27;s Houthis: Attacked energy storage facility in Saudi Arabia&#x27;s Najran and Jazan</description>
-    </item>
-    <item>
-      <title>Brent crude settles at $89.37 a barrel, down 78 cents, 0.87%</title>
-      <link>https://n.instantnews24.net/n/5837</link>
-      <guid isPermaLink="false">instantnews-5837</guid>
-      <pubDate>Tue, 29 Dec 2026 19:41:08 +0000</pubDate>
-      <category>energy</category>
-      <description>Brent crude settles at $89.37 a barrel, down 78 cents, 0.87%</description>
     </item>
   </channel>
 </rss>
