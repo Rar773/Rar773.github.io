@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 22:49:03 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 00:07:05 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Kataib Hezbollah: meeting between Iraqi prime minister and group&#x27;s sec-gen &#x27;thwarted efforts to create discord&#x27;</title>
+      <link>https://n.instantnews24.net/n/5858</link>
+      <guid isPermaLink="false">instantnews-5858</guid>
+      <pubDate>Wed, 30 Dec 2026 00:07:05 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Kataib Hezbollah: meeting between Iraqi prime minister and group&#x27;s sec-gen &#x27;thwarted efforts to create discord&#x27;</description>
+    </item>
+    <item>
+      <title>Iraq&#x27;s Iran-Backed Kataib Hezbollah: Committed to September Agreement with Government on Regulating Weapons</title>
+      <link>https://n.instantnews24.net/n/5857</link>
+      <guid isPermaLink="false">instantnews-5857</guid>
+      <pubDate>Wed, 30 Dec 2026 00:06:07 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Iraq&#x27;s Iran-Backed Kataib Hezbollah: Committed to September Agreement with Government on Regulating Weapons</description>
+    </item>
     <item>
       <title>Jared Kushner: Affinity Partners never examined, assessed or considered any Cuba investments</title>
       <link>https://n.instantnews24.net/n/5856</link>
@@ -398,22 +414,6 @@ Indirect 50.53%</description>
       <pubDate>Tue, 29 Dec 2026 14:16:19 +0000</pubDate>
       <category>geopolitics</category>
       <description>Google says attacker used employee credential vulnerability to copy code of two widely available AI models in December breach</description>
-    </item>
-    <item>
-      <title>Google: On December 24th and 25th, 2026, Google experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models</title>
-      <link>https://n.instantnews24.net/n/5806</link>
-      <guid isPermaLink="false">instantnews-5806</guid>
-      <pubDate>Tue, 29 Dec 2026 14:15:02 +0000</pubDate>
-      <category>markets</category>
-      <description>Google: On December 24th and 25th, 2026, Google experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models</description>
-    </item>
-    <item>
-      <title>Google: Unauthorized exfiltration from a testing environment. Security teams saw cyber intrusion Dec. 24th and 25th</title>
-      <link>https://n.instantnews24.net/n/5805</link>
-      <guid isPermaLink="false">instantnews-5805</guid>
-      <pubDate>Tue, 29 Dec 2026 14:14:33 +0000</pubDate>
-      <category>markets</category>
-      <description>No customer or training data accessed.</description>
     </item>
   </channel>
 </rss>
