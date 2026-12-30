@@ -6,9 +6,34 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 15:30:17 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 15:33:07 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>SpaceX covertly used Claude to train Grok. SpaceX and Tesla relied on Claude to help with work and coding</title>
+      <link>https://n.instantnews24.net/n/5942</link>
+      <guid isPermaLink="false">instantnews-5942</guid>
+      <pubDate>Wed, 30 Dec 2026 15:33:07 +0000</pubDate>
+      <category>markets</category>
+      <description>SpaceX covertly used Claude to train Grok. SpaceX and Tesla relied on Claude to help with work and coding</description>
+    </item>
+    <item>
+      <title>EIA Crude Cushing Inventories Actual -0.039M (Forecast -, Previous 1.218M)</title>
+      <link>https://n.instantnews24.net/n/5941</link>
+      <guid isPermaLink="false">instantnews-5941</guid>
+      <pubDate>Wed, 30 Dec 2026 15:32:04 +0000</pubDate>
+      <category>markets</category>
+      <description>EIA Crude Cushing Inventories Actual -0.039M (Forecast -, Previous 1.218M)</description>
+    </item>
+    <item>
+      <title>SpaceX secretly trained Grok on Anthropic AI before losing access</title>
+      <link>https://n.instantnews24.net/n/5940</link>
+      <guid isPermaLink="false">instantnews-5940</guid>
+      <pubDate>Wed, 30 Dec 2026 15:31:41 +0000</pubDate>
+      <category>markets</category>
+      <description>Anthropic cut off access for SpaceX and Tesla after detecting illicit model distillation
+Tensions complicate Anthropic&#x27;s planned $3B/month data-center lease from SpaceX</description>
+    </item>
     <item>
       <title>US crude oil stocks in a week: +4.96 million barrels</title>
       <link>https://n.instantnews24.net/n/5939</link>
@@ -392,30 +417,6 @@ Kering&#x27;s luxury brands include Gucci, Yves Saint Laurent and Balenciaga.</d
       <pubDate>Wed, 30 Dec 2026 07:28:11 +0000</pubDate>
       <category>other</category>
       <description>Bittensor network stops producing blocks after alleged exploiter sells off over $12.3 million in wrapped tao</description>
-    </item>
-    <item>
-      <title>Japan&#x27;s PM Takaichi: Stock momentum will benefit public via tax revenue</title>
-      <link>https://n.instantnews24.net/n/5892</link>
-      <guid isPermaLink="false">instantnews-5892</guid>
-      <pubDate>Wed, 30 Dec 2026 06:41:43 +0000</pubDate>
-      <category>markets</category>
-      <description>Japan&#x27;s PM Takaichi: Stock momentum will benefit public via tax revenue</description>
-    </item>
-    <item>
-      <title>Bernstein stays bullish on BTC, forecasting a climb to $150,000 by 2027 and $300,000 by 2029</title>
-      <link>https://n.instantnews24.net/n/5891</link>
-      <guid isPermaLink="false">instantnews-5891</guid>
-      <pubDate>Wed, 30 Dec 2026 06:41:09 +0000</pubDate>
-      <category>crypto</category>
-      <description>Bernstein stays bullish on BTC, forecasting a climb to $150,000 by 2027 and $300,000 by 2029</description>
-    </item>
-    <item>
-      <title>Japan&#x27;s PM Takaichi: Important to bring out Japanese economy&#x27;s potential</title>
-      <link>https://n.instantnews24.net/n/5890</link>
-      <guid isPermaLink="false">instantnews-5890</guid>
-      <pubDate>Wed, 30 Dec 2026 06:40:21 +0000</pubDate>
-      <category>other</category>
-      <description>Japan&#x27;s PM Takaichi: Important to bring out Japanese economy&#x27;s potential</description>
     </item>
   </channel>
 </rss>
