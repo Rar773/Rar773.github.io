@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 17:03:15 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 17:55:21 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>S&amp;P 500 and Nasdaq 100 deepen declines, down as much as 0.9%</title>
+      <link>https://n.instantnews24.net/n/5945</link>
+      <guid isPermaLink="false">instantnews-5945</guid>
+      <pubDate>Wed, 30 Dec 2026 17:55:21 +0000</pubDate>
+      <category>markets</category>
+      <description>S&amp;P 500 and Nasdaq 100 deepen declines, down as much as 0.9%</description>
+    </item>
     <item>
       <title>US Intel assesses that the Cuban regime remains deeply entrenched</title>
       <link>https://n.instantnews24.net/n/5944</link>
@@ -409,14 +417,6 @@ Kering&#x27;s luxury brands include Gucci, Yves Saint Laurent and Balenciaga.</d
       <pubDate>Wed, 30 Dec 2026 08:28:57 +0000</pubDate>
       <category>markets</category>
       <description>ASML shares gained 1% after SK Hynix announced plans to buy €6.5 billion worth of DUV equipment from the company</description>
-    </item>
-    <item>
-      <title>STRK jumps 18%, ZEC gains 17%</title>
-      <link>https://n.instantnews24.net/n/5895</link>
-      <guid isPermaLink="false">instantnews-5895</guid>
-      <pubDate>Wed, 30 Dec 2026 08:08:56 +0000</pubDate>
-      <category>other</category>
-      <description>DASH and ALGO each rose 12%, while NEAR added 7%.</description>
     </item>
   </channel>
 </rss>
