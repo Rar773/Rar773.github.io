@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 15:09:18 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 15:18:37 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Crypto Fear and Greed Index: 10/100 = Extreme Fear</title>
+      <link>https://n.instantnews24.net/n/5936</link>
+      <guid isPermaLink="false">instantnews-5936</guid>
+      <pubDate>Wed, 30 Dec 2026 15:18:37 +0000</pubDate>
+      <category>crypto</category>
+      <description>Crypto Fear and Greed Index: 10/100 = Extreme Fear</description>
+    </item>
+    <item>
+      <title>Fear and Greed Index: 51/100 = Neutral</title>
+      <link>https://n.instantnews24.net/n/5935</link>
+      <guid isPermaLink="false">instantnews-5935</guid>
+      <pubDate>Wed, 30 Dec 2026 15:18:36 +0000</pubDate>
+      <category>other</category>
+      <description>Fear and Greed Index: 51/100 = Neutral</description>
+    </item>
     <item>
       <title>Kremlin: US envoy Witkoff and Kushner will work to organise a new round of talks in Abu Dhabi as early as January</title>
       <link>https://n.instantnews24.net/n/5934</link>
@@ -400,22 +416,6 @@ Kering&#x27;s luxury brands include Gucci, Yves Saint Laurent and Balenciaga.</d
       <pubDate>Wed, 30 Dec 2026 06:00:55 +0000</pubDate>
       <category>geopolitics</category>
       <description>Trump says US will use all means against perceived Western Hemisphere adversaries after Cuba strikes</description>
-    </item>
-    <item>
-      <title>CryptoQuant data shows strong BTC spot demand while futures demand stays negative</title>
-      <link>https://n.instantnews24.net/n/5886</link>
-      <guid isPermaLink="false">instantnews-5886</guid>
-      <pubDate>Wed, 30 Dec 2026 05:44:43 +0000</pubDate>
-      <category>crypto</category>
-      <description>Experts say a full shift to a bullish phase requires positive demand in spot and futures at the same time.</description>
-    </item>
-    <item>
-      <title>US dollar index (DXY) extends its rise as markets expect more Federal Reserve interest rate hikes</title>
-      <link>https://n.instantnews24.net/n/5885</link>
-      <guid isPermaLink="false">instantnews-5885</guid>
-      <pubDate>Wed, 30 Dec 2026 05:38:46 +0000</pubDate>
-      <category>fed</category>
-      <description>The DXY is nearing critical levels.</description>
     </item>
   </channel>
 </rss>
