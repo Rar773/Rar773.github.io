@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 21:02:16 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 21:20:06 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>South Korean stocks end 2026: KOSPI closes at 5,177.80, up 22.9% for the year but 43% below its June record</title>
+      <link>https://n.instantnews24.net/n/5963</link>
+      <guid isPermaLink="false">instantnews-5963</guid>
+      <pubDate>Wed, 30 Dec 2026 21:20:06 +0000</pubDate>
+      <category>markets</category>
+      <description>Samsung Electronics closed at 176,100 won and SK Hynix at 1,124,000 won. Trading starts again on January 4.</description>
+    </item>
     <item>
       <title>Trump&#x27;s meeting on Iran expected Wednesday evening</title>
       <link>https://n.instantnews24.net/n/5962</link>
@@ -412,14 +420,6 @@ Oil $76.76 (−2.7%) · Gold $3,538 · 10Y 5.06% · BTC $48,585 (+1.1%)
       <pubDate>Wed, 30 Dec 2026 10:34:49 +0000</pubDate>
       <category>other</category>
       <description>CHJ Industry cancels Hong Kong listing plan</description>
-    </item>
-    <item>
-      <title>India central bank governor in financial stability report: aims to keep India’s financial system resilient to emerging risks, including cyber threats</title>
-      <link>https://n.instantnews24.net/n/5913</link>
-      <guid isPermaLink="false">instantnews-5913</guid>
-      <pubDate>Wed, 30 Dec 2026 10:34:31 +0000</pubDate>
-      <category>fed</category>
-      <description>India central bank governor in financial stability report: aims to keep India’s financial system resilient to emerging risks, including cyber threats</description>
     </item>
   </channel>
 </rss>
