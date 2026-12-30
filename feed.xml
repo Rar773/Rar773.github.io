@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 13:51:17 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 14:02:34 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Tesla shares on track for first annual drop since 2022, only the third in their history as a public stock</title>
+      <link>https://n.instantnews24.net/n/5928</link>
+      <guid isPermaLink="false">instantnews-5928</guid>
+      <pubDate>Wed, 30 Dec 2026 14:02:34 +0000</pubDate>
+      <category>markets</category>
+      <description>Tesla shares on track for first annual drop since 2022, only the third in their history as a public stock</description>
+    </item>
     <item>
       <title>Trump: I just spoke to President Vladimir Putin concerning the war between Russia and Ukraine. I get a strong feeling Putin would like to end the war</title>
       <link>https://n.instantnews24.net/n/5927</link>
@@ -408,14 +416,6 @@ Kering&#x27;s luxury brands include Gucci, Yves Saint Laurent and Balenciaga.</d
       <pubDate>Wed, 30 Dec 2026 04:53:27 +0000</pubDate>
       <category>markets</category>
       <description>Alexander Wang, head of AI at Meta*, told entrepreneurs at a retreat: &quot;People are so dumb. AI will definitely build businesses better than humans.&quot;</description>
-    </item>
-    <item>
-      <title>Dollar/yen drops 0.27% to 162.3250</title>
-      <link>https://n.instantnews24.net/n/5878</link>
-      <guid isPermaLink="false">instantnews-5878</guid>
-      <pubDate>Wed, 30 Dec 2026 04:49:58 +0000</pubDate>
-      <category>other</category>
-      <description>Dollar/yen drops 0.27% to 162.3250</description>
     </item>
   </channel>
 </rss>
