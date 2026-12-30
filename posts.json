@@ -1041,5 +1041,15 @@
     "sub": "ships hit"
    }
   }
+ },
+ {
+  "id": "kyiv-dec30",
+  "until": "2026-12-30T10:11:21Z",
+  "text": "⚡ Russia hits Kyiv with missiles hours before the New Year truce\n\nOne person was killed and at least nine were hurt in the Kyiv area and in western Ukraine. The capital and nine other regions have emergency power cuts.\n\nThe truce is due to start today at 4:01 PM New York time.",
+  "x": false,
+  "news": {
+   "title": "Russia hits Kyiv with missiles hours before the New Year truce, power cuts in the capital and nine regions",
+   "content": "One person was killed and at least nine were hurt in the Kyiv area and in western Ukraine. The truce is due to start today at 4:01 PM New York time."
+  }
  }
 ]
