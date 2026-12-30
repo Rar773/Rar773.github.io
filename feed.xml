@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 01:19:54 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 01:41:55 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Saudi civil defense issues warning of possible threat in Jazan region</title>
+      <link>https://n.instantnews24.net/n/5864</link>
+      <guid isPermaLink="false">instantnews-5864</guid>
+      <pubDate>Wed, 30 Dec 2026 01:41:55 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Saudi civil defense issues warning of possible threat in Jazan region</description>
+    </item>
     <item>
       <title>China&#x27;s trade-weighted CFETS RMB index rises to 106.46, highest since March 14, 2022 - estimates</title>
       <link>https://n.instantnews24.net/n/5863</link>
@@ -406,14 +414,6 @@ Indirect 50.53%</description>
       <pubDate>Tue, 29 Dec 2026 15:18:56 +0000</pubDate>
       <category>other</category>
       <description>Fear and Greed Index: 52/100 = Neutral</description>
-    </item>
-    <item>
-      <title>Italy drops planned EU AI data center bid on demand concerns</title>
-      <link>https://n.instantnews24.net/n/5813</link>
-      <guid isPermaLink="false">instantnews-5813</guid>
-      <pubDate>Tue, 29 Dec 2026 15:07:45 +0000</pubDate>
-      <category>other</category>
-      <description>Italy drops planned EU AI data center bid on demand concerns</description>
     </item>
   </channel>
 </rss>
