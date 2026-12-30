@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 18:18:38 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 18:32:35 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Hackers unsuccessfully tried to compromise Anthropic at the same time as Google&#x27;s breach</title>
+      <link>https://n.instantnews24.net/n/5947</link>
+      <guid isPermaLink="false">instantnews-5947</guid>
+      <pubDate>Wed, 30 Dec 2026 18:32:35 +0000</pubDate>
+      <category>markets</category>
+      <description>Hackers unsuccessfully tried to compromise Anthropic at the same time as Google&#x27;s breach</description>
+    </item>
     <item>
       <title>Musk: I was the one who briefly cut Anthropic usage off at SpaceX and Tesla over &quot;tainted data&quot; dispute</title>
       <link>https://n.instantnews24.net/n/5946</link>
@@ -409,14 +417,6 @@ Kering&#x27;s luxury brands include Gucci, Yves Saint Laurent and Balenciaga.</d
       <pubDate>Wed, 30 Dec 2026 08:37:28 +0000</pubDate>
       <category>markets</category>
       <description>Concerns over artificial intelligence developments are contributing to the drop.</description>
-    </item>
-    <item>
-      <title>UK maritime agency has received a report of an incident 5NM east of Fujairah</title>
-      <link>https://n.instantnews24.net/n/5897</link>
-      <guid isPermaLink="false">instantnews-5897</guid>
-      <pubDate>Wed, 30 Dec 2026 08:33:41 +0000</pubDate>
-      <category>other</category>
-      <description>UK maritime agency has received a report of an incident 5NM east of Fujairah</description>
     </item>
   </channel>
 </rss>
