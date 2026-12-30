@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 02:44:55 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 02:46:59 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>China state planner: to distribute about 49 billion yuan for nearly 2,500 projects in old residential elevators, industry, transport, education, healthcare and more</title>
+      <link>https://n.instantnews24.net/n/5870</link>
+      <guid isPermaLink="false">instantnews-5870</guid>
+      <pubDate>Wed, 30 Dec 2026 02:46:59 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China state planner: to distribute about 49 billion yuan for nearly 2,500 projects in old residential elevators, industry, transport, education, healthcare and more</description>
+    </item>
     <item>
       <title>China state planner: initial batch of 2027 equipment upgrade project lists and funds for consumer goods trade-in program released</title>
       <link>https://n.instantnews24.net/n/5869</link>
@@ -406,14 +414,6 @@ Indirect 50.53%</description>
       <pubDate>Tue, 29 Dec 2026 15:51:55 +0000</pubDate>
       <category>markets</category>
       <description>Zcash set to be fully quantum-resistant by the end of January</description>
-    </item>
-    <item>
-      <title>Solana publishes its annual &quot;Network Health Report&quot; for 2026, which indicates all is well</title>
-      <link>https://n.instantnews24.net/n/5819</link>
-      <guid isPermaLink="false">instantnews-5819</guid>
-      <pubDate>Tue, 29 Dec 2026 15:48:19 +0000</pubDate>
-      <category>crypto</category>
-      <description>Solana publishes its annual &quot;Network Health Report&quot; for 2026, which indicates all is well</description>
     </item>
   </channel>
 </rss>
