@@ -15,9 +15,10 @@ function draw() {
   const l = list.filter(e => kind === 'all' || e.kind === kind), by = new Map(); for (const e of l) { const d = dayOf(e), k = dayNo(d); if (k < dayNo(new Date())) continue; by.set(k, [...(by.get(k) || []), e]); }
   box.style.minHeight = 0; weeks(by); box.innerHTML = by.size ? [...by.values()].map((x, i) => `<section class="dsec" id="d${dayNo(dayOf(x[0]))}"><h2 class="s">${dayName(dayOf(x[0]))}</h2><div>${x.map(row).join('')}</div></section>${i === Math.min(1, by.size - 1) && /^(all|data|fed)$/.test(kind) ? askHtml('data') : ''}`).join('') : '<p class="empty">Nothing of this kind in the next weeks.</p>';
 }
+const got = () => Me.authed() && ASK.data[0].split('|').every(t => Picks.has(t)); // the red button stands on the first screen (30 Dec: 107 readers from an ad in Korea saw none and left); who has these messages already does not need it
 function next() {
   const e = list.find(x => !x.allDay && Date.parse(x.at) > Date.now() && (x.big || x.kind === 'hours') && x.kind !== 'options'), n = $('#next'); if (!e) { n.hidden = true; return; } n.hidden = false; const d = new Date(e.at);
-  n.innerHTML = `<p class="kick">Next up, ${dayName(d).replace(/^(Today|Tomorrow)$/, m => m.toLowerCase())} at ${hm(d)} your time</p><h2>${esc(e.title)}</h2><p class="cd" id="cd" role="timer" aria-live="off"></p>`; next.at = +d; tick();
+  n.innerHTML = `<p class="kick">Next up, ${dayName(d).replace(/^(Today|Tomorrow)$/, m => m.toLowerCase())} at ${hm(d)} your time</p><h2>${esc(e.title)}</h2><p class="cd" id="cd" role="timer" aria-live="off"></p>${got() ? '' : `<button type="button" class="btn go" data-tgterms="${ASK.data[0]}">${ico('tg', 20)}${ASK.data[3]}</button>`}`; next.at = +d; tick();
 }
 function tick() { const c = $('#cd'); if (!c || !next.at) return; const ms = next.at - Date.now(); if (ms <= 0) { c.innerHTML = 'Happening now'; if (ms < -6e4) next(); return; } const t = cdText(ms).split(/ days? /); c.innerHTML = t.length > 1 ? `${t[0]} <small>${t[0] === '1' ? 'day' : 'days'}</small> ${t[1]}` : t[0]; }
 setInterval(tick, 1000);

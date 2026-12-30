@@ -237,7 +237,7 @@ noscript li{padding:7px 0}noscript h2:not(:first-child){margin-top:22px}
 
 /* calendar */
 .next{min-height:134px;display:flex;flex-direction:column;gap:6px;padding:18px;border-radius:20px;background:var(--card)}
-.next h2{font-size:22px}
+.next h2{font-size:22px}.next.cta{min-height:200px}.next .btn.go{margin-top:8px}
 .cd{font-size:34px;line-height:1.15;font-weight:600;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
 .cd small{font-size:16px;font-weight:500;color:var(--ink3);letter-spacing:0}
 .ev{display:grid;grid-template-columns:56px minmax(0,1fr) 44px;gap:8px;padding:14px 0;border-top:1px solid var(--line)}
