@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 00:22:05 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 00:27:23 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>VP JD Vance held talks on the Iran war with Israeli National Security Adviser Nitzan Alon in Cincinnati; Trump is considering a return to major combat operations against Iran in the coming weeks as the US and Israel seek a joint plan of action</title>
+      <link>https://n.instantnews24.net/n/5861</link>
+      <guid isPermaLink="false">instantnews-5861</guid>
+      <pubDate>Wed, 30 Dec 2026 00:27:23 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>VP JD Vance held talks on the Iran war with Israeli National Security Adviser Nitzan Alon in Cincinnati; Trump is considering a return to major combat operations against Iran in the coming weeks as the US and Israel seek a joint plan of action</description>
+    </item>
+    <item>
+      <title>Trump on Cuba: US patience with Cuban &#x27;dictatorship&#x27; is not unlimited</title>
+      <link>https://n.instantnews24.net/n/5860</link>
+      <guid isPermaLink="false">instantnews-5860</guid>
+      <pubDate>Wed, 30 Dec 2026 00:24:39 +0000</pubDate>
+      <category>other</category>
+      <description>Trump on Cuba: US patience with Cuban &#x27;dictatorship&#x27; is not unlimited</description>
+    </item>
     <item>
       <title>China&#x27;s central bank estimated to set yuan midpoint at 6.6802 per dollar</title>
       <link>https://n.instantnews24.net/n/5859</link>
@@ -398,22 +414,6 @@ Indirect 50.53%</description>
       <pubDate>Tue, 29 Dec 2026 14:30:14 +0000</pubDate>
       <category>geopolitics</category>
       <description>Trump says US is &quot;on the one yard line&quot; with Iran</description>
-    </item>
-    <item>
-      <title>Trump: Iran desperately wants a deal that would be legendary for the United States</title>
-      <link>https://n.instantnews24.net/n/5809</link>
-      <guid isPermaLink="false">instantnews-5809</guid>
-      <pubDate>Tue, 29 Dec 2026 14:28:43 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Trump: Iran desperately wants a deal that would be legendary for the United States</description>
-    </item>
-    <item>
-      <title>Trump: Russia-Ukraine New Year&#x27;s ceasefire to start Dec 31</title>
-      <link>https://n.instantnews24.net/n/5808</link>
-      <guid isPermaLink="false">instantnews-5808</guid>
-      <pubDate>Tue, 29 Dec 2026 14:23:30 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Trump: Russia-Ukraine New Year&#x27;s ceasefire to start Dec 31</description>
     </item>
   </channel>
 </rss>
