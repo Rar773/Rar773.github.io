@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 13:40:14 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 13:51:17 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Trump: I just spoke to President Vladimir Putin concerning the war between Russia and Ukraine. I get a strong feeling Putin would like to end the war</title>
+      <link>https://n.instantnews24.net/n/5927</link>
+      <guid isPermaLink="false">instantnews-5927</guid>
+      <pubDate>Wed, 30 Dec 2026 13:51:17 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Trump: I just spoke to President Vladimir Putin concerning the war between Russia and Ukraine. I get a strong feeling Putin would like to end the war</description>
+    </item>
+    <item>
+      <title>Trump Says He Recently Spoke With Putin About Russia-Ukraine Conflict</title>
+      <link>https://n.instantnews24.net/n/5926</link>
+      <guid isPermaLink="false">instantnews-5926</guid>
+      <pubDate>Wed, 30 Dec 2026 13:50:47 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>President Donald Trump said President Vladimir Putin has just released 1,000 prisoners.</description>
+    </item>
     <item>
       <title>Russian strike temporarily halts gas flows via Ukraine - Operator</title>
       <link>https://n.instantnews24.net/n/5925</link>
@@ -400,22 +416,6 @@ Kering&#x27;s luxury brands include Gucci, Yves Saint Laurent and Balenciaga.</d
       <pubDate>Wed, 30 Dec 2026 04:49:58 +0000</pubDate>
       <category>other</category>
       <description>Dollar/yen drops 0.27% to 162.3250</description>
-    </item>
-    <item>
-      <title>Coinbase Bitcoin Premium Index stays negative for 98 consecutive days, its longest negative streak in history</title>
-      <link>https://n.instantnews24.net/n/5877</link>
-      <guid isPermaLink="false">instantnews-5877</guid>
-      <pubDate>Wed, 30 Dec 2026 04:33:02 +0000</pubDate>
-      <category>crypto</category>
-      <description>The persistently negative reading indicates that institutional investors are still actively selling BTC on the Coinbase exchange.</description>
-    </item>
-    <item>
-      <title>Huawei hits record 1 trillion yuan ($150 billion) in 2026 sales</title>
-      <link>https://n.instantnews24.net/n/5876</link>
-      <guid isPermaLink="false">instantnews-5876</guid>
-      <pubDate>Wed, 30 Dec 2026 04:23:53 +0000</pubDate>
-      <category>other</category>
-      <description>Artificial intelligence (AI) is the main growth driver, and the company plans significant AI investments through 2027.</description>
     </item>
   </channel>
 </rss>
