@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 05:06:08 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 05:30:24 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Brent crude drops below $86 for the first time since December 16</title>
+      <link>https://n.instantnews24.net/n/5882</link>
+      <guid isPermaLink="false">instantnews-5882</guid>
+      <pubDate>Wed, 30 Dec 2026 05:30:24 +0000</pubDate>
+      <category>energy</category>
+      <description>Brent crude drops below $86 for the first time since December 16</description>
+    </item>
+    <item>
+      <title>Japanese defense company stocks jump after US strike on Cuba</title>
+      <link>https://n.instantnews24.net/n/5881</link>
+      <guid isPermaLink="false">instantnews-5881</guid>
+      <pubDate>Wed, 30 Dec 2026 05:29:22 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Japanese defense company stocks jump after US strike on Cuba</description>
+    </item>
     <item>
       <title>Microsoft AI chief predicts 100 times more powerful, self-improving AI in 2027, potential mass layoffs, cyberattacks</title>
       <link>https://n.instantnews24.net/n/5880</link>
@@ -392,28 +408,6 @@
       <pubDate>Tue, 29 Dec 2026 18:15:29 +0000</pubDate>
       <category>markets</category>
       <description>US federal judge blocks stock perps from Coinbase and Kalshi just weeks after their launch.</description>
-    </item>
-    <item>
-      <title>US 7-Year Note Auction</title>
-      <link>https://n.instantnews24.net/n/5832</link>
-      <guid isPermaLink="false">instantnews-5832</guid>
-      <pubDate>Tue, 29 Dec 2026 18:03:29 +0000</pubDate>
-      <category>markets</category>
-      <description>High yield 4.985%, 1.5bp tail (WI 4.970%)
-Bid-to-cover 2.30
-Sells $44B
-Awarded at high 88.76%
-Primary dealers 15.46%
-Direct 34.01%
-Indirect 50.53%</description>
-    </item>
-    <item>
-      <title>US 7-Year High Yield Actual 4.985% (Forecast -, Previous 4.708%)</title>
-      <link>https://n.instantnews24.net/n/5831</link>
-      <guid isPermaLink="false">instantnews-5831</guid>
-      <pubDate>Tue, 29 Dec 2026 18:02:27 +0000</pubDate>
-      <category>markets</category>
-      <description>US 7-Year High Yield Actual 4.985% (Forecast -, Previous 4.708%)</description>
     </item>
   </channel>
 </rss>
