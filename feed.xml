@@ -6,9 +6,24 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 12:59:54 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 13:05:08 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Morning brief: what to know before the opening bell</title>
+      <link>https://n.instantnews24.net/n/5923</link>
+      <guid isPermaLink="false">instantnews-5923</guid>
+      <pubDate>Wed, 30 Dec 2026 13:05:08 +0000</pubDate>
+      <category>markets</category>
+      <description>Futures: NQ +0.6% · S&amp;P +0.2%
+Oil $76.76 (−2.7%) · Gold $3,538 · 10Y 5.06% · BTC $48,585 (+1.1%)
+📅 US data today (ET):
+14:00 FOMC Meeting Minutes 🔴
+📰 Overnight:
+1️⃣ Tankers hit mines in eastern Hormuz, another struck by projectile - supply-risk premium could lift crude and energy stocks, pressuring airlines and broader equities.
+2️⃣ Dollar extends rise as markets expect more Fed hikes - higher-rate expectations typically weigh on US equities, especially growth and tech, and on Bitcoin.
+3️⃣ Google expects about as many AI chips made for it as Nvidia by 2027 - supportive for GOOGL, a competitive negative for NVDA.</description>
+    </item>
     <item>
       <title>Tesla&#x27;s China factory has produced more than 1 million electric vehicles in 2026</title>
       <link>https://n.instantnews24.net/n/5922</link>
@@ -401,14 +416,6 @@ Kering&#x27;s luxury brands include Gucci, Yves Saint Laurent and Balenciaga.</d
       <pubDate>Wed, 30 Dec 2026 04:00:53 +0000</pubDate>
       <category>geopolitics</category>
       <description>Intercepting Russian missiles in Ukrainian airspace could earlier have been considered the start of a war against Russia.</description>
-    </item>
-    <item>
-      <title>UKMTO: crew reported safe, no environmental damage found</title>
-      <link>https://n.instantnews24.net/n/5873</link>
-      <guid isPermaLink="false">instantnews-5873</guid>
-      <pubDate>Wed, 30 Dec 2026 03:31:43 +0000</pubDate>
-      <category>other</category>
-      <description>UKMTO: crew reported safe, no environmental damage found</description>
     </item>
   </channel>
 </rss>
