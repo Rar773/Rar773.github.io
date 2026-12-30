@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 10:03:11 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 10:27:42 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Tsingtao Brew announcement on ongoing related-party deals with Tsingtao Brewery Group, subsidiaries</title>
+      <link>https://n.instantnews24.net/n/5908</link>
+      <guid isPermaLink="false">instantnews-5908</guid>
+      <pubDate>Wed, 30 Dec 2026 10:27:42 +0000</pubDate>
+      <category>other</category>
+      <description>Tsingtao Brew announcement on ongoing related-party deals with Tsingtao Brewery Group, subsidiaries</description>
+    </item>
+    <item>
+      <title>ECB: 174 million euros borrowed through overnight loan facility, 1.85 trillion euros deposited</title>
+      <link>https://n.instantnews24.net/n/5907</link>
+      <guid isPermaLink="false">instantnews-5907</guid>
+      <pubDate>Wed, 30 Dec 2026 10:25:40 +0000</pubDate>
+      <category>fed</category>
+      <description>ECB: 174 million euros borrowed through overnight loan facility, 1.85 trillion euros deposited</description>
+    </item>
     <item>
       <title>Google expects manufacturers to make about as many AI chips for it as for Nvidia by 2027</title>
       <link>https://n.instantnews24.net/n/5906</link>
@@ -393,22 +409,6 @@ Kering&#x27;s luxury brands include Gucci, Yves Saint Laurent and Balenciaga.</d
       <pubDate>Wed, 30 Dec 2026 00:22:05 +0000</pubDate>
       <category>geopolitics</category>
       <description>China&#x27;s central bank estimated to set yuan midpoint at 6.6802 per dollar</description>
-    </item>
-    <item>
-      <title>Kataib Hezbollah: meeting between Iraqi prime minister and group&#x27;s sec-gen &#x27;thwarted efforts to create discord&#x27;</title>
-      <link>https://n.instantnews24.net/n/5858</link>
-      <guid isPermaLink="false">instantnews-5858</guid>
-      <pubDate>Wed, 30 Dec 2026 00:07:05 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Kataib Hezbollah: meeting between Iraqi prime minister and group&#x27;s sec-gen &#x27;thwarted efforts to create discord&#x27;</description>
-    </item>
-    <item>
-      <title>Iraq&#x27;s Iran-Backed Kataib Hezbollah: Committed to September Agreement with Government on Regulating Weapons</title>
-      <link>https://n.instantnews24.net/n/5857</link>
-      <guid isPermaLink="false">instantnews-5857</guid>
-      <pubDate>Wed, 30 Dec 2026 00:06:07 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Iraq&#x27;s Iran-Backed Kataib Hezbollah: Committed to September Agreement with Government on Regulating Weapons</description>
     </item>
   </channel>
 </rss>
