@@ -6,9 +6,35 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 22:01:37 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 22:13:25 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Luxshare ICT adjusts exercise price for share options under incentive plans</title>
+      <link>https://n.instantnews24.net/n/5968</link>
+      <guid isPermaLink="false">instantnews-5968</guid>
+      <pubDate>Wed, 30 Dec 2026 22:13:25 +0000</pubDate>
+      <category>other</category>
+      <description>Luxshare ICT adjusts exercise price for share options under incentive plans</description>
+    </item>
+    <item>
+      <title>Bitcoin up 2.02% in 10 minutes</title>
+      <link>https://n.instantnews24.net/n/5967</link>
+      <guid isPermaLink="false">instantnews-5967</guid>
+      <pubDate>Wed, 30 Dec 2026 22:11:19 +0000</pubDate>
+      <category>crypto</category>
+      <description>BTC 49,806
+No headline behind it so far.
+ETH +1.58% in the same 10 min → crypto-wide move, stocks flat</description>
+    </item>
+    <item>
+      <title>Glorysoft (Shanghai) plans 6.7 million H shares in global offering</title>
+      <link>https://n.instantnews24.net/n/5966</link>
+      <guid isPermaLink="false">instantnews-5966</guid>
+      <pubDate>Wed, 30 Dec 2026 22:10:09 +0000</pubDate>
+      <category>markets</category>
+      <description>Glorysoft (Shanghai) plans 6.7 million H shares in global offering</description>
+    </item>
     <item>
       <title>NIST issues guidance on migrating to post-quantum cryptography</title>
       <link>https://n.instantnews24.net/n/5965</link>
@@ -396,30 +422,6 @@ Oil $76.76 (−2.7%) · Gold $3,538 · 10Y 5.06% · BTC $48,585 (+1.1%)
       <pubDate>Wed, 30 Dec 2026 11:17:12 +0000</pubDate>
       <category>fed</category>
       <description>ECB&#x27;s Kocher: Over the longer term, the French government&#x27;s deficit needs to be reduced - ORF Radio</description>
-    </item>
-    <item>
-      <title>Analysts say the Russian Ruble faces devaluation, raising concern among economic experts over Russia&#x27;s financial stability</title>
-      <link>https://n.instantnews24.net/n/5918</link>
-      <guid isPermaLink="false">instantnews-5918</guid>
-      <pubDate>Wed, 30 Dec 2026 11:04:49 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Analysts say the Russian Ruble faces devaluation, raising concern among economic experts over Russia&#x27;s financial stability</description>
-    </item>
-    <item>
-      <title>Kremlin&#x27;s Peskov says Putin may have a phone call Wednesday evening</title>
-      <link>https://n.instantnews24.net/n/5917</link>
-      <guid isPermaLink="false">instantnews-5917</guid>
-      <pubDate>Wed, 30 Dec 2026 10:46:41 +0000</pubDate>
-      <category>other</category>
-      <description>Kremlin&#x27;s Peskov says Putin may have a phone call Wednesday evening</description>
-    </item>
-    <item>
-      <title>Astra Group&#x27;s major shareholder sells 18.7% stake in the company to a specialized strategist</title>
-      <link>https://n.instantnews24.net/n/5916</link>
-      <guid isPermaLink="false">instantnews-5916</guid>
-      <pubDate>Wed, 30 Dec 2026 10:35:49 +0000</pubDate>
-      <category>other</category>
-      <description>Astra Group&#x27;s major shareholder sells 18.7% stake in the company to a specialized strategist</description>
     </item>
   </channel>
 </rss>
