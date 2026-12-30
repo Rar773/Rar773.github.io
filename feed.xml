@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 04:53:27 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 05:06:08 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Microsoft AI chief predicts 100 times more powerful, self-improving AI in 2027, potential mass layoffs, cyberattacks</title>
+      <link>https://n.instantnews24.net/n/5880</link>
+      <guid isPermaLink="false">instantnews-5880</guid>
+      <pubDate>Wed, 30 Dec 2026 05:06:08 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Microsoft AI chief predicts 100 times more powerful, self-improving AI in 2027, potential mass layoffs, cyberattacks</description>
+    </item>
     <item>
       <title>Alexander Wang, head of AI at Meta*, told entrepreneurs at a retreat: &quot;People are so dumb. AI will definitely build businesses better than humans.&quot;</title>
       <link>https://n.instantnews24.net/n/5879</link>
@@ -406,14 +414,6 @@ Indirect 50.53%</description>
       <pubDate>Tue, 29 Dec 2026 18:02:27 +0000</pubDate>
       <category>markets</category>
       <description>US 7-Year High Yield Actual 4.985% (Forecast -, Previous 4.708%)</description>
-    </item>
-    <item>
-      <title>Unless China approves the appointment of consul general in Chongqing, no approval for successor to consul general in Osaka</title>
-      <link>https://n.instantnews24.net/n/5830</link>
-      <guid isPermaLink="false">instantnews-5830</guid>
-      <pubDate>Tue, 29 Dec 2026 17:55:18 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Unless China approves the appointment of consul general in Chongqing, no approval for successor to consul general in Osaka</description>
     </item>
   </channel>
 </rss>
