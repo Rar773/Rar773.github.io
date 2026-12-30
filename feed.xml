@@ -6,9 +6,18 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 23:04:01 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:26:30 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Cyberattack strikes dozens of Italian financial firms, Deutsche Bank Italy among them</title>
+      <link>https://n.instantnews24.net/n/5975</link>
+      <guid isPermaLink="false">instantnews-5975</guid>
+      <pubDate>Wed, 30 Dec 2026 23:26:30 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Shared IT provider Xchanging Italy was attacked in late September to early October, with the full extent of the incident revealed only today.
+Some 30 financial firms were affected, and the stolen customer data included addresses and social security numbers.</description>
+    </item>
     <item>
       <title>Saudi Arabia issues warning of possible threat in Riyadh city: civil defence</title>
       <link>https://n.instantnews24.net/n/5974</link>
@@ -409,14 +418,6 @@ Tensions complicate Anthropic&#x27;s planned $3B/month data-center lease from Sp
       <pubDate>Wed, 30 Dec 2026 13:50:47 +0000</pubDate>
       <category>geopolitics</category>
       <description>President Donald Trump said President Vladimir Putin has just released 1,000 prisoners.</description>
-    </item>
-    <item>
-      <title>Russian strike temporarily halts gas flows via Ukraine - Operator</title>
-      <link>https://n.instantnews24.net/n/5925</link>
-      <guid isPermaLink="false">instantnews-5925</guid>
-      <pubDate>Wed, 30 Dec 2026 13:40:14 +0000</pubDate>
-      <category>energy</category>
-      <description>Russian strike temporarily halts gas flows via Ukraine - Operator</description>
     </item>
   </channel>
 </rss>
