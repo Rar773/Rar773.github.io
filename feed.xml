@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 07:28:11 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 07:35:56 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Trump: US will keep working to liberate Cuba until it is free 🇨🇺</title>
+      <link>https://n.instantnews24.net/n/5894</link>
+      <guid isPermaLink="false">instantnews-5894</guid>
+      <pubDate>Wed, 30 Dec 2026 07:35:56 +0000</pubDate>
+      <category>other</category>
+      <description>Trump: US will keep working to liberate Cuba until it is free 🇨🇺</description>
+    </item>
     <item>
       <title>Bittensor network stops producing blocks after alleged exploiter sells off over $12.3 million in wrapped tao</title>
       <link>https://n.instantnews24.net/n/5893</link>
@@ -400,14 +408,6 @@
       <pubDate>Tue, 29 Dec 2026 21:43:02 +0000</pubDate>
       <category>markets</category>
       <description>US API Crude Stock Change Actual 8.5M (Forecast -2.1M, Previous 2.484M)</description>
-    </item>
-    <item>
-      <title>🚨 API: Crude Oil Stockpiles Up 8.508 million Barrels vs. Expected 2.1M Draw</title>
-      <link>https://n.instantnews24.net/n/5844</link>
-      <guid isPermaLink="false">instantnews-5844</guid>
-      <pubDate>Tue, 29 Dec 2026 21:40:23 +0000</pubDate>
-      <category>energy</category>
-      <description>The previous build was 2.484M barrels.</description>
     </item>
   </channel>
 </rss>
