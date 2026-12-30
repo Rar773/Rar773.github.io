@@ -6,9 +6,34 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 09:07:42 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:35:10 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Kering shares drop 3% after CEO Luca de Meo calls top-spending customers &quot;crazy&quot;</title>
+      <link>https://n.instantnews24.net/n/5902</link>
+      <guid isPermaLink="false">instantnews-5902</guid>
+      <pubDate>Wed, 30 Dec 2026 09:35:10 +0000</pubDate>
+      <category>markets</category>
+      <description>The remark implied the brand&#x27;s most generous clients are foolish.
+Kering&#x27;s luxury brands include Gucci, Yves Saint Laurent and Balenciaga.</description>
+    </item>
+    <item>
+      <title>Car carrier on fire off Fujairah after a projectile hit it, UK maritime agency says</title>
+      <link>https://n.instantnews24.net/n/5901</link>
+      <guid isPermaLink="false">instantnews-5901</guid>
+      <pubDate>Wed, 30 Dec 2026 09:30:26 +0000</pubDate>
+      <category>other</category>
+      <description>It was five nautical miles east of the UAE port, in the Gulf of Oman. UKMTO has now reported three ships hit since last night. The other two are a tanker entering the Strait of Hormuz and a tanker at Saudi Aramco&#x27;s Jazan refinery.</description>
+    </item>
+    <item>
+      <title>Tanker hit at Saudi Aramco&#x27;s Jazan refinery on the Red Sea early on Wednesday, UK maritime agency says</title>
+      <link>https://n.instantnews24.net/n/5900</link>
+      <guid isPermaLink="false">instantnews-5900</guid>
+      <pubDate>Wed, 30 Dec 2026 09:28:46 +0000</pubDate>
+      <category>energy</category>
+      <description>The crew is safe. Hours earlier Yemen&#x27;s Houthis had called for the evacuation of seven Saudi ports on the Red Sea, Jazan among them. UKMTO does not say who fired the projectile.</description>
+    </item>
     <item>
       <title>Xpeng&#x27;s overseas sales top 100,000 cars in a single year for the first time, with the company aiming to double that next year</title>
       <link>https://n.instantnews24.net/n/5899</link>
@@ -384,30 +409,6 @@
       <pubDate>Tue, 29 Dec 2026 22:10:41 +0000</pubDate>
       <category>other</category>
       <description>Port Authority of New York and New Jersey: Frontier Airlines flight to LGA reports possible bomb on board at 4pm on Dec 29</description>
-    </item>
-    <item>
-      <title>Yemen&#x27;s Houthi-run humanitarian operations coordination centre: these ports will become a &#x27;military operations zone&#x27; by Houthis</title>
-      <link>https://n.instantnews24.net/n/5852</link>
-      <guid isPermaLink="false">instantnews-5852</guid>
-      <pubDate>Tue, 29 Dec 2026 22:04:41 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Yemen&#x27;s Houthi-run humanitarian operations coordination centre: these ports will become a &#x27;military operations zone&#x27; by Houthis</description>
-    </item>
-    <item>
-      <title>🚨 UK maritime agency: confirmed source says tanker hit by unknown projectile during inbound transit; crew safe</title>
-      <link>https://n.instantnews24.net/n/5851</link>
-      <guid isPermaLink="false">instantnews-5851</guid>
-      <pubDate>Tue, 29 Dec 2026 22:04:13 +0000</pubDate>
-      <category>other</category>
-      <description>UK maritime agency: confirmed source says tanker hit by unknown projectile during inbound transit; crew safe</description>
-    </item>
-    <item>
-      <title>UKMTO reports incident in Strait of Hormuz</title>
-      <link>https://n.instantnews24.net/n/5850</link>
-      <guid isPermaLink="false">instantnews-5850</guid>
-      <pubDate>Tue, 29 Dec 2026 22:03:22 +0000</pubDate>
-      <category>other</category>
-      <description>UKMTO reports incident in Strait of Hormuz</description>
     </item>
   </channel>
 </rss>
