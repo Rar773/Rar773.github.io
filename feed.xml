@@ -6,9 +6,41 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 06:26:16 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 06:41:43 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Japan&#x27;s PM Takaichi: Stock momentum will benefit public via tax revenue</title>
+      <link>https://n.instantnews24.net/n/5892</link>
+      <guid isPermaLink="false">instantnews-5892</guid>
+      <pubDate>Wed, 30 Dec 2026 06:41:43 +0000</pubDate>
+      <category>markets</category>
+      <description>Japan&#x27;s PM Takaichi: Stock momentum will benefit public via tax revenue</description>
+    </item>
+    <item>
+      <title>Bernstein stays bullish on BTC, forecasting a climb to $150,000 by 2027 and $300,000 by 2029</title>
+      <link>https://n.instantnews24.net/n/5891</link>
+      <guid isPermaLink="false">instantnews-5891</guid>
+      <pubDate>Wed, 30 Dec 2026 06:41:09 +0000</pubDate>
+      <category>crypto</category>
+      <description>Bernstein stays bullish on BTC, forecasting a climb to $150,000 by 2027 and $300,000 by 2029</description>
+    </item>
+    <item>
+      <title>Japan&#x27;s PM Takaichi: Important to bring out Japanese economy&#x27;s potential</title>
+      <link>https://n.instantnews24.net/n/5890</link>
+      <guid isPermaLink="false">instantnews-5890</guid>
+      <pubDate>Wed, 30 Dec 2026 06:40:21 +0000</pubDate>
+      <category>other</category>
+      <description>Japan&#x27;s PM Takaichi: Important to bring out Japanese economy&#x27;s potential</description>
+    </item>
+    <item>
+      <title>Physical gold-backed stablecoins emerge as new source of gold demand</title>
+      <link>https://n.instantnews24.net/n/5889</link>
+      <guid isPermaLink="false">instantnews-5889</guid>
+      <pubDate>Wed, 30 Dec 2026 06:35:41 +0000</pubDate>
+      <category>crypto</category>
+      <description>Issuers of &quot;golden stablecoins&quot; had significantly stepped up their gold purchases by 2026 in response to the growing stablecoin market.</description>
+    </item>
     <item>
       <title>South Korea&#x27;s antitrust regulator blocks Naver&#x27;s $11 billion acquisition of Upbit operator Dunamu</title>
       <link>https://n.instantnews24.net/n/5888</link>
@@ -376,38 +408,6 @@
       <pubDate>Tue, 29 Dec 2026 21:10:20 +0000</pubDate>
       <category>other</category>
       <description>Federal judge says President Trump is likely breaching the Constitution by selling Wall Street early access to his Truth Social posts for $100,000 per month</description>
-    </item>
-    <item>
-      <title>Russia&#x27;s Putin sends letter to North Korean leader Kim Jong Un</title>
-      <link>https://n.instantnews24.net/n/5842</link>
-      <guid isPermaLink="false">instantnews-5842</guid>
-      <pubDate>Tue, 29 Dec 2026 21:09:03 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Russia&#x27;s Putin sends letter to North Korean leader Kim Jong Un</description>
-    </item>
-    <item>
-      <title>President Donald Trump has raised the possibility of a &quot;Cuba rally&quot; in US stocks</title>
-      <link>https://n.instantnews24.net/n/5841</link>
-      <guid isPermaLink="false">instantnews-5841</guid>
-      <pubDate>Tue, 29 Dec 2026 20:59:39 +0000</pubDate>
-      <category>markets</category>
-      <description>President Donald Trump has raised the possibility of a &quot;Cuba rally&quot; in US stocks</description>
-    </item>
-    <item>
-      <title>The US Commodity Futures Trading Commission is appealing the court ruling that halted US stock perpetual futures trading</title>
-      <link>https://n.instantnews24.net/n/5840</link>
-      <guid isPermaLink="false">instantnews-5840</guid>
-      <pubDate>Tue, 29 Dec 2026 20:53:00 +0000</pubDate>
-      <category>markets</category>
-      <description>The US Commodity Futures Trading Commission is appealing the court ruling that halted US stock perpetual futures trading</description>
-    </item>
-    <item>
-      <title>Yemen&#x27;s Houthis: Attacked Aramco pumping station east of Yanbu</title>
-      <link>https://n.instantnews24.net/n/5839</link>
-      <guid isPermaLink="false">instantnews-5839</guid>
-      <pubDate>Tue, 29 Dec 2026 20:42:36 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Yemen&#x27;s Houthis: Attacked Aramco pumping station east of Yanbu</description>
     </item>
   </channel>
 </rss>
