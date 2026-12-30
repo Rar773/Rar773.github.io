@@ -1111,5 +1111,17 @@
    }
   ],
   "photo": "Marriner S. Eccles Federal Reserve Board Building | Federal Reserve building Washington"
+ },
+ {
+  "id": "kospi-2026-story",
+  "until": "2026-12-31T00:12:06Z",
+  "tg": false,
+  "x": false,
+  "text": "KOSPI ends 2026 at 5,177.80, up 22.9% for the year but 43% below its June record.",
+  "news": {
+   "title": "South Korean stocks end 2026: KOSPI closes at 5,177.80, up 22.9% for the year but 43% below its June record",
+   "content": "Samsung Electronics closed at 176,100 won and SK Hynix at 1,124,000 won. Trading starts again on January 4.",
+   "at": "2026-12-30T21:20:06Z"
+  }
  }
 ]
