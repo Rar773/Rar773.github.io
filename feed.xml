@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 02:19:30 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 02:31:21 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>China&#x27;s Taiwan affairs office: DPP authorities disregard historical, legal facts Taiwan part of China</title>
+      <link>https://n.instantnews24.net/n/5866</link>
+      <guid isPermaLink="false">instantnews-5866</guid>
+      <pubDate>Wed, 30 Dec 2026 02:31:21 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China&#x27;s Taiwan affairs office: DPP authorities disregard historical, legal facts Taiwan part of China</description>
+    </item>
     <item>
       <title>Alchera Inc: secures 1.6 billion won contract</title>
       <link>https://n.instantnews24.net/n/5865</link>
@@ -406,14 +414,6 @@ Indirect 50.53%</description>
       <pubDate>Tue, 29 Dec 2026 15:20:17 +0000</pubDate>
       <category>other</category>
       <description>The club&#x27;s shares rose 2% following the news.</description>
-    </item>
-    <item>
-      <title>Crypto Fear and Greed Index: 12/100 = Extreme Fear</title>
-      <link>https://n.instantnews24.net/n/5815</link>
-      <guid isPermaLink="false">instantnews-5815</guid>
-      <pubDate>Tue, 29 Dec 2026 15:18:57 +0000</pubDate>
-      <category>crypto</category>
-      <description>Crypto Fear and Greed Index: 12/100 = Extreme Fear</description>
     </item>
   </channel>
 </rss>
