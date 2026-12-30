@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 02:46:59 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 03:19:48 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>South Korea presidential office: to persist in diplomatic efforts for early US-North Korea talks</title>
+      <link>https://n.instantnews24.net/n/5871</link>
+      <guid isPermaLink="false">instantnews-5871</guid>
+      <pubDate>Wed, 30 Dec 2026 03:19:48 +0000</pubDate>
+      <category>other</category>
+      <description>South Korea presidential office: to persist in diplomatic efforts for early US-North Korea talks</description>
+    </item>
     <item>
       <title>China state planner: to distribute about 49 billion yuan for nearly 2,500 projects in old residential elevators, industry, transport, education, healthcare and more</title>
       <link>https://n.instantnews24.net/n/5870</link>
@@ -406,14 +414,6 @@ Indirect 50.53%</description>
       <pubDate>Tue, 29 Dec 2026 15:52:23 +0000</pubDate>
       <category>other</category>
       <description>The US company will avoid a $1.3 billion fine.</description>
-    </item>
-    <item>
-      <title>Zcash set to be fully quantum-resistant by the end of January</title>
-      <link>https://n.instantnews24.net/n/5820</link>
-      <guid isPermaLink="false">instantnews-5820</guid>
-      <pubDate>Tue, 29 Dec 2026 15:51:55 +0000</pubDate>
-      <category>markets</category>
-      <description>Zcash set to be fully quantum-resistant by the end of January</description>
     </item>
   </channel>
 </rss>
