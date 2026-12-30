@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 15:33:07 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 16:24:32 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Vitalik Buterin: proposal to shield Ethereum accounts from quantum and AI threats has been &quot;very significantly updated&quot;</title>
+      <link>https://n.instantnews24.net/n/5943</link>
+      <guid isPermaLink="false">instantnews-5943</guid>
+      <pubDate>Wed, 30 Dec 2026 16:24:32 +0000</pubDate>
+      <category>crypto</category>
+      <description>Vitalik Buterin: proposal to shield Ethereum accounts from quantum and AI threats has been &quot;very significantly updated&quot;</description>
+    </item>
     <item>
       <title>SpaceX covertly used Claude to train Grok. SpaceX and Tesla relied on Claude to help with work and coding</title>
       <link>https://n.instantnews24.net/n/5942</link>
@@ -409,14 +417,6 @@ Kering&#x27;s luxury brands include Gucci, Yves Saint Laurent and Balenciaga.</d
       <pubDate>Wed, 30 Dec 2026 07:35:56 +0000</pubDate>
       <category>other</category>
       <description>Trump: US will keep working to liberate Cuba until it is free 🇨🇺</description>
-    </item>
-    <item>
-      <title>Bittensor network stops producing blocks after alleged exploiter sells off over $12.3 million in wrapped tao</title>
-      <link>https://n.instantnews24.net/n/5893</link>
-      <guid isPermaLink="false">instantnews-5893</guid>
-      <pubDate>Wed, 30 Dec 2026 07:28:11 +0000</pubDate>
-      <category>other</category>
-      <description>Bittensor network stops producing blocks after alleged exploiter sells off over $12.3 million in wrapped tao</description>
     </item>
   </channel>
 </rss>
