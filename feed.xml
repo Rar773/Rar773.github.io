@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 00:27:23 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 01:19:54 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>China&#x27;s trade-weighted CFETS RMB index rises to 106.46, highest since March 14, 2022 - estimates</title>
+      <link>https://n.instantnews24.net/n/5863</link>
+      <guid isPermaLink="false">instantnews-5863</guid>
+      <pubDate>Wed, 30 Dec 2026 01:19:54 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China&#x27;s trade-weighted CFETS RMB index rises to 106.46, highest since March 14, 2022 - estimates</description>
+    </item>
+    <item>
+      <title>China sets official yuan midpoint at strongest level since July 11, 2022</title>
+      <link>https://n.instantnews24.net/n/5862</link>
+      <guid isPermaLink="false">instantnews-5862</guid>
+      <pubDate>Wed, 30 Dec 2026 01:17:16 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China sets official yuan midpoint at strongest level since July 11, 2022</description>
+    </item>
     <item>
       <title>VP JD Vance held talks on the Iran war with Israeli National Security Adviser Nitzan Alon in Cincinnati; Trump is considering a return to major combat operations against Iran in the coming weeks as the US and Israel seek a joint plan of action</title>
       <link>https://n.instantnews24.net/n/5861</link>
@@ -398,22 +414,6 @@ Indirect 50.53%</description>
       <pubDate>Tue, 29 Dec 2026 15:07:45 +0000</pubDate>
       <category>other</category>
       <description>Italy drops planned EU AI data center bid on demand concerns</description>
-    </item>
-    <item>
-      <title>Putin holds phone call with Cuba&#x27;s Díaz-Canel</title>
-      <link>https://n.instantnews24.net/n/5811</link>
-      <guid isPermaLink="false">instantnews-5811</guid>
-      <pubDate>Tue, 29 Dec 2026 14:42:05 +0000</pubDate>
-      <category>other</category>
-      <description>Russian President Vladimir Putin spoke by telephone with Cuban President Miguel Díaz-Canel. The discussion focused on strengthening bilateral relations between the two countries.</description>
-    </item>
-    <item>
-      <title>Trump says US is &quot;on the one yard line&quot; with Iran</title>
-      <link>https://n.instantnews24.net/n/5810</link>
-      <guid isPermaLink="false">instantnews-5810</guid>
-      <pubDate>Tue, 29 Dec 2026 14:30:14 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Trump says US is &quot;on the one yard line&quot; with Iran</description>
     </item>
   </channel>
 </rss>
