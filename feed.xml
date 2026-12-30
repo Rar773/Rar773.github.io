@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 08:37:28 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:07:42 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Xpeng&#x27;s overseas sales top 100,000 cars in a single year for the first time, with the company aiming to double that next year</title>
+      <link>https://n.instantnews24.net/n/5899</link>
+      <guid isPermaLink="false">instantnews-5899</guid>
+      <pubDate>Wed, 30 Dec 2026 09:07:42 +0000</pubDate>
+      <category>other</category>
+      <description>Its sales abroad rose 122% year-on-year in 2026, and the average vehicle price was above 40,000 euros.</description>
+    </item>
     <item>
       <title>Samsung shares plunge 34% in worst quarterly performance in 26 years</title>
       <link>https://n.instantnews24.net/n/5898</link>
@@ -400,14 +408,6 @@
       <pubDate>Tue, 29 Dec 2026 22:03:22 +0000</pubDate>
       <category>other</category>
       <description>UKMTO reports incident in Strait of Hormuz</description>
-    </item>
-    <item>
-      <title>Yemen’s Houthi-run humanitarian operations coordination centre calls for immediate evacuation of all Saudi ports on Red Sea: statement</title>
-      <link>https://n.instantnews24.net/n/5849</link>
-      <guid isPermaLink="false">instantnews-5849</guid>
-      <pubDate>Tue, 29 Dec 2026 22:03:14 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Yemen’s Houthi-run humanitarian operations coordination centre calls for immediate evacuation of all Saudi ports on Red Sea: statement</description>
     </item>
   </channel>
 </rss>
