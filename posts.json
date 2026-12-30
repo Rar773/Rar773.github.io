@@ -1058,5 +1058,58 @@
   "edit": 11068,
   "old": "remains deeply entrenched $INTC",
   "now": "remains deeply entrenched"
+ },
+ {
+  "id": "fed-minutes-page-1",
+  "until": "2026-12-30T23:06:41Z",
+  "page": "fedminutes",
+  "news": 5948,
+  "title": "Fed minutes: almost all officials see more rate hikes, and a couple saw a case for a bigger one",
+  "dek": "The Fed sounds tougher on inflation than in October. Bitcoin and stocks hardly moved, because traders already expected a hike in January.",
+  "category": "fed",
+  "tickers": "$BTC, $SPY, $QQQ",
+  "body": [
+   "The Federal Reserve does not sound finished with raising interest rates. The minutes of its December 8 to 9 meeting came out on Wednesday at 2 p.m. in New York. Almost all officials think that more rate hikes will likely be appropriate if the economy goes as they expect. In December they all supported the hike of a quarter point that took the key rate to a range of 4% to 4.25%. [[1]]",
+   "The size of the next steps came up too. A couple of officials saw some merit in a hike of half a point already in December, but agreed to a quarter point. A couple also said that bigger steps could become appropriate if inflation does not clearly move toward 2%. [[1]] That is a small group, and the idea is not new. In October a couple of officials had already said that a bigger hike might be worth considering in December if the inflation numbers were bad. [[2]]",
+   "The tone on inflation is tougher than in October. Back then most officials wanted to wait, and the vote was 10 to 2. [[2]] In December it was 12 to 0. Most officials now say that progress on inflation has stalled. [[1]] In October, some were concerned that high inflation could become entrenched. [[2]] Now many worry about it, and many hear from companies that they want to protect their profit margins, for example by raising prices. [[1]]",
+   "Officials mostly blame the building of data centers for AI and expensive energy. A few also see that earlier tariffs still push prices up. [[1]] The Fed's preferred measure of inflation stood at 3.8% in November. [[3]] Without food and energy it was 3.4%, up from 3.3% in October. [[4]] Both numbers came out after the meeting.",
+   "How far could rates go? In the December projections, the middle estimate for the end of 2027 is about 4.6%. In September it was 4.1%. [[5]] From today's level, 4.6% would mean two more hikes of a quarter point. These are the officials' own estimates, and they can change with every new set of data.",
+   "The minutes also show what makes officials careful. They are not sure how much cheaper energy or less spending on data centers would help to bring inflation down. A few say that rates high enough to beat inflation may come with a somewhat weaker job market. For now they call the job market stable. Unemployment was 4.0% in November. [[1]]",
+   "For stocks, two points stand out. Share prices had fallen before the meeting, and officials raised rates anyway. None of those who spoke about it thought that financial conditions were holding the economy back overall. They also name a risk for investors: if doubts about AI spending grow, share prices could fall and households could spend less. [[1]]",
+   "The minutes do not mention Bitcoin or crypto, but rates matter for them too. When cash and US government bonds pay more, Bitcoin, which pays no interest, has stronger competition.",
+   "The first reaction was very small. Bitcoin stood at about $48,335 just before the release and at about $48,315 ten minutes later. The S&P 500 had already been about 1% lower on the day and stayed there. One likely reason: before the release, traders already saw an 85% chance of a quarter-point hike in January. [[6]]",
+   "What to watch next: the US jobs report for December comes on January 8 and consumer prices on January 13, both at 8:30 a.m. in New York. [[7]] The Fed meets on January 26 and 27. [[1]] The next number for its preferred measure of inflation comes on January 28, one day after the decision. [[3]]"
+  ],
+  "sources": [
+   {
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+    "title": "Federal Reserve: minutes of the meeting on December 8 to 9, 2026"
+   },
+   {
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm",
+    "title": "Federal Reserve: minutes of the meeting on October 27 to 28, 2026"
+   },
+   {
+    "url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index",
+    "title": "US Bureau of Economic Analysis: PCE price index"
+   },
+   {
+    "url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index-excluding-food-and-energy",
+    "title": "US Bureau of Economic Analysis: PCE price index without food and energy"
+   },
+   {
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+    "title": "Federal Reserve: economic projections, December 9, 2026"
+   },
+   {
+    "url": "https://www.cnbc.com/2026/12/30/briefing-room-fed-reserve-minutes-rates.html",
+    "title": "CNBC: Wall Street looks for clues on next rate hike"
+   },
+   {
+    "url": "https://www.bls.gov/schedule/2027/01_sched_list.htm",
+    "title": "US Bureau of Labor Statistics: releases in January 2027"
+   }
+  ],
+  "photo": "Marriner S. Eccles Federal Reserve Board Building | Federal Reserve building Washington"
  }
 ]
