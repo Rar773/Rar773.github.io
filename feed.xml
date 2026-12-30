@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 08:33:41 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 08:37:28 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Samsung shares plunge 34% in worst quarterly performance in 26 years</title>
+      <link>https://n.instantnews24.net/n/5898</link>
+      <guid isPermaLink="false">instantnews-5898</guid>
+      <pubDate>Wed, 30 Dec 2026 08:37:28 +0000</pubDate>
+      <category>markets</category>
+      <description>Concerns over artificial intelligence developments are contributing to the drop.</description>
+    </item>
     <item>
       <title>UK maritime agency has received a report of an incident 5NM east of Fujairah</title>
       <link>https://n.instantnews24.net/n/5897</link>
@@ -400,14 +408,6 @@
       <pubDate>Tue, 29 Dec 2026 22:03:14 +0000</pubDate>
       <category>geopolitics</category>
       <description>Yemen’s Houthi-run humanitarian operations coordination centre calls for immediate evacuation of all Saudi ports on Red Sea: statement</description>
-    </item>
-    <item>
-      <title>US gasoline stocks in a week (API estimate): −2.1 million barrels</title>
-      <link>https://n.instantnews24.net/n/5848</link>
-      <guid isPermaLink="false">instantnews-5848</guid>
-      <pubDate>Tue, 29 Dec 2026 21:44:03 +0000</pubDate>
-      <category>markets</category>
-      <description>US gasoline stocks in a week (API estimate): −2.1 million barrels</description>
     </item>
   </channel>
 </rss>
