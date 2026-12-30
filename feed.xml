@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 09:35:10 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:41:33 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Russia hits Kyiv with missiles hours before the New Year truce, power cuts in the capital and nine regions</title>
+      <link>https://n.instantnews24.net/n/5904</link>
+      <guid isPermaLink="false">instantnews-5904</guid>
+      <pubDate>Wed, 30 Dec 2026 09:41:33 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>One person was killed and at least nine were hurt in the Kyiv area and in western Ukraine. The truce is due to start today at 4:01 PM New York time.</description>
+    </item>
+    <item>
+      <title>Russia&#x27;s January oil exports from western ports expected to decline by 10% from December - two Traders</title>
+      <link>https://n.instantnews24.net/n/5903</link>
+      <guid isPermaLink="false">instantnews-5903</guid>
+      <pubDate>Wed, 30 Dec 2026 09:41:05 +0000</pubDate>
+      <category>energy</category>
+      <description>Russia&#x27;s January oil exports from western ports expected to decline by 10% from December - two Traders</description>
+    </item>
     <item>
       <title>Kering shares drop 3% after CEO Luca de Meo calls top-spending customers &quot;crazy&quot;</title>
       <link>https://n.instantnews24.net/n/5902</link>
@@ -393,22 +409,6 @@ Kering&#x27;s luxury brands include Gucci, Yves Saint Laurent and Balenciaga.</d
       <pubDate>Tue, 29 Dec 2026 22:13:05 +0000</pubDate>
       <category>other</category>
       <description>Port Authority of New York: threat considered noncredible but PAPD, EMS, FDNY and other law enforcement ready to intercept aircraft on landing</description>
-    </item>
-    <item>
-      <title>Port Authority of New York and New Jersey: passengers to be deboarded from Frontier Airlines plane for explosive sweep</title>
-      <link>https://n.instantnews24.net/n/5854</link>
-      <guid isPermaLink="false">instantnews-5854</guid>
-      <pubDate>Tue, 29 Dec 2026 22:12:02 +0000</pubDate>
-      <category>other</category>
-      <description>Port Authority of New York and New Jersey: passengers to be deboarded from Frontier Airlines plane for explosive sweep</description>
-    </item>
-    <item>
-      <title>Port Authority of New York and New Jersey: Frontier Airlines flight to LGA reports possible bomb on board at 4pm on Dec 29</title>
-      <link>https://n.instantnews24.net/n/5853</link>
-      <guid isPermaLink="false">instantnews-5853</guid>
-      <pubDate>Tue, 29 Dec 2026 22:10:41 +0000</pubDate>
-      <category>other</category>
-      <description>Port Authority of New York and New Jersey: Frontier Airlines flight to LGA reports possible bomb on board at 4pm on Dec 29</description>
     </item>
   </channel>
 </rss>
