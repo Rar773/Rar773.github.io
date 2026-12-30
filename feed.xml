@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 13:17:45 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 13:40:14 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Russian strike temporarily halts gas flows via Ukraine - Operator</title>
+      <link>https://n.instantnews24.net/n/5925</link>
+      <guid isPermaLink="false">instantnews-5925</guid>
+      <pubDate>Wed, 30 Dec 2026 13:40:14 +0000</pubDate>
+      <category>energy</category>
+      <description>Russian strike temporarily halts gas flows via Ukraine - Operator</description>
+    </item>
     <item>
       <title>Traders load up on call options, betting on a US tech stock rally in early 2027</title>
       <link>https://n.instantnews24.net/n/5924</link>
@@ -408,14 +416,6 @@ Kering&#x27;s luxury brands include Gucci, Yves Saint Laurent and Balenciaga.</d
       <pubDate>Wed, 30 Dec 2026 04:23:53 +0000</pubDate>
       <category>other</category>
       <description>Artificial intelligence (AI) is the main growth driver, and the company plans significant AI investments through 2027.</description>
-    </item>
-    <item>
-      <title>Microsoft AI CEO expects a &quot;serious loss of control&quot; over AI in 2027, saying a major disaster will force world leaders to pause AI development</title>
-      <link>https://n.instantnews24.net/n/5875</link>
-      <guid isPermaLink="false">instantnews-5875</guid>
-      <pubDate>Wed, 30 Dec 2026 04:04:11 +0000</pubDate>
-      <category>markets</category>
-      <description>Microsoft AI CEO expects a &quot;serious loss of control&quot; over AI in 2027, saying a major disaster will force world leaders to pause AI development</description>
     </item>
   </channel>
 </rss>
