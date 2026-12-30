@@ -6,9 +6,37 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 18:32:35 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 19:01:05 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Fed Minutes: Some participants raised their rate path outlook relative to September projections, citing stronger economic activity, broader and more persistent inflation, and upside risks to inflation</title>
+      <link>https://n.instantnews24.net/n/5950</link>
+      <guid isPermaLink="false">instantnews-5950</guid>
+      <pubDate>Wed, 30 Dec 2026 19:01:05 +0000</pubDate>
+      <category>fed</category>
+      <description>Fed Minutes: Some participants raised their rate path outlook relative to September projections, citing stronger economic activity, broader and more persistent inflation, and upside risks to inflation</description>
+    </item>
+    <item>
+      <title>🚨 Fed Minutes: All participants supported a 0.25-point rate hike</title>
+      <link>https://n.instantnews24.net/n/5949</link>
+      <guid isPermaLink="false">instantnews-5949</guid>
+      <pubDate>Wed, 30 Dec 2026 19:00:44 +0000</pubDate>
+      <category>fed</category>
+      <description>Fed Minutes: All participants supported a 0.25-point rate hike</description>
+    </item>
+    <item>
+      <title>What the Fed minutes say about more interest rate rises</title>
+      <link>https://n.instantnews24.net/n/5948</link>
+      <guid isPermaLink="false">instantnews-5948</guid>
+      <pubDate>Wed, 30 Dec 2026 19:00:30 +0000</pubDate>
+      <category>fed</category>
+      <description>Almost all officials said more interest rate rises would likely be appropriate if the economy goes as they expect.
+A couple said rises bigger than 0.25 points could become appropriate if inflation does not clearly move toward 2%.
+Growth is strong and the job market is stable, but several officials noted that hiring is low.
+Among the risks they named: doubts about AI investment could lead to lower stock prices and less household spending.
+Next rate decision: January 27</description>
+    </item>
     <item>
       <title>Hackers unsuccessfully tried to compromise Anthropic at the same time as Google&#x27;s breach</title>
       <link>https://n.instantnews24.net/n/5947</link>
@@ -393,30 +421,6 @@ Kering&#x27;s luxury brands include Gucci, Yves Saint Laurent and Balenciaga.</d
       <pubDate>Wed, 30 Dec 2026 09:30:26 +0000</pubDate>
       <category>other</category>
       <description>It was five nautical miles east of the UAE port, in the Gulf of Oman. UKMTO has now reported three ships hit since last night. The other two are a tanker entering the Strait of Hormuz and a tanker at Saudi Aramco&#x27;s Jazan refinery.</description>
-    </item>
-    <item>
-      <title>Tanker hit at Saudi Aramco&#x27;s Jazan refinery on the Red Sea early on Wednesday, UK maritime agency says</title>
-      <link>https://n.instantnews24.net/n/5900</link>
-      <guid isPermaLink="false">instantnews-5900</guid>
-      <pubDate>Wed, 30 Dec 2026 09:28:46 +0000</pubDate>
-      <category>energy</category>
-      <description>The crew is safe. Hours earlier Yemen&#x27;s Houthis had called for the evacuation of seven Saudi ports on the Red Sea, Jazan among them. UKMTO does not say who fired the projectile.</description>
-    </item>
-    <item>
-      <title>Xpeng&#x27;s overseas sales top 100,000 cars in a single year for the first time, with the company aiming to double that next year</title>
-      <link>https://n.instantnews24.net/n/5899</link>
-      <guid isPermaLink="false">instantnews-5899</guid>
-      <pubDate>Wed, 30 Dec 2026 09:07:42 +0000</pubDate>
-      <category>other</category>
-      <description>Its sales abroad rose 122% year-on-year in 2026, and the average vehicle price was above 40,000 euros.</description>
-    </item>
-    <item>
-      <title>Samsung shares plunge 34% in worst quarterly performance in 26 years</title>
-      <link>https://n.instantnews24.net/n/5898</link>
-      <guid isPermaLink="false">instantnews-5898</guid>
-      <pubDate>Wed, 30 Dec 2026 08:37:28 +0000</pubDate>
-      <category>markets</category>
-      <description>Concerns over artificial intelligence developments are contributing to the drop.</description>
     </item>
   </channel>
 </rss>
