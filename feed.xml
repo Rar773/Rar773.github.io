@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 09:41:33 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 10:03:11 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Google expects manufacturers to make about as many AI chips for it as for Nvidia by 2027</title>
+      <link>https://n.instantnews24.net/n/5906</link>
+      <guid isPermaLink="false">instantnews-5906</guid>
+      <pubDate>Wed, 30 Dec 2026 10:03:11 +0000</pubDate>
+      <category>markets</category>
+      <description>Rising demand for artificial intelligence technologies is driving the expected increase in chip production.</description>
+    </item>
+    <item>
+      <title>Japan&#x27;s currency intervention amounted to 0 Yen from November 27th to December 28th - MoF</title>
+      <link>https://n.instantnews24.net/n/5905</link>
+      <guid isPermaLink="false">instantnews-5905</guid>
+      <pubDate>Wed, 30 Dec 2026 10:01:12 +0000</pubDate>
+      <category>other</category>
+      <description>Japan&#x27;s currency intervention amounted to 0 Yen from November 27th to December 28th - MoF</description>
+    </item>
     <item>
       <title>Russia hits Kyiv with missiles hours before the New Year truce, power cuts in the capital and nine regions</title>
       <link>https://n.instantnews24.net/n/5904</link>
@@ -393,22 +409,6 @@ Kering&#x27;s luxury brands include Gucci, Yves Saint Laurent and Balenciaga.</d
       <pubDate>Wed, 30 Dec 2026 00:06:07 +0000</pubDate>
       <category>geopolitics</category>
       <description>Iraq&#x27;s Iran-Backed Kataib Hezbollah: Committed to September Agreement with Government on Regulating Weapons</description>
-    </item>
-    <item>
-      <title>Jared Kushner: Affinity Partners never examined, assessed or considered any Cuba investments</title>
-      <link>https://n.instantnews24.net/n/5856</link>
-      <guid isPermaLink="false">instantnews-5856</guid>
-      <pubDate>Tue, 29 Dec 2026 22:49:03 +0000</pubDate>
-      <category>other</category>
-      <description>Jared Kushner: Affinity Partners never examined, assessed or considered any Cuba investments</description>
-    </item>
-    <item>
-      <title>Port Authority of New York: threat considered noncredible but PAPD, EMS, FDNY and other law enforcement ready to intercept aircraft on landing</title>
-      <link>https://n.instantnews24.net/n/5855</link>
-      <guid isPermaLink="false">instantnews-5855</guid>
-      <pubDate>Tue, 29 Dec 2026 22:13:05 +0000</pubDate>
-      <category>other</category>
-      <description>Port Authority of New York: threat considered noncredible but PAPD, EMS, FDNY and other law enforcement ready to intercept aircraft on landing</description>
     </item>
   </channel>
 </rss>
