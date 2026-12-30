@@ -1014,5 +1014,32 @@
     "sub": "barrels of oil a day"
    }
   }
+ },
+ {
+  "id": "fujairah-carrier-1",
+  "until": "2026-12-30T10:00:02Z",
+  "text": "🚨 Car carrier on fire off Fujairah after a projectile hit it\n\nIt happened on Wednesday in the Gulf of Oman, five nautical miles east of the port in the UAE, the British shipping monitor UKMTO says. It has this from a third party.\n\nUKMTO has now reported three ships hit since last night:\n• a tanker on its way into the Strait of Hormuz\n• a tanker at Saudi Aramco's Jazan refinery on the Red Sea\n• the car carrier off Fujairah",
+  "news": {
+   "title": "Car carrier on fire off Fujairah after a projectile hit it, UKMTO says",
+   "content": "It was five nautical miles east of the UAE port, in the Gulf of Oman. UKMTO has now reported three ships hit since last night. The other two are a tanker entering the Strait of Hormuz and a tanker at Saudi Aramco's Jazan refinery."
+  },
+  "reply": "The whole story, in your language: {story}",
+  "card": {
+   "tag": "December 30",
+   "foot": "Reports of the British shipping monitor UKMTO.",
+   "title": "Car carrier on fire off Fujairah",
+   "box": "What UKMTO reports",
+   "lines": [
+    "Tanker entering Hormuz, crew safe",
+    "Tanker at the Jazan refinery, crew safe",
+    "Car carrier off Fujairah, fire on board"
+   ],
+   "side": {
+    "title": "Since last night",
+    "big": "3",
+    "tone": "flat",
+    "sub": "ships hit"
+   }
+  }
  }
 ]
