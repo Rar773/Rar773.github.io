@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 02:31:21 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 02:44:55 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>China state planner: initial batch of 2027 equipment upgrade project lists and funds for consumer goods trade-in program released</title>
+      <link>https://n.instantnews24.net/n/5869</link>
+      <guid isPermaLink="false">instantnews-5869</guid>
+      <pubDate>Wed, 30 Dec 2026 02:44:55 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China state planner: initial batch of 2027 equipment upgrade project lists and funds for consumer goods trade-in program released</description>
+    </item>
+    <item>
+      <title>Oracle&#x27;s loan comes from Broadcom, OpenAI&#x27;s partner in developing AI chip Jalapeno</title>
+      <link>https://n.instantnews24.net/n/5868</link>
+      <guid isPermaLink="false">instantnews-5868</guid>
+      <pubDate>Wed, 30 Dec 2026 02:41:54 +0000</pubDate>
+      <category>markets</category>
+      <description>Oracle&#x27;s loan comes from Broadcom, OpenAI&#x27;s partner in developing AI chip Jalapeno</description>
+    </item>
+    <item>
+      <title>Oracle to borrow up to $16 billion for OpenAI&#x27;s Jalapeno chip acquisition</title>
+      <link>https://n.instantnews24.net/n/5867</link>
+      <guid isPermaLink="false">instantnews-5867</guid>
+      <pubDate>Wed, 30 Dec 2026 02:41:08 +0000</pubDate>
+      <category>markets</category>
+      <description>Oracle to borrow up to $16 billion for OpenAI&#x27;s Jalapeno chip acquisition</description>
+    </item>
     <item>
       <title>China&#x27;s Taiwan affairs office: DPP authorities disregard historical, legal facts Taiwan part of China</title>
       <link>https://n.instantnews24.net/n/5866</link>
@@ -390,30 +414,6 @@ Indirect 50.53%</description>
       <pubDate>Tue, 29 Dec 2026 15:48:19 +0000</pubDate>
       <category>crypto</category>
       <description>Solana publishes its annual &quot;Network Health Report&quot; for 2026, which indicates all is well</description>
-    </item>
-    <item>
-      <title>World suspends retinal verification in Argentina</title>
-      <link>https://n.instantnews24.net/n/5818</link>
-      <guid isPermaLink="false">instantnews-5818</guid>
-      <pubDate>Tue, 29 Dec 2026 15:42:48 +0000</pubDate>
-      <category>other</category>
-      <description>World suspends retinal verification in Argentina</description>
-    </item>
-    <item>
-      <title>Rep. Pallone: Dario Amodei, Pichai, Zuckerberg to testify Feb 9. Musk and Altman to also testify</title>
-      <link>https://n.instantnews24.net/n/5817</link>
-      <guid isPermaLink="false">instantnews-5817</guid>
-      <pubDate>Tue, 29 Dec 2026 15:36:18 +0000</pubDate>
-      <category>other</category>
-      <description>Rep. Pallone: Dario Amodei, Pichai, Zuckerberg to testify Feb 9. Musk and Altman to also testify</description>
-    </item>
-    <item>
-      <title>Manchester United explores bringing in Elon Musk as a potential future investor within a broader investment consortium</title>
-      <link>https://n.instantnews24.net/n/5816</link>
-      <guid isPermaLink="false">instantnews-5816</guid>
-      <pubDate>Tue, 29 Dec 2026 15:20:17 +0000</pubDate>
-      <category>other</category>
-      <description>The club&#x27;s shares rose 2% following the news.</description>
     </item>
   </channel>
 </rss>
