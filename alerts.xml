@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 19:02:05 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 17:53:24 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Virginia declares state of emergency as cyberattacks strike government agencies statewide</title>
+      <link>https://n.instantnews24.net/n/6053</link>
+      <guid isPermaLink="false">instantnews-6053</guid>
+      <pubDate>Thu, 31 Dec 2026 17:53:24 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Governor Spanberger warns that AI agents are &quot;working to disrupt essential services.&quot;</description>
+    </item>
     <item>
       <title>Fed Minutes: Almost all participants at December 8-9 meeting judged further rate hikes would likely be appropriate under their baseline outlooks</title>
       <link>https://n.instantnews24.net/n/5953</link>
@@ -243,14 +251,6 @@ Bears, citing new historical negative phenomena, say this could be only the begi
       <pubDate>Tue, 22 Dec 2026 06:49:26 +0000</pubDate>
       <category>geopolitics</category>
       <description>Iran&#x27;s Security Chief Rezaei on X: Iran&#x27;s enemies have resorted to hasty assassinations, a painful revenge awaits them</description>
-    </item>
-    <item>
-      <title>🚨 China&#x27;s Xi presides over Politburo Standing Committee meeting on earthquake aid</title>
-      <link>https://n.instantnews24.net/n/5134</link>
-      <guid isPermaLink="false">instantnews-5134</guid>
-      <pubDate>Tue, 22 Dec 2026 05:50:28 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China&#x27;s Xi presides over Politburo Standing Committee meeting on earthquake aid</description>
     </item>
   </channel>
 </rss>
