@@ -6,9 +6,23 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 19:02:05 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 14:40:07 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Fed points to further rate hikes in 2027 as inflation stays sticky</title>
+      <link>https://n.instantnews24.net/n/6035</link>
+      <guid isPermaLink="false">instantnews-6035</guid>
+      <pubDate>Thu, 31 Dec 2026 14:40:07 +0000</pubDate>
+      <category>fed</category>
+      <description>Almost all Fed officials anticipate more monetary tightening in 2027, with core PCE inflation still elevated at 3.4%.
+Prediction market odds for the number of 2027 hikes:
+- Exactly 1 hike: 26%
+- Exactly 2 hikes: 31%
+- Exactly 3 hikes: 23%
+Some policymakers are even ready to consider hikes above 25bps if inflation does not improve.
+The S&amp;P 500 dropped nearly 1% after the Fed minutes.</description>
+    </item>
     <item>
       <title>Fed Minutes: Almost all participants at December 8-9 meeting judged further rate hikes would likely be appropriate under their baseline outlooks</title>
       <link>https://n.instantnews24.net/n/5953</link>
@@ -243,14 +257,6 @@ Bears, citing new historical negative phenomena, say this could be only the begi
       <pubDate>Tue, 22 Dec 2026 06:49:26 +0000</pubDate>
       <category>geopolitics</category>
       <description>Iran&#x27;s Security Chief Rezaei on X: Iran&#x27;s enemies have resorted to hasty assassinations, a painful revenge awaits them</description>
-    </item>
-    <item>
-      <title>🚨 China&#x27;s Xi presides over Politburo Standing Committee meeting on earthquake aid</title>
-      <link>https://n.instantnews24.net/n/5134</link>
-      <guid isPermaLink="false">instantnews-5134</guid>
-      <pubDate>Tue, 22 Dec 2026 05:50:28 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China&#x27;s Xi presides over Politburo Standing Committee meeting on earthquake aid</description>
     </item>
   </channel>
 </rss>

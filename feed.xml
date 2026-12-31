@@ -6,9 +6,31 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 14:34:13 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 14:40:07 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Fed points to further rate hikes in 2027 as inflation stays sticky</title>
+      <link>https://n.instantnews24.net/n/6035</link>
+      <guid isPermaLink="false">instantnews-6035</guid>
+      <pubDate>Thu, 31 Dec 2026 14:40:07 +0000</pubDate>
+      <category>fed</category>
+      <description>Almost all Fed officials anticipate more monetary tightening in 2027, with core PCE inflation still elevated at 3.4%.
+Prediction market odds for the number of 2027 hikes:
+- Exactly 1 hike: 26%
+- Exactly 2 hikes: 31%
+- Exactly 3 hikes: 23%
+Some policymakers are even ready to consider hikes above 25bps if inflation does not improve.
+The S&amp;P 500 dropped nearly 1% after the Fed minutes.</description>
+    </item>
+    <item>
+      <title>US-listed shares of copper miners jump after US President Trump imposes 15% import duty on refined copper</title>
+      <link>https://n.instantnews24.net/n/6034</link>
+      <guid isPermaLink="false">instantnews-6034</guid>
+      <pubDate>Thu, 31 Dec 2026 14:36:34 +0000</pubDate>
+      <category>markets</category>
+      <description>US-listed shares of copper miners jump after US President Trump imposes 15% import duty on refined copper</description>
+    </item>
     <item>
       <title>10-year yield also up 0.1 percentage points to 5.17%</title>
       <link>https://n.instantnews24.net/n/6033</link>
@@ -411,22 +433,6 @@ Iranian Foreign Minister Araqchi claims the country is prepared for war like nev
       <pubDate>Thu, 31 Dec 2026 01:22:04 +0000</pubDate>
       <category>geopolitics</category>
       <description>China&#x27;s central bank pumps 993.5 billion yuan via overnight reverse repos at 1.25%</description>
-    </item>
-    <item>
-      <title>China sets yuan midpoint at strongest level since July 11, 2022</title>
-      <link>https://n.instantnews24.net/n/5981</link>
-      <guid isPermaLink="false">instantnews-5981</guid>
-      <pubDate>Thu, 31 Dec 2026 01:17:20 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China sets yuan midpoint at strongest level since July 11, 2022</description>
-    </item>
-    <item>
-      <title>Bitcoin at $51,000</title>
-      <link>https://n.instantnews24.net/n/5980</link>
-      <guid isPermaLink="false">instantnews-5980</guid>
-      <pubDate>Thu, 31 Dec 2026 00:39:37 +0000</pubDate>
-      <category>crypto</category>
-      <description>Bitcoin at $51,000</description>
     </item>
   </channel>
 </rss>
