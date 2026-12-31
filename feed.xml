@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 06:38:46 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:58:30 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>China Res Beer &lt;291&gt; renewal of ongoing related-party deals: alcoholic beverage products supply framework agreement 2027</title>
+      <link>https://n.instantnews24.net/n/6001</link>
+      <guid isPermaLink="false">instantnews-6001</guid>
+      <pubDate>Thu, 31 Dec 2026 06:58:30 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China Res Beer &lt;291&gt; renewal of ongoing related-party deals: alcoholic beverage products supply framework agreement 2027</description>
+    </item>
     <item>
       <title>It is December 31, 2026</title>
       <link>https://n.instantnews24.net/n/6000</link>
@@ -405,14 +413,6 @@ ETH +1.58% in the same 10 min → crypto-wide move, stocks flat</description>
       <pubDate>Wed, 30 Dec 2026 19:02:00 +0000</pubDate>
       <category>fed</category>
       <description>Fed Minutes: Most participants assessed progress toward the 2% inflation goal had stalled</description>
-    </item>
-    <item>
-      <title>Fed Minutes: A number of participants noted cybersecurity incidents could exacerbate downside risks</title>
-      <link>https://n.instantnews24.net/n/5951</link>
-      <guid isPermaLink="false">instantnews-5951</guid>
-      <pubDate>Wed, 30 Dec 2026 19:01:49 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed Minutes: A number of participants noted cybersecurity incidents could exacerbate downside risks</description>
     </item>
   </channel>
 </rss>
