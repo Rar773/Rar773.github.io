@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 04:04:09 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 04:32:44 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Brent oil hits $87.47, up 3.7%, as Trump reportedly weighs Iran military action; copper up 8.5%</title>
+      <link>https://n.instantnews24.net/n/5997</link>
+      <guid isPermaLink="false">instantnews-5997</guid>
+      <pubDate>Thu, 31 Dec 2026 04:32:44 +0000</pubDate>
+      <category>energy</category>
+      <description>Brent oil hits $87.47, up 3.7%, as Trump reportedly weighs Iran military action; copper up 8.5%</description>
+    </item>
     <item>
       <title>Elon Musk says SpaceX &quot;will build a civilization on the Moon.&quot;</title>
       <link>https://n.instantnews24.net/n/5996</link>
@@ -409,14 +417,6 @@ A couple said rises bigger than 0.25 points could become appropriate if inflatio
 Growth is strong and the job market is stable, but several officials noted that hiring is low.
 Among the risks they named: doubts about AI investment could lead to lower stock prices and less household spending.
 Next rate decision: January 27</description>
-    </item>
-    <item>
-      <title>Hackers unsuccessfully tried to compromise Anthropic at the same time as Google&#x27;s breach</title>
-      <link>https://n.instantnews24.net/n/5947</link>
-      <guid isPermaLink="false">instantnews-5947</guid>
-      <pubDate>Wed, 30 Dec 2026 18:32:35 +0000</pubDate>
-      <category>markets</category>
-      <description>Hackers unsuccessfully tried to compromise Anthropic at the same time as Google&#x27;s breach</description>
     </item>
   </channel>
 </rss>
