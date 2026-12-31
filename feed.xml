@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 14:53:18 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 15:02:26 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>US 4-Week Bill High Yield Actual 4.18% (Forecast -, Previous 4.165%)</title>
+      <link>https://n.instantnews24.net/n/6037</link>
+      <guid isPermaLink="false">instantnews-6037</guid>
+      <pubDate>Thu, 31 Dec 2026 15:02:26 +0000</pubDate>
+      <category>markets</category>
+      <description>US 4-Week Bill High Yield Actual 4.18% (Forecast -, Previous 4.165%)</description>
+    </item>
     <item>
       <title>Armed military vehicles seen at Havana&#x27;s Plaza de la Revolucion, western suburbs of Havana</title>
       <link>https://n.instantnews24.net/n/6036</link>
@@ -425,14 +433,6 @@ Iranian Foreign Minister Araqchi claims the country is prepared for war like nev
       <pubDate>Thu, 31 Dec 2026 02:38:42 +0000</pubDate>
       <category>geopolitics</category>
       <description>Qatari broadcaster Al Jazeera: cameraman killed in drone strike near Sudan-Ethiopia border</description>
-    </item>
-    <item>
-      <title>White House: Trump signs executive order banning money transfers to Somalia from or through the US</title>
-      <link>https://n.instantnews24.net/n/5984</link>
-      <guid isPermaLink="false">instantnews-5984</guid>
-      <pubDate>Thu, 31 Dec 2026 02:17:13 +0000</pubDate>
-      <category>other</category>
-      <description>White House: Trump signs executive order banning money transfers to Somalia from or through the US</description>
     </item>
   </channel>
 </rss>
