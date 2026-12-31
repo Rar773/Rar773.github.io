@@ -1087,5 +1087,32 @@
   "id": "hide-date-6000",
   "until": "2026-12-31T08:46:19Z",
   "hide": 6000
+ },
+ {
+  "id": "btc-waystone-1",
+  "until": "2026-12-31T08:42:16Z",
+  "text": "📈 Bitcoin is back above $51,000, up 5% in 24 hours $BTC $ETH\n\nMost likely driver: Bitcoin developers found a compromise on how to protect the network against quantum computers and AI attacks.\n\n• Their upgrade plan, Waystone, will no longer ban today's signatures. Holders can choose when to switch to stronger ones\n• That brings it close to the rival plan, Hashstone, so one common fix looks more likely\n• Nearly $350 million of bets against Bitcoin were closed by force within 24 hours, which pushed the price up further\n\nNothing is active yet. It is a proposal without a date.\n\nDoes Bitcoin end the year above $50,000? 👇",
+  "news": {
+   "title": "Bitcoin back above $51,000 after developers find a compromise on quantum protection",
+   "content": "The upgrade plan Waystone will no longer ban today's signatures, which brings it close to the rival plan Hashstone. Holders could choose when to switch to stronger signatures. Nearly $350 million of bets against Bitcoin were closed by force within 24 hours. Waystone is still a proposal without a date. $BTC"
+  },
+  "reply": "The whole story, in your language: {story}",
+  "card": {
+   "tag": "BTC/USD",
+   "foot": "December 31, 3 AM ET",
+   "title": "Bitcoin is back above $51,000",
+   "box": "Most likely driver",
+   "lines": [
+    "A compromise on quantum protection",
+    "Today's signatures stay allowed",
+    "Only a proposal so far, no date yet"
+   ],
+   "side": {
+    "title": "In 24 hours",
+    "big": "+5.4%",
+    "tone": "up",
+    "sub": "Ethereum: +4.5%"
+   }
+  }
  }
 ]
