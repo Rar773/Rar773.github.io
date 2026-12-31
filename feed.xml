@@ -6,9 +6,41 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 15:21:19 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 15:30:47 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>US confiscates $475,000,000 in Iran-linked cryptocurrency</title>
+      <link>https://n.instantnews24.net/n/6045</link>
+      <guid isPermaLink="false">instantnews-6045</guid>
+      <pubDate>Thu, 31 Dec 2026 15:30:47 +0000</pubDate>
+      <category>crypto</category>
+      <description>The funds will go to more than 1,300 American servicemembers, civilian contractors, and surviving Gold Star families affected by Iranian-sponsored terrorist attacks in Iraq and Afghanistan between 2003 and 2019.</description>
+    </item>
+    <item>
+      <title>Revised PBoC law gives digital yuan legal status</title>
+      <link>https://n.instantnews24.net/n/6044</link>
+      <guid isPermaLink="false">instantnews-6044</guid>
+      <pubDate>Thu, 31 Dec 2026 15:30:18 +0000</pubDate>
+      <category>other</category>
+      <description>Revised PBoC law gives digital yuan legal status</description>
+    </item>
+    <item>
+      <title>Revised China&#x27;s central bank law sets dual monetary and macro-prudential framework</title>
+      <link>https://n.instantnews24.net/n/6043</link>
+      <guid isPermaLink="false">instantnews-6043</guid>
+      <pubDate>Thu, 31 Dec 2026 15:30:18 +0000</pubDate>
+      <category>fed</category>
+      <description>Revised China&#x27;s central bank law sets dual monetary and macro-prudential framework</description>
+    </item>
+    <item>
+      <title>US natural gas stocks in a week: −79 billion cubic feet</title>
+      <link>https://n.instantnews24.net/n/6042</link>
+      <guid isPermaLink="false">instantnews-6042</guid>
+      <pubDate>Thu, 31 Dec 2026 15:30:17 +0000</pubDate>
+      <category>markets</category>
+      <description>US natural gas stocks in a week: −79 billion cubic feet</description>
+    </item>
     <item>
       <title>Fear and Greed Index: 43/100 = Fear</title>
       <link>https://n.instantnews24.net/n/6041</link>
@@ -395,38 +427,6 @@ Iranian Foreign Minister Araqchi claims the country is prepared for war like nev
       <pubDate>Thu, 31 Dec 2026 03:17:55 +0000</pubDate>
       <category>other</category>
       <description>US refined copper tariff: 15% from January 2027, 30% in January 2028; LME copper jumped up to 8.1%</description>
-    </item>
-    <item>
-      <title>President Trump signs bill banning Chinese cars until 2042</title>
-      <link>https://n.instantnews24.net/n/5991</link>
-      <guid isPermaLink="false">instantnews-5991</guid>
-      <pubDate>Thu, 31 Dec 2026 03:17:31 +0000</pubDate>
-      <category>other</category>
-      <description>President Trump signs bill banning Chinese cars until 2042</description>
-    </item>
-    <item>
-      <title>China finance ministry: China to keep suspending 25% tariffs on Canadian lobster and crab</title>
-      <link>https://n.instantnews24.net/n/5990</link>
-      <guid isPermaLink="false">instantnews-5990</guid>
-      <pubDate>Thu, 31 Dec 2026 02:58:26 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China finance ministry: China to keep suspending 25% tariffs on Canadian lobster and crab</description>
-    </item>
-    <item>
-      <title>China finance ministry: will keep suspending 100% tariffs on Canadian rapeseed meal and peas from Jan 1, 2027 to Dec 31, 2028</title>
-      <link>https://n.instantnews24.net/n/5989</link>
-      <guid isPermaLink="false">instantnews-5989</guid>
-      <pubDate>Thu, 31 Dec 2026 02:58:06 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China finance ministry: will keep suspending 100% tariffs on Canadian rapeseed meal and peas from Jan 1, 2027 to Dec 31, 2028</description>
-    </item>
-    <item>
-      <title>China commerce ministry: will continue waiving extra tariffs on select Canadian imports under anti-discrimination rules</title>
-      <link>https://n.instantnews24.net/n/5988</link>
-      <guid isPermaLink="false">instantnews-5988</guid>
-      <pubDate>Thu, 31 Dec 2026 02:56:33 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China commerce ministry: will continue waiving extra tariffs on select Canadian imports under anti-discrimination rules</description>
     </item>
   </channel>
 </rss>
