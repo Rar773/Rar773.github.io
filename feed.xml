@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 21:26:22 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 21:39:27 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>White House: For Canadian passenger vehicles and core automobile parts that qualify for preferential treatment under USMCA, tariff will only apply to value of non-US content</title>
+      <link>https://n.instantnews24.net/n/6075</link>
+      <guid isPermaLink="false">instantnews-6075</guid>
+      <pubDate>Thu, 31 Dec 2026 21:39:27 +0000</pubDate>
+      <category>other</category>
+      <description>White House: For Canadian passenger vehicles and core automobile parts that qualify for preferential treatment under USMCA, tariff will only apply to value of non-US content</description>
+    </item>
+    <item>
+      <title>White House puts a 35% tariff on Canadian cars online, then takes it out of the order minutes later</title>
+      <link>https://n.instantnews24.net/n/6074</link>
+      <guid isPermaLink="false">instantnews-6074</guid>
+      <pubDate>Thu, 31 Dec 2026 21:35:50 +0000</pubDate>
+      <category>markets</category>
+      <description>The first version of the order raised the tariff on cars from Canada from 25% to 35% and put the same rate on the main car parts. A few minutes later a new version was on the White House website, and the 35% is gone from it. What is left is a program for car makers: those that build new plants in the US, or make old ones bigger, may bring in cars at a lower tariff, in most cases 10%. Nothing in the text raises the tariff for Canada, so the 25% stays for now. Nobody knows yet whether it was a mistake or whether the higher tariff comes later. In August President Trump said a tariff of 50% would start on January 1.</description>
+    </item>
     <item>
       <title>White House posts revised proclamation removing reference to 35% tariffs on Canadian passenger vehicles, core auto parts</title>
       <link>https://n.instantnews24.net/n/6073</link>
@@ -398,22 +414,6 @@ QQQ −0.4% · SPY −0.3%</description>
       <category>fed</category>
       <description>· 08:59 ET
 Financial Juice · US Bonds · US Indexes • 31/12/2026 13:59</description>
-    </item>
-    <item>
-      <title>US Initial Jobless Claims Actual 188k (Forecast 190k, Previous 181k)</title>
-      <link>https://n.instantnews24.net/n/6024</link>
-      <guid isPermaLink="false">instantnews-6024</guid>
-      <pubDate>Thu, 31 Dec 2026 13:30:27 +0000</pubDate>
-      <category>markets</category>
-      <description>US Initial Jobless Claims Actual 188k (Forecast 190k, Previous 181k)</description>
-    </item>
-    <item>
-      <title>US Continued Jobless Claims Actual 1.637M (Forecast 1.6545M, Previous 1.652M)</title>
-      <link>https://n.instantnews24.net/n/6023</link>
-      <guid isPermaLink="false">instantnews-6023</guid>
-      <pubDate>Thu, 31 Dec 2026 13:30:27 +0000</pubDate>
-      <category>markets</category>
-      <description>US Continued Jobless Claims Actual 1.637M (Forecast 1.6545M, Previous 1.652M)</description>
     </item>
   </channel>
 </rss>
