@@ -1184,5 +1184,32 @@
     "sub": "at the peak"
    }
   }
+ },
+ {
+  "id": "oil-why-31",
+  "until": "2026-12-31T15:12:28Z",
+  "text": "🛢️ Why oil jumps 6% today, with Brent near $89 a barrel\n\nThree threats to supply since last night:\n• President Trump is weighing a new round of major strikes on Iran. He has not decided yet\n• Iran says seven tankers caught fire after hitting mines in the Strait of Hormuz. Nobody independent has confirmed it, and the US denied a similar claim this month\n• Yemen's Houthis have begun laying drifting mines in the southern Red Sea, the Saudi-led coalition says. It has removed 26 of them\n\nWhy the price reacts so strongly\nThe US emergency oil reserve holds 255.7 million barrels, the least since weekly records began in 1982. There is less oil left to calm a shock.\n\nWho feels it\nAirlines pay more for fuel: the big US airlines fall 2% to 3% at the open ($UAL, $AAL, $DAL).\n\nWhat to watch: the next 73 hours\nOil futures stop at 5 PM in New York today and start again on Sunday at 6 PM. US stocks open on Monday. If Trump decides in between, crypto ($BTC, $ETH) is the only big market that trades the whole time.\n\nHe held back from similar plans more than once this year. If he does so again, part of this jump can disappear as quickly as it came.\n\nNot financial advice.",
+  "card": {
+   "tag": "December 31",
+   "foot": "Oil price at 9:32 AM in New York.",
+   "title": "Why oil jumps 6% today",
+   "box": "Three threats to supply",
+   "lines": [
+    "Trump weighs new strikes on Iran",
+    "Iran: seven tankers hit mines in Hormuz",
+    "Houthis lay mines in the Red Sea"
+   ],
+   "side": {
+    "title": "Brent oil today",
+    "big": "+6%",
+    "tone": "up",
+    "sub": "near $89 a barrel"
+   }
+  },
+  "news": {
+   "title": "Why oil jumps 6% today: Iran, Hormuz and the Red Sea",
+   "content": "President Trump is weighing a new round of major strikes on Iran, but has not decided yet. Iran says seven tankers caught fire after hitting mines in the Strait of Hormuz; nobody independent has confirmed it, and the US denied a similar claim this month. Yemen's Houthis have begun laying drifting mines in the southern Red Sea, the Saudi-led coalition says, and it has removed 26 of them. The US emergency oil reserve holds 255.7 million barrels, the least since weekly records began in 1982, so there is less oil left to calm a shock. Oil futures stop at 5 PM in New York today and start again on Sunday at 6 PM, and US stocks open on Monday, so crypto is the only big market that trades the whole time. Trump held back from similar plans more than once this year. If he does so again, part of this jump can disappear quickly."
+  },
+  "reply": "The whole story, in your language: {story}"
  }
 ]
