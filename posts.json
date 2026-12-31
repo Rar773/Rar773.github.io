@@ -1261,5 +1261,46 @@
    "content": "A year ago it was near 4.2%. This is what the US government pays to borrow for ten years, and most other loans follow it. Three things pushed it up: the war with Iran made energy more expensive, the Fed raised rates twice this year and its last minutes point to more, and new tariffs came, the latest one on refined copper from tomorrow. The average 30-year mortgage rate in the US is 7.25%, a year ago it was 6.15%. US government bonds now pay about 5%, so expensive shares have it harder. Bitcoin pays no interest and slipped back below $50,000 today."
   },
   "reply": "The whole story, in your language: {story}"
+ },
+ {
+  "id": "canada-cars-31",
+  "until": "2026-12-31T22:05:45Z",
+  "text": "🇨🇦 35% tariff on Canadian cars: the White House put it online tonight, then took it out again\n\nThe first version of the order raised the tariff on cars from Canada from 25% to 35%, and put the same rate on the main car parts. A few minutes later a new version was on the website, and the 35% is gone from it.\n\nWhat is left\n• Car makers that build new plants in the US, or make old ones bigger, may bring in cars at a lower tariff, in most cases 10%\n• Nothing in the text raises the tariff for Canada. The 25% stays for now\n\nWhat nobody knows yet\nWas it a mistake, or does the higher tariff come later? In August President Trump said 50% would start on January 1, and that is tomorrow.\n\nWho it matters for: GM $GM, Ford $F, Stellantis $STLA and Magna $MGA all build cars or parts in Canada.",
+  "card": {
+   "tag": "Tariffs",
+   "foot": "The order on the White House website, December 31, 4:22 PM in New York.",
+   "title": "35% on Canadian cars: online, then gone",
+   "box": "US tariff on cars from Canada",
+   "rows": [
+    [
+     "Today",
+     "25%",
+     0.5,
+     true
+    ],
+    [
+     "First version",
+     "35%",
+     0.7
+    ],
+    [
+     "Threat for Jan 1",
+     "50%",
+     1
+    ]
+   ],
+   "side": {
+    "title": "What is left",
+    "big": "10%",
+    "tone": "flat",
+    "sub": "for car makers that build more in the US"
+   }
+  },
+  "news": {
+   "title": "White House puts a 35% tariff on Canadian cars online, then takes it out of the order minutes later $GM $F $STLA $MGA",
+   "content": "The first version of the order raised the tariff on cars from Canada from 25% to 35% and put the same rate on the main car parts. A few minutes later a new version was on the White House website, and the 35% is gone from it. What is left is a program for car makers: those that build new plants in the US, or make old ones bigger, may bring in cars at a lower tariff, in most cases 10%. Nothing in the text raises the tariff for Canada, so the 25% stays for now. Nobody knows yet whether it was a mistake or whether the higher tariff comes later. In August President Trump said a tariff of 50% would start on January 1."
+  },
+  "tg": false,
+  "reply": "The whole story, in your language: {story}"
  }
 ]
