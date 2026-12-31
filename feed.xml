@@ -6,9 +6,41 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 14:27:53 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 14:34:13 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>10-year yield also up 0.1 percentage points to 5.17%</title>
+      <link>https://n.instantnews24.net/n/6033</link>
+      <guid isPermaLink="false">instantnews-6033</guid>
+      <pubDate>Thu, 31 Dec 2026 14:34:13 +0000</pubDate>
+      <category>markets</category>
+      <description>10-year yield also up 0.1 percentage points to 5.17%</description>
+    </item>
+    <item>
+      <title>Coinbase Global up 5.2% and Strategy up 6.9%</title>
+      <link>https://n.instantnews24.net/n/6032</link>
+      <guid isPermaLink="false">instantnews-6032</guid>
+      <pubDate>Thu, 31 Dec 2026 14:33:27 +0000</pubDate>
+      <category>markets</category>
+      <description>Coinbase Global up 5.2% and Strategy up 6.9%</description>
+    </item>
+    <item>
+      <title>Why oil jumps 6% today: Iran, Hormuz and the Red Sea</title>
+      <link>https://n.instantnews24.net/n/6031</link>
+      <guid isPermaLink="false">instantnews-6031</guid>
+      <pubDate>Thu, 31 Dec 2026 14:33:00 +0000</pubDate>
+      <category>energy</category>
+      <description>President Trump is weighing a new round of major strikes on Iran, but has not decided yet. Iran says seven tankers caught fire after hitting mines in the Strait of Hormuz; nobody independent has confirmed it, and the US denied a similar claim this month. Yemen&#x27;s Houthis have begun laying drifting mines in the southern Red Sea, the Saudi-led coalition says, and it has removed 26 of them. The US emergency oil reserve holds 255.7 million barrels, the least since weekly records began in 1982, so there is less oil left to calm a shock. Oil futures stop at 5 PM in New York today and start again on Sunday at 6 PM, and US stocks open on Monday, so crypto is the only big market that trades the whole time. Trump held back from similar plans more than once this year. If he does so again, part of this jump can disappear quickly.</description>
+    </item>
+    <item>
+      <title>Freeport shares surge 12% at open; Southern Copper gains 6.3%</title>
+      <link>https://n.instantnews24.net/n/6030</link>
+      <guid isPermaLink="false">instantnews-6030</guid>
+      <pubDate>Thu, 31 Dec 2026 14:31:19 +0000</pubDate>
+      <category>markets</category>
+      <description>Freeport shares surge 12% at open; Southern Copper gains 6.3%</description>
+    </item>
     <item>
       <title>Treasury 5- and 7-year yields rise 0.1 percentage points on the day</title>
       <link>https://n.instantnews24.net/n/6029</link>
@@ -395,39 +427,6 @@ Iranian Foreign Minister Araqchi claims the country is prepared for war like nev
       <pubDate>Thu, 31 Dec 2026 00:39:37 +0000</pubDate>
       <category>crypto</category>
       <description>Bitcoin at $51,000</description>
-    </item>
-    <item>
-      <title>Saudi-led coalition: intercepted ballistic missile launched by Yemen&#x27;s Houthis toward Riyadh</title>
-      <link>https://n.instantnews24.net/n/5979</link>
-      <guid isPermaLink="false">instantnews-5979</guid>
-      <pubDate>Thu, 31 Dec 2026 00:29:40 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Saudi-led coalition: intercepted ballistic missile launched by Yemen&#x27;s Houthis toward Riyadh</description>
-    </item>
-    <item>
-      <title>Bitcoin at $50,000</title>
-      <link>https://n.instantnews24.net/n/5978</link>
-      <guid isPermaLink="false">instantnews-5978</guid>
-      <pubDate>Thu, 31 Dec 2026 00:22:57 +0000</pubDate>
-      <category>crypto</category>
-      <description>Bitcoin at $50,000</description>
-    </item>
-    <item>
-      <title>China&#x27;s central bank likely to set yuan midpoint at 6.6659 per dollar: Estimate</title>
-      <link>https://n.instantnews24.net/n/5977</link>
-      <guid isPermaLink="false">instantnews-5977</guid>
-      <pubDate>Thu, 31 Dec 2026 00:08:17 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China&#x27;s central bank likely to set yuan midpoint at 6.6659 per dollar: Estimate</description>
-    </item>
-    <item>
-      <title>Cyberattack strikes dozens of Italian financial firms, Deutsche Bank Italy among them</title>
-      <link>https://n.instantnews24.net/n/5975</link>
-      <guid isPermaLink="false">instantnews-5975</guid>
-      <pubDate>Wed, 30 Dec 2026 23:26:30 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Shared IT provider Xchanging Italy was attacked in late September to early October, with the full extent of the incident revealed only today.
-Some 30 financial firms were affected, and the stolen customer data included addresses and social security numbers.</description>
     </item>
   </channel>
 </rss>
