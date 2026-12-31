@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 19:37:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 19:40:04 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Brent crude settles at $90.33 a barrel, up $6.01, 7.13%</title>
+      <link>https://n.instantnews24.net/n/6065</link>
+      <guid isPermaLink="false">instantnews-6065</guid>
+      <pubDate>Thu, 31 Dec 2026 19:40:04 +0000</pubDate>
+      <category>energy</category>
+      <description>Brent crude settles at $90.33 a barrel, up $6.01, 7.13%</description>
+    </item>
     <item>
       <title>US crude futures rise about 41% in 2026, the most since 2021</title>
       <link>https://n.instantnews24.net/n/6064</link>
@@ -42,12 +50,12 @@
       <description>US crude oil futures close at $80.87/bbl, a gain of $4.51 or 5.91%</description>
     </item>
     <item>
-      <title>US (WTI) crude settles at $80.87 a barrel, up $4.51, 5.91%</title>
+      <title>NYMEX WTI crude futures settle at $80.87 a barrel, up $4.51, 5.91%</title>
       <link>https://n.instantnews24.net/n/6060</link>
       <guid isPermaLink="false">instantnews-6060</guid>
       <pubDate>Thu, 31 Dec 2026 19:31:31 +0000</pubDate>
       <category>energy</category>
-      <description>US (WTI) crude settles at $80.87 a barrel, up $4.51, 5.91%</description>
+      <description>NYMEX WTI crude futures settle at $80.87 a barrel, up $4.51, 5.91%</description>
     </item>
     <item>
       <title>US 10-year yield ends the year at about 5.2%, the highest finish since 1999</title>
@@ -419,14 +427,6 @@ Iranian Foreign Minister Araqchi claims the country is prepared for war like nev
       <pubDate>Thu, 31 Dec 2026 09:38:06 +0000</pubDate>
       <category>geopolitics</category>
       <description>China’s President Xi: China to better coordinate development and security in 2027</description>
-    </item>
-    <item>
-      <title>Oil prices surge 5% to $80 over fears the US may resume strikes on Iran</title>
-      <link>https://n.instantnews24.net/n/6014</link>
-      <guid isPermaLink="false">instantnews-6014</guid>
-      <pubDate>Thu, 31 Dec 2026 09:19:42 +0000</pubDate>
-      <category>energy</category>
-      <description>Oil prices surge 5% to $80 over fears the US may resume strikes on Iran</description>
     </item>
   </channel>
 </rss>
