@@ -6,9 +6,41 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 11:09:46 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 13:05:16 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Morning brief: what to know before the opening bell</title>
+      <link>https://n.instantnews24.net/n/6021</link>
+      <guid isPermaLink="false">instantnews-6021</guid>
+      <pubDate>Thu, 31 Dec 2026 13:05:16 +0000</pubDate>
+      <category>markets</category>
+      <description>🔔 US stock market closed tomorrow (New Year&#x27;s Day)
+Futures: NQ −1.3% · S&amp;P −1.3%
+Oil $80.69 (+2.2%) · Gold $3,567 · 10Y 5.06% · BTC $50,903 (+1.9%)
+📅 US data today (ET):
+08:30 Unemployment Claims — fcst 188K
+📰 Overnight:
+1️⃣ US refined copper tariff - Freeport jumps 15% and Southern Copper 10% overnight, pointing to a higher open for copper miners.
+2️⃣ Judge denies Google, Meta, TikTok bid to block California youth social media law - enforcement can proceed, a negative for GOOGL and META.
+3️⃣ Bitcoin at $51,000, up from $50,000 in the prior headline - upward move is supportive for crypto-linked stocks and risk sentiment.</description>
+    </item>
+    <item>
+      <title>Secured overnight Financing rate 4.20% December 30th vs 4.21% Dec. 29th</title>
+      <link>https://n.instantnews24.net/n/6020</link>
+      <guid isPermaLink="false">instantnews-6020</guid>
+      <pubDate>Thu, 31 Dec 2026 13:00:43 +0000</pubDate>
+      <category>other</category>
+      <description>Secured overnight Financing rate 4.20% December 30th vs 4.21% Dec. 29th</description>
+    </item>
+    <item>
+      <title>Israeli PM Eisenkot to chair Thursday security cabinet on Iran, after security chief Alon-Vance talks</title>
+      <link>https://n.instantnews24.net/n/6019</link>
+      <guid isPermaLink="false">instantnews-6019</guid>
+      <pubDate>Thu, 31 Dec 2026 12:59:59 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Israeli PM Eisenkot to chair Thursday security cabinet on Iran, after security chief Alon-Vance talks</description>
+    </item>
     <item>
       <title>Traders boost ECB rate bets, favour two more 0.25-point hikes in 2027</title>
       <link>https://n.instantnews24.net/n/6018</link>
@@ -391,30 +423,6 @@ ETH +1.58% in the same 10 min → crypto-wide move, stocks flat</description>
       <pubDate>Wed, 30 Dec 2026 22:01:37 +0000</pubDate>
       <category>other</category>
       <description>NIST issues guidance on migrating to post-quantum cryptography</description>
-    </item>
-    <item>
-      <title>Bitcoin developers release Waystone BIPs adding stronger cryptography options while keeping secp256k1 optional, as uncertainty grows over the curve&#x27;s long-term security</title>
-      <link>https://n.instantnews24.net/n/5964</link>
-      <guid isPermaLink="false">instantnews-5964</guid>
-      <pubDate>Wed, 30 Dec 2026 21:52:07 +0000</pubDate>
-      <category>crypto</category>
-      <description>Bitcoin developers release Waystone BIPs adding stronger cryptography options while keeping secp256k1 optional, as uncertainty grows over the curve&#x27;s long-term security</description>
-    </item>
-    <item>
-      <title>South Korean stocks end 2026: KOSPI closes at 5,177.80, up 22.9% for the year but 43% below its June record</title>
-      <link>https://n.instantnews24.net/n/5963</link>
-      <guid isPermaLink="false">instantnews-5963</guid>
-      <pubDate>Wed, 30 Dec 2026 21:20:06 +0000</pubDate>
-      <category>markets</category>
-      <description>Samsung Electronics closed at 176,100 won and SK Hynix at 1,124,000 won. Trading starts again on January 4.</description>
-    </item>
-    <item>
-      <title>Trump&#x27;s meeting on Iran expected Wednesday evening</title>
-      <link>https://n.instantnews24.net/n/5962</link>
-      <guid isPermaLink="false">instantnews-5962</guid>
-      <pubDate>Wed, 30 Dec 2026 21:02:16 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Trump&#x27;s meeting on Iran expected Wednesday evening</description>
     </item>
   </channel>
 </rss>
