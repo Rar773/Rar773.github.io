@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 22:22:55 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 23:01:24 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Canada’s PM Carney: Canada is closely examining new U.S. tariffs and will act to protect Canadian workers and businesses if imposed</title>
+      <link>https://n.instantnews24.net/n/6079</link>
+      <guid isPermaLink="false">instantnews-6079</guid>
+      <pubDate>Thu, 31 Dec 2026 23:01:24 +0000</pubDate>
+      <category>other</category>
+      <description>Canada’s PM Carney: Canada is closely examining new U.S. tariffs and will act to protect Canadian workers and businesses if imposed</description>
+    </item>
+    <item>
+      <title>Canada&#x27;s PM Carney: tariff measures are completely unjustified and breach US commitments under Canada-US-Mexico pact</title>
+      <link>https://n.instantnews24.net/n/6078</link>
+      <guid isPermaLink="false">instantnews-6078</guid>
+      <pubDate>Thu, 31 Dec 2026 23:00:55 +0000</pubDate>
+      <category>other</category>
+      <description>Canada&#x27;s PM Carney: tariff measures are completely unjustified and breach US commitments under Canada-US-Mexico pact</description>
+    </item>
     <item>
       <title>AI labs engage external safety auditors under White House agreement</title>
       <link>https://n.instantnews24.net/n/6077</link>
@@ -392,27 +408,6 @@
       <pubDate>Thu, 31 Dec 2026 14:27:53 +0000</pubDate>
       <category>markets</category>
       <description>Treasury 5- and 7-year yields rise 0.1 percentage points on the day</description>
-    </item>
-    <item>
-      <title>Saudi-led coalition: Coalition naval forces have detected and removed 26 mines laid by Houthis along international shipping routes</title>
-      <link>https://n.instantnews24.net/n/6028</link>
-      <guid isPermaLink="false">instantnews-6028</guid>
-      <pubDate>Thu, 31 Dec 2026 14:00:40 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>· 09:00 ET
-Financial Juice · Energy • 31/12/2026 14:00</description>
-    </item>
-    <item>
-      <title>Biggest moves before the opening bell</title>
-      <link>https://n.instantnews24.net/n/6027</link>
-      <guid isPermaLink="false">instantnews-6027</guid>
-      <pubDate>Thu, 31 Dec 2026 14:00:23 +0000</pubDate>
-      <category>markets</category>
-      <description>📈 $FCX +11.3% — US tariff on imported refined copper sent New York copper prices jumping
-📈 $MSTR +6.3% — Bitcoin&#x27;s price rises above $51,000
-📈 $CRML +4.4%
-📈 $COIN +3.8%
-QQQ −0.4% · SPY −0.3%</description>
     </item>
   </channel>
 </rss>
