@@ -6,9 +6,41 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 02:40:48 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 02:58:26 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>China finance ministry: China to keep suspending 25% tariffs on Canadian lobster and crab</title>
+      <link>https://n.instantnews24.net/n/5990</link>
+      <guid isPermaLink="false">instantnews-5990</guid>
+      <pubDate>Thu, 31 Dec 2026 02:58:26 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China finance ministry: China to keep suspending 25% tariffs on Canadian lobster and crab</description>
+    </item>
+    <item>
+      <title>China finance ministry: will keep suspending 100% tariffs on Canadian rapeseed meal and peas from Jan 1, 2027 to Dec 31, 2028</title>
+      <link>https://n.instantnews24.net/n/5989</link>
+      <guid isPermaLink="false">instantnews-5989</guid>
+      <pubDate>Thu, 31 Dec 2026 02:58:06 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China finance ministry: will keep suspending 100% tariffs on Canadian rapeseed meal and peas from Jan 1, 2027 to Dec 31, 2028</description>
+    </item>
+    <item>
+      <title>China commerce ministry: will continue waiving extra tariffs on select Canadian imports under anti-discrimination rules</title>
+      <link>https://n.instantnews24.net/n/5988</link>
+      <guid isPermaLink="false">instantnews-5988</guid>
+      <pubDate>Thu, 31 Dec 2026 02:56:33 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China commerce ministry: will continue waiving extra tariffs on select Canadian imports under anti-discrimination rules</description>
+    </item>
+    <item>
+      <title>China commerce ministry: announces changes to anti-discriminatory rules on Canada</title>
+      <link>https://n.instantnews24.net/n/5987</link>
+      <guid isPermaLink="false">instantnews-5987</guid>
+      <pubDate>Thu, 31 Dec 2026 02:56:19 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China commerce ministry: announces changes to anti-discriminatory rules on Canada</description>
+    </item>
     <item>
       <title>White House: Trump signs decree modifying copper imports into US</title>
       <link>https://n.instantnews24.net/n/5986</link>
@@ -385,39 +417,6 @@ Next rate decision: January 27</description>
       <pubDate>Wed, 30 Dec 2026 15:32:04 +0000</pubDate>
       <category>markets</category>
       <description>EIA Crude Cushing Inventories Actual -0.039M (Forecast -, Previous 1.218M)</description>
-    </item>
-    <item>
-      <title>SpaceX secretly trained Grok on Anthropic AI before losing access</title>
-      <link>https://n.instantnews24.net/n/5940</link>
-      <guid isPermaLink="false">instantnews-5940</guid>
-      <pubDate>Wed, 30 Dec 2026 15:31:41 +0000</pubDate>
-      <category>markets</category>
-      <description>Anthropic cut off access for SpaceX and Tesla after detecting illicit model distillation
-Tensions complicate Anthropic&#x27;s planned $3B/month data-center lease from SpaceX</description>
-    </item>
-    <item>
-      <title>US crude oil stocks in a week: +4.96 million barrels</title>
-      <link>https://n.instantnews24.net/n/5939</link>
-      <guid isPermaLink="false">instantnews-5939</guid>
-      <pubDate>Wed, 30 Dec 2026 15:30:17 +0000</pubDate>
-      <category>markets</category>
-      <description>US crude oil stocks in a week: +4.96 million barrels</description>
-    </item>
-    <item>
-      <title>EIA Distillate Inventories Actual 4.383M (Forecast 2M, Previous 1.661M)</title>
-      <link>https://n.instantnews24.net/n/5938</link>
-      <guid isPermaLink="false">instantnews-5938</guid>
-      <pubDate>Wed, 30 Dec 2026 15:30:17 +0000</pubDate>
-      <category>markets</category>
-      <description>EIA Distillate Inventories Actual 4.383M (Forecast 2M, Previous 1.661M)</description>
-    </item>
-    <item>
-      <title>EIA Gasoline Inventories Actual -0.463M (Forecast 2M, Previous 0.877M)</title>
-      <link>https://n.instantnews24.net/n/5937</link>
-      <guid isPermaLink="false">instantnews-5937</guid>
-      <pubDate>Wed, 30 Dec 2026 15:30:17 +0000</pubDate>
-      <category>markets</category>
-      <description>EIA Gasoline Inventories Actual -0.463M (Forecast 2M, Previous 0.877M)</description>
     </item>
   </channel>
 </rss>
