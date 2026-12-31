@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 14:00:40 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 14:27:53 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Treasury 5- and 7-year yields rise 0.1 percentage points on the day</title>
+      <link>https://n.instantnews24.net/n/6029</link>
+      <guid isPermaLink="false">instantnews-6029</guid>
+      <pubDate>Thu, 31 Dec 2026 14:27:53 +0000</pubDate>
+      <category>markets</category>
+      <description>Treasury 5- and 7-year yields rise 0.1 percentage points on the day</description>
+    </item>
     <item>
       <title>Saudi-led coalition: Coalition naval forces have detected and removed 26 mines laid by Houthis along international shipping routes</title>
       <link>https://n.instantnews24.net/n/6028</link>
@@ -420,14 +428,6 @@ Iranian Foreign Minister Araqchi claims the country is prepared for war like nev
       <category>geopolitics</category>
       <description>Shared IT provider Xchanging Italy was attacked in late September to early October, with the full extent of the incident revealed only today.
 Some 30 financial firms were affected, and the stolen customer data included addresses and social security numbers.</description>
-    </item>
-    <item>
-      <title>Saudi Arabia issues warning of possible threat in Riyadh city: civil defence</title>
-      <link>https://n.instantnews24.net/n/5974</link>
-      <guid isPermaLink="false">instantnews-5974</guid>
-      <pubDate>Wed, 30 Dec 2026 23:04:01 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Saudi Arabia issues warning of possible threat in Riyadh city: civil defence</description>
     </item>
   </channel>
 </rss>
