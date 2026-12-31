@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 15:02:26 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 15:15:41 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Adviser Hassett: Risks now seem lower than when Mythos first posed risk</title>
+      <link>https://n.instantnews24.net/n/6040</link>
+      <guid isPermaLink="false">instantnews-6040</guid>
+      <pubDate>Thu, 31 Dec 2026 15:15:41 +0000</pubDate>
+      <category>other</category>
+      <description>Adviser Hassett: Risks now seem lower than when Mythos first posed risk</description>
+    </item>
+    <item>
+      <title>White House Sr. Adviser Hassett on cybersecurity: We&#x27;re following as closely as we can</title>
+      <link>https://n.instantnews24.net/n/6039</link>
+      <guid isPermaLink="false">instantnews-6039</guid>
+      <pubDate>Thu, 31 Dec 2026 15:14:40 +0000</pubDate>
+      <category>other</category>
+      <description>White House Sr. Adviser Hassett on cybersecurity: We&#x27;re following as closely as we can</description>
+    </item>
+    <item>
+      <title>Hackers are quickly developing methods to break into hundreds of millions of iPhones, researchers warn</title>
+      <link>https://n.instantnews24.net/n/6038</link>
+      <guid isPermaLink="false">instantnews-6038</guid>
+      <pubDate>Thu, 31 Dec 2026 15:12:56 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Hackers are quickly developing methods to break into hundreds of millions of iPhones, researchers warn</description>
+    </item>
     <item>
       <title>US 4-Week Bill High Yield Actual 4.18% (Forecast -, Previous 4.165%)</title>
       <link>https://n.instantnews24.net/n/6037</link>
@@ -24,20 +48,6 @@
       <pubDate>Thu, 31 Dec 2026 14:53:18 +0000</pubDate>
       <category>geopolitics</category>
       <description>Armed military vehicles seen at Havana&#x27;s Plaza de la Revolucion, western suburbs of Havana</description>
-    </item>
-    <item>
-      <title>🚨 Fed points to further rate hikes in 2027 as inflation stays sticky</title>
-      <link>https://n.instantnews24.net/n/6035</link>
-      <guid isPermaLink="false">instantnews-6035</guid>
-      <pubDate>Thu, 31 Dec 2026 14:40:07 +0000</pubDate>
-      <category>fed</category>
-      <description>Almost all Fed officials anticipate more monetary tightening in 2027, with core PCE inflation still elevated at 3.4%.
-Prediction market odds for the number of 2027 hikes:
-- Exactly 1 hike: 26%
-- Exactly 2 hikes: 31%
-- Exactly 3 hikes: 23%
-Some policymakers are even ready to consider hikes above 25bps if inflation does not improve.
-The S&amp;P 500 dropped nearly 1% after the Fed minutes.</description>
     </item>
     <item>
       <title>US-listed shares of copper miners jump after US President Trump imposes 15% import duty on refined copper</title>
@@ -417,22 +427,6 @@ Iranian Foreign Minister Araqchi claims the country is prepared for war like nev
       <pubDate>Thu, 31 Dec 2026 02:56:19 +0000</pubDate>
       <category>geopolitics</category>
       <description>China commerce ministry: announces changes to anti-discriminatory rules on Canada</description>
-    </item>
-    <item>
-      <title>White House: Trump signs decree modifying copper imports into US</title>
-      <link>https://n.instantnews24.net/n/5986</link>
-      <guid isPermaLink="false">instantnews-5986</guid>
-      <pubDate>Thu, 31 Dec 2026 02:40:48 +0000</pubDate>
-      <category>other</category>
-      <description>White House: Trump signs decree modifying copper imports into US</description>
-    </item>
-    <item>
-      <title>Qatari broadcaster Al Jazeera: cameraman killed in drone strike near Sudan-Ethiopia border</title>
-      <link>https://n.instantnews24.net/n/5985</link>
-      <guid isPermaLink="false">instantnews-5985</guid>
-      <pubDate>Thu, 31 Dec 2026 02:38:42 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Qatari broadcaster Al Jazeera: cameraman killed in drone strike near Sudan-Ethiopia border</description>
     </item>
   </channel>
 </rss>
