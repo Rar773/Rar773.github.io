@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 03:24:14 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 03:43:50 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>White House: tariff terms, applicable percentage thresholds to Haiti under section 213a of CBERA effective through Dec. 31, 2028</title>
+      <link>https://n.instantnews24.net/n/5995</link>
+      <guid isPermaLink="false">instantnews-5995</guid>
+      <pubDate>Thu, 31 Dec 2026 03:43:50 +0000</pubDate>
+      <category>other</category>
+      <description>White House: tariff terms, applicable percentage thresholds to Haiti under section 213a of CBERA effective through Dec. 31, 2028</description>
+    </item>
     <item>
       <title>Comex copper futures jump as much as 18% on US copper import tariffs</title>
       <link>https://n.instantnews24.net/n/5994</link>
@@ -409,14 +417,6 @@ Next rate decision: January 27</description>
       <pubDate>Wed, 30 Dec 2026 18:18:38 +0000</pubDate>
       <category>markets</category>
       <description>Musk: I was the one who briefly cut Anthropic usage off at SpaceX and Tesla over &quot;tainted data&quot; dispute</description>
-    </item>
-    <item>
-      <title>S&amp;P 500 and Nasdaq 100 deepen declines, down as much as 0.9%</title>
-      <link>https://n.instantnews24.net/n/5945</link>
-      <guid isPermaLink="false">instantnews-5945</guid>
-      <pubDate>Wed, 30 Dec 2026 17:55:21 +0000</pubDate>
-      <category>markets</category>
-      <description>S&amp;P 500 and Nasdaq 100 deepen declines, down as much as 0.9%</description>
     </item>
   </channel>
 </rss>
