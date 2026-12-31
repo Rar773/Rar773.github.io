@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 22:09:22 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 22:22:55 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>AI labs engage external safety auditors under White House agreement</title>
+      <link>https://n.instantnews24.net/n/6077</link>
+      <guid isPermaLink="false">instantnews-6077</guid>
+      <pubDate>Thu, 31 Dec 2026 22:22:55 +0000</pubDate>
+      <category>other</category>
+      <description>AI labs engage external safety auditors under White House agreement</description>
+    </item>
     <item>
       <title>North Korean leader Kim&#x27;s message: Cuba urged to deliver firm response to US attack, Yonhap citing North Korean radio</title>
       <link>https://n.instantnews24.net/n/6076</link>
@@ -405,14 +413,6 @@ Financial Juice · Energy • 31/12/2026 14:00</description>
 📈 $CRML +4.4%
 📈 $COIN +3.8%
 QQQ −0.4% · SPY −0.3%</description>
-    </item>
-    <item>
-      <title>Saudi-led coalition: Yemen&#x27;s Houthis have begun deploying drifting naval mines in southern Red Sea</title>
-      <link>https://n.instantnews24.net/n/6026</link>
-      <guid isPermaLink="false">instantnews-6026</guid>
-      <pubDate>Thu, 31 Dec 2026 14:00:15 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Saudi-led coalition: Yemen&#x27;s Houthis have begun deploying drifting naval mines in southern Red Sea</description>
     </item>
   </channel>
 </rss>
