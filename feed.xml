@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 20:01:30 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 20:30:59 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Iran&#x27;s Foreign Ministry Spokesperson: Planning to hold a meeting in the coming days in Iran with the participation of regional countries</title>
+      <link>https://n.instantnews24.net/n/6068</link>
+      <guid isPermaLink="false">instantnews-6068</guid>
+      <pubDate>Thu, 31 Dec 2026 20:30:59 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Iran&#x27;s Foreign Ministry Spokesperson: Planning to hold a meeting in the coming days in Iran with the participation of regional countries</description>
+    </item>
+    <item>
+      <title>Qatari Emir and Trump discuss in phone call diplomatic efforts to de-escalate and prevent widening of regional conflict - Amiri Diwan</title>
+      <link>https://n.instantnews24.net/n/6067</link>
+      <guid isPermaLink="false">instantnews-6067</guid>
+      <pubDate>Thu, 31 Dec 2026 20:24:54 +0000</pubDate>
+      <category>other</category>
+      <description>Qatari Emir and Trump discuss in phone call diplomatic efforts to de-escalate and prevent widening of regional conflict - Amiri Diwan</description>
+    </item>
     <item>
       <title>South Korean President Lee: We will push for the resumption of dialogue with North Korea</title>
       <link>https://n.instantnews24.net/n/6066</link>
@@ -409,24 +425,6 @@ Oil $80.69 (+5.7%) · Gold $3,567 · 10Y 5.06% · BTC $50,903 (+1.9%)
       <pubDate>Thu, 31 Dec 2026 11:09:46 +0000</pubDate>
       <category>fed</category>
       <description>Traders boost ECB rate bets, favour two more 0.25-point hikes in 2027</description>
-    </item>
-    <item>
-      <title>Trump weighing significant new strikes on Iran, decision potentially imminent</title>
-      <link>https://n.instantnews24.net/n/6017</link>
-      <guid isPermaLink="false">instantnews-6017</guid>
-      <pubDate>Thu, 31 Dec 2026 09:42:06 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>A meeting in Washington could lead to a resolution as soon as tomorrow, according to Tucker Carlson.
-Israel has raised its military readiness over concerns of renewed conflict with Iran.
-Iranian Foreign Minister Araqchi claims the country is prepared for war like never before.</description>
-    </item>
-    <item>
-      <title>Iran’s Foreign Minister Araghchi: Path to ending war is there if the US is willing and serious</title>
-      <link>https://n.instantnews24.net/n/6016</link>
-      <guid isPermaLink="false">instantnews-6016</guid>
-      <pubDate>Thu, 31 Dec 2026 09:38:25 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Iran’s Foreign Minister Araghchi: Path to ending war is there if the US is willing and serious</description>
     </item>
   </channel>
 </rss>
