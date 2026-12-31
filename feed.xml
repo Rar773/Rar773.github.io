@@ -6,9 +6,20 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 13:05:16 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 13:30:01 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>New US jobless claims last week: 188,000</title>
+      <link>https://n.instantnews24.net/n/6022</link>
+      <guid isPermaLink="false">instantnews-6022</guid>
+      <pubDate>Thu, 31 Dec 2026 13:30:01 +0000</pubDate>
+      <category>markets</category>
+      <description>Initial claims: 188K (forecast 188K, previous 181K)
+Continuing claims: 1.637M (previous 1.652M)
+4-week average: 186.3K
+= Initial claims in line with forecast</description>
+    </item>
     <item>
       <title>Morning brief: what to know before the opening bell</title>
       <link>https://n.instantnews24.net/n/6021</link>
@@ -415,14 +426,6 @@ S.Korea December consumer price index up 0.4% month/month: data ministry</descri
       <description>BTC 49,806
 No headline behind it so far.
 ETH +1.58% in the same 10 min → crypto-wide move, stocks flat</description>
-    </item>
-    <item>
-      <title>NIST issues guidance on migrating to post-quantum cryptography</title>
-      <link>https://n.instantnews24.net/n/5965</link>
-      <guid isPermaLink="false">instantnews-5965</guid>
-      <pubDate>Wed, 30 Dec 2026 22:01:37 +0000</pubDate>
-      <category>other</category>
-      <description>NIST issues guidance on migrating to post-quantum cryptography</description>
     </item>
   </channel>
 </rss>
