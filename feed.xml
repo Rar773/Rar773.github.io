@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 19:40:04 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 20:01:30 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>South Korean President Lee: We will push for the resumption of dialogue with North Korea</title>
+      <link>https://n.instantnews24.net/n/6066</link>
+      <guid isPermaLink="false">instantnews-6066</guid>
+      <pubDate>Thu, 31 Dec 2026 20:01:30 +0000</pubDate>
+      <category>other</category>
+      <description>South Korean President Lee: We will push for the resumption of dialogue with North Korea</description>
+    </item>
     <item>
       <title>Brent crude settles at $90.33 a barrel, up $6.01, 7.13%</title>
       <link>https://n.instantnews24.net/n/6065</link>
@@ -419,14 +427,6 @@ Iranian Foreign Minister Araqchi claims the country is prepared for war like nev
       <pubDate>Thu, 31 Dec 2026 09:38:25 +0000</pubDate>
       <category>geopolitics</category>
       <description>Iran’s Foreign Minister Araghchi: Path to ending war is there if the US is willing and serious</description>
-    </item>
-    <item>
-      <title>China’s President Xi: China to better coordinate development and security in 2027</title>
-      <link>https://n.instantnews24.net/n/6015</link>
-      <guid isPermaLink="false">instantnews-6015</guid>
-      <pubDate>Thu, 31 Dec 2026 09:38:06 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China’s President Xi: China to better coordinate development and security in 2027</description>
     </item>
   </channel>
 </rss>
