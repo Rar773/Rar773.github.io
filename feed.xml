@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 03:17:55 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 03:24:14 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Comex copper futures jump as much as 18% on US copper import tariffs</title>
+      <link>https://n.instantnews24.net/n/5994</link>
+      <guid isPermaLink="false">instantnews-5994</guid>
+      <pubDate>Thu, 31 Dec 2026 03:24:14 +0000</pubDate>
+      <category>other</category>
+      <description>Comex copper futures jump as much as 18% on US copper import tariffs</description>
+    </item>
+    <item>
+      <title>Hong Kong overnight CNH Hibor rises to 3.86273%, highest since Feb. 10, 2025</title>
+      <link>https://n.instantnews24.net/n/5993</link>
+      <guid isPermaLink="false">instantnews-5993</guid>
+      <pubDate>Thu, 31 Dec 2026 03:22:24 +0000</pubDate>
+      <category>other</category>
+      <description>Hong Kong overnight CNH Hibor rises to 3.86273%, highest since Feb. 10, 2025</description>
+    </item>
     <item>
       <title>US refined copper tariff: 15% from January 2027, 30% in January 2028; LME copper jumped up to 8.1%</title>
       <link>https://n.instantnews24.net/n/5992</link>
@@ -401,22 +417,6 @@ Next rate decision: January 27</description>
       <pubDate>Wed, 30 Dec 2026 17:55:21 +0000</pubDate>
       <category>markets</category>
       <description>S&amp;P 500 and Nasdaq 100 deepen declines, down as much as 0.9%</description>
-    </item>
-    <item>
-      <title>US intelligence assesses that the Cuban regime remains deeply entrenched</title>
-      <link>https://n.instantnews24.net/n/5944</link>
-      <guid isPermaLink="false">instantnews-5944</guid>
-      <pubDate>Wed, 30 Dec 2026 17:03:15 +0000</pubDate>
-      <category>markets</category>
-      <description>US intelligence assesses that the Cuban regime remains deeply entrenched</description>
-    </item>
-    <item>
-      <title>Vitalik Buterin: proposal to shield Ethereum accounts from quantum and AI threats has been &quot;very significantly updated&quot;</title>
-      <link>https://n.instantnews24.net/n/5943</link>
-      <guid isPermaLink="false">instantnews-5943</guid>
-      <pubDate>Wed, 30 Dec 2026 16:24:32 +0000</pubDate>
-      <category>crypto</category>
-      <description>Vitalik Buterin: proposal to shield Ethereum accounts from quantum and AI threats has been &quot;very significantly updated&quot;</description>
     </item>
   </channel>
 </rss>
