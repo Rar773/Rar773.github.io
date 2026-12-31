@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 18:54:06 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 19:09:09 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>US 10-year yield ends the year at about 5.2%, the highest finish since 1999</title>
+      <link>https://n.instantnews24.net/n/6059</link>
+      <guid isPermaLink="false">instantnews-6059</guid>
+      <pubDate>Thu, 31 Dec 2026 19:09:09 +0000</pubDate>
+      <category>markets</category>
+      <description>A year ago it was near 4.2%. This is what the US government pays to borrow for ten years, and most other loans follow it. Three things pushed it up: the war with Iran made energy more expensive, the Fed raised rates twice this year and its last minutes point to more, and new tariffs came, the latest one on refined copper from tomorrow. The average 30-year mortgage rate in the US is 7.25%, a year ago it was 6.15%. US government bonds now pay about 5%, so expensive shares have it harder. Bitcoin pays no interest and slipped back below $50,000 today.</description>
+    </item>
     <item>
       <title>Trump signed the connected vehicle security act, barring for at least 15 years the import, sale and manufacture of vehicles tied to China, Russia, Iran and North Korea, plus certain related software and hardware; the move shields US automakers from rising Chinese EV competition</title>
       <link>https://n.instantnews24.net/n/6058</link>
@@ -419,14 +427,6 @@ Iranian Foreign Minister Araqchi claims the country is prepared for war like nev
       <pubDate>Thu, 31 Dec 2026 07:13:15 +0000</pubDate>
       <category>geopolitics</category>
       <description>China to hold 2027 annual parliamentary meeting on March 5</description>
-    </item>
-    <item>
-      <title>China top legislature approves changes to China&#x27;s central bank law, effective Apr 1</title>
-      <link>https://n.instantnews24.net/n/6008</link>
-      <guid isPermaLink="false">instantnews-6008</guid>
-      <pubDate>Thu, 31 Dec 2026 07:10:30 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China to protect legitimate rights of its companies: Mao</description>
     </item>
   </channel>
 </rss>
