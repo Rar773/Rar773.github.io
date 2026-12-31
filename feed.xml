@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 17:00:32 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 17:10:17 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Bitcoin (BTC) saw record capital outflows in 2026, with withdrawals intensifying in the fourth quarter</title>
+      <link>https://n.instantnews24.net/n/6050</link>
+      <guid isPermaLink="false">instantnews-6050</guid>
+      <pubDate>Thu, 31 Dec 2026 17:10:17 +0000</pubDate>
+      <category>crypto</category>
+      <description>Bitcoin (BTC) saw record capital outflows in 2026, with withdrawals intensifying in the fourth quarter</description>
+    </item>
     <item>
       <title>US 30-year fixed rate mortgage averages 7.25% in Dec 31 week vs 7.21% prior week - Freddie Mac</title>
       <link>https://n.instantnews24.net/n/6049</link>
@@ -419,14 +427,6 @@ Iranian Foreign Minister Araqchi claims the country is prepared for war like nev
       <pubDate>Thu, 31 Dec 2026 04:32:44 +0000</pubDate>
       <category>energy</category>
       <description>Brent oil hits $87.47, up 3.7%, as Trump reportedly weighs Iran military action; copper up 8.5%</description>
-    </item>
-    <item>
-      <title>Elon Musk says SpaceX &quot;will build a civilization on the Moon.&quot;</title>
-      <link>https://n.instantnews24.net/n/5996</link>
-      <guid isPermaLink="false">instantnews-5996</guid>
-      <pubDate>Thu, 31 Dec 2026 04:04:09 +0000</pubDate>
-      <category>markets</category>
-      <description>Elon Musk says SpaceX &quot;will build a civilization on the Moon.&quot;</description>
     </item>
   </channel>
 </rss>
