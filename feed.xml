@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 17:14:18 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 17:33:52 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Hackers breached Datadog system, accessed partner data</title>
+      <link>https://n.instantnews24.net/n/6052</link>
+      <guid isPermaLink="false">instantnews-6052</guid>
+      <pubDate>Thu, 31 Dec 2026 17:33:52 +0000</pubDate>
+      <category>other</category>
+      <description>Hackers breached Datadog system, accessed partner data</description>
+    </item>
     <item>
       <title>Zaluzhny removed as Ukraine&#x27;s ambassador to the UK by President Zelensky</title>
       <link>https://n.instantnews24.net/n/6051</link>
@@ -419,14 +427,6 @@ Iranian Foreign Minister Araqchi claims the country is prepared for war like nev
       <pubDate>Thu, 31 Dec 2026 06:20:34 +0000</pubDate>
       <category>geopolitics</category>
       <description>Iran Army: 7 tankers caught fire after hitting naval mines in the Strait of Hormuz since 23:30 on Wednesday</description>
-    </item>
-    <item>
-      <title>Saudi foreign direct investment net inflows rise 0.9% in Q3</title>
-      <link>https://n.instantnews24.net/n/5998</link>
-      <guid isPermaLink="false">instantnews-5998</guid>
-      <pubDate>Thu, 31 Dec 2026 05:48:18 +0000</pubDate>
-      <category>other</category>
-      <description>Saudi foreign direct investment net inflows rise 0.9% in Q3</description>
     </item>
   </channel>
 </rss>
