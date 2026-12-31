@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 17:10:17 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 17:14:18 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Zaluzhny removed as Ukraine&#x27;s ambassador to the UK by President Zelensky</title>
+      <link>https://n.instantnews24.net/n/6051</link>
+      <guid isPermaLink="false">instantnews-6051</guid>
+      <pubDate>Thu, 31 Dec 2026 17:14:18 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Zaluzhny removed as Ukraine&#x27;s ambassador to the UK by President Zelensky</description>
+    </item>
     <item>
       <title>Bitcoin (BTC) saw record capital outflows in 2026, with withdrawals intensifying in the fourth quarter</title>
       <link>https://n.instantnews24.net/n/6050</link>
@@ -419,14 +427,6 @@ Iranian Foreign Minister Araqchi claims the country is prepared for war like nev
       <pubDate>Thu, 31 Dec 2026 05:48:18 +0000</pubDate>
       <category>other</category>
       <description>Saudi foreign direct investment net inflows rise 0.9% in Q3</description>
-    </item>
-    <item>
-      <title>Brent oil hits $87.47, up 3.7%, as Trump reportedly weighs Iran military action; copper up 8.5%</title>
-      <link>https://n.instantnews24.net/n/5997</link>
-      <guid isPermaLink="false">instantnews-5997</guid>
-      <pubDate>Thu, 31 Dec 2026 04:32:44 +0000</pubDate>
-      <category>energy</category>
-      <description>Brent oil hits $87.47, up 3.7%, as Trump reportedly weighs Iran military action; copper up 8.5%</description>
     </item>
   </channel>
 </rss>
