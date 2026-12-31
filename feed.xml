@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 21:39:27 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 22:09:22 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>North Korean leader Kim&#x27;s message: Cuba urged to deliver firm response to US attack, Yonhap citing North Korean radio</title>
+      <link>https://n.instantnews24.net/n/6076</link>
+      <guid isPermaLink="false">instantnews-6076</guid>
+      <pubDate>Thu, 31 Dec 2026 22:09:22 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>North Korean leader Kim&#x27;s message: Cuba urged to deliver firm response to US attack, Yonhap citing North Korean radio</description>
+    </item>
     <item>
       <title>White House: For Canadian passenger vehicles and core automobile parts that qualify for preferential treatment under USMCA, tariff will only apply to value of non-US content</title>
       <link>https://n.instantnews24.net/n/6075</link>
@@ -405,15 +413,6 @@ QQQ −0.4% · SPY −0.3%</description>
       <pubDate>Thu, 31 Dec 2026 14:00:15 +0000</pubDate>
       <category>geopolitics</category>
       <description>Saudi-led coalition: Yemen&#x27;s Houthis have begun deploying drifting naval mines in southern Red Sea</description>
-    </item>
-    <item>
-      <title>Effective Fed Funds rate 4.14% Dec. 30 vs 4.14% Dec. 29</title>
-      <link>https://n.instantnews24.net/n/6025</link>
-      <guid isPermaLink="false">instantnews-6025</guid>
-      <pubDate>Thu, 31 Dec 2026 13:59:44 +0000</pubDate>
-      <category>fed</category>
-      <description>· 08:59 ET
-Financial Juice · US Bonds · US Indexes • 31/12/2026 13:59</description>
     </item>
   </channel>
 </rss>
