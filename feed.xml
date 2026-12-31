@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 00:29:40 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:39:37 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Bitcoin at $51,000</title>
+      <link>https://n.instantnews24.net/n/5980</link>
+      <guid isPermaLink="false">instantnews-5980</guid>
+      <pubDate>Thu, 31 Dec 2026 00:39:37 +0000</pubDate>
+      <category>crypto</category>
+      <description>Bitcoin at $51,000</description>
+    </item>
     <item>
       <title>Saudi-led coalition: intercepted ballistic missile launched by Yemen&#x27;s Houthis toward Riyadh</title>
       <link>https://n.instantnews24.net/n/5979</link>
@@ -410,14 +418,6 @@ Tensions complicate Anthropic&#x27;s planned $3B/month data-center lease from Sp
       <pubDate>Wed, 30 Dec 2026 14:45:17 +0000</pubDate>
       <category>markets</category>
       <description>Companies around Chicago (PMI): 53.9</description>
-    </item>
-    <item>
-      <title>Nvidia stock ends the year 25% lower</title>
-      <link>https://n.instantnews24.net/n/5930</link>
-      <guid isPermaLink="false">instantnews-5930</guid>
-      <pubDate>Wed, 30 Dec 2026 14:06:29 +0000</pubDate>
-      <category>markets</category>
-      <description>Nvidia stock ends the year 25% lower</description>
     </item>
   </channel>
 </rss>
