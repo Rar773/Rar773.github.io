@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 21:24:55 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 21:26:22 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>White House posts revised proclamation removing reference to 35% tariffs on Canadian passenger vehicles, core auto parts</title>
+      <link>https://n.instantnews24.net/n/6073</link>
+      <guid isPermaLink="false">instantnews-6073</guid>
+      <pubDate>Thu, 31 Dec 2026 21:26:22 +0000</pubDate>
+      <category>other</category>
+      <description>White House posts revised proclamation removing reference to 35% tariffs on Canadian passenger vehicles, core auto parts</description>
+    </item>
     <item>
       <title>US Stocks and Treasuries Fall as Oil Surges on Final Trading Day of 2026</title>
       <link>https://n.instantnews24.net/n/6072</link>
@@ -406,17 +414,6 @@ Financial Juice · US Bonds · US Indexes • 31/12/2026 13:59</description>
       <pubDate>Thu, 31 Dec 2026 13:30:27 +0000</pubDate>
       <category>markets</category>
       <description>US Continued Jobless Claims Actual 1.637M (Forecast 1.6545M, Previous 1.652M)</description>
-    </item>
-    <item>
-      <title>New US jobless claims last week: 188,000</title>
-      <link>https://n.instantnews24.net/n/6022</link>
-      <guid isPermaLink="false">instantnews-6022</guid>
-      <pubDate>Thu, 31 Dec 2026 13:30:01 +0000</pubDate>
-      <category>markets</category>
-      <description>Initial claims: 188K (forecast 188K, previous 181K)
-Continuing claims: 1.637M (previous 1.652M)
-4-week average: 186.3K
-= Initial claims in line with forecast</description>
     </item>
   </channel>
 </rss>
