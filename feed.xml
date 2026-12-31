@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 05:48:18 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:20:34 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Iran Army: 7 tankers caught fire after hitting naval mines in the Strait of Hormuz since 23:30 on Wednesday</title>
+      <link>https://n.instantnews24.net/n/5999</link>
+      <guid isPermaLink="false">instantnews-5999</guid>
+      <pubDate>Thu, 31 Dec 2026 06:20:34 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Iran Army: 7 tankers caught fire after hitting naval mines in the Strait of Hormuz since 23:30 on Wednesday</description>
+    </item>
     <item>
       <title>Saudi foreign direct investment net inflows rise 0.9% in Q3</title>
       <link>https://n.instantnews24.net/n/5998</link>
@@ -405,14 +413,6 @@ ETH +1.58% in the same 10 min → crypto-wide move, stocks flat</description>
       <pubDate>Wed, 30 Dec 2026 19:01:05 +0000</pubDate>
       <category>fed</category>
       <description>Fed Minutes: Some participants raised their rate path outlook relative to September projections, citing stronger economic activity, broader and more persistent inflation, and upside risks to inflation</description>
-    </item>
-    <item>
-      <title>Fed Minutes: All participants supported a 25-basis-point rate hike</title>
-      <link>https://n.instantnews24.net/n/5949</link>
-      <guid isPermaLink="false">instantnews-5949</guid>
-      <pubDate>Wed, 30 Dec 2026 19:00:44 +0000</pubDate>
-      <category>fed</category>
-      <description>Fed Minutes: All participants supported a 25-basis-point rate hike</description>
     </item>
   </channel>
 </rss>
