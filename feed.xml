@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 08:15:06 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 09:08:16 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Brent crude futures jump over 5% to $88.69 per barrel</title>
+      <link>https://n.instantnews24.net/n/6013</link>
+      <guid isPermaLink="false">instantnews-6013</guid>
+      <pubDate>Thu, 31 Dec 2026 09:08:16 +0000</pubDate>
+      <category>energy</category>
+      <description>Brent crude futures jump over 5% to $88.69 per barrel</description>
+    </item>
     <item>
       <title>Freeport jumps 15% and Southern Copper 10% overnight after the US puts a tariff on refined copper</title>
       <link>https://n.instantnews24.net/n/6012</link>
@@ -405,14 +413,6 @@ ETH +1.58% in the same 10 min → crypto-wide move, stocks flat</description>
       <pubDate>Wed, 30 Dec 2026 19:36:16 +0000</pubDate>
       <category>geopolitics</category>
       <description>US Federal Reserve officials warn that cyberattacks could threaten the US economy</description>
-    </item>
-    <item>
-      <title>NYMEX WTI crude futures settle at $76.36 a barrel, down $2.57, 3.26%</title>
-      <link>https://n.instantnews24.net/n/5956</link>
-      <guid isPermaLink="false">instantnews-5956</guid>
-      <pubDate>Wed, 30 Dec 2026 19:31:22 +0000</pubDate>
-      <category>energy</category>
-      <description>NYMEX WTI crude futures settle at $76.36 a barrel, down $2.57, 3.26%</description>
     </item>
   </channel>
 </rss>
