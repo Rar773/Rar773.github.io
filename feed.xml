@@ -6,9 +6,47 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 13:30:27 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 14:00:40 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Saudi-led coalition: Coalition naval forces have detected and removed 26 mines laid by Houthis along international shipping routes</title>
+      <link>https://n.instantnews24.net/n/6028</link>
+      <guid isPermaLink="false">instantnews-6028</guid>
+      <pubDate>Thu, 31 Dec 2026 14:00:40 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>· 09:00 ET
+Financial Juice · Energy • 31/12/2026 14:00</description>
+    </item>
+    <item>
+      <title>Biggest moves before the opening bell</title>
+      <link>https://n.instantnews24.net/n/6027</link>
+      <guid isPermaLink="false">instantnews-6027</guid>
+      <pubDate>Thu, 31 Dec 2026 14:00:23 +0000</pubDate>
+      <category>markets</category>
+      <description>📈 $FCX +11.3% — US tariff on imported refined copper sent New York copper prices jumping
+📈 $MSTR +6.3% — Bitcoin&#x27;s price rises above $51,000
+📈 $CRML +4.4%
+📈 $COIN +3.8%
+QQQ −0.4% · SPY −0.3%</description>
+    </item>
+    <item>
+      <title>Saudi-led coalition: Yemen&#x27;s Houthis have begun deploying drifting naval mines in southern Red Sea</title>
+      <link>https://n.instantnews24.net/n/6026</link>
+      <guid isPermaLink="false">instantnews-6026</guid>
+      <pubDate>Thu, 31 Dec 2026 14:00:15 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Saudi-led coalition: Yemen&#x27;s Houthis have begun deploying drifting naval mines in southern Red Sea</description>
+    </item>
+    <item>
+      <title>Effective Fed Funds rate 4.14% Dec. 30 vs 4.14% Dec. 29</title>
+      <link>https://n.instantnews24.net/n/6025</link>
+      <guid isPermaLink="false">instantnews-6025</guid>
+      <pubDate>Thu, 31 Dec 2026 13:59:44 +0000</pubDate>
+      <category>fed</category>
+      <description>· 08:59 ET
+Financial Juice · US Bonds · US Indexes • 31/12/2026 13:59</description>
+    </item>
     <item>
       <title>US Initial Jobless Claims Actual 188k (Forecast 190k, Previous 181k)</title>
       <link>https://n.instantnews24.net/n/6024</link>
@@ -390,40 +428,6 @@ Some 30 financial firms were affected, and the stolen customer data included add
       <pubDate>Wed, 30 Dec 2026 23:04:01 +0000</pubDate>
       <category>geopolitics</category>
       <description>Saudi Arabia issues warning of possible threat in Riyadh city: civil defence</description>
-    </item>
-    <item>
-      <title>NSA cautions that AI endangers widely used encryption, calls on companies to speed up security upgrades immediately</title>
-      <link>https://n.instantnews24.net/n/5973</link>
-      <guid isPermaLink="false">instantnews-5973</guid>
-      <pubDate>Wed, 30 Dec 2026 23:00:47 +0000</pubDate>
-      <category>other</category>
-      <description>NSA cautions that AI endangers widely used encryption, calls on companies to speed up security upgrades immediately</description>
-    </item>
-    <item>
-      <title>South Korea Dec consumer price index rises 2.9% from a year ago</title>
-      <link>https://n.instantnews24.net/n/5972</link>
-      <guid isPermaLink="false">instantnews-5972</guid>
-      <pubDate>Wed, 30 Dec 2026 23:00:36 +0000</pubDate>
-      <category>other</category>
-      <description>South Korea 2026 consumer price index seen rising 2.7%, up from 2.1% in 2025: ministry data
-S. Korea Dec core CPI surges 3.0% y/y vs 2.9% in Nov: data ministry
-S.Korea December consumer price index up 0.4% month/month: data ministry</description>
-    </item>
-    <item>
-      <title>Yemen&#x27;s Houthis demand evacuation of commercial tower in Riyadh: military spokesperson says it is a military target</title>
-      <link>https://n.instantnews24.net/n/5971</link>
-      <guid isPermaLink="false">instantnews-5971</guid>
-      <pubDate>Wed, 30 Dec 2026 22:53:57 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Yemen&#x27;s Houthis demand evacuation of commercial tower in Riyadh: military spokesperson says it is a military target</description>
-    </item>
-    <item>
-      <title>Judge denies Google, Meta Platforms, TikTok bid to stop California enforcing new youth social media law, court ruling shows</title>
-      <link>https://n.instantnews24.net/n/5970</link>
-      <guid isPermaLink="false">instantnews-5970</guid>
-      <pubDate>Wed, 30 Dec 2026 22:40:52 +0000</pubDate>
-      <category>markets</category>
-      <description>Judge denies Google, Meta Platforms, TikTok bid to stop California enforcing new youth social media law, court ruling shows</description>
     </item>
   </channel>
 </rss>
