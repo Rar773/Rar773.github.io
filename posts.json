@@ -1114,5 +1114,75 @@
     "sub": "Ethereum: +4.5%"
    }
   }
+ },
+ {
+  "id": "hide-small-6001",
+  "until": "2026-12-31T09:14:33Z",
+  "hide": 6001
+ },
+ {
+  "id": "hide-small-6002",
+  "until": "2026-12-31T09:14:33Z",
+  "hide": 6002
+ },
+ {
+  "id": "hide-small-5966",
+  "until": "2026-12-31T09:14:33Z",
+  "hide": 5966
+ },
+ {
+  "id": "hide-small-5968",
+  "until": "2026-12-31T09:14:33Z",
+  "hide": 5968
+ },
+ {
+  "id": "hide-small-5976",
+  "until": "2026-12-31T09:14:33Z",
+  "hide": 5976
+ },
+ {
+  "id": "hide-small-5983",
+  "until": "2026-12-31T09:14:33Z",
+  "hide": 5983
+ },
+ {
+  "id": "copper-stocks-1",
+  "until": "2026-12-31T09:04:33Z",
+  "text": "📈 Copper stocks jump overnight: Freeport +15%, Southern Copper +10% $FCX $SCCO $RIO\n\nPresident Trump put a 15% tariff on imported refined copper. It starts tomorrow and rises to 30% in 2028.\n\n• Copper in New York jumped as much as 18%, in London about 8%\n• The US imports more than half of the copper it uses\n• Freeport says it makes about 70% of the refined copper produced in the US\n• The US holds enough copper in stock for about a year\n\nDoes the jump hold until the open? 👇",
+  "news": {
+   "title": "Freeport jumps 15% and Southern Copper 10% overnight after the US puts a tariff on refined copper $FCX $SCCO $RIO",
+   "content": "The 15% tariff on imported refined copper starts tomorrow and rises to 30% in 2028. Copper in New York jumped as much as 18%, in London about 8%. The US imports more than half of the copper it uses. Freeport says it makes about 70% of the refined copper produced in the US."
+  },
+  "reply": "The whole story, in your language: {story}",
+  "card": {
+   "tag": "December 31",
+   "foot": "Shortly after midnight ET. Tariff: 15% from tomorrow, 30% from 2028.",
+   "title": "Copper stocks jump on Trump's tariff",
+   "box": "Overnight trading",
+   "rows": [
+    [
+     "Freeport",
+     "+14.9%",
+     1,
+     true
+    ],
+    [
+     "Southern Copper",
+     "+10%",
+     0.67
+    ],
+    [
+     "Rio Tinto",
+     "+4.7%",
+     0.32
+    ]
+   ],
+   "side": {
+    "title": "New York copper",
+    "big": "+18%",
+    "tone": "up",
+    "sub": "at the peak"
+   }
+  }
  }
 ]
