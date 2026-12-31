@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 07:08:55 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 07:13:15 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>China to hold 2027 annual parliamentary meeting on March 5</title>
+      <link>https://n.instantnews24.net/n/6009</link>
+      <guid isPermaLink="false">instantnews-6009</guid>
+      <pubDate>Thu, 31 Dec 2026 07:13:15 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China to hold 2027 annual parliamentary meeting on March 5</description>
+    </item>
+    <item>
+      <title>China top legislature approves changes to China&#x27;s central bank law, effective Apr 1</title>
+      <link>https://n.instantnews24.net/n/6008</link>
+      <guid isPermaLink="false">instantnews-6008</guid>
+      <pubDate>Thu, 31 Dec 2026 07:10:30 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China to protect legitimate rights of its companies: Mao</description>
+    </item>
     <item>
       <title>China&#x27;s top legislature approves financial regulation</title>
       <link>https://n.instantnews24.net/n/6007</link>
@@ -397,22 +413,6 @@ ETH +1.58% in the same 10 min → crypto-wide move, stocks flat</description>
       <pubDate>Wed, 30 Dec 2026 20:29:27 +0000</pubDate>
       <category>other</category>
       <description>Trump signs bill extending foreign intelligence authority - White House</description>
-    </item>
-    <item>
-      <title>Trump cabinet-level meeting on Iran today</title>
-      <link>https://n.instantnews24.net/n/5959</link>
-      <guid isPermaLink="false">instantnews-5959</guid>
-      <pubDate>Wed, 30 Dec 2026 20:11:44 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Trump cabinet-level meeting on Iran today</description>
-    </item>
-    <item>
-      <title>Brent crude settles at $87.03 a barrel, down $2.34, 2.62%</title>
-      <link>https://n.instantnews24.net/n/5958</link>
-      <guid isPermaLink="false">instantnews-5958</guid>
-      <pubDate>Wed, 30 Dec 2026 19:43:38 +0000</pubDate>
-      <category>energy</category>
-      <description>Brent crude settles at $87.03 a barrel, down $2.34, 2.62%</description>
     </item>
   </channel>
 </rss>
