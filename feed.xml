@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 09:42:06 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 11:09:46 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Traders boost ECB rate bets, favour two more 0.25-point hikes in 2027</title>
+      <link>https://n.instantnews24.net/n/6018</link>
+      <guid isPermaLink="false">instantnews-6018</guid>
+      <pubDate>Thu, 31 Dec 2026 11:09:46 +0000</pubDate>
+      <category>fed</category>
+      <description>Traders boost ECB rate bets, favour two more 0.25-point hikes in 2027</description>
+    </item>
     <item>
       <title>Trump weighing significant new strikes on Iran, decision potentially imminent</title>
       <link>https://n.instantnews24.net/n/6017</link>
@@ -407,14 +415,6 @@ ETH +1.58% in the same 10 min → crypto-wide move, stocks flat</description>
       <pubDate>Wed, 30 Dec 2026 21:02:16 +0000</pubDate>
       <category>geopolitics</category>
       <description>Trump&#x27;s meeting on Iran expected Wednesday evening</description>
-    </item>
-    <item>
-      <title>Fujitsu plans to invest 300 billion yen in quantum computing over 5 years</title>
-      <link>https://n.instantnews24.net/n/5961</link>
-      <guid isPermaLink="false">instantnews-5961</guid>
-      <pubDate>Wed, 30 Dec 2026 20:30:34 +0000</pubDate>
-      <category>other</category>
-      <description>Fujitsu plans to invest 300 billion yen in quantum computing over 5 years</description>
     </item>
   </channel>
 </rss>
