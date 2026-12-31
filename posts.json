@@ -1082,5 +1082,10 @@
     "sub": "tankers on fire"
    }
   }
+ },
+ {
+  "id": "hide-date-6000",
+  "until": "2026-12-31T08:46:19Z",
+  "hide": 6000
  }
 ]
