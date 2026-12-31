@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 04:32:44 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 05:48:18 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Saudi foreign direct investment net inflows rise 0.9% in Q3</title>
+      <link>https://n.instantnews24.net/n/5998</link>
+      <guid isPermaLink="false">instantnews-5998</guid>
+      <pubDate>Thu, 31 Dec 2026 05:48:18 +0000</pubDate>
+      <category>other</category>
+      <description>Saudi foreign direct investment net inflows rise 0.9% in Q3</description>
+    </item>
     <item>
       <title>Brent oil hits $87.47, up 3.7%, as Trump reportedly weighs Iran military action; copper up 8.5%</title>
       <link>https://n.instantnews24.net/n/5997</link>
@@ -405,18 +413,6 @@ ETH +1.58% in the same 10 min → crypto-wide move, stocks flat</description>
       <pubDate>Wed, 30 Dec 2026 19:00:44 +0000</pubDate>
       <category>fed</category>
       <description>Fed Minutes: All participants supported a 25-basis-point rate hike</description>
-    </item>
-    <item>
-      <title>What the Fed minutes say about more interest rate rises</title>
-      <link>https://n.instantnews24.net/n/5948</link>
-      <guid isPermaLink="false">instantnews-5948</guid>
-      <pubDate>Wed, 30 Dec 2026 19:00:30 +0000</pubDate>
-      <category>fed</category>
-      <description>Almost all officials said more interest rate rises would likely be appropriate if the economy goes as they expect.
-A couple said rises bigger than 0.25 points could become appropriate if inflation does not clearly move toward 2%.
-Growth is strong and the job market is stable, but several officials noted that hiring is low.
-Among the risks they named: doubts about AI investment could lead to lower stock prices and less household spending.
-Next rate decision: January 27</description>
     </item>
   </channel>
 </rss>
