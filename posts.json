@@ -1216,5 +1216,50 @@
   "id": "hide-fed-6035",
   "until": "2026-12-31T16:16:22Z",
   "hide": 6035
+ },
+ {
+  "id": "bond-year-31",
+  "until": "2026-12-31T19:48:29Z",
+  "text": "🏦 The US 10-year yield ends the year at about 5.2%, the highest finish since 1999\n\nA year ago it was near 4.2%. This is what the US government pays to borrow for ten years, and most other loans follow it.\n\nWhy it rose\n• Oil: the war with Iran made energy more expensive, and today's jump of about 6% added to it\n• The Fed raised rates twice this year, and its last minutes point to more\n• New tariffs. The latest one, on refined copper, starts tomorrow\n\nWhat it means\n• Mortgages: the average 30-year rate in the US is 7.25%. A year ago it was 6.15%\n• Stocks: US government bonds now pay about 5%, so expensive shares have it harder. The S&P 500 is down more than 1% today\n• Bitcoin pays no interest. It slipped back below $50,000 today ($BTC $ETH)\n\nNot financial advice.",
+  "card": {
+   "tag": "December 31",
+   "foot": "Last trading day of each year.",
+   "title": "Highest year-end yield since 1999",
+   "box": "US 10-year yield at the end of the year",
+   "rows": [
+    [
+     "1999",
+     "6.45%",
+     1
+    ],
+    [
+     "2020",
+     "0.93%",
+     0.144
+    ],
+    [
+     "2025",
+     "4.18%",
+     0.648
+    ],
+    [
+     "2026",
+     "5.2%",
+     0.806,
+     true
+    ]
+   ],
+   "side": {
+    "title": "30-year mortgage",
+    "big": "7.25%",
+    "tone": "flat",
+    "sub": "6.15% a year ago"
+   }
+  },
+  "news": {
+   "title": "US 10-year yield ends the year at about 5.2%, the highest finish since 1999",
+   "content": "A year ago it was near 4.2%. This is what the US government pays to borrow for ten years, and most other loans follow it. Three things pushed it up: the war with Iran made energy more expensive, the Fed raised rates twice this year and its last minutes point to more, and new tariffs came, the latest one on refined copper from tomorrow. The average 30-year mortgage rate in the US is 7.25%, a year ago it was 6.15%. US government bonds now pay about 5%, so expensive shares have it harder. Bitcoin pays no interest and slipped back below $50,000 today."
+  },
+  "reply": "The whole story, in your language: {story}"
  }
 ]
