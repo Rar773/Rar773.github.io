@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 07:58:47 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 08:15:06 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Freeport jumps 15% and Southern Copper 10% overnight after the US puts a tariff on refined copper</title>
+      <link>https://n.instantnews24.net/n/6012</link>
+      <guid isPermaLink="false">instantnews-6012</guid>
+      <pubDate>Thu, 31 Dec 2026 08:15:06 +0000</pubDate>
+      <category>markets</category>
+      <description>The 15% tariff on imported refined copper starts tomorrow and rises to 30% in 2028. Copper in New York jumped as much as 18%, in London about 8%. The US imports more than half of the copper it uses. Freeport says it makes about 70% of the refined copper produced in the US.</description>
+    </item>
     <item>
       <title>Bitcoin back above $51,000 after developers find a compromise on quantum protection</title>
       <link>https://n.instantnews24.net/n/6011</link>
@@ -80,22 +88,6 @@
       <pubDate>Thu, 31 Dec 2026 07:02:46 +0000</pubDate>
       <category>markets</category>
       <description>US 10-year yield rises 0.06 percentage points to 5.13% as European trading begins</description>
-    </item>
-    <item>
-      <title>Cab Payments Hldgs changes board and committee composition</title>
-      <link>https://n.instantnews24.net/n/6002</link>
-      <guid isPermaLink="false">instantnews-6002</guid>
-      <pubDate>Thu, 31 Dec 2026 07:00:36 +0000</pubDate>
-      <category>other</category>
-      <description>Cab Payments Hldgs changes board and committee composition</description>
-    </item>
-    <item>
-      <title>China Res Beer &lt;291&gt; renewal of ongoing related-party deals: alcoholic beverage products supply framework agreement 2027</title>
-      <link>https://n.instantnews24.net/n/6001</link>
-      <guid isPermaLink="false">instantnews-6001</guid>
-      <pubDate>Thu, 31 Dec 2026 06:58:30 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China Res Beer &lt;291&gt; renewal of ongoing related-party deals: alcoholic beverage products supply framework agreement 2027</description>
     </item>
     <item>
       <title>Iran Army: 7 tankers caught fire after hitting naval mines in the Strait of Hormuz since 23:30 on Wednesday</title>
@@ -226,14 +218,6 @@
       <description>White House: Trump signs executive order banning money transfers to Somalia from or through the US</description>
     </item>
     <item>
-      <title>China&#x27;s Xi, Putin swap new year wishes</title>
-      <link>https://n.instantnews24.net/n/5983</link>
-      <guid isPermaLink="false">instantnews-5983</guid>
-      <pubDate>Thu, 31 Dec 2026 02:05:29 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China&#x27;s Xi, Putin swap new year wishes</description>
-    </item>
-    <item>
       <title>China&#x27;s central bank pumps 993.5 billion yuan via overnight reverse repos at 1.25%</title>
       <link>https://n.instantnews24.net/n/5982</link>
       <guid isPermaLink="false">instantnews-5982</guid>
@@ -280,14 +264,6 @@
       <pubDate>Thu, 31 Dec 2026 00:08:17 +0000</pubDate>
       <category>geopolitics</category>
       <description>China&#x27;s central bank likely to set yuan midpoint at 6.6659 per dollar: Estimate</description>
-    </item>
-    <item>
-      <title>Rose parade in California delayed from New Year&#x27;s Day due to weather</title>
-      <link>https://n.instantnews24.net/n/5976</link>
-      <guid isPermaLink="false">instantnews-5976</guid>
-      <pubDate>Wed, 30 Dec 2026 23:44:55 +0000</pubDate>
-      <category>other</category>
-      <description>Rose parade in California delayed from New Year&#x27;s Day due to weather</description>
     </item>
     <item>
       <title>Cyberattack strikes dozens of Italian financial firms, Deutsche Bank Italy among them</title>
@@ -349,14 +325,6 @@ S.Korea December consumer price index up 0.4% month/month: data ministry</descri
       <description>US and UK jointly urge immediate migration from DSA and pairing-based cryptography, quick elliptic curve transition</description>
     </item>
     <item>
-      <title>Luxshare ICT adjusts exercise price for share options under incentive plans</title>
-      <link>https://n.instantnews24.net/n/5968</link>
-      <guid isPermaLink="false">instantnews-5968</guid>
-      <pubDate>Wed, 30 Dec 2026 22:13:25 +0000</pubDate>
-      <category>other</category>
-      <description>Luxshare ICT adjusts exercise price for share options under incentive plans</description>
-    </item>
-    <item>
       <title>Bitcoin up 2.02% in 10 minutes</title>
       <link>https://n.instantnews24.net/n/5967</link>
       <guid isPermaLink="false">instantnews-5967</guid>
@@ -365,14 +333,6 @@ S.Korea December consumer price index up 0.4% month/month: data ministry</descri
       <description>BTC 49,806
 No headline behind it so far.
 ETH +1.58% in the same 10 min → crypto-wide move, stocks flat</description>
-    </item>
-    <item>
-      <title>Glorysoft (Shanghai) plans 6.7 million H shares in global offering</title>
-      <link>https://n.instantnews24.net/n/5966</link>
-      <guid isPermaLink="false">instantnews-5966</guid>
-      <pubDate>Wed, 30 Dec 2026 22:10:09 +0000</pubDate>
-      <category>markets</category>
-      <description>Glorysoft (Shanghai) plans 6.7 million H shares in global offering</description>
     </item>
     <item>
       <title>NIST issues guidance on migrating to post-quantum cryptography</title>
@@ -413,6 +373,46 @@ ETH +1.58% in the same 10 min → crypto-wide move, stocks flat</description>
       <pubDate>Wed, 30 Dec 2026 20:30:34 +0000</pubDate>
       <category>other</category>
       <description>Fujitsu plans to invest 300 billion yen in quantum computing over 5 years</description>
+    </item>
+    <item>
+      <title>Trump signs bill extending foreign intelligence authority - White House</title>
+      <link>https://n.instantnews24.net/n/5960</link>
+      <guid isPermaLink="false">instantnews-5960</guid>
+      <pubDate>Wed, 30 Dec 2026 20:29:27 +0000</pubDate>
+      <category>other</category>
+      <description>Trump signs bill extending foreign intelligence authority - White House</description>
+    </item>
+    <item>
+      <title>Trump cabinet-level meeting on Iran today</title>
+      <link>https://n.instantnews24.net/n/5959</link>
+      <guid isPermaLink="false">instantnews-5959</guid>
+      <pubDate>Wed, 30 Dec 2026 20:11:44 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Trump cabinet-level meeting on Iran today</description>
+    </item>
+    <item>
+      <title>Brent crude settles at $87.03 a barrel, down $2.34, 2.62%</title>
+      <link>https://n.instantnews24.net/n/5958</link>
+      <guid isPermaLink="false">instantnews-5958</guid>
+      <pubDate>Wed, 30 Dec 2026 19:43:38 +0000</pubDate>
+      <category>energy</category>
+      <description>Brent crude settles at $87.03 a barrel, down $2.34, 2.62%</description>
+    </item>
+    <item>
+      <title>US Federal Reserve officials warn that cyberattacks could threaten the US economy</title>
+      <link>https://n.instantnews24.net/n/5957</link>
+      <guid isPermaLink="false">instantnews-5957</guid>
+      <pubDate>Wed, 30 Dec 2026 19:36:16 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>US Federal Reserve officials warn that cyberattacks could threaten the US economy</description>
+    </item>
+    <item>
+      <title>NYMEX WTI crude futures settle at $76.36 a barrel, down $2.57, 3.26%</title>
+      <link>https://n.instantnews24.net/n/5956</link>
+      <guid isPermaLink="false">instantnews-5956</guid>
+      <pubDate>Wed, 30 Dec 2026 19:31:22 +0000</pubDate>
+      <category>energy</category>
+      <description>NYMEX WTI crude futures settle at $76.36 a barrel, down $2.57, 3.26%</description>
     </item>
   </channel>
 </rss>
