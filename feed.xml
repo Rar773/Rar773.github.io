@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 15:15:41 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 15:21:19 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Fear and Greed Index: 43/100 = Fear</title>
+      <link>https://n.instantnews24.net/n/6041</link>
+      <guid isPermaLink="false">instantnews-6041</guid>
+      <pubDate>Thu, 31 Dec 2026 15:21:19 +0000</pubDate>
+      <category>other</category>
+      <description>Fear and Greed Index: 43/100 = Fear</description>
+    </item>
     <item>
       <title>Adviser Hassett: Risks now seem lower than when Mythos first posed risk</title>
       <link>https://n.instantnews24.net/n/6040</link>
@@ -419,14 +427,6 @@ Iranian Foreign Minister Araqchi claims the country is prepared for war like nev
       <pubDate>Thu, 31 Dec 2026 02:56:33 +0000</pubDate>
       <category>geopolitics</category>
       <description>China commerce ministry: will continue waiving extra tariffs on select Canadian imports under anti-discrimination rules</description>
-    </item>
-    <item>
-      <title>China commerce ministry: announces changes to anti-discriminatory rules on Canada</title>
-      <link>https://n.instantnews24.net/n/5987</link>
-      <guid isPermaLink="false">instantnews-5987</guid>
-      <pubDate>Thu, 31 Dec 2026 02:56:19 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China commerce ministry: announces changes to anti-discriminatory rules on Canada</description>
     </item>
   </channel>
 </rss>
