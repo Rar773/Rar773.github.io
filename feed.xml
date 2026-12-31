@@ -6,9 +6,35 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 09:19:42 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 09:42:06 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Trump weighing significant new strikes on Iran, decision potentially imminent</title>
+      <link>https://n.instantnews24.net/n/6017</link>
+      <guid isPermaLink="false">instantnews-6017</guid>
+      <pubDate>Thu, 31 Dec 2026 09:42:06 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>A meeting in Washington could lead to a resolution as soon as tomorrow, according to Tucker Carlson.
+Israel has raised its military readiness over concerns of renewed conflict with Iran.
+Iranian Foreign Minister Araqchi claims the country is prepared for war like never before.</description>
+    </item>
+    <item>
+      <title>Iran’s Foreign Minister Araghchi: Path to ending war is there if the US is willing and serious</title>
+      <link>https://n.instantnews24.net/n/6016</link>
+      <guid isPermaLink="false">instantnews-6016</guid>
+      <pubDate>Thu, 31 Dec 2026 09:38:25 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Iran’s Foreign Minister Araghchi: Path to ending war is there if the US is willing and serious</description>
+    </item>
+    <item>
+      <title>China’s President Xi: China to better coordinate development and security in 2027</title>
+      <link>https://n.instantnews24.net/n/6015</link>
+      <guid isPermaLink="false">instantnews-6015</guid>
+      <pubDate>Thu, 31 Dec 2026 09:38:06 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China’s President Xi: China to better coordinate development and security in 2027</description>
+    </item>
     <item>
       <title>Oil prices surge 5% to $80 over fears the US may resume strikes on Iran</title>
       <link>https://n.instantnews24.net/n/6014</link>
@@ -389,30 +415,6 @@ ETH +1.58% in the same 10 min → crypto-wide move, stocks flat</description>
       <pubDate>Wed, 30 Dec 2026 20:30:34 +0000</pubDate>
       <category>other</category>
       <description>Fujitsu plans to invest 300 billion yen in quantum computing over 5 years</description>
-    </item>
-    <item>
-      <title>Trump signs bill extending foreign intelligence authority - White House</title>
-      <link>https://n.instantnews24.net/n/5960</link>
-      <guid isPermaLink="false">instantnews-5960</guid>
-      <pubDate>Wed, 30 Dec 2026 20:29:27 +0000</pubDate>
-      <category>other</category>
-      <description>Trump signs bill extending foreign intelligence authority - White House</description>
-    </item>
-    <item>
-      <title>Trump cabinet-level meeting on Iran today</title>
-      <link>https://n.instantnews24.net/n/5959</link>
-      <guid isPermaLink="false">instantnews-5959</guid>
-      <pubDate>Wed, 30 Dec 2026 20:11:44 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Trump cabinet-level meeting on Iran today</description>
-    </item>
-    <item>
-      <title>Brent crude settles at $87.03 a barrel, down $2.34, 2.62%</title>
-      <link>https://n.instantnews24.net/n/5958</link>
-      <guid isPermaLink="false">instantnews-5958</guid>
-      <pubDate>Wed, 30 Dec 2026 19:43:38 +0000</pubDate>
-      <category>energy</category>
-      <description>Brent crude settles at $87.03 a barrel, down $2.34, 2.62%</description>
     </item>
   </channel>
 </rss>
