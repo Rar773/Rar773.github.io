@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 02:17:13 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 02:40:48 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>White House: Trump signs decree modifying copper imports into US</title>
+      <link>https://n.instantnews24.net/n/5986</link>
+      <guid isPermaLink="false">instantnews-5986</guid>
+      <pubDate>Thu, 31 Dec 2026 02:40:48 +0000</pubDate>
+      <category>other</category>
+      <description>White House: Trump signs decree modifying copper imports into US</description>
+    </item>
+    <item>
+      <title>Qatari broadcaster Al Jazeera: cameraman killed in drone strike near Sudan-Ethiopia border</title>
+      <link>https://n.instantnews24.net/n/5985</link>
+      <guid isPermaLink="false">instantnews-5985</guid>
+      <pubDate>Thu, 31 Dec 2026 02:38:42 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Qatari broadcaster Al Jazeera: cameraman killed in drone strike near Sudan-Ethiopia border</description>
+    </item>
     <item>
       <title>White House: Trump signs executive order banning money transfers to Somalia from or through the US</title>
       <link>https://n.instantnews24.net/n/5984</link>
@@ -402,22 +418,6 @@ Tensions complicate Anthropic&#x27;s planned $3B/month data-center lease from Sp
       <pubDate>Wed, 30 Dec 2026 15:30:17 +0000</pubDate>
       <category>markets</category>
       <description>EIA Gasoline Inventories Actual -0.463M (Forecast 2M, Previous 0.877M)</description>
-    </item>
-    <item>
-      <title>Crypto Fear and Greed Index: 10/100 = Extreme Fear</title>
-      <link>https://n.instantnews24.net/n/5936</link>
-      <guid isPermaLink="false">instantnews-5936</guid>
-      <pubDate>Wed, 30 Dec 2026 15:18:37 +0000</pubDate>
-      <category>crypto</category>
-      <description>Crypto Fear and Greed Index: 10/100 = Extreme Fear</description>
-    </item>
-    <item>
-      <title>Fear and Greed Index: 51/100 = Neutral</title>
-      <link>https://n.instantnews24.net/n/5935</link>
-      <guid isPermaLink="false">instantnews-5935</guid>
-      <pubDate>Wed, 30 Dec 2026 15:18:36 +0000</pubDate>
-      <category>other</category>
-      <description>Fear and Greed Index: 51/100 = Neutral</description>
     </item>
   </channel>
 </rss>
