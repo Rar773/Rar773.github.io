@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 17:58:42 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 18:35:01 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Spot Gold is set to fall more than 16% in 2026, its worst year since 2013</title>
+      <link>https://n.instantnews24.net/n/6056</link>
+      <guid isPermaLink="false">instantnews-6056</guid>
+      <pubDate>Thu, 31 Dec 2026 18:35:01 +0000</pubDate>
+      <category>other</category>
+      <description>Spot Gold is set to fall more than 16% in 2026, its worst year since 2013</description>
+    </item>
     <item>
       <title>Tesla officially reveals its AI-powered humanoid robot, Optimus Gen 3</title>
       <link>https://n.instantnews24.net/n/6055</link>
@@ -419,14 +427,6 @@ Iranian Foreign Minister Araqchi claims the country is prepared for war like nev
       <pubDate>Thu, 31 Dec 2026 07:06:10 +0000</pubDate>
       <category>geopolitics</category>
       <description>China foreign ministry: US ban on Chinese cars harms American consumers, doesn&#x27;t aid US industry</description>
-    </item>
-    <item>
-      <title>China foreign ministry: US breached market economy rules with Chinese car ban</title>
-      <link>https://n.instantnews24.net/n/6005</link>
-      <guid isPermaLink="false">instantnews-6005</guid>
-      <pubDate>Thu, 31 Dec 2026 07:05:51 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China foreign ministry: US breached market economy rules with Chinese car ban</description>
     </item>
   </channel>
 </rss>
