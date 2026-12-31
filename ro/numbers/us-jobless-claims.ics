@@ -4,15 +4,6 @@ PRODID:-//InstantNews//numbers//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Cereri de șomaj în SUA
 BEGIN:VEVENT
-UID:claims-2026-12-31@instantnews24.net
-DTSTAMP:20261226T120000Z
-DTSTART:20261231T133000Z
-DTEND:20261231T134500Z
-SUMMARY:Cereri de șomaj în SUA
-DESCRIPTION:Săptămâna încheiată la 26 decembrie 2026
-URL:https://instantnews24.net/ro/numbers/us-jobless-claims.html
-END:VEVENT
-BEGIN:VEVENT
 UID:claims-2027-01-07@instantnews24.net
 DTSTAMP:20261226T120000Z
 DTSTART:20270107T133000Z

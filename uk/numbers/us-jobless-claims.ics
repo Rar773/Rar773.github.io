@@ -5,16 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Заявки на допомогу з безробіття в
   США
 BEGIN:VEVENT
-UID:claims-2026-12-31@instantnews24.net
-DTSTAMP:20261226T120000Z
-DTSTART:20261231T133000Z
-DTEND:20261231T134500Z
-SUMMARY:Заявки на допомогу з безробіття в СШ
- А
-DESCRIPTION:Тиждень по 26 грудня 2026 р.
-URL:https://instantnews24.net/uk/numbers/us-jobless-claims.html
-END:VEVENT
-BEGIN:VEVENT
 UID:claims-2027-01-07@instantnews24.net
 DTSTAMP:20261226T120000Z
 DTSTART:20270107T133000Z

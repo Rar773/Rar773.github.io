@@ -4,15 +4,6 @@ PRODID:-//InstantNews//numbers//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Pedidos de seguro-desemprego nos EUA
 BEGIN:VEVENT
-UID:claims-2026-12-31@instantnews24.net
-DTSTAMP:20261226T120000Z
-DTSTART:20261231T133000Z
-DTEND:20261231T134500Z
-SUMMARY:Pedidos de seguro-desemprego nos EUA
-DESCRIPTION:Semana até 26 de dezembro de 2026
-URL:https://instantnews24.net/pt/numbers/us-jobless-claims.html
-END:VEVENT
-BEGIN:VEVENT
 UID:claims-2027-01-07@instantnews24.net
 DTSTAMP:20261226T120000Z
 DTSTART:20270107T133000Z

@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 13:30:01 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 13:30:27 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>US Initial Jobless Claims Actual 188k (Forecast 190k, Previous 181k)</title>
+      <link>https://n.instantnews24.net/n/6024</link>
+      <guid isPermaLink="false">instantnews-6024</guid>
+      <pubDate>Thu, 31 Dec 2026 13:30:27 +0000</pubDate>
+      <category>markets</category>
+      <description>US Initial Jobless Claims Actual 188k (Forecast 190k, Previous 181k)</description>
+    </item>
+    <item>
+      <title>US Continued Jobless Claims Actual 1.637M (Forecast 1.6545M, Previous 1.652M)</title>
+      <link>https://n.instantnews24.net/n/6023</link>
+      <guid isPermaLink="false">instantnews-6023</guid>
+      <pubDate>Thu, 31 Dec 2026 13:30:27 +0000</pubDate>
+      <category>markets</category>
+      <description>US Continued Jobless Claims Actual 1.637M (Forecast 1.6545M, Previous 1.652M)</description>
+    </item>
     <item>
       <title>New US jobless claims last week: 188,000</title>
       <link>https://n.instantnews24.net/n/6022</link>
@@ -408,24 +424,6 @@ S.Korea December consumer price index up 0.4% month/month: data ministry</descri
       <pubDate>Wed, 30 Dec 2026 22:40:52 +0000</pubDate>
       <category>markets</category>
       <description>Judge denies Google, Meta Platforms, TikTok bid to stop California enforcing new youth social media law, court ruling shows</description>
-    </item>
-    <item>
-      <title>US and UK jointly urge immediate migration from DSA and pairing-based cryptography, quick elliptic curve transition</title>
-      <link>https://n.instantnews24.net/n/5969</link>
-      <guid isPermaLink="false">instantnews-5969</guid>
-      <pubDate>Wed, 30 Dec 2026 22:20:22 +0000</pubDate>
-      <category>other</category>
-      <description>US and UK jointly urge immediate migration from DSA and pairing-based cryptography, quick elliptic curve transition</description>
-    </item>
-    <item>
-      <title>Bitcoin up 2.02% in 10 minutes</title>
-      <link>https://n.instantnews24.net/n/5967</link>
-      <guid isPermaLink="false">instantnews-5967</guid>
-      <pubDate>Wed, 30 Dec 2026 22:11:19 +0000</pubDate>
-      <category>crypto</category>
-      <description>BTC 49,806
-No headline behind it so far.
-ETH +1.58% in the same 10 min → crypto-wide move, stocks flat</description>
     </item>
   </channel>
 </rss>

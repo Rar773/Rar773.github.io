@@ -4,15 +4,6 @@ PRODID:-//InstantNews//numbers//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Žiadosti o podporu v nezamestnanosti v USA
 BEGIN:VEVENT
-UID:claims-2026-12-31@instantnews24.net
-DTSTAMP:20261226T120000Z
-DTSTART:20261231T133000Z
-DTEND:20261231T134500Z
-SUMMARY:Žiadosti o podporu v nezamestnanosti v USA
-DESCRIPTION:Týždeň do 26. decembra 2026
-URL:https://instantnews24.net/sk/numbers/us-jobless-claims.html
-END:VEVENT
-BEGIN:VEVENT
 UID:claims-2027-01-07@instantnews24.net
 DTSTAMP:20261226T120000Z
 DTSTART:20270107T133000Z

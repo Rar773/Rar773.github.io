@@ -4,15 +4,6 @@ PRODID:-//InstantNews//numbers//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Inscriptions au chômage aux États-Unis
 BEGIN:VEVENT
-UID:claims-2026-12-31@instantnews24.net
-DTSTAMP:20261226T120000Z
-DTSTART:20261231T133000Z
-DTEND:20261231T134500Z
-SUMMARY:Inscriptions au chômage aux États-Unis
-DESCRIPTION:Semaine terminée le 26 décembre 2026
-URL:https://instantnews24.net/fr/numbers/us-jobless-claims.html
-END:VEVENT
-BEGIN:VEVENT
 UID:claims-2027-01-07@instantnews24.net
 DTSTAMP:20261226T120000Z
 DTSTART:20270107T133000Z
