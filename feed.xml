@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 00:08:17 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:22:57 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Bitcoin at $50,000</title>
+      <link>https://n.instantnews24.net/n/5978</link>
+      <guid isPermaLink="false">instantnews-5978</guid>
+      <pubDate>Thu, 31 Dec 2026 00:22:57 +0000</pubDate>
+      <category>crypto</category>
+      <description>Bitcoin at $50,000</description>
+    </item>
     <item>
       <title>China&#x27;s central bank likely to set yuan midpoint at 6.6659 per dollar: Estimate</title>
       <link>https://n.instantnews24.net/n/5977</link>
@@ -410,14 +418,6 @@ Tensions complicate Anthropic&#x27;s planned $3B/month data-center lease from Sp
       <pubDate>Wed, 30 Dec 2026 14:03:55 +0000</pubDate>
       <category>markets</category>
       <description>Rosaiclabs has told applicants that Intel may be seeking to acquire the company</description>
-    </item>
-    <item>
-      <title>Tesla shares on track for first annual drop since 2022, only the third in their history as a public stock</title>
-      <link>https://n.instantnews24.net/n/5928</link>
-      <guid isPermaLink="false">instantnews-5928</guid>
-      <pubDate>Wed, 30 Dec 2026 14:02:34 +0000</pubDate>
-      <category>markets</category>
-      <description>Tesla shares on track for first annual drop since 2022, only the third in their history as a public stock</description>
     </item>
   </channel>
 </rss>
