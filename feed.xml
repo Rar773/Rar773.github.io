@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 14:40:07 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 14:53:18 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Armed military vehicles seen at Havana&#x27;s Plaza de la Revolucion, western suburbs of Havana</title>
+      <link>https://n.instantnews24.net/n/6036</link>
+      <guid isPermaLink="false">instantnews-6036</guid>
+      <pubDate>Thu, 31 Dec 2026 14:53:18 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Armed military vehicles seen at Havana&#x27;s Plaza de la Revolucion, western suburbs of Havana</description>
+    </item>
     <item>
       <title>🚨 Fed points to further rate hikes in 2027 as inflation stays sticky</title>
       <link>https://n.instantnews24.net/n/6035</link>
@@ -425,14 +433,6 @@ Iranian Foreign Minister Araqchi claims the country is prepared for war like nev
       <pubDate>Thu, 31 Dec 2026 02:17:13 +0000</pubDate>
       <category>other</category>
       <description>White House: Trump signs executive order banning money transfers to Somalia from or through the US</description>
-    </item>
-    <item>
-      <title>China&#x27;s central bank pumps 993.5 billion yuan via overnight reverse repos at 1.25%</title>
-      <link>https://n.instantnews24.net/n/5982</link>
-      <guid isPermaLink="false">instantnews-5982</guid>
-      <pubDate>Thu, 31 Dec 2026 01:22:04 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China&#x27;s central bank pumps 993.5 billion yuan via overnight reverse repos at 1.25%</description>
     </item>
   </channel>
 </rss>
