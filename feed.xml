@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 15:12:24 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 15:26:28 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Cuban official confirms at least one building destroyed by US bombs was used for drone construction</title>
+      <link>https://n.instantnews24.net/n/6099</link>
+      <guid isPermaLink="false">instantnews-6099</guid>
+      <pubDate>Fri, 01 Jan 2027 15:26:28 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Cuban official confirms at least one building destroyed by US bombs was used for drone construction</description>
+    </item>
+    <item>
+      <title>Cuban official says drones are solely for defensive use</title>
+      <link>https://n.instantnews24.net/n/6098</link>
+      <guid isPermaLink="false">instantnews-6098</guid>
+      <pubDate>Fri, 01 Jan 2027 15:26:28 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Cuban official says drones are solely for defensive use</description>
+    </item>
+    <item>
+      <title>Cuban official confirms authenticity of drone photos circulated by US government, source reporter says</title>
+      <link>https://n.instantnews24.net/n/6097</link>
+      <guid isPermaLink="false">instantnews-6097</guid>
+      <pubDate>Fri, 01 Jan 2027 15:26:27 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Cuban official confirms authenticity of drone photos circulated by US government, source reporter says</description>
+    </item>
     <item>
       <title>US chip curbs on China are set to become law at midnight, without Trump&#x27;s signature</title>
       <link>https://n.instantnews24.net/n/6096</link>
@@ -385,30 +409,6 @@ Yamal LNG will start redirecting its shipments from the EU to other destinations
       <pubDate>Thu, 31 Dec 2026 17:00:28 +0000</pubDate>
       <category>markets</category>
       <description>Anthropic drops more than 7.30% on New Year&#x27;s Eve, sliding back below $2 trillion market cap</description>
-    </item>
-    <item>
-      <title>FCC: Approved Starcloud to operate 88,000 orbital data centers</title>
-      <link>https://n.instantnews24.net/n/6047</link>
-      <guid isPermaLink="false">instantnews-6047</guid>
-      <pubDate>Thu, 31 Dec 2026 16:37:50 +0000</pubDate>
-      <category>other</category>
-      <description>FCC: Approved Starcloud to operate 88,000 orbital data centers</description>
-    </item>
-    <item>
-      <title>House Democrats won&#x27;t reauthorize China panel in rule pkg</title>
-      <link>https://n.instantnews24.net/n/6046</link>
-      <guid isPermaLink="false">instantnews-6046</guid>
-      <pubDate>Thu, 31 Dec 2026 16:26:50 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>House Democrats won&#x27;t reauthorize China panel in rule pkg</description>
-    </item>
-    <item>
-      <title>US confiscates $475,000,000 in Iran-linked cryptocurrency</title>
-      <link>https://n.instantnews24.net/n/6045</link>
-      <guid isPermaLink="false">instantnews-6045</guid>
-      <pubDate>Thu, 31 Dec 2026 15:30:47 +0000</pubDate>
-      <category>crypto</category>
-      <description>The funds will go to more than 1,300 American servicemembers, civilian contractors, and surviving Gold Star families affected by Iranian-sponsored terrorist attacks in Iraq and Afghanistan between 2003 and 2019.</description>
     </item>
   </channel>
 </rss>
