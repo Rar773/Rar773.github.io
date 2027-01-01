@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 17:31:44 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 18:07:18 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>UK foreign office: UK personnel in Iran temporarily pulled amid security concerns</title>
+      <link>https://n.instantnews24.net/n/6103</link>
+      <guid isPermaLink="false">instantnews-6103</guid>
+      <pubDate>Fri, 01 Jan 2027 18:07:18 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>UK foreign office: UK personnel in Iran temporarily pulled amid security concerns</description>
+    </item>
     <item>
       <title>Trump spoke with Israeli Prime Minister Gadi Eisenkot Thursday: Discussed Iran</title>
       <link>https://n.instantnews24.net/n/6102</link>
@@ -401,14 +409,6 @@ Yamal LNG will start redirecting its shipments from the EU to other destinations
       <pubDate>Thu, 31 Dec 2026 17:33:52 +0000</pubDate>
       <category>other</category>
       <description>Hackers breached Datadog system, accessed partner data</description>
-    </item>
-    <item>
-      <title>Zaluzhny removed as Ukraine&#x27;s ambassador to the UK by President Zelensky</title>
-      <link>https://n.instantnews24.net/n/6051</link>
-      <guid isPermaLink="false">instantnews-6051</guid>
-      <pubDate>Thu, 31 Dec 2026 17:14:18 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Zaluzhny removed as Ukraine&#x27;s ambassador to the UK by President Zelensky</description>
     </item>
   </channel>
 </rss>
