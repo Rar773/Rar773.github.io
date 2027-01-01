@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 09:18:11 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 09:28:33 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Trump signs a 35% tariff on cars and main car parts from Canada, up from 25%</title>
+      <link>https://n.instantnews24.net/n/6091</link>
+      <guid isPermaLink="false">instantnews-6091</guid>
+      <pubDate>Fri, 01 Jan 2027 09:28:33 +0000</pubDate>
+      <category>markets</category>
+      <description>Correction: last night we wrote that the White House had taken the 35% out of its order. That was wrong, there are two orders. One is a program for car makers that build more in the US. The other one raises the tariff on cars from Canada from 25% to 35% and puts 35% on the main car parts. Cars and parts that meet the rules of the trade deal with Canada and Mexico pay it only on the share that was not made in the US. It starts within a week after the official notice comes out. It is less than the 50% Trump had announced for January 1. Canada&#x27;s Prime Minister Carney calls it completely unjustified. Trump says a deal with Canada is likely.</description>
+    </item>
     <item>
       <title>Ukraine breached ceasefire 4,007 times, Interfax cites Russian defense ministry</title>
       <link>https://n.instantnews24.net/n/6090</link>
@@ -136,22 +144,6 @@
       <pubDate>Thu, 31 Dec 2026 21:39:27 +0000</pubDate>
       <category>other</category>
       <description>White House: For Canadian passenger vehicles and core automobile parts that qualify for preferential treatment under USMCA, tariff will only apply to value of non-US content</description>
-    </item>
-    <item>
-      <title>White House puts a 35% tariff on Canadian cars online, then takes it out of the order minutes later</title>
-      <link>https://n.instantnews24.net/n/6074</link>
-      <guid isPermaLink="false">instantnews-6074</guid>
-      <pubDate>Thu, 31 Dec 2026 21:35:50 +0000</pubDate>
-      <category>markets</category>
-      <description>The first version of the order raised the tariff on cars from Canada from 25% to 35% and put the same rate on the main car parts. A few minutes later a new version was on the White House website, and the 35% is gone from it. What is left is a program for car makers: those that build new plants in the US, or make old ones bigger, may bring in cars at a lower tariff, in most cases 10%. Nothing in the text raises the tariff for Canada, so the 25% stays for now. Nobody knows yet whether it was a mistake or whether the higher tariff comes later. In August President Trump said a tariff of 50% would start on January 1.</description>
-    </item>
-    <item>
-      <title>White House posts revised proclamation removing reference to 35% tariffs on Canadian passenger vehicles, core auto parts</title>
-      <link>https://n.instantnews24.net/n/6073</link>
-      <guid isPermaLink="false">instantnews-6073</guid>
-      <pubDate>Thu, 31 Dec 2026 21:26:22 +0000</pubDate>
-      <category>other</category>
-      <description>White House posts revised proclamation removing reference to 35% tariffs on Canadian passenger vehicles, core auto parts</description>
     </item>
     <item>
       <title>US Stocks and Treasuries Fall as Oil Surges on Final Trading Day of 2026</title>
@@ -408,6 +400,14 @@
       <pubDate>Thu, 31 Dec 2026 15:21:19 +0000</pubDate>
       <category>other</category>
       <description>Fear and Greed Index: 43/100 = Fear</description>
+    </item>
+    <item>
+      <title>Adviser Hassett: Risks now seem lower than when Mythos first posed risk</title>
+      <link>https://n.instantnews24.net/n/6040</link>
+      <guid isPermaLink="false">instantnews-6040</guid>
+      <pubDate>Thu, 31 Dec 2026 15:15:41 +0000</pubDate>
+      <category>other</category>
+      <description>Adviser Hassett: Risks now seem lower than when Mythos first posed risk</description>
     </item>
   </channel>
 </rss>
