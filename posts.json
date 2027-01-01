@@ -1352,5 +1352,43 @@
    "content": "Correction: last night we wrote that the White House had taken the 35% out of its order. That was wrong, there are two orders. One is a program for car makers that build more in the US. The other one raises the tariff on cars from Canada from 25% to 35% and puts 35% on the main car parts. Cars and parts that meet the rules of the trade deal with Canada and Mexico pay it only on the share that was not made in the US. It starts within a week after the official notice comes out. It is less than the 50% Trump had announced for January 1. Canada's Prime Minister Carney calls it completely unjustified. Trump says a deal with Canada is likely."
   },
   "reply": "The whole story, in your language: {story}"
+ },
+ {
+  "id": "article-73-right-1",
+  "until": "2027-01-01T12:04:17Z",
+  "article": 73,
+  "title": "Trump raises tariff on Canadian cars and core auto parts to 35%",
+  "dek": "The order was signed on December 31. The higher rate starts within a week after an official notice and is below the 50% Trump had threatened.",
+  "body": [
+   "President Donald Trump has signed an order that raises the US tariff on passenger vehicles from Canada from 25% to 35%. Core auto parts from Canada get the same rate[[1]].",
+   "Cars and parts that qualify under the U.S.-Mexico-Canada Agreement pay the tariff only on the value that was not made in the United States[[1]]. The higher rate starts within one week after the Commerce Department publishes a notice in the Federal Register[[1]]. The order itself names no date[[2]].",
+   "The new rate is below the 50% that Trump had threatened in August for January 1[[3]]. The White House says the step answers Canada's own 25% tariff on American cars, which has been in force since April 2025[[2]].",
+   "Canada's Prime Minister Mark Carney called the increase completely unjustified and said his country would not hesitate to act if the tariffs take effect[[4]]. Ontario's Premier Doug Ford wants Canada to answer with 35% on American vehicles[[3]].",
+   "A lot of money is at stake. Trade between the two countries in new cars, trucks and auto parts came to almost $80 billion from January to October 2026[[3]].",
+   "A second order on the same day goes in the other direction. Car makers that add production in the United States can bring in vehicles at a lower tariff, in most cases 10%[[5]].",
+   "Correction, January 1: An earlier version of this article said that the White House had removed the 35% tariff. That was wrong. There are two orders, and the one that raises the tariff to 35% stands."
+  ],
+  "sources": [
+   {
+    "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/",
+    "title": "Fact sheet on tariffs on Canadian passenger vehicles and core automobile parts - The White House"
+   },
+   {
+    "url": "https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/",
+    "title": "Strengthening Actions Taken to Adjust Imports of Automobiles and Their Parts into the United States - The White House"
+   },
+   {
+    "url": "https://www.wabi.tv/2026/12/31/trump-raises-tariffs-canadian-autos-25-35/?outputType=amp",
+    "title": "Trump raises tariffs on Canadian cars and parts to 35% - The Associated Press"
+   },
+   {
+    "url": "https://ca.news.yahoo.com/trump-raises-tariffs-canadian-cars-224441915.html",
+    "title": "Trump raises tariffs on Canadian cars and auto parts to 35% - Yahoo News Canada"
+   },
+   {
+    "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-american-automotive-manufacturing-and-adjusting-imports-of-automobiles-and-automobile-parts-into-the-united-states/",
+    "title": "Further Strengthening American Automotive Manufacturing and Adjusting Imports of Automobiles - The White House"
+   }
+  ]
  }
 ]
