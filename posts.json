@@ -1304,111 +1304,53 @@
   "reply": "The whole story, in your language: {story}"
  },
  {
-  "id": "korea-2026-page-5",
-  "until": "2027-01-01T03:05:07Z",
-  "page": "korea2026",
-  "dek": "KOSPI and its two chip giants ended 2026 higher, but far below their peaks. And in won, US stocks look different.",
-  "body": [
-   "South Korea's stock market is done with 2026, and it was a wild year. On June 22 the KOSPI closed at a record 9,114.55. On December 30, the last trading day, it ended at 5,177.80. That is 43% below the record, but still 23% more than a year ago. [[1]]",
-   "Two stocks explain most of it. Samsung Electronics closed the year at 176,100 won, 51% below its peak in June. SK Hynix closed at 1,124,000 won, 61% below its peak. [[1]] Both are still well above last year's close: Samsung gained 47% in 2026, SK Hynix 73%.",
-   "Both halves of the year have to do with AI. In the first half, big tech companies raced to build data centers and needed huge amounts of memory chips. In the second half, investors began to doubt that all this spending will pay off, and the Fed raised interest rates. [[1]]",
-   "Many small investors bought when prices were high. In the first half they bought KOSPI shares for 99 trillion won more than they sold. Over the whole year, 96% of their net buying went into Samsung and SK Hynix. By a rough estimate of the newspaper Seoul Economic Daily, they paid about 226,000 won per Samsung share. The year ended 22% below that. [[1]]",
-   "In the US, Nvidia was the stock that Korean investors bought most in December. [[2]] It ended the year at about $135, 28% lower than at the end of 2025. Tesla lost 14%. Micron, which makes memory chips like Samsung and SK Hynix, gained 138%, but it closed the year 44% below its peak in June. The Nasdaq 100 gained 8%.",
-   "For Koreans the exchange rate matters too. A dollar cost 1,333 won at the last close of the year in Seoul. [[3]] That is about 7% less than a year ago. So a US stock that did not move at all lost about 7% in won. Of the Nasdaq 100's gain of 8%, almost nothing is left in won.",
-   "Bitcoin had a bad year. It ended 2026 at about $49,300, 44% less than at the end of 2025. In won it lost almost half. Ether lost 46% in dollars.",
-   "What comes next, in Seoul time: Korean stocks trade again from Monday, January 4. [[4]] The US jobs report for December comes on January 8 and US consumer prices on January 13, both at 10:30 p.m. [[5]] The Fed decides on interest rates on January 28 at 4 a.m. [[6]]"
-  ],
-  "sources": [
-   {
-    "url": "https://en.sedaily.com/market/2026/12/30/kospi-hits-9000-then-slides-to-4600s-chip-heavy-retail",
-    "title": "Seoul Economic Daily: KOSPI Hits 9,000, Then Slides to 4,600s"
-   },
-   {
-    "url": "https://en.edaily.co.kr/news/eda202612295472/",
-    "title": "Edaily: Korean investors bought Nvidia most in December"
-   },
-   {
-    "url": "https://en.sedaily.com/economy/2026/12/30/won-ends-at-1333-as-strong-dollar-sk-hynix-dividend",
-    "title": "Seoul Economic Daily: Won Ends at 1,333"
-   },
-   {
-    "url": "https://www.digitaltoday.co.kr/en/view/145150/kospi-falls-1-16-percent-on-last-trading-day-of-year-kosdaq-rises-more-than-2-percent",
-    "title": "Digital Today: KOSPI falls 1.16 percent on last trading day of year"
-   },
-   {
-    "url": "https://www.bls.gov/schedule/2027/01_sched_list.htm",
-    "title": "US Bureau of Labor Statistics: releases in January 2027"
-   },
-   {
-    "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
-    "title": "Federal Reserve: minutes with the date of the next meeting"
-   }
-  ],
-  "figures": [
-   {
-    "after": 2,
-    "cap": "2026: from the last close of 2025 to the last close of 2026. Peak: from the highest close of 2026. US stocks and coins in dollars, coins at midnight UTC. Calculated by InstantNews from closing prices",
-    "parts": [
-     {
-      "k": "table",
-      "cols": [
-       [
-        "2026"
-       ],
-       [
-        "From peak"
-       ]
-      ],
-      "rows": [
-       [
-        "KOSPI",
-        "+23%",
-        "−43%"
-       ],
-       [
-        "Samsung Electronics",
-        "+47%",
-        "−51%"
-       ],
-       [
-        "SK Hynix",
-        "+73%",
-        "−61%"
-       ],
-       [
-        "Micron",
-        "+138%",
-        "−44%"
-       ],
-       [
-        "Nvidia",
-        "−28%",
-        "−44%"
-       ],
-       [
-        "Tesla",
-        "−14%",
-        "−15%"
-       ],
-       [
-        "Nasdaq 100",
-        "+8%",
-        "−13%"
-       ],
-       [
-        "Bitcoin",
-        "−44%",
-        "−49%"
-       ],
-       [
-        "Ether",
-        "−46%",
-        "−52%"
-       ]
-      ]
-     }
+  "id": "hide-canada-6074",
+  "until": "2027-01-01T10:08:13Z",
+  "hide": 6074
+ },
+ {
+  "id": "hide-canada-6073",
+  "until": "2027-01-01T10:08:13Z",
+  "hide": 6073
+ },
+ {
+  "id": "canada-cars-right",
+  "until": "2027-01-01T10:08:13Z",
+  "text": "🇨🇦 Correction: the 35% tariff on Canadian cars is real $GM $F $STLA $MGA\n\nLast night we wrote that the White House had taken it out again. That was wrong. There are two orders, and we had read only one of them.\n\nWhat President Trump signed\n• Cars from Canada: the tariff goes up from 25% to 35%\n• Main car parts from Canada: 35% too\n• What meets the rules of the trade deal with Canada and Mexico pays it only on the share that was not made in the US\n• It starts within a week after the official notice comes out\n\nIt is less than the 50% he had announced for January 1. Canada's Prime Minister Carney calls it completely unjustified. Trump says a deal with Canada is likely.\n\nGM, Ford, Stellantis and Magna all build cars or parts in Canada.",
+  "card": {
+   "tag": "Correction",
+   "foot": "Order and fact sheet of the White House, December 31, 2026.",
+   "title": "The 35% tariff on Canadian cars is signed",
+   "box": "US tariff on cars from Canada",
+   "rows": [
+    [
+     "Until now",
+     "25%",
+     0.5
+    ],
+    [
+     "Signed",
+     "35%",
+     0.7,
+     true
+    ],
+    [
+     "Threat for Jan 1",
+     "50%",
+     1
     ]
+   ],
+   "side": {
+    "title": "It starts",
+    "big": "1 week",
+    "tone": "flat",
+    "sub": "at the latest after the official notice"
    }
-  ]
+  },
+  "news": {
+   "title": "Trump signs a 35% tariff on cars and main car parts from Canada, up from 25% $GM $F $STLA $MGA",
+   "content": "Correction: last night we wrote that the White House had taken the 35% out of its order. That was wrong, there are two orders. One is a program for car makers that build more in the US. The other one raises the tariff on cars from Canada from 25% to 35% and puts 35% on the main car parts. Cars and parts that meet the rules of the trade deal with Canada and Mexico pay it only on the share that was not made in the US. It starts within a week after the official notice comes out. It is less than the 50% Trump had announced for January 1. Canada's Prime Minister Carney calls it completely unjustified. Trump says a deal with Canada is likely."
+  },
+  "reply": "The whole story, in your language: {story}"
  }
 ]
