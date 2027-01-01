@@ -6,9 +6,28 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 18:38:52 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 21:25:13 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Bitcoin down 1.48% in 10 minutes</title>
+      <link>https://n.instantnews24.net/n/6108</link>
+      <guid isPermaLink="false">instantnews-6108</guid>
+      <pubDate>Fri, 01 Jan 2027 21:25:13 +0000</pubDate>
+      <category>crypto</category>
+      <description>BTC 47,705
+Likely driver (2 min ago):
+🚨 Bitcoin falls under $48,000 on Trump Iran strike reports; over $100,000,000 in crypto longs liquidated $BTC
+ETH −1.50% in the same 10 min → crypto-wide move</description>
+    </item>
+    <item>
+      <title>🚨 Bitcoin falls under $48,000 on Trump Iran strike reports; over $100,000,000 in crypto longs liquidated</title>
+      <link>https://n.instantnews24.net/n/6107</link>
+      <guid isPermaLink="false">instantnews-6107</guid>
+      <pubDate>Fri, 01 Jan 2027 21:23:32 +0000</pubDate>
+      <category>crypto</category>
+      <description>Bitcoin falls under $48,000 on Trump Iran strike reports; over $100,000,000 in crypto longs liquidated</description>
+    </item>
     <item>
       <title>UK maritime agency: unidentified projectile reaches sea near tanker 10 nautical miles north of Sohar, Oman received</title>
       <link>https://n.instantnews24.net/n/6106</link>
@@ -393,22 +412,6 @@ Yamal LNG will start redirecting its shipments from the EU to other destinations
       <pubDate>Thu, 31 Dec 2026 18:46:00 +0000</pubDate>
       <category>geopolitics</category>
       <description>Trump: Cuban drones aren&#x27;t dangerous if known to us</description>
-    </item>
-    <item>
-      <title>Spot Gold is set to fall more than 16% in 2026, its worst year since 2013</title>
-      <link>https://n.instantnews24.net/n/6056</link>
-      <guid isPermaLink="false">instantnews-6056</guid>
-      <pubDate>Thu, 31 Dec 2026 18:35:01 +0000</pubDate>
-      <category>other</category>
-      <description>Spot Gold is set to fall more than 16% in 2026, its worst year since 2013</description>
-    </item>
-    <item>
-      <title>Tesla officially reveals its AI-powered humanoid robot, Optimus Gen 3</title>
-      <link>https://n.instantnews24.net/n/6055</link>
-      <guid isPermaLink="false">instantnews-6055</guid>
-      <pubDate>Thu, 31 Dec 2026 17:58:42 +0000</pubDate>
-      <category>markets</category>
-      <description>Tesla officially reveals its AI-powered humanoid robot, Optimus Gen 3</description>
     </item>
   </channel>
 </rss>
