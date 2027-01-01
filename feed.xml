@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 15:26:28 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 15:30:32 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Declassified US intelligence assessment on drones: Cuba and Nicaragua developing uncrewed systems, rely heavily on China and possibly Russia for components and training</title>
+      <link>https://n.instantnews24.net/n/6101</link>
+      <guid isPermaLink="false">instantnews-6101</guid>
+      <pubDate>Fri, 01 Jan 2027 15:30:32 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Declassified US intelligence assessment on drones: Cuba and Nicaragua developing uncrewed systems, rely heavily on China and possibly Russia for components and training</description>
+    </item>
+    <item>
+      <title>US intelligence assessment: North Korea has commissioned the upgrade of its drones, likely reacting to the precision and lethality of drones in Ukraine and Middle East</title>
+      <link>https://n.instantnews24.net/n/6100</link>
+      <guid isPermaLink="false">instantnews-6100</guid>
+      <pubDate>Fri, 01 Jan 2027 15:30:31 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>US intelligence assessment: North Korea has commissioned the upgrade of its drones, likely reacting to the precision and lethality of drones in Ukraine and Middle East</description>
+    </item>
     <item>
       <title>Cuban official confirms at least one building destroyed by US bombs was used for drone construction</title>
       <link>https://n.instantnews24.net/n/6099</link>
@@ -393,22 +409,6 @@ Yamal LNG will start redirecting its shipments from the EU to other destinations
       <pubDate>Thu, 31 Dec 2026 17:10:17 +0000</pubDate>
       <category>crypto</category>
       <description>Bitcoin (BTC) saw record capital outflows in 2026, with withdrawals intensifying in the fourth quarter</description>
-    </item>
-    <item>
-      <title>US 30-year fixed rate mortgage averages 7.25% in Dec 31 week vs 7.21% prior week - Freddie Mac</title>
-      <link>https://n.instantnews24.net/n/6049</link>
-      <guid isPermaLink="false">instantnews-6049</guid>
-      <pubDate>Thu, 31 Dec 2026 17:00:32 +0000</pubDate>
-      <category>other</category>
-      <description>US 30-year fixed rate mortgage averages 7.25% in Dec 31 week vs 7.21% prior week - Freddie Mac</description>
-    </item>
-    <item>
-      <title>Anthropic drops more than 7.30% on New Year&#x27;s Eve, sliding back below $2 trillion market cap</title>
-      <link>https://n.instantnews24.net/n/6048</link>
-      <guid isPermaLink="false">instantnews-6048</guid>
-      <pubDate>Thu, 31 Dec 2026 17:00:28 +0000</pubDate>
-      <category>markets</category>
-      <description>Anthropic drops more than 7.30% on New Year&#x27;s Eve, sliding back below $2 trillion market cap</description>
     </item>
   </channel>
 </rss>
