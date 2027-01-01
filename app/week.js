@@ -4,7 +4,7 @@
 // h = the shared functions, time = how a moment is written (the reader's own time or New York), on = the day it was written
 // more = { funds: the report of the big funds and moc: the closing orders the text speaks of (weekMore), day: the date of a moment, New York's or the reader's }: drawn above the words (30 Dec 2026)
 function weekHtml(w, h, time, on, more = {}) {
-  const HEADS = [[/^Positioning/i, 'What big funds did'], [/^\w+day close/i, 'How the week ended'], [/^Key events/i, 'What to watch'], [/^Biggest risk/i, 'The biggest risk'], [/^Bottom line/i, 'In short']], { esc, clear, numName, nyDate, nyDay, askHtml, dayBox, fundsHtml, ordersHtml } = h;
+  const HEADS = [[/^Positioning/i, 'What big funds did'], [/^\w+day close/i, 'How the week ended'], [/^Key events/i, 'What to watch'], [/^Biggest risk/i, 'The biggest risk'], [/^Bottom line/i, 'In short']], { esc, clear, numName, numBig, nyDate, nyDay, askHtml, dayBox, fundsHtml, ordersHtml } = h;
   const l = String(w.content).split(/\n\s*\n/).map(b => b.replace(/^[^\p{L}\p{N}"“$]+/u, '').trim()).filter(b => b && !/^NASDAQ WEEK AHEAD$/i.test(b)).map(b => { const h = HEADS.find(x => x[0].test(b)), t = b.replace(/^[^:\n]{3,24}:\s*/, h ? '' : '$&'); return [h ? h[1] : '', t]; });
   const at = n => l.findIndex(x => x[0] === n), order = [at('In short'), at('What to watch'), ...l.keys()].filter((i, k, a) => i >= 0 && a.indexOf(i) === k).map(i => l[i]);
   const ask = askHtml('week'), days = order.some(x => x[0] === 'What to watch');
@@ -17,7 +17,7 @@ function weekHtml(w, h, time, on, more = {}) {
   const d0 = Date.parse(nyDay(w.created_at) + 'T12:00:00Z'), n0 = new Date(d0).getUTCDay(), iso = i => new Date(d0 + ((n0 === 6 ? 2 : n0 === 0 ? 1 : 1 - n0) + i) * 864e5).toISOString().slice(0, 10), marks = {}, mark = (k, x) => { marks[k] = { ...marks[k], ...x }; };
   const strip = () => `<div class="wk5" aria-hidden="true">${[0, 1, 2, 3, 4].map(i => `<div><span class="dw">${Object.keys(LONG)[i]}</span>${dayBox({ n: Number(iso(i).slice(8)), ...marks[iso(i)] })}</div>`).join('')}</div>`;
   const line = s => {
-    let m = s.match(/^(\w{3})(?:,? \w{3} \d{1,2})?,? (\d{1,2}):(\d{2})(?: ?([AP])\.?M\.?)? ET\s*[—–-]\s*(.+?)(?:\s*\((.*)\))?$/); const t = m && moment(m[1], m[2], Number(m[3]), m[4]), big = m && /inflation|jobs report|interest rate decision|producer prices|retail sales/i.test(numName(m[5])); // red on the same days as in the calendar
+    let m = s.match(/^(\w{3})(?:,? \w{3} \d{1,2})?,? (\d{1,2}):(\d{2})(?: ?([AP])\.?M\.?)? ET\s*[—–-]\s*(.+?)(?:\s*\((.*)\))?$/); const t = m && moment(m[1], m[2], Number(m[3]), m[4]), big = m && numBig(m[5]); // red on the same days as in the calendar
     if (t) mark((more.day || nyDay)(t), big ? { big: 1 } : { some: 1 });
     if (t) return `<li><b>${time(t)}</b><span>${esc(numName(m[5]))}${small(m[6])}</span></li>`;
     m = s.match(/^(\w{3})(?:,? \w{3} \d{1,2})?\s*[—–-]\s*(.+?)(?:\s*\((.*)\))?$/); if (m && LONG[m[1]]) mark(iso(Object.keys(LONG).indexOf(m[1])), /\bclosed\b/i.test(m[2]) ? { shut: 1 } : { some: 1 });
@@ -38,7 +38,7 @@ const ownDay = t => t.getFullYear() + '-' + pad(t.getMonth() + 1) + '-' + pad(t.
 (async () => {
   try {
     const [a, b, c] = await Promise.all(['/api/weekly?limit=1', '/api/cftc?limit=4', '/api/imbalances?type=MOC&limit=12'].map((p, i) => get(p).catch(e => { if (i) return {}; throw e; }))), w = (a.data || [])[0];
-    if (w) { weekBox.innerHTML = weekHtml(w, { esc, clear, numName, nyDate, nyDay, askHtml, dayBox, fundsHtml, ordersHtml }, mine, longDay(new Date(w.created_at)), { ...weekMore(w, b.data, c.data), day: ownDay }); grown(); } else if (!had) weekBox.innerHTML = '<p class="empty">The first look at the week comes on Saturday.</p>';
+    if (w) { weekBox.innerHTML = weekHtml(w, { esc, clear, numName, numBig, nyDate, nyDay, askHtml, dayBox, fundsHtml, ordersHtml }, mine, longDay(new Date(w.created_at)), { ...weekMore(w, b.data, c.data), day: ownDay }); grown(); } else if (!had) weekBox.innerHTML = '<p class="empty">The first look at the week comes on Saturday.</p>';
   } catch { if (!had) weekBox.innerHTML = '<p class="empty">The text is not loading. Try again in a moment.</p>'; }
   weekDone();
 })();
