@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 22:47:54 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 23:07:25 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Israel attempted to assassinate Iranian Supreme Leader Mojtaba Khamenei in tonight&#x27;s strikes on Iran</title>
+      <link>https://n.instantnews24.net/n/6112</link>
+      <guid isPermaLink="false">instantnews-6112</guid>
+      <pubDate>Fri, 01 Jan 2027 23:07:25 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Israel attempted to assassinate Iranian Supreme Leader Mojtaba Khamenei in tonight&#x27;s strikes on Iran</description>
+    </item>
     <item>
       <title>🚨 US has begun a new wave of strikes on Iran; US and Israel conducting significant operations</title>
       <link>https://n.instantnews24.net/n/6111</link>
@@ -243,14 +251,6 @@ Bears, citing new historical negative phenomena, say this could be only the begi
       <pubDate>Fri, 25 Dec 2026 11:30:27 +0000</pubDate>
       <category>geopolitics</category>
       <description>Iran labels Australian navy a terrorist organization after Australia’s similar action against IRGC: foreign ministry</description>
-    </item>
-    <item>
-      <title>🚨 Afghanistan&#x27;s Ministry of Defence: Forces carried out airstrikes against Pakistani intelligence, groups in Pakistan&#x27;s Khyber Pakhtunkhwa province</title>
-      <link>https://n.instantnews24.net/n/5328</link>
-      <guid isPermaLink="false">instantnews-5328</guid>
-      <pubDate>Wed, 23 Dec 2026 19:38:56 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Afghanistan&#x27;s Ministry of Defence: Forces carried out airstrikes against Pakistani intelligence, groups in Pakistan&#x27;s Khyber Pakhtunkhwa province</description>
     </item>
   </channel>
 </rss>

@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 22:47:54 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 23:07:25 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Israel attempted to assassinate Iranian Supreme Leader Mojtaba Khamenei in tonight&#x27;s strikes on Iran</title>
+      <link>https://n.instantnews24.net/n/6112</link>
+      <guid isPermaLink="false">instantnews-6112</guid>
+      <pubDate>Fri, 01 Jan 2027 23:07:25 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Israel attempted to assassinate Iranian Supreme Leader Mojtaba Khamenei in tonight&#x27;s strikes on Iran</description>
+    </item>
     <item>
       <title>🚨 US has begun a new wave of strikes on Iran; US and Israel conducting significant operations</title>
       <link>https://n.instantnews24.net/n/6111</link>
@@ -404,14 +412,6 @@ Yamal LNG will start redirecting its shipments from the EU to other destinations
       <pubDate>Thu, 31 Dec 2026 19:33:15 +0000</pubDate>
       <category>energy</category>
       <description>US crude oil futures close at $80.87/bbl, a gain of $4.51 or 5.91%</description>
-    </item>
-    <item>
-      <title>NYMEX WTI crude futures settle at $80.87 a barrel, up $4.51, 5.91%</title>
-      <link>https://n.instantnews24.net/n/6060</link>
-      <guid isPermaLink="false">instantnews-6060</guid>
-      <pubDate>Thu, 31 Dec 2026 19:31:31 +0000</pubDate>
-      <category>energy</category>
-      <description>NYMEX WTI crude futures settle at $80.87 a barrel, up $4.51, 5.91%</description>
     </item>
   </channel>
 </rss>
