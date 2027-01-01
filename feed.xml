@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 08:48:45 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 09:18:11 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Ukraine breached ceasefire 4,007 times, Interfax cites Russian defense ministry</title>
+      <link>https://n.instantnews24.net/n/6090</link>
+      <guid isPermaLink="false">instantnews-6090</guid>
+      <pubDate>Fri, 01 Jan 2027 09:18:11 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Ukraine breached ceasefire 4,007 times, Interfax cites Russian defense ministry</description>
+    </item>
+    <item>
+      <title>Russian army strictly observing ceasefire in Ukraine: Interfax cites Russian defence ministry</title>
+      <link>https://n.instantnews24.net/n/6089</link>
+      <guid isPermaLink="false">instantnews-6089</guid>
+      <pubDate>Fri, 01 Jan 2027 09:18:10 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Russian army strictly observing ceasefire in Ukraine: Interfax cites Russian defence ministry</description>
+    </item>
     <item>
       <title>Yemen’s Houthi-run Al Masirah: 11 killed, 17 wounded in Saudi strike on housing near cement factory north of Sanaa; Saudi Arabia silent</title>
       <link>https://n.instantnews24.net/n/6088</link>
@@ -392,22 +408,6 @@
       <pubDate>Thu, 31 Dec 2026 15:21:19 +0000</pubDate>
       <category>other</category>
       <description>Fear and Greed Index: 43/100 = Fear</description>
-    </item>
-    <item>
-      <title>Adviser Hassett: Risks now seem lower than when Mythos first posed risk</title>
-      <link>https://n.instantnews24.net/n/6040</link>
-      <guid isPermaLink="false">instantnews-6040</guid>
-      <pubDate>Thu, 31 Dec 2026 15:15:41 +0000</pubDate>
-      <category>other</category>
-      <description>Adviser Hassett: Risks now seem lower than when Mythos first posed risk</description>
-    </item>
-    <item>
-      <title>White House Sr. Adviser Hassett on cybersecurity: We&#x27;re following as closely as we can</title>
-      <link>https://n.instantnews24.net/n/6039</link>
-      <guid isPermaLink="false">instantnews-6039</guid>
-      <pubDate>Thu, 31 Dec 2026 15:14:40 +0000</pubDate>
-      <category>other</category>
-      <description>White House Sr. Adviser Hassett on cybersecurity: We&#x27;re following as closely as we can</description>
     </item>
   </channel>
 </rss>
