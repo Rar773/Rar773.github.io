@@ -1390,5 +1390,45 @@
     "title": "Further Strengthening American Automotive Manufacturing and Adjusting Imports of Automobiles - The White House"
    }
   ]
+ },
+ {
+  "id": "edit-11149-a",
+  "until": "2027-01-01T10:28:44Z",
+  "edit": 11149,
+  "old": "NQ −1.3% · S&P −1.3%",
+  "now": "NQ −0.8% · S&P −0.6%"
+ },
+ {
+  "id": "edit-11149-b",
+  "until": "2027-01-01T10:28:44Z",
+  "edit": 11149,
+  "old": "Oil $80.69 (+2.2%)",
+  "now": "Oil $80.69 (+5.7%)"
+ },
+ {
+  "id": "edit-11152",
+  "until": "2027-01-01T10:28:44Z",
+  "edit": 11152,
+  "old": "\n· 08:59 ET\nFinancial Juice · US Bonds · US Indexes • 31/12/2026 13:59",
+  "now": ""
+ },
+ {
+  "id": "edit-11155",
+  "until": "2027-01-01T10:28:44Z",
+  "edit": 11155,
+  "old": "\n· 09:00 ET\nFinancial Juice · Energy • 31/12/2026 14:00",
+  "now": ""
+ },
+ {
+  "id": "drop-11128",
+  "until": "2027-01-01T10:28:44Z",
+  "drop": 11128,
+  "words": "It is December 31, 2026"
+ },
+ {
+  "id": "drop-11164",
+  "until": "2027-01-01T10:28:44Z",
+  "drop": 11164,
+  "words": "Fed points to further rate hikes in 2027 as inflation stays sticky"
  }
 ]
