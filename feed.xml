@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 12:04:44 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:47:12 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Bitcoin Down 68% From Cycle Peak, Share of Supply in Loss Hits Record 75%, Excluding 10-year-Old Coins</title>
+      <link>https://n.instantnews24.net/n/6095</link>
+      <guid isPermaLink="false">instantnews-6095</guid>
+      <pubDate>Fri, 01 Jan 2027 12:47:12 +0000</pubDate>
+      <category>crypto</category>
+      <description>Bitcoin Down 68% From Cycle Peak, Share of Supply in Loss Hits Record 75%, Excluding 10-year-Old Coins</description>
+    </item>
     <item>
       <title>Tesla leads Norway new vehicle registrations in 2026 for sixth straight year, with 15.9% market share vs 19.1% in 2025</title>
       <link>https://n.instantnews24.net/n/6094</link>
@@ -401,14 +409,6 @@ Yamal LNG will start redirecting its shipments from the EU to other destinations
       <pubDate>Thu, 31 Dec 2026 15:30:18 +0000</pubDate>
       <category>other</category>
       <description>Revised PBoC law gives digital yuan legal status</description>
-    </item>
-    <item>
-      <title>Revised China&#x27;s central bank law sets dual monetary and macro-prudential framework</title>
-      <link>https://n.instantnews24.net/n/6043</link>
-      <guid isPermaLink="false">instantnews-6043</guid>
-      <pubDate>Thu, 31 Dec 2026 15:30:18 +0000</pubDate>
-      <category>fed</category>
-      <description>Revised China&#x27;s central bank law sets dual monetary and macro-prudential framework</description>
     </item>
   </channel>
 </rss>
