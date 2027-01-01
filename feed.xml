@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 21:25:13 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 21:53:50 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>British PM Andy Burnham held an unscheduled meeting with senior ministers and officials on Iran developments</title>
+      <link>https://n.instantnews24.net/n/6109</link>
+      <guid isPermaLink="false">instantnews-6109</guid>
+      <pubDate>Fri, 01 Jan 2027 21:53:50 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>British PM Andy Burnham held an unscheduled meeting with senior ministers and officials on Iran developments</description>
+    </item>
     <item>
       <title>Bitcoin down 1.48% in 10 minutes</title>
       <link>https://n.instantnews24.net/n/6108</link>
@@ -404,14 +412,6 @@ Yamal LNG will start redirecting its shipments from the EU to other destinations
       <pubDate>Thu, 31 Dec 2026 18:54:06 +0000</pubDate>
       <category>geopolitics</category>
       <description>The law could bolster domestic auto investment but curb competition and keep vehicle prices high for US consumers; Beijing denounced it as protectionist, raising the risk of more US-China trade tensions.</description>
-    </item>
-    <item>
-      <title>Trump: Cuban drones aren&#x27;t dangerous if known to us</title>
-      <link>https://n.instantnews24.net/n/6057</link>
-      <guid isPermaLink="false">instantnews-6057</guid>
-      <pubDate>Thu, 31 Dec 2026 18:46:00 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Trump: Cuban drones aren&#x27;t dangerous if known to us</description>
     </item>
   </channel>
 </rss>
