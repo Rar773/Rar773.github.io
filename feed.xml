@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 23:01:24 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 00:11:21 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 UK maritime agency: tanker reports explosion from unidentified projectile 9 nautical miles north of Sohar, Oman on port side</title>
+      <link>https://n.instantnews24.net/n/6080</link>
+      <guid isPermaLink="false">instantnews-6080</guid>
+      <pubDate>Fri, 01 Jan 2027 00:11:21 +0000</pubDate>
+      <category>other</category>
+      <description>UK maritime agency: tanker reports explosion from unidentified projectile 9 nautical miles north of Sohar, Oman on port side</description>
+    </item>
     <item>
       <title>Canada’s PM Carney: Canada is closely examining new U.S. tariffs and will act to protect Canadian workers and businesses if imposed</title>
       <link>https://n.instantnews24.net/n/6079</link>
@@ -400,14 +408,6 @@
       <pubDate>Thu, 31 Dec 2026 14:31:19 +0000</pubDate>
       <category>markets</category>
       <description>Freeport shares surge 12% at open; Southern Copper gains 6.3%</description>
-    </item>
-    <item>
-      <title>Treasury 5- and 7-year yields rise 0.1 percentage points on the day</title>
-      <link>https://n.instantnews24.net/n/6029</link>
-      <guid isPermaLink="false">instantnews-6029</guid>
-      <pubDate>Thu, 31 Dec 2026 14:27:53 +0000</pubDate>
-      <category>markets</category>
-      <description>Treasury 5- and 7-year yields rise 0.1 percentage points on the day</description>
     </item>
   </channel>
 </rss>
