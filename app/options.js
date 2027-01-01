@@ -1,6 +1,6 @@
 // Where crypto traders think the price will go: read from open options on Deribit
 let D = null, coin = (new URLSearchParams(location.search).get('coin') || '').toLowerCase() === 'eth' ? 'eth' : 'btc', pi = 0;
-const app = $('#app'), px = v => v == null ? '–' : '$' + Math.round(v).toLocaleString('en-US'), worth = v => v >= 1e9 ? '$' + (v / 1e9).toFixed(1) + ' billion' : '$' + Math.round(v / 1e6) + ' million', gap = (a, b) => { const p = (a - b) / b * 100; return (p < 0 ? '−' : '+') + Math.abs(p).toFixed(1) + '%'; }, pc = v => v < 1 ? 'under 1%' : Math.round(v) + '%';
+const app = $('#app'), px = v => v == null ? '–' : '$' + Math.round(v).toLocaleString('en-US'), worth = v => v >= 1e9 ? '$' + (v / 1e9).toFixed(1) + ' billion' : '$' + Math.round(v / 1e6) + ' million', gap = (a, b) => signed((a - b) / b * 100, 1), pc = v => v < 1 ? 'under 1%' : Math.round(v) + '%';
 const COIN = { btc: 'Bitcoin', eth: 'Ether' }, kind = e => e.quarterly ? 'End of the quarter' : e.monthly ? 'End of the month' : e.friday ? 'Weekly' : 'Daily';
 const lean = r => r < .7 ? 'Many more bets are on <b>a rise</b> than on a fall' : r <= 1.1 ? 'Bets on a rise and on a fall are <b>about even</b>' : 'More bets are on <b>a fall</b>, or protect against one';
 // the line with the price levels traders watch: most bets on a fall, this week's range, now, most bets on a rise
