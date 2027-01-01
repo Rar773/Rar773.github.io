@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 21:23:32 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 22:38:52 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Iran state media reports multiple explosions in Tehran</title>
+      <link>https://n.instantnews24.net/n/6110</link>
+      <guid isPermaLink="false">instantnews-6110</guid>
+      <pubDate>Fri, 01 Jan 2027 22:38:52 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Iran state media reports multiple explosions in Tehran</description>
+    </item>
     <item>
       <title>🚨 Bitcoin falls under $48,000 on Trump Iran strike reports; over $100,000,000 in crypto longs liquidated</title>
       <link>https://n.instantnews24.net/n/6107</link>
@@ -243,14 +251,6 @@ Bears, citing new historical negative phenomena, say this could be only the begi
       <pubDate>Wed, 23 Dec 2026 07:42:03 +0000</pubDate>
       <category>energy</category>
       <description>Iran claims two oil tankers hit mines near Hormuz</description>
-    </item>
-    <item>
-      <title>🚨 Bank of Japan minutes: some members said suitable to hold policy rate steady at this meeting to confirm effect of past rate hikes on economic, price outlook</title>
-      <link>https://n.instantnews24.net/n/5232</link>
-      <guid isPermaLink="false">instantnews-5232</guid>
-      <pubDate>Tue, 22 Dec 2026 23:52:26 +0000</pubDate>
-      <category>fed</category>
-      <description>Bank of Japan minutes: some members said suitable to hold policy rate steady at this meeting to confirm effect of past rate hikes on economic, price outlook</description>
     </item>
   </channel>
 </rss>

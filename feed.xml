@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 21:53:50 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 22:38:52 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Iran state media reports multiple explosions in Tehran</title>
+      <link>https://n.instantnews24.net/n/6110</link>
+      <guid isPermaLink="false">instantnews-6110</guid>
+      <pubDate>Fri, 01 Jan 2027 22:38:52 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Iran state media reports multiple explosions in Tehran</description>
+    </item>
     <item>
       <title>British PM Andy Burnham held an unscheduled meeting with senior ministers and officials on Iran developments</title>
       <link>https://n.instantnews24.net/n/6109</link>
@@ -404,14 +412,6 @@ Yamal LNG will start redirecting its shipments from the EU to other destinations
       <pubDate>Thu, 31 Dec 2026 19:09:09 +0000</pubDate>
       <category>markets</category>
       <description>A year ago it was near 4.2%. This is what the US government pays to borrow for ten years, and most other loans follow it. Three things pushed it up: the war with Iran made energy more expensive, the Fed raised rates twice this year and its last minutes point to more, and new tariffs came, the latest one on refined copper from tomorrow. The average 30-year mortgage rate in the US is 7.25%, a year ago it was 6.15%. US government bonds now pay about 5%, so expensive shares have it harder. Bitcoin pays no interest and slipped back below $50,000 today.</description>
-    </item>
-    <item>
-      <title>Trump signed the connected vehicle security act, barring for at least 15 years the import, sale and manufacture of vehicles tied to China, Russia, Iran and North Korea, plus certain related software and hardware; the move shields US automakers from rising Chinese EV competition</title>
-      <link>https://n.instantnews24.net/n/6058</link>
-      <guid isPermaLink="false">instantnews-6058</guid>
-      <pubDate>Thu, 31 Dec 2026 18:54:06 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>The law could bolster domestic auto investment but curb competition and keep vehicle prices high for US consumers; Beijing denounced it as protectionist, raising the risk of more US-China trade tensions.</description>
     </item>
   </channel>
 </rss>
