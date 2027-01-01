@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 15:30:32 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 17:31:44 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Trump spoke with Israeli Prime Minister Gadi Eisenkot Thursday: Discussed Iran</title>
+      <link>https://n.instantnews24.net/n/6102</link>
+      <guid isPermaLink="false">instantnews-6102</guid>
+      <pubDate>Fri, 01 Jan 2027 17:31:44 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Trump spoke with Israeli Prime Minister Gadi Eisenkot Thursday: Discussed Iran</description>
+    </item>
     <item>
       <title>Declassified US intelligence assessment on drones: Cuba and Nicaragua developing uncrewed systems, rely heavily on China and possibly Russia for components and training</title>
       <link>https://n.instantnews24.net/n/6101</link>
@@ -401,14 +409,6 @@ Yamal LNG will start redirecting its shipments from the EU to other destinations
       <pubDate>Thu, 31 Dec 2026 17:14:18 +0000</pubDate>
       <category>geopolitics</category>
       <description>Zaluzhny removed as Ukraine&#x27;s ambassador to the UK by President Zelensky</description>
-    </item>
-    <item>
-      <title>Bitcoin (BTC) saw record capital outflows in 2026, with withdrawals intensifying in the fourth quarter</title>
-      <link>https://n.instantnews24.net/n/6050</link>
-      <guid isPermaLink="false">instantnews-6050</guid>
-      <pubDate>Thu, 31 Dec 2026 17:10:17 +0000</pubDate>
-      <category>crypto</category>
-      <description>Bitcoin (BTC) saw record capital outflows in 2026, with withdrawals intensifying in the fourth quarter</description>
     </item>
   </channel>
 </rss>
