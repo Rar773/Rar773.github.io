@@ -1,5 +1,21 @@
 [
  {
+  "id": "war-0102-28",
+  "until": "2027-01-02T06:25:00Z",
+  "text": "⚡ Iraqi air defences are engaging a drone near the US embassy in Baghdad, a security source says",
+  "x": false,
+  "news": {
+   "title": "Iraqi air defences are engaging a drone near the US embassy in Baghdad, a security source says",
+   "content": "A security source told Arab media that Iraqi air defences are engaging a drone near the US embassy in Baghdad. Iranian media had reported new explosions at the embassy a few minutes earlier.",
+   "high": false
+  },
+  "unless": [
+   "embassy | drone",
+   "embassy | air defen"
+  ],
+  "reply": "The whole story, in your language: {story}"
+ },
+ {
   "id": "war-0102-27",
   "until": "2027-01-02T06:50:00Z",
   "text": "⚡ Democrats, who take over Congress on Sunday, want to end the war with Iran by law next week\n\nHakeem Jeffries, who is to lead the House, announces \"binding legislation\" for early next week. Such a law needs Trump's signature or two thirds of both chambers.",
