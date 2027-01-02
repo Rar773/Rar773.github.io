@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 04:37:55 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 04:52:06 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Iranian state media: Iran&#x27;s Guards claim missiles destroyed US-made THAAD anti-missile systems in UAE, Saudi Arabia and Jordan</title>
+      <link>https://n.instantnews24.net/n/6177</link>
+      <guid isPermaLink="false">instantnews-6177</guid>
+      <pubDate>Sat, 02 Jan 2027 04:52:06 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Iranian state media: Iran&#x27;s Guards claim missiles destroyed US-made THAAD anti-missile systems in UAE, Saudi Arabia and Jordan</description>
+    </item>
     <item>
       <title>🚨 US Central Command says its new strikes on Iran mark a resumption of Operation Epic Fury</title>
       <link>https://n.instantnews24.net/n/6176</link>
@@ -400,14 +408,6 @@
       <pubDate>Sat, 02 Jan 2027 02:09:40 +0000</pubDate>
       <category>other</category>
       <description>US embassy in Jordan has instructed personnel to seek overhead cover and shelter in place immediately</description>
-    </item>
-    <item>
-      <title>US intelligence expects Iran to answer the strikes with attacks on Gulf oil facilities</title>
-      <link>https://n.instantnews24.net/n/6127</link>
-      <guid isPermaLink="false">instantnews-6127</guid>
-      <pubDate>Sat, 02 Jan 2027 02:07:12 +0000</pubDate>
-      <category>energy</category>
-      <description>Trump warned that Iran&#x27;s own energy sites would then be &quot;obliterated&quot;. Brent closed at $90.33 on Thursday, up 7%, before the strikes. Oil futures open on Sunday at 6 PM ET.</description>
     </item>
   </channel>
 </rss>
