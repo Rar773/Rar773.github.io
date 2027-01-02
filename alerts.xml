@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 12:44:17 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 12:54:37 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>US embassy in Kuwait has been struck, Western diplomat reportedly says</title>
+      <link>https://n.instantnews24.net/n/6369</link>
+      <guid isPermaLink="false">instantnews-6369</guid>
+      <pubDate>Sat, 02 Jan 2027 12:54:37 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>US embassy in Kuwait has been struck, Western diplomat reportedly says</description>
+    </item>
+    <item>
+      <title>🚨 Explosions reportedly heard over Limassol, Cyprus, as air defences are activated</title>
+      <link>https://n.instantnews24.net/n/6367</link>
+      <guid isPermaLink="false">instantnews-6367</guid>
+      <pubDate>Sat, 02 Jan 2027 12:49:58 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Explosions reportedly heard over Limassol, Cyprus, as air defences are activated</description>
+    </item>
     <item>
       <title>Israel&#x27;s national security spokesman says its army is bombing Iranian nuclear sites right now</title>
       <link>https://n.instantnews24.net/n/6363</link>
@@ -233,22 +249,6 @@ The security cabinet agreed on operational and diplomatic measures and discussed
       <pubDate>Sat, 02 Jan 2027 05:59:55 +0000</pubDate>
       <category>geopolitics</category>
       <description>New explosions reported at US embassy in Baghdad, Iranian media say</description>
-    </item>
-    <item>
-      <title>🚨 Iran&#x27;s Revolutionary Guard bans oil tankers from every oil terminal in the Gulf from 5 PM Tehran time today (8:30 AM ET)</title>
-      <link>https://n.instantnews24.net/n/6181</link>
-      <guid isPermaLink="false">instantnews-6181</guid>
-      <pubDate>Sat, 02 Jan 2027 04:58:40 +0000</pubDate>
-      <category>energy</category>
-      <description>A terminal that still serves tankers will be a &quot;legitimate target&quot;, it says. The ban covers the Persian Gulf and the Sea of Oman. Saudi Arabia, Iraq, Kuwait, the UAE and Qatar load most of their oil there.</description>
-    </item>
-    <item>
-      <title>🚨 Iranian attack reported on Britain&#x27;s Akrotiri air base in Cyprus, with at least one explosion</title>
-      <link>https://n.instantnews24.net/n/6180</link>
-      <guid isPermaLink="false">instantnews-6180</guid>
-      <pubDate>Sat, 02 Jan 2027 04:57:44 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Ballistic missiles were likely used.</description>
     </item>
   </channel>
 </rss>
