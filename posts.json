@@ -1,5 +1,22 @@
 [
  {
+  "id": "war-0102-103",
+  "until": "2027-01-02T16:00:00Z",
+  "text": "⚡ The White House on how long the strikes on Iran will go on: \"As long as it takes\"\n\nPress secretary Mike Waltz has nothing to confirm on the fate of supreme leader Khamenei. He only points out that Israel has confirmed it was aiming at him.",
+  "tg": true,
+  "x": false,
+  "check": false,
+  "news": {
+   "title": "The White House on how long the strikes on Iran will go on: \"As long as it takes\"",
+   "content": "Press secretary Mike Waltz has nothing to confirm on the fate of supreme leader Khamenei. He only points out that Israel has confirmed it was aiming at him.",
+   "high": false
+  },
+  "unless": [
+   "waltz",
+   "as long as it takes|confirm"
+  ]
+ },
+ {
   "id": "war-0102-102",
   "until": "2027-01-02T16:10:00Z",
   "text": "🚨 Trump on Iran: the strikes go on until its \"war machine\" is destroyed. The news conference in short\n\n• Trump: \"We are not leaving.\" Victory means for him that Iran never has a nuclear weapon. The sanctions will last a long time, and more intelligence documents will be released\n• The plan was to strike more than 1,000 targets in more than 350 missions, top US general Dan Caine says. US drones are still over Iran, and the strikes will widen to its military industry. So far there are no US casualties, the White House says\n• Defense Secretary Hegseth: \"Now we negotiate with bombs.\" The US has \"only just begun\"\n• Secretary of State Rubio: Iran rejected diplomacy, now is the time to \"finish the job\"\n• CIA Director Ratcliffe: Iran goes on working on a nuclear weapon, and for two months it has been speeding up the work on chemical warheads\n• Trump: supreme leader Mojtaba Khamenei authorized chemical weapons against US troops. Iran denies that it has such weapons\n\nWhile they spoke, Saudi Arabia confirmed Iranian attacks on the Ras Tanura refinery and the Tanajib gas plant, and Brent oil rose above $100 a barrel.",
