@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 12:12:53 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 12:16:23 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Iran&#x27;s Revolutionary Guard chief Ahmad Vahidi speaks live on state TV, hours after Israeli sources said he was dead</title>
+      <link>https://n.instantnews24.net/n/6349</link>
+      <guid isPermaLink="false">instantnews-6349</guid>
+      <pubDate>Sat, 02 Jan 2027 12:16:23 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>&quot;We will respond firmly, and they will regret it,&quot; he says, according to Iranian state media. About supreme leader Mojtaba Khamenei the two sides still say different things: Israeli security sources call him dead, Iran&#x27;s foreign minister says he is alive.</description>
+    </item>
+    <item>
+      <title>🚨 UKMTO says tanker hit by two unknown projectiles in Gulf of Oman, crew safe</title>
+      <link>https://n.instantnews24.net/n/6348</link>
+      <guid isPermaLink="false">instantnews-6348</guid>
+      <pubDate>Sat, 02 Jan 2027 12:16:08 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>UKMTO says tanker hit by two unknown projectiles in Gulf of Oman, crew safe</description>
+    </item>
     <item>
       <title>🚨 US embassy in Bahrain hit in a strike, witnesses reportedly say</title>
       <link>https://n.instantnews24.net/n/6346</link>
@@ -233,22 +249,6 @@ The security cabinet agreed on operational and diplomatic measures and discussed
       <pubDate>Sat, 02 Jan 2027 04:37:55 +0000</pubDate>
       <category>geopolitics</category>
       <description>US Central Command says its new strikes on Iran mark a resumption of Operation Epic Fury</description>
-    </item>
-    <item>
-      <title>🚨 Jordan&#x27;s military says it destroyed 7 ballistic missiles launched from Iran</title>
-      <link>https://n.instantnews24.net/n/6167</link>
-      <guid isPermaLink="false">instantnews-6167</guid>
-      <pubDate>Sat, 02 Jan 2027 03:49:12 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Jordan&#x27;s military says it destroyed 7 ballistic missiles launched from Iran</description>
-    </item>
-    <item>
-      <title>🚨 Bahrain says it intercepted air attacks from Iran</title>
-      <link>https://n.instantnews24.net/n/6163</link>
-      <guid isPermaLink="false">instantnews-6163</guid>
-      <pubDate>Sat, 02 Jan 2027 03:41:44 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Bahrain says it intercepted air attacks from Iran</description>
     </item>
   </channel>
 </rss>
