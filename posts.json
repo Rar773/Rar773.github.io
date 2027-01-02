@@ -1,5 +1,20 @@
 [
  {
+  "id": "war-0102-26",
+  "until": "2027-01-02T06:40:00Z",
+  "text": "⚡ US moves weapons into place for a possible second strike on Cuba, officials say\n\nTrump has not decided yet and is still open to talks, they say. The first strike hit a shipyard in Havana on Monday.",
+  "reply": "The whole story, in your language: {story}",
+  "news": {
+   "title": "US moves weapons into place for a possible second strike on Cuba, officials say",
+   "content": "Trump has not decided yet and is still open to talks, they say. The first strike hit a shipyard in Havana on Monday. The preparations became known shortly before the new strikes on Iran.",
+   "high": false
+  },
+  "unless": [
+   "cuba | second",
+   "cuba | weapons"
+  ]
+ },
+ {
   "id": "war-0102-25",
   "until": "2027-01-02T06:20:00Z",
   "text": "🛢️ Oil rises above $88 in weekend trading, 9% more than at Thursday's close\n\nThe most likely reason is Iran's threat to strike every Gulf terminal that still loads tankers after 8:30 AM ET today. Before the threat US oil stood at $86.5, before the strikes at $84.\n\nWall Street is closed until Monday. These prices come from an exchange that trades all weekend.\n\n$USO $BTC",
@@ -278,36 +293,6 @@
   "unless": [
    "fentanyl | after",
    "himes"
-  ]
- },
- {
-  "id": "war-0102-22",
-  "until": "2027-01-02T05:50:00Z",
-  "text": "⚡ Cyprus says an air threat set off the alarm near Britain's Akrotiri base; it has ended\n\nPeople in Limassol were told at 6:27 AM local time to stay indoors, and 17 minutes later that it was over. The Interior Ministry has not said where the threat came from.",
-  "reply": "The whole story, in your language: {story}",
-  "news": {
-   "title": "Cyprus says an air threat set off the alarm near Britain's Akrotiri base; it has ended",
-   "content": "People in Limassol were told at 6:27 AM local time to stay indoors, and 17 minutes later that it was over. The Interior Ministry has not said where the threat came from.",
-   "high": false
-  },
-  "unless": [
-   "cyprus | all-clear",
-   "limassol"
-  ]
- },
- {
-  "id": "war-0102-21",
-  "until": "2027-01-02T05:50:00Z",
-  "text": "⚡ Cyprus says an air threat set off the alarm near Britain's Akrotiri base; it has ended\n\nPeople in Limassol were told at 6:27 AM local time to stay indoors and away from windows, and 17 minutes later that the incident was over. The Interior Ministry has not said where the threat came from.",
-  "reply": "The whole story, in your language: {story}",
-  "news": {
-   "title": "Cyprus says an air threat set off the alarm near Britain's Akrotiri base; it has ended",
-   "content": "People in Limassol were told at 6:27 AM local time to stay indoors and away from windows, and 17 minutes later that the incident was over. The Interior Ministry has not said where the threat came from.",
-   "high": false
-  },
-  "unless": [
-   "cyprus | all-clear",
-   "limassol"
   ]
  },
  {
