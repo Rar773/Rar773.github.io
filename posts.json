@@ -1,5 +1,17 @@
 [
  {
+  "id": "war-0102-36",
+  "until": "2027-01-02T09:20:00Z",
+  "text": "⚡ The US dropped its largest non-nuclear bomb on Iran's Farsi Island, in the middle of the Persian Gulf, two sources say\n\nIran's Guards threatened ships from the island, the US military says. Earlier we wrote Hormuz Island, that was wrong.",
+  "check": false,
+  "reply": "Why the war moves the oil price, in your language: https://instantnews24.net/articles/us-suspends-hormuz-transit-support-for-ships-after-new-strikes-on-iran-80.html",
+  "unless": [
+   "farsi",
+   "bomb"
+  ],
+  "tg": false
+ },
+ {
   "id": "article-80-right-1",
   "until": "2027-01-02T10:52:03Z",
   "article": 80,
