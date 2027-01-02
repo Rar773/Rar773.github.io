@@ -6,9 +6,49 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 08:46:35 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 08:56:19 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Qatar&#x27;s Interior Ministry says the security threat is over</title>
+      <link>https://n.instantnews24.net/n/6277</link>
+      <guid isPermaLink="false">instantnews-6277</guid>
+      <pubDate>Sat, 02 Jan 2027 08:56:19 +0000</pubDate>
+      <category>other</category>
+      <description>It tells everyone to keep following the instructions issued.</description>
+    </item>
+    <item>
+      <title>All vessels, including oil and gas carriers, told to immediately leave Qatar&#x27;s Ras Laffan, Mesaieed ports</title>
+      <link>https://n.instantnews24.net/n/6276</link>
+      <guid isPermaLink="false">instantnews-6276</guid>
+      <pubDate>Sat, 02 Jan 2027 08:55:32 +0000</pubDate>
+      <category>energy</category>
+      <description>All vessels, including oil and gas carriers, told to immediately leave Qatar&#x27;s Ras Laffan, Mesaieed ports</description>
+    </item>
+    <item>
+      <title>🚨 QatarEnergy suspends port operations</title>
+      <link>https://n.instantnews24.net/n/6275</link>
+      <guid isPermaLink="false">instantnews-6275</guid>
+      <pubDate>Sat, 02 Jan 2027 08:54:46 +0000</pubDate>
+      <category>other</category>
+      <description>QatarEnergy suspends port operations</description>
+    </item>
+    <item>
+      <title>Air strike reportedly targets Kadhimiya district in Iraq&#x27;s capital Baghdad</title>
+      <link>https://n.instantnews24.net/n/6274</link>
+      <guid isPermaLink="false">instantnews-6274</guid>
+      <pubDate>Sat, 02 Jan 2027 08:50:42 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Air strike reportedly targets Kadhimiya district in Iraq&#x27;s capital Baghdad</description>
+    </item>
+    <item>
+      <title>Qatar&#x27;s Defence Ministry says its forces are still intercepting a number of aerial attacks on the country</title>
+      <link>https://n.instantnews24.net/n/6273</link>
+      <guid isPermaLink="false">instantnews-6273</guid>
+      <pubDate>Sat, 02 Jan 2027 08:48:49 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Qatar&#x27;s Defence Ministry says its forces are still intercepting a number of aerial attacks on the country</description>
+    </item>
     <item>
       <title>Qatar&#x27;s Interior Ministry says the security threat level is high and orders everyone to stay somewhere safe</title>
       <link>https://n.instantnews24.net/n/6272</link>
@@ -369,46 +409,6 @@ Concerns have also grown after Iran&#x27;s Islamic Revolutionary Guard Corps war
       <pubDate>Sat, 02 Jan 2027 07:03:43 +0000</pubDate>
       <category>geopolitics</category>
       <description>US-Israeli attacks on Iran&#x27;s Mashhad killed 6 and injured 68, city&#x27;s medical university says</description>
-    </item>
-    <item>
-      <title>Israeli military says Iran has launched missiles toward Israel</title>
-      <link>https://n.instantnews24.net/n/6225</link>
-      <guid isPermaLink="false">instantnews-6225</guid>
-      <pubDate>Sat, 02 Jan 2027 07:02:25 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Air defences are working to intercept the threat, the military says.</description>
-    </item>
-    <item>
-      <title>🚨 Iran&#x27;s Revolutionary Guards claim naval attacks on bases in Qatar, the UAE and Kuwait</title>
-      <link>https://n.instantnews24.net/n/6224</link>
-      <guid isPermaLink="false">instantnews-6224</guid>
-      <pubDate>Sat, 02 Jan 2027 06:59:46 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Iran&#x27;s Revolutionary Guards claim naval attacks on bases in Qatar, the UAE and Kuwait</description>
-    </item>
-    <item>
-      <title>Saudi Arabia says the danger in Abqaiq has passed</title>
-      <link>https://n.instantnews24.net/n/6223</link>
-      <guid isPermaLink="false">instantnews-6223</guid>
-      <pubDate>Sat, 02 Jan 2027 06:53:13 +0000</pubDate>
-      <category>markets</category>
-      <description>The warning for the home of the world&#x27;s largest oil processing plant lasted only a few minutes.</description>
-    </item>
-    <item>
-      <title>Indian PM Modi deeply concerned as renewed West Asia attacks put region&#x27;s peace and stability at risk</title>
-      <link>https://n.instantnews24.net/n/6222</link>
-      <guid isPermaLink="false">instantnews-6222</guid>
-      <pubDate>Sat, 02 Jan 2027 06:50:52 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Indian PM Modi deeply concerned as renewed West Asia attacks put region&#x27;s peace and stability at risk</description>
-    </item>
-    <item>
-      <title>Three Iranian missiles set off this morning&#x27;s alarm in Cyprus, a source in its defence ministry says</title>
-      <link>https://n.instantnews24.net/n/6221</link>
-      <guid isPermaLink="false">instantnews-6221</guid>
-      <pubDate>Sat, 02 Jan 2027 06:49:53 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Two fell into the sea, a US aircraft shot down the third. It is not clear that Cyprus was the target. The island&#x27;s interior ministry had spoken of an air threat.</description>
     </item>
   </channel>
 </rss>

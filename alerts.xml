@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 07:57:39 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 08:54:46 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 QatarEnergy suspends port operations</title>
+      <link>https://n.instantnews24.net/n/6275</link>
+      <guid isPermaLink="false">instantnews-6275</guid>
+      <pubDate>Sat, 02 Jan 2027 08:54:46 +0000</pubDate>
+      <category>other</category>
+      <description>QatarEnergy suspends port operations</description>
+    </item>
     <item>
       <title>🚨 US military reportedly suspends security support for ships crossing Strait of Hormuz</title>
       <link>https://n.instantnews24.net/n/6246</link>
@@ -240,14 +248,6 @@
       <pubDate>Sat, 02 Jan 2027 00:02:11 +0000</pubDate>
       <category>geopolitics</category>
       <description>Iran&#x27;s top joint military command says its forces began a &#x27;crushing and decisive&#x27; response to US-Israel attacks</description>
-    </item>
-    <item>
-      <title>🚨 US Embassy in UAE warns Americans not to travel to the UAE, citing &#x27;terrorism and armed conflict&#x27;</title>
-      <link>https://n.instantnews24.net/n/6116</link>
-      <guid isPermaLink="false">instantnews-6116</guid>
-      <pubDate>Fri, 01 Jan 2027 23:57:28 +0000</pubDate>
-      <category>other</category>
-      <description>US Embassy in UAE warns Americans not to travel to the UAE, citing &#x27;terrorism and armed conflict&#x27;</description>
     </item>
   </channel>
 </rss>
