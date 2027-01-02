@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 01:58:21 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 02:07:12 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>US intelligence expects Iran to answer the strikes with attacks on Gulf oil facilities</title>
+      <link>https://n.instantnews24.net/n/6127</link>
+      <guid isPermaLink="false">instantnews-6127</guid>
+      <pubDate>Sat, 02 Jan 2027 02:07:12 +0000</pubDate>
+      <category>energy</category>
+      <description>Trump warned that Iran&#x27;s own energy sites would then be &quot;obliterated&quot;. Brent closed at $90.33 on Thursday, up 7%, before the strikes. Oil futures open on Sunday at 6 PM ET.</description>
+    </item>
+    <item>
+      <title>All Gang of 8 members were notified by Rubio or Ratcliffe before US Iran strikes, official says</title>
+      <link>https://n.instantnews24.net/n/6126</link>
+      <guid isPermaLink="false">instantnews-6126</guid>
+      <pubDate>Sat, 02 Jan 2027 02:06:57 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>All Gang of 8 members were notified by Rubio or Ratcliffe before US Iran strikes, official says</description>
+    </item>
+    <item>
+      <title>🚨 Iranian state TV: Saeed Jalili, Iran&#x27;s former chief nuclear negotiator, was killed in the US-Israeli strikes</title>
+      <link>https://n.instantnews24.net/n/6125</link>
+      <guid isPermaLink="false">instantnews-6125</guid>
+      <pubDate>Sat, 02 Jan 2027 02:00:41 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Jalili represented Supreme Leader Mojtaba Khamenei on Iran&#x27;s Supreme National Security Council. Khamenei was a target of the strikes too, his fate is unknown.</description>
+    </item>
     <item>
       <title>🚨 US military says it has begun &quot;major combat operations&quot; against Iran&#x27;s Revolutionary Guard</title>
       <link>https://n.instantnews24.net/n/6124</link>
@@ -392,30 +416,6 @@ Yamal LNG will start redirecting its shipments from the EU to other destinations
       <pubDate>Thu, 31 Dec 2026 23:00:55 +0000</pubDate>
       <category>other</category>
       <description>Canada&#x27;s PM Carney: tariff measures are completely unjustified and breach US commitments under Canada-US-Mexico pact</description>
-    </item>
-    <item>
-      <title>AI labs engage external safety auditors under White House agreement</title>
-      <link>https://n.instantnews24.net/n/6077</link>
-      <guid isPermaLink="false">instantnews-6077</guid>
-      <pubDate>Thu, 31 Dec 2026 22:22:55 +0000</pubDate>
-      <category>other</category>
-      <description>AI labs engage external safety auditors under White House agreement</description>
-    </item>
-    <item>
-      <title>North Korean leader Kim&#x27;s message: Cuba urged to deliver firm response to US attack, Yonhap citing North Korean radio</title>
-      <link>https://n.instantnews24.net/n/6076</link>
-      <guid isPermaLink="false">instantnews-6076</guid>
-      <pubDate>Thu, 31 Dec 2026 22:09:22 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>North Korean leader Kim&#x27;s message: Cuba urged to deliver firm response to US attack, Yonhap citing North Korean radio</description>
-    </item>
-    <item>
-      <title>White House: For Canadian passenger vehicles and core automobile parts that qualify for preferential treatment under USMCA, tariff will only apply to value of non-US content</title>
-      <link>https://n.instantnews24.net/n/6075</link>
-      <guid isPermaLink="false">instantnews-6075</guid>
-      <pubDate>Thu, 31 Dec 2026 21:39:27 +0000</pubDate>
-      <category>other</category>
-      <description>White House: For Canadian passenger vehicles and core automobile parts that qualify for preferential treatment under USMCA, tariff will only apply to value of non-US content</description>
     </item>
   </channel>
 </rss>

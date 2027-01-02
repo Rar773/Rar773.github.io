@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 01:58:21 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 02:00:41 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Iranian state TV: Saeed Jalili, Iran&#x27;s former chief nuclear negotiator, was killed in the US-Israeli strikes</title>
+      <link>https://n.instantnews24.net/n/6125</link>
+      <guid isPermaLink="false">instantnews-6125</guid>
+      <pubDate>Sat, 02 Jan 2027 02:00:41 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Jalili represented Supreme Leader Mojtaba Khamenei on Iran&#x27;s Supreme National Security Council. Khamenei was a target of the strikes too, his fate is unknown.</description>
+    </item>
     <item>
       <title>🚨 US military says it has begun &quot;major combat operations&quot; against Iran&#x27;s Revolutionary Guard</title>
       <link>https://n.instantnews24.net/n/6124</link>
@@ -243,14 +251,6 @@ Bears, citing new historical negative phenomena, say this could be only the begi
       <pubDate>Sun, 27 Dec 2026 21:32:13 +0000</pubDate>
       <category>other</category>
       <description>UK maritime agency: tanker hit by unidentified projectile while passing through Strait of Hormuz inbound</description>
-    </item>
-    <item>
-      <title>NATO and Japan seek deal on joint arms procurement</title>
-      <link>https://n.instantnews24.net/n/5513</link>
-      <guid isPermaLink="false">instantnews-5513</guid>
-      <pubDate>Sun, 27 Dec 2026 06:45:09 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>The partnership is intended to strengthen defense cooperation as geopolitical tensions rise.</description>
     </item>
   </channel>
 </rss>
