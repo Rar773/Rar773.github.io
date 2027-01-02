@@ -1,5 +1,18 @@
 [
  {
+  "id": "war-0102-83",
+  "until": "2027-01-02T14:00:00Z",
+  "text": "🚨 HIGH ALERT: Sirens in Israel, Jordan and Kuwait at the same time as Iran fires a new wave of missiles\n\nIn Jordan they sounded in the capital Amman. Kuwait's army says it is fighting off an Iranian missile attack.",
+  "tg": true,
+  "x": true,
+  "check": false,
+  "news": {
+   "title": "Sirens in Israel, Jordan and Kuwait at the same time as Iran fires a new wave of missiles",
+   "content": "In Jordan they sounded in the capital Amman. Kuwait's army says it is fighting off an Iranian missile attack.",
+   "high": true
+  }
+ },
+ {
   "id": "war-0102-82",
   "until": "2027-01-02T14:10:00Z",
   "text": "⚡ Israel's Prime Minister Gadi Eisenkot on the war with Iran: \"This is only the beginning\"\n\nHe calls the first 12 to 14 hours very successful. The main goal is to strike Iran's nuclear capabilities, he says. His cabinet approved the joint operation with the US on Thursday night.",
