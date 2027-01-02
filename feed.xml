@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 02:16:58 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 02:27:14 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Four people were killed in US-Israeli attacks on Bandar Abbas in southern Iran</title>
+      <link>https://n.instantnews24.net/n/6136</link>
+      <guid isPermaLink="false">instantnews-6136</guid>
+      <pubDate>Sat, 02 Jan 2027 02:27:14 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Four people were killed in US-Israeli attacks on Bandar Abbas in southern Iran</description>
+    </item>
+    <item>
+      <title>US Embassy in Baghdad says Americans in Iraq should consider sheltering in place amid Iran conflict</title>
+      <link>https://n.instantnews24.net/n/6135</link>
+      <guid isPermaLink="false">instantnews-6135</guid>
+      <pubDate>Sat, 02 Jan 2027 02:22:11 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>US Embassy in Baghdad says Americans in Iraq should consider sheltering in place amid Iran conflict</description>
+    </item>
     <item>
       <title>Israeli military warns Iranians near military industrial plants and nuclear facilities across Iran to evacuate</title>
       <link>https://n.instantnews24.net/n/6134</link>
@@ -400,22 +416,6 @@ Yamal LNG will start redirecting its shipments from the EU to other destinations
       <pubDate>Fri, 01 Jan 2027 08:39:11 +0000</pubDate>
       <category>other</category>
       <description>Relay protocol may have been exploited for $10.9 million on evm chains, zachxbt says</description>
-    </item>
-    <item>
-      <title>China introduces new AI bill that would let it hit back at &quot;discriminatory&quot; foreign restrictions</title>
-      <link>https://n.instantnews24.net/n/6086</link>
-      <guid isPermaLink="false">instantnews-6086</guid>
-      <pubDate>Fri, 01 Jan 2027 07:59:01 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>China introduces new AI bill that would let it hit back at &quot;discriminatory&quot; foreign restrictions</description>
-    </item>
-    <item>
-      <title>Anthropic pledges audit of its user data practices and vendor ties after two privacy incidents</title>
-      <link>https://n.instantnews24.net/n/6085</link>
-      <guid isPermaLink="false">instantnews-6085</guid>
-      <pubDate>Fri, 01 Jan 2027 03:28:38 +0000</pubDate>
-      <category>markets</category>
-      <description>Anthropic pledges audit of its user data practices and vendor ties after two privacy incidents</description>
     </item>
   </channel>
 </rss>
