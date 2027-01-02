@@ -1,5 +1,12 @@
 [
  {
+  "id": "war-0102-118",
+  "until": "2027-01-02T16:50:00Z",
+  "edit": 11659,
+  "old": "🚨 HIGH ALERT: Russia's Foreign Minister Lavrov",
+  "now": "⚡ Russia's Foreign Minister Lavrov"
+ },
+ {
   "id": "war-0102-117",
   "until": "2027-01-02T16:45:00Z",
   "edit": 11652,
@@ -55,23 +62,6 @@
   },
   "unless": [
    "at least a week"
-  ]
- },
- {
-  "id": "war-0102-111",
-  "until": "2027-01-02T16:20:00Z",
-  "text": "🚨 New Iranian attacks across the Gulf region\n\n• Sirens in Bahrain: the interior ministry tells everyone to go to the nearest safe place\n• Explosions reported in Muscat, the capital of Oman\n• Air defenses reported at work over Erbil in northern Iraq",
-  "tg": true,
-  "x": true,
-  "check": false,
-  "news": {
-   "title": "Sirens sound in Bahrain again: the interior ministry tells everyone to go to the nearest safe place",
-   "content": "Air defenses are also reported at work over Erbil in northern Iraq, and explosions in Muscat, the capital of Oman.",
-   "high": false
-  },
-  "unless": [
-   "bahrain",
-   "siren|danger"
   ]
  },
  {
@@ -688,79 +678,6 @@
    }
   ],
   "photo": "oil tanker loading at terminal | oil tanker at sea | oil terminal"
- },
- {
-  "id": "war-0102-108",
-  "until": "2027-01-02T16:10:00Z",
-  "text": "🚨 HIGH ALERT: Iran's Revolutionary Guards say they have hit 8 ships within an hour: 6 oil tankers and 2 gas carriers\n\nThree tankers were struck in the Gulf of Oman, the other five ships near oil terminals in the Persian Gulf. They had ignored the deadline, the Guards say $USO",
-  "tg": false,
-  "x": true,
-  "check": false
- },
- {
-  "id": "war-0102-105",
-  "until": "2027-01-02T16:10:00Z",
-  "text": "⚡ Iran keeps its stock market closed for the rest of the week\n\nTrading in Tehran stays suspended, the country's market regulator says.",
-  "tg": true,
-  "x": false,
-  "check": false,
-  "news": {
-   "title": "Iran keeps its stock market closed for the rest of the week",
-   "content": "Trading in Tehran stays suspended, the country's market regulator says.",
-   "high": false
-  },
-  "unless": [
-   "stock",
-   "tehran|iran",
-   "closed|suspend|halt",
-   "week"
-  ]
- },
- {
-  "id": "war-0102-106",
-  "until": "2027-01-02T16:10:00Z",
-  "text": "⚡ Iran's Sarcheshmeh copper mine, one of the largest in the world, was attacked and a worker died, a provincial official says",
-  "tg": true,
-  "x": false,
-  "check": false,
-  "news": {
-   "title": "Iran's Sarcheshmeh copper mine, one of the largest in the world, was attacked and a worker died, a provincial official says",
-   "content": "",
-   "high": false
-  },
-  "unless": [
-   "copper",
-   "mine"
-  ]
- },
- {
-  "id": "war-0102-107",
-  "until": "2027-01-02T16:10:00Z",
-  "text": "⚡ Israel has called up about 55,500 reservists for the war with Iran so far, the army says\n\nThey are being deployed on all fronts.",
-  "tg": true,
-  "x": false,
-  "check": false,
-  "news": {
-   "title": "Israel has called up about 55,500 reservists for the war with Iran so far, the army says",
-   "content": "They are being deployed on all fronts.",
-   "high": false
-  },
-  "unless": [
-   "reservists"
-  ]
- },
- {
-  "id": "war-0102-102",
-  "until": "2027-01-02T16:10:00Z",
-  "text": "🚨 Trump on Iran: the strikes go on until its \"war machine\" is destroyed. The news conference in short\n\n• Trump: \"We are not leaving.\" Victory means for him that Iran never has a nuclear weapon. The sanctions will last a long time, and more intelligence documents will be released\n• The plan was to strike more than 1,000 targets in more than 350 missions, top US general Dan Caine says. US drones are still over Iran, and the strikes will widen to its military industry. So far there are no US casualties, the White House says\n• Defense Secretary Hegseth: \"Now we negotiate with bombs.\" The US has \"only just begun\"\n• Secretary of State Rubio: Iran rejected diplomacy, now is the time to \"finish the job\"\n• CIA Director Ratcliffe: Iran goes on working on a nuclear weapon, and for two months it has been speeding up the work on chemical warheads\n• Trump: supreme leader Mojtaba Khamenei authorized chemical weapons against US troops. Iran denies that it has such weapons\n\nWhile they spoke, Saudi Arabia confirmed Iranian attacks on the Ras Tanura refinery and the Tanajib gas plant, and Brent oil rose above $100 a barrel.",
-  "tg": true,
-  "x": false,
-  "check": false,
-  "news": {
-   "title": "Trump on Iran: the strikes go on until its \"war machine\" is destroyed. The news conference in short",
-   "content": "• Trump: \"We are not leaving.\" Victory means for him that Iran never has a nuclear weapon. The sanctions will last a long time, and more intelligence documents will be released\n• The plan was to strike more than 1,000 targets in more than 350 missions, top US general Dan Caine says. US drones are still over Iran, and the strikes will widen to its military industry. So far there are no US casualties, the White House says\n• Defense Secretary Hegseth: \"Now we negotiate with bombs.\" The US has \"only just begun\"\n• Secretary of State Rubio: Iran rejected diplomacy, now is the time to \"finish the job\"\n• CIA Director Ratcliffe: Iran goes on working on a nuclear weapon, and for two months it has been speeding up the work on chemical warheads\n• Trump: supreme leader Mojtaba Khamenei authorized chemical weapons against US troops. Iran denies that it has such weapons\n\nWhile they spoke, Saudi Arabia confirmed Iranian attacks on the Ras Tanura refinery and the Tanajib gas plant, and Brent oil rose above $100 a barrel.",
-   "high": false
-  }
  },
  {
   "id": "tank27-page-6",
