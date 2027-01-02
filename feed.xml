@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 04:30:36 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 04:37:55 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 US Central Command says its new strikes on Iran mark a resumption of Operation Epic Fury</title>
+      <link>https://n.instantnews24.net/n/6176</link>
+      <guid isPermaLink="false">instantnews-6176</guid>
+      <pubDate>Sat, 02 Jan 2027 04:37:55 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>US Central Command says its new strikes on Iran mark a resumption of Operation Epic Fury</description>
+    </item>
+    <item>
+      <title>Kuwait says it reserves the right to take all necessary measures to defend its territory</title>
+      <link>https://n.instantnews24.net/n/6175</link>
+      <guid isPermaLink="false">instantnews-6175</guid>
+      <pubDate>Sat, 02 Jan 2027 04:35:39 +0000</pubDate>
+      <category>other</category>
+      <description>Kuwait says it reserves the right to take all necessary measures to defend its territory</description>
+    </item>
     <item>
       <title>The US now tells its citizens not to travel to seven countries in the Middle East</title>
       <link>https://n.instantnews24.net/n/6174</link>
@@ -392,22 +408,6 @@
       <pubDate>Sat, 02 Jan 2027 02:07:12 +0000</pubDate>
       <category>energy</category>
       <description>Trump warned that Iran&#x27;s own energy sites would then be &quot;obliterated&quot;. Brent closed at $90.33 on Thursday, up 7%, before the strikes. Oil futures open on Sunday at 6 PM ET.</description>
-    </item>
-    <item>
-      <title>All Gang of 8 members were notified by Rubio or Ratcliffe before US Iran strikes, official says</title>
-      <link>https://n.instantnews24.net/n/6126</link>
-      <guid isPermaLink="false">instantnews-6126</guid>
-      <pubDate>Sat, 02 Jan 2027 02:06:57 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>All Gang of 8 members were notified by Rubio or Ratcliffe before US Iran strikes, official says</description>
-    </item>
-    <item>
-      <title>🚨 Iranian state TV: Saeed Jalili, Iran&#x27;s former chief nuclear negotiator, was killed in the US-Israeli strikes</title>
-      <link>https://n.instantnews24.net/n/6125</link>
-      <guid isPermaLink="false">instantnews-6125</guid>
-      <pubDate>Sat, 02 Jan 2027 02:00:41 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Jalili represented Supreme Leader Mojtaba Khamenei on Iran&#x27;s Supreme National Security Council. Khamenei was a target of the strikes too, his fate is unknown.</description>
     </item>
   </channel>
 </rss>

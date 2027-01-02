@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 03:49:12 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 04:37:55 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 US Central Command says its new strikes on Iran mark a resumption of Operation Epic Fury</title>
+      <link>https://n.instantnews24.net/n/6176</link>
+      <guid isPermaLink="false">instantnews-6176</guid>
+      <pubDate>Sat, 02 Jan 2027 04:37:55 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>US Central Command says its new strikes on Iran mark a resumption of Operation Epic Fury</description>
+    </item>
     <item>
       <title>🚨 Jordan&#x27;s military says it destroyed 7 ballistic missiles launched from Iran</title>
       <link>https://n.instantnews24.net/n/6167</link>
@@ -240,14 +248,6 @@
       <pubDate>Wed, 30 Dec 2026 05:33:33 +0000</pubDate>
       <category>geopolitics</category>
       <description>Iran says four tankers have hit mines in eastern Hormuz since last night</description>
-    </item>
-    <item>
-      <title>🚨 UK maritime agency: confirmed source says tanker hit by unknown projectile during inbound transit; crew safe</title>
-      <link>https://n.instantnews24.net/n/5851</link>
-      <guid isPermaLink="false">instantnews-5851</guid>
-      <pubDate>Tue, 29 Dec 2026 22:04:13 +0000</pubDate>
-      <category>other</category>
-      <description>UK maritime agency: confirmed source says tanker hit by unknown projectile during inbound transit; crew safe</description>
     </item>
   </channel>
 </rss>
