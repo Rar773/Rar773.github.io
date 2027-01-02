@@ -1,5 +1,12 @@
 [
  {
+  "id": "war-fix-11549",
+  "until": "2027-01-02T14:30:00Z",
+  "edit": 11549,
+  "old": "Israeli PM Eisenkot warns of prolonged war with Iran",
+  "now": "Israeli PM Eisenkot says the military campaign in Iran is focused and limited in scope but could expand"
+ },
+ {
   "id": "war-0102-84",
   "until": "2027-01-02T14:10:00Z",
   "text": "✈️ Qatar Airways cancels all flights to Doha for the rest of Saturday, except those from London Heathrow, Bangkok, Casablanca, Cairo, Istanbul and Paris\n\nCheck-in at Doha's Hamad airport is paused until at least 9 PM local time (1 PM ET).",
