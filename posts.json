@@ -1,5 +1,16 @@
 [
  {
+  "id": "war-0102-114",
+  "until": "2027-01-02T16:40:00Z",
+  "drop": 11649,
+  "words": "report attacking UAE refineries and petrochemicals too"
+ },
+ {
+  "id": "war-0102-115",
+  "until": "2027-01-02T16:40:00Z",
+  "hide": 6506
+ },
+ {
   "id": "war-0102-113",
   "until": "2027-01-02T16:30:00Z",
   "edit": 11647,
@@ -712,41 +723,6 @@
   },
   "unless": [
    "reservists"
-  ]
- },
- {
-  "id": "war-0102-104",
-  "until": "2027-01-02T16:00:00Z",
-  "text": "⚡ Saudi Arabia is assessing the damage at the Ras Tanura refinery and the Tanajib gas plant, the energy ministry says $USO\n\nBoth were attacked on Saturday, an official source in the ministry confirms. Ras Tanura is the largest refinery in the country.",
-  "tg": true,
-  "x": true,
-  "check": false,
-  "news": {
-   "title": "Saudi Arabia is assessing the damage at the Ras Tanura refinery and the Tanajib gas plant, the energy ministry says $USO",
-   "content": "Both were attacked on Saturday, an official source in the ministry confirms. Ras Tanura is the largest refinery in the country.",
-   "high": false
-  },
-  "unless": [
-   "damage",
-   "tanura|tanajib",
-   "assess|energy ministry"
-  ]
- },
- {
-  "id": "war-0102-103",
-  "until": "2027-01-02T16:00:00Z",
-  "text": "⚡ The White House on how long the strikes on Iran will go on: \"As long as it takes\"\n\nPress secretary Mike Waltz has nothing to confirm on the fate of supreme leader Khamenei. He only points out that Israel has confirmed it was aiming at him.",
-  "tg": true,
-  "x": false,
-  "check": false,
-  "news": {
-   "title": "The White House on how long the strikes on Iran will go on: \"As long as it takes\"",
-   "content": "Press secretary Mike Waltz has nothing to confirm on the fate of supreme leader Khamenei. He only points out that Israel has confirmed it was aiming at him.",
-   "high": false
-  },
-  "unless": [
-   "waltz",
-   "as long as it takes|confirm"
   ]
  },
  {
