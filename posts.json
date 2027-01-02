@@ -1,5 +1,20 @@
 [
  {
+  "id": "war-0102-23",
+  "until": "2027-01-02T06:20:00Z",
+  "text": "⚡ Iran began work on a fentanyl weapon only after the February strikes, two people who know US intelligence say\n\nOne says it has not succeeded so far. Trump calls the weapon a reason for the new strikes. Democrat Jim Himes, who saw the intelligence, found no imminent threat.",
+  "reply": "The whole story, in your language: {story}",
+  "news": {
+   "title": "Iran began work on a fentanyl weapon only after the February strikes, two people who know US intelligence say",
+   "content": "One of them says it has not succeeded so far. President Trump names the weapon as a reason for the new strikes and has shown no evidence in public. Jim Himes, a Democrat who saw the intelligence, says he found no sign of an imminent threat from Iran.",
+   "high": false
+  },
+  "unless": [
+   "fentanyl | after",
+   "himes"
+  ]
+ },
+ {
   "id": "war-0102-22",
   "until": "2027-01-02T05:50:00Z",
   "text": "⚡ Cyprus says an air threat set off the alarm near Britain's Akrotiri base; it has ended\n\nPeople in Limassol were told at 6:27 AM local time to stay indoors, and 17 minutes later that it was over. The Interior Ministry has not said where the threat came from.",
@@ -189,23 +204,6 @@
   "unless": [
    "nad al sheba",
    "killed in dubai"
-  ]
- },
- {
-  "id": "war-0102-18",
-  "until": "2027-01-02T05:20:00Z",
-  "text": "⚡ The US now tells its citizens not to travel to seven countries in the Middle East\n\nBahrain, Jordan, Kuwait, Oman, Qatar, Saudi Arabia and the UAE are at the highest warning level. The State Department gives the armed conflict as a reason.",
-  "reply": "The whole story, in your language: {story}",
-  "news": {
-   "title": "The US now tells its citizens not to travel to seven countries in the Middle East",
-   "content": "Bahrain, Jordan, Kuwait, Oman, Qatar, Saudi Arabia and the UAE are at the highest warning level. The State Department gives the armed conflict as a reason.",
-   "high": false
-  },
-  "unless": [
-   "not to travel",
-   "do not travel",
-   "travel warning",
-   "travel advisory"
   ]
  },
  {
