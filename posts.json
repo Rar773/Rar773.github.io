@@ -1,5 +1,22 @@
 [
  {
+  "id": "war-0102-94",
+  "until": "2027-01-02T15:10:00Z",
+  "text": "🚨 HIGH ALERT: Saudi Arabia confirms that Iran has attacked the Ras Tanura refinery, one of the largest oil sites in the world, the defense ministry says $USO",
+  "tg": true,
+  "x": true,
+  "check": false,
+  "news": {
+   "title": "Saudi Arabia confirms that Iran has attacked the Ras Tanura refinery, one of the largest oil sites in the world, the defense ministry says $USO",
+   "content": "Iran's Revolutionary Guard had claimed the attack an hour and a half earlier.",
+   "high": true
+  },
+  "unless": [
+   "ras tanura",
+   "confirm|attacked by iran|ministry"
+  ]
+ },
+ {
   "id": "war-0102-93",
   "until": "2027-01-02T15:10:00Z",
   "text": "🚨 HIGH ALERT: Trump says the US military will continue until it has destroyed Iran's \"war machine\"\n\n\"We are not leaving,\" he tells reporters in Florida, and the US will keep going until all military objectives are met.",
@@ -34,19 +51,6 @@
   "edit": 11581,
   "old": "Trump says Iran has unleashed the Houthis to attack several areas, including vital shipping lanes",
   "now": "Trump lists what he accuses Iran of: it unleashed the Houthis on vital shipping lanes and backed the attack of October 7"
- },
- {
-  "id": "war-0102-90",
-  "until": "2027-01-02T14:50:00Z",
-  "text": "🏛️ Democrats want to file articles of impeachment against President Trump on Sunday over the strikes on Iran and Cuba, Rep. Ro Khanna says\n\nA vote would come only once the party agrees. Incoming Speaker Hakeem Jeffries plans a resolution to limit Trump's war powers.",
-  "tg": true,
-  "x": true,
-  "check": false,
-  "news": {
-   "title": "Democrats want to file articles of impeachment against President Trump on Sunday over the strikes on Iran and Cuba, Rep. Ro Khanna says",
-   "content": "A vote would come only once the party agrees. Incoming House Speaker Hakeem Jeffries plans a binding resolution to limit Trump's war powers against Iran.",
-   "high": false
-  }
  },
  {
   "id": "war-fix-11511b",
