@@ -1,5 +1,13 @@
 [
  {
+  "id": "war-0102-108",
+  "until": "2027-01-02T16:10:00Z",
+  "text": "🚨 HIGH ALERT: Iran's Revolutionary Guards say they have hit 8 ships within an hour: 6 oil tankers and 2 gas carriers\n\nThree tankers were struck in the Gulf of Oman, the other five ships near oil terminals in the Persian Gulf. They had ignored the deadline, the Guards say $USO",
+  "tg": false,
+  "x": true,
+  "check": false
+ },
+ {
   "id": "war-0102-105",
   "until": "2027-01-02T16:10:00Z",
   "text": "⚡ Iran keeps its stock market closed for the rest of the week\n\nTrading in Tehran stays suspended, the country's market regulator says.",
@@ -766,12 +774,5 @@
    "content": "It is the city where Israel aimed at supreme leader Mojtaba Khamenei.",
    "high": false
   }
- },
- {
-  "id": "war-fix-11602",
-  "until": "2027-01-02T15:40:00Z",
-  "edit": 11602,
-  "old": "🚨 HIGH ALERT: Hegseth says Iran's terror began with attacks on the US embassy in Tehran, then on US troops in Lebanon and Iraq",
-  "now": "⚡ Hegseth looks back at past attacks by Iran: on the US embassy in Tehran, then on US troops in Lebanon and Iraq"
  }
 ]
