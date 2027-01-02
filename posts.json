@@ -1,5 +1,21 @@
 [
  {
+  "id": "war-0102-28b",
+  "until": "2027-01-02T06:25:00Z",
+  "text": "⚡ Iraqi air defences are engaging a drone near the US embassy in Baghdad, a security source says",
+  "x": false,
+  "news": {
+   "title": "Iraqi air defences are engaging a drone near the US embassy in Baghdad, a security source says",
+   "content": "A security source told Arab media that Iraqi air defences are engaging a drone near the US embassy in Baghdad. Iranian media had reported new explosions at the embassy a few minutes earlier.",
+   "high": false
+  },
+  "unless": [
+   "drone",
+   "embassy"
+  ],
+  "reply": "The whole story, in your language: {story}"
+ },
+ {
   "id": "war-0102-28",
   "until": "2027-01-02T06:25:00Z",
   "text": "⚡ Iraqi air defences are engaging a drone near the US embassy in Baghdad, a security source says",
