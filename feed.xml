@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 10:32:21 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 10:38:08 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Dozens killed or wounded in strikes on several sites across Iraqi provinces since yesterday, security source says</title>
+      <link>https://n.instantnews24.net/n/6309</link>
+      <guid isPermaLink="false">instantnews-6309</guid>
+      <pubDate>Sat, 02 Jan 2027 10:38:08 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Dozens killed or wounded in strikes on several sites across Iraqi provinces since yesterday, security source says</description>
+    </item>
+    <item>
+      <title>Qatar&#x27;s Transport Ministry calls for temporary suspension of maritime activities until further notice</title>
+      <link>https://n.instantnews24.net/n/6308</link>
+      <guid isPermaLink="false">instantnews-6308</guid>
+      <pubDate>Sat, 02 Jan 2027 10:34:24 +0000</pubDate>
+      <category>other</category>
+      <description>Qatar&#x27;s Transport Ministry calls for temporary suspension of maritime activities until further notice</description>
+    </item>
     <item>
       <title>Iraq&#x27;s Basra Oil Company halts crude pumping via floating loading platforms as precaution</title>
       <link>https://n.instantnews24.net/n/6307</link>
@@ -392,22 +408,6 @@
       <pubDate>Sat, 02 Jan 2027 08:20:55 +0000</pubDate>
       <category>geopolitics</category>
       <description>Two officials had said before that the embassy was hit on Saturday. The Saudi defence ministry reports the two missiles.</description>
-    </item>
-    <item>
-      <title>Iran&#x27;s Revolutionary Guards claim they destroyed Oman&#x27;s Jabal al-Marj radar, satellite communications sites, Ghanam Island radars</title>
-      <link>https://n.instantnews24.net/n/6258</link>
-      <guid isPermaLink="false">instantnews-6258</guid>
-      <pubDate>Sat, 02 Jan 2027 08:16:39 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Iran&#x27;s Revolutionary Guards claim they destroyed Oman&#x27;s Jabal al-Marj radar, satellite communications sites, Ghanam Island radars</description>
-    </item>
-    <item>
-      <title>Several killed and wounded as Iraq&#x27;s Karbala province is hit by second attack</title>
-      <link>https://n.instantnews24.net/n/6257</link>
-      <guid isPermaLink="false">instantnews-6257</guid>
-      <pubDate>Sat, 02 Jan 2027 08:13:01 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Several killed and wounded as Iraq&#x27;s Karbala province is hit by second attack</description>
     </item>
   </channel>
 </rss>
