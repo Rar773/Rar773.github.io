@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 08:37:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 08:46:35 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Qatar&#x27;s Interior Ministry says the security threat level is high and orders everyone to stay somewhere safe</title>
+      <link>https://n.instantnews24.net/n/6272</link>
+      <guid isPermaLink="false">instantnews-6272</guid>
+      <pubDate>Sat, 02 Jan 2027 08:46:35 +0000</pubDate>
+      <category>other</category>
+      <description>Qatar&#x27;s Interior Ministry says the security threat level is high and orders everyone to stay somewhere safe</description>
+    </item>
+    <item>
+      <title>Saudi civil defense says the danger to Dammam and Khobar has passed</title>
+      <link>https://n.instantnews24.net/n/6271</link>
+      <guid isPermaLink="false">instantnews-6271</guid>
+      <pubDate>Sat, 02 Jan 2027 08:39:55 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Saudi civil defense says the danger to Dammam and Khobar has passed</description>
+    </item>
+    <item>
+      <title>Trump shares a map of the night&#x27;s strikes: explosions in 159 places across 27 of Iran&#x27;s 31 provinces</title>
+      <link>https://n.instantnews24.net/n/6270</link>
+      <guid isPermaLink="false">instantnews-6270</guid>
+      <pubDate>Sat, 02 Jan 2027 08:37:41 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>It is not an official map. Most places on it are marked as single reports that were not checked.</description>
+    </item>
     <item>
       <title>Saudi Arabia warns of danger in Khobar and Dammam, next to the home of the oil giant Saudi Aramco</title>
       <link>https://n.instantnews24.net/n/6268</link>
@@ -385,30 +409,6 @@ Concerns have also grown after Iran&#x27;s Islamic Revolutionary Guard Corps war
       <pubDate>Sat, 02 Jan 2027 06:49:53 +0000</pubDate>
       <category>geopolitics</category>
       <description>Two fell into the sea, a US aircraft shot down the third. It is not clear that Cyprus was the target. The island&#x27;s interior ministry had spoken of an air threat.</description>
-    </item>
-    <item>
-      <title>Qatar says a drone targeted a facility in Wadi Aba al-Salil area, with no injuries</title>
-      <link>https://n.instantnews24.net/n/6219</link>
-      <guid isPermaLink="false">instantnews-6219</guid>
-      <pubDate>Sat, 02 Jan 2027 06:48:48 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Qatar says a drone targeted a facility in Wadi Aba al-Salil area, with no injuries</description>
-    </item>
-    <item>
-      <title>Saudi Arabia warns of potential danger in Abqaiq</title>
-      <link>https://n.instantnews24.net/n/6218</link>
-      <guid isPermaLink="false">instantnews-6218</guid>
-      <pubDate>Sat, 02 Jan 2027 06:45:31 +0000</pubDate>
-      <category>other</category>
-      <description>Saudi Arabia warns of potential danger in Abqaiq</description>
-    </item>
-    <item>
-      <title>Iran&#x27;s Revolutionary Guards claim strikes on US Fifth Fleet infrastructure in Bahrain and radar sites in Oman</title>
-      <link>https://n.instantnews24.net/n/6217</link>
-      <guid isPermaLink="false">instantnews-6217</guid>
-      <pubDate>Sat, 02 Jan 2027 06:41:36 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Iran&#x27;s Revolutionary Guards claim strikes on US Fifth Fleet infrastructure in Bahrain and radar sites in Oman</description>
     </item>
   </channel>
 </rss>
