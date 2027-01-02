@@ -1,5 +1,59 @@
 [
  {
+  "id": "war-0102-25",
+  "until": "2027-01-02T06:20:00Z",
+  "text": "🛢️ Oil rises above $88 in weekend trading, 9% more than at Thursday's close\n\nThe most likely reason is Iran's threat to strike every Gulf terminal that still loads tankers after 8:30 AM ET today. Before the threat US oil stood at $86.5, before the strikes at $84.\n\nWall Street is closed until Monday. These prices come from an exchange that trades all weekend.\n\n$USO $BTC",
+  "card": {
+   "tag": "Oil",
+   "foot": "Weekend prices on Hyperliquid, 12:48 AM ET on Saturday",
+   "title": "Oil climbs after the tanker ban",
+   "box": "Since the US close on Thursday",
+   "rows": [
+    [
+     "US oil",
+     "+9.4%",
+     1,
+     true
+    ],
+    [
+     "Brent",
+     "+7.7%",
+     0.82,
+     false
+    ],
+    [
+     "Bitcoin",
+     "−5.2%",
+     0.55,
+     false
+    ],
+    [
+     "Nasdaq 100",
+     "−1.7%",
+     0.18,
+     false
+    ]
+   ],
+   "side": {
+    "title": "US oil",
+    "big": "$88.2",
+    "tone": "up",
+    "sub": "$80.6 on Thursday"
+   }
+  },
+  "reply": "How much oil is at stake in the ban: https://instantnews24.net/articles/iran-bans-tankers-from-every-gulf-oil-terminal-how-much-oil-is-at-78.html",
+  "news": {
+   "title": "Oil rises above $88 in weekend trading, 9% more than at Thursday's close $USO",
+   "content": "The most likely reason is Iran's threat to strike every Gulf terminal that still loads tankers after 8:30 AM ET today. Before the threat US oil stood at $86.5, before the strikes at $84. Brent is at $97.",
+   "high": false
+  },
+  "unless": [
+   "oil | 88",
+   "oil jumps",
+   "oil rises"
+  ]
+ },
+ {
   "id": "war-0102-24",
   "until": "2027-01-02T06:25:00Z",
   "text": "⚡ New explosions over Erbil in northern Iraq, its airport is reportedly hit by Iranian projectiles\n\nIraq has closed its airspace since the strikes on Iran began. Militias close to Iran say they lost 10 men in attacks on their bases in Iraq.",
