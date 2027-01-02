@@ -1,5 +1,18 @@
 [
  {
+  "id": "war-0102-102",
+  "until": "2027-01-02T16:10:00Z",
+  "text": "🚨 Trump on Iran: the strikes go on until its \"war machine\" is destroyed. The news conference in short\n\n• Trump: \"We are not leaving.\" Victory means for him that Iran never has a nuclear weapon. The sanctions will last a long time, and more intelligence documents will be released\n• The plan was to strike more than 1,000 targets in more than 350 missions, top US general Dan Caine says. US drones are still over Iran, and the strikes will widen to its military industry. So far there are no US casualties, the White House says\n• Defense Secretary Hegseth: \"Now we negotiate with bombs.\" The US has \"only just begun\"\n• Secretary of State Rubio: Iran rejected diplomacy, now is the time to \"finish the job\"\n• CIA Director Ratcliffe: Iran goes on working on a nuclear weapon, and for two months it has been speeding up the work on chemical warheads\n• Trump: supreme leader Mojtaba Khamenei authorized chemical weapons against US troops. Iran denies that it has such weapons\n\nWhile they spoke, Saudi Arabia confirmed Iranian attacks on the Ras Tanura refinery and the Tanajib gas plant, and Brent oil rose above $100 a barrel.",
+  "tg": true,
+  "x": false,
+  "check": false,
+  "news": {
+   "title": "Trump on Iran: the strikes go on until its \"war machine\" is destroyed. The news conference in short",
+   "content": "• Trump: \"We are not leaving.\" Victory means for him that Iran never has a nuclear weapon. The sanctions will last a long time, and more intelligence documents will be released\n• The plan was to strike more than 1,000 targets in more than 350 missions, top US general Dan Caine says. US drones are still over Iran, and the strikes will widen to its military industry. So far there are no US casualties, the White House says\n• Defense Secretary Hegseth: \"Now we negotiate with bombs.\" The US has \"only just begun\"\n• Secretary of State Rubio: Iran rejected diplomacy, now is the time to \"finish the job\"\n• CIA Director Ratcliffe: Iran goes on working on a nuclear weapon, and for two months it has been speeding up the work on chemical warheads\n• Trump: supreme leader Mojtaba Khamenei authorized chemical weapons against US troops. Iran denies that it has such weapons\n\nWhile they spoke, Saudi Arabia confirmed Iranian attacks on the Ras Tanura refinery and the Tanajib gas plant, and Brent oil rose above $100 a barrel.",
+   "high": false
+  }
+ },
+ {
   "id": "war-0102-100",
   "until": "2027-01-02T15:50:00Z",
   "text": "⚡ Air defenses intercept an attack over Dubai: loud sounds were heard in several parts of the city, UAE authorities say",
@@ -686,19 +699,5 @@
   "edit": 11602,
   "old": "🚨 HIGH ALERT: Hegseth says Iran's terror began with attacks on the US embassy in Tehran, then on US troops in Lebanon and Iraq",
   "now": "⚡ Hegseth looks back at past attacks by Iran: on the US embassy in Tehran, then on US troops in Lebanon and Iraq"
- },
- {
-  "id": "war-fix-11581",
-  "until": "2027-01-02T15:30:00Z",
-  "edit": 11581,
-  "old": "Trump says Iran has unleashed the Houthis to attack several areas, including vital shipping lanes",
-  "now": "Trump lists what he accuses Iran of: it unleashed the Houthis on vital shipping lanes and backed the attack of October 7"
- },
- {
-  "id": "war-fix-11511b",
-  "until": "2027-01-02T15:30:00Z",
-  "edit": 11511,
-  "old": "US-Israeli attack reportedly targets Shalamcheh border crossing between Iran's Khuzestan and Iraq's Basra",
-  "now": "Iran denies reports that the Shalamcheh border crossing between Khuzestan and Iraq's Basra was attacked"
  }
 ]
