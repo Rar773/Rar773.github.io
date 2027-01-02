@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 05:14:41 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 05:23:04 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>US-Israeli attacks on Iran&#x27;s Fars province killed 13, injured more than 20 so far, deputy governor says</title>
+      <link>https://n.instantnews24.net/n/6189</link>
+      <guid isPermaLink="false">instantnews-6189</guid>
+      <pubDate>Sat, 02 Jan 2027 05:23:04 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>US-Israeli attacks on Iran&#x27;s Fars province killed 13, injured more than 20 so far, deputy governor says</description>
+    </item>
+    <item>
+      <title>Iran began work on a fentanyl weapon only after the February strikes, two people who know US intelligence say</title>
+      <link>https://n.instantnews24.net/n/6188</link>
+      <guid isPermaLink="false">instantnews-6188</guid>
+      <pubDate>Sat, 02 Jan 2027 05:21:41 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>One of them says it has not succeeded so far. President Trump names the weapon as a reason for the new strikes and has shown no evidence in public. Jim Himes, a Democrat who saw the intelligence, says he found no sign of an imminent threat from Iran.</description>
+    </item>
+    <item>
+      <title>Iran&#x27;s army claims mass drone attack on radars and facilities at UAE&#x27;s Al Minhad base</title>
+      <link>https://n.instantnews24.net/n/6187</link>
+      <guid isPermaLink="false">instantnews-6187</guid>
+      <pubDate>Sat, 02 Jan 2027 05:18:17 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Iran&#x27;s army claims mass drone attack on radars and facilities at UAE&#x27;s Al Minhad base</description>
+    </item>
     <item>
       <title>Cyprus says an air threat set off the alarm near Britain&#x27;s Akrotiri base; it has ended</title>
       <link>https://n.instantnews24.net/n/6186</link>
@@ -384,30 +408,6 @@
       <pubDate>Sat, 02 Jan 2027 02:51:55 +0000</pubDate>
       <category>geopolitics</category>
       <description>Qatar is one of the world&#x27;s largest exporters of liquefied gas and hosts the biggest US air base in the region.</description>
-    </item>
-    <item>
-      <title>🚨 Trump puts the chance that Iran&#x27;s supreme leader was killed at &quot;50-50, maybe 70-30&quot;</title>
-      <link>https://n.instantnews24.net/n/6138</link>
-      <guid isPermaLink="false">instantnews-6138</guid>
-      <pubDate>Sat, 02 Jan 2027 02:48:36 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>In an interview he also says the strikes have &quot;no time limit&quot; and that he is not looking for a deal with Iran.</description>
-    </item>
-    <item>
-      <title>Emirates temporarily halts check-in for flights leaving Dubai</title>
-      <link>https://n.instantnews24.net/n/6137</link>
-      <guid isPermaLink="false">instantnews-6137</guid>
-      <pubDate>Sat, 02 Jan 2027 02:39:30 +0000</pubDate>
-      <category>other</category>
-      <description>Emirates temporarily halts check-in for flights leaving Dubai</description>
-    </item>
-    <item>
-      <title>Four people were killed in US-Israeli attacks on Bandar Abbas in southern Iran</title>
-      <link>https://n.instantnews24.net/n/6136</link>
-      <guid isPermaLink="false">instantnews-6136</guid>
-      <pubDate>Sat, 02 Jan 2027 02:27:14 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Four people were killed in US-Israeli attacks on Bandar Abbas in southern Iran</description>
     </item>
   </channel>
 </rss>
