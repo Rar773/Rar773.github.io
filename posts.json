@@ -1,5 +1,10 @@
 [
  {
+  "id": "hide-0102c-6269",
+  "until": "2027-01-02T10:30:00Z",
+  "hide": 6269
+ },
+ {
   "id": "war-0102-41",
   "until": "2027-01-02T09:30:00Z",
   "x": false,
@@ -390,13 +395,6 @@
   "text": "🚨 HIGH ALERT: US and Israeli projectiles hit Iran's petrochemical complex in Shazand, an Iranian official says $USO\n\nTrump warned this morning that the US will obliterate Iran's infrastructure if Tehran attacks energy sites in the region.",
   "tg": false,
   "reply": "The whole story, in your language: https://n.instantnews24.net/n/6255"
- },
- {
-  "id": "war-0102-33",
-  "until": "2027-01-02T08:40:00Z",
-  "text": "🚨 HIGH ALERT: The US embassy in Riyadh, the capital of Saudi Arabia, was hit this morning, two officials say\n\nIran has fired missiles at Saudi Arabia several times since the new US and Israeli strikes began.",
-  "tg": false,
-  "reply": "The whole story, in your language: https://n.instantnews24.net/n/6254"
  },
  {
   "id": "article-79-right-1",
