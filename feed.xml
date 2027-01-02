@@ -6,9 +6,49 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 09:39:27 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 09:49:13 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Trump says he wants &quot;victory,&quot; not a deal, after strikes aimed at Iran&#x27;s leadership</title>
+      <link>https://n.instantnews24.net/n/6291</link>
+      <guid isPermaLink="false">instantnews-6291</guid>
+      <pubDate>Sat, 02 Jan 2027 09:49:13 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Trump says he wants &quot;victory,&quot; not a deal, after strikes aimed at Iran&#x27;s leadership</description>
+    </item>
+    <item>
+      <title>Lufthansa suspends flights to Tel Aviv, Beirut, Dubai and Amman</title>
+      <link>https://n.instantnews24.net/n/6290</link>
+      <guid isPermaLink="false">instantnews-6290</guid>
+      <pubDate>Sat, 02 Jan 2027 09:46:22 +0000</pubDate>
+      <category>other</category>
+      <description>Lufthansa suspends flights to Tel Aviv, Beirut, Dubai and Amman</description>
+    </item>
+    <item>
+      <title>Lufthansa halts flights to Erbil and Baghdad too</title>
+      <link>https://n.instantnews24.net/n/6289</link>
+      <guid isPermaLink="false">instantnews-6289</guid>
+      <pubDate>Sat, 02 Jan 2027 09:46:18 +0000</pubDate>
+      <category>other</category>
+      <description>Lufthansa halts flights to Erbil and Baghdad too</description>
+    </item>
+    <item>
+      <title>Qatar&#x27;s Interior Ministry says a drone targeted a building in Education City, with no injuries reported</title>
+      <link>https://n.instantnews24.net/n/6288</link>
+      <guid isPermaLink="false">instantnews-6288</guid>
+      <pubDate>Sat, 02 Jan 2027 09:45:42 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Qatar&#x27;s Interior Ministry says a drone targeted a building in Education City, with no injuries reported</description>
+    </item>
+    <item>
+      <title>UAE&#x27;s Dana Gas has stopped its gas output in Iraqi Kurdistan since the war on Iran resumed, the region&#x27;s electricity ministry says</title>
+      <link>https://n.instantnews24.net/n/6287</link>
+      <guid isPermaLink="false">instantnews-6287</guid>
+      <pubDate>Sat, 02 Jan 2027 09:43:05 +0000</pubDate>
+      <category>energy</category>
+      <description>UAE&#x27;s Dana Gas has stopped its gas output in Iraqi Kurdistan since the war on Iran resumed, the region&#x27;s electricity ministry says</description>
+    </item>
     <item>
       <title>On Iran&#x27;s attack, UAE Foreign Ministry says it will not hesitate to protect security and sovereignty</title>
       <link>https://n.instantnews24.net/n/6286</link>
@@ -369,46 +409,6 @@ Concerns have also grown after Iran&#x27;s Islamic Revolutionary Guard Corps war
       <pubDate>Sat, 02 Jan 2027 07:51:29 +0000</pubDate>
       <category>geopolitics</category>
       <description>Riyadh danger is over, Saudi civil defence says</description>
-    </item>
-    <item>
-      <title>Iran&#x27;s nuclear regulator reports no rise in off-site radiation after the Fordow attack, IAEA says</title>
-      <link>https://n.instantnews24.net/n/6240</link>
-      <guid isPermaLink="false">instantnews-6240</guid>
-      <pubDate>Sat, 02 Jan 2027 07:46:49 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Iran&#x27;s nuclear regulator reports no rise in off-site radiation after the Fordow attack, IAEA says</description>
-    </item>
-    <item>
-      <title>🚨 Iran&#x27;s nuclear regulator INRA told the IAEA aerial and missile attacks hit Fordow early Saturday local time</title>
-      <link>https://n.instantnews24.net/n/6239</link>
-      <guid isPermaLink="false">instantnews-6239</guid>
-      <pubDate>Sat, 02 Jan 2027 07:45:27 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Iran&#x27;s nuclear regulator INRA told the IAEA aerial and missile attacks hit Fordow early Saturday local time</description>
-    </item>
-    <item>
-      <title>Iran Civil Aviation Organization keeps its airspace closed until noon Sunday, citing continuing attacks and the need to ensure flight safety</title>
-      <link>https://n.instantnews24.net/n/6238</link>
-      <guid isPermaLink="false">instantnews-6238</guid>
-      <pubDate>Sat, 02 Jan 2027 07:42:46 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Iran Civil Aviation Organization keeps its airspace closed until noon Sunday, citing continuing attacks and the need to ensure flight safety</description>
-    </item>
-    <item>
-      <title>Multiple explosions reported in Saudi capital Riyadh</title>
-      <link>https://n.instantnews24.net/n/6237</link>
-      <guid isPermaLink="false">instantnews-6237</guid>
-      <pubDate>Sat, 02 Jan 2027 07:40:44 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Multiple explosions reported in Saudi capital Riyadh</description>
-    </item>
-    <item>
-      <title>Saudi Arabia warns of possible danger in al Kharj</title>
-      <link>https://n.instantnews24.net/n/6236</link>
-      <guid isPermaLink="false">instantnews-6236</guid>
-      <pubDate>Sat, 02 Jan 2027 07:38:43 +0000</pubDate>
-      <category>other</category>
-      <description>Saudi Arabia warns of possible danger in al Kharj</description>
     </item>
   </channel>
 </rss>
