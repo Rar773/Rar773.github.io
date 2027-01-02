@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 12:28:25 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 12:44:17 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Israel&#x27;s national security spokesman says its army is bombing Iranian nuclear sites right now</title>
+      <link>https://n.instantnews24.net/n/6363</link>
+      <guid isPermaLink="false">instantnews-6363</guid>
+      <pubDate>Sat, 02 Jan 2027 12:44:17 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Israel&#x27;s national security spokesman says its army is bombing Iranian nuclear sites right now</description>
+    </item>
     <item>
       <title>🚨 Israeli security official reportedly says opening attack dealt major blow to Natanz and Fordow facilities</title>
       <link>https://n.instantnews24.net/n/6356</link>
@@ -241,14 +249,6 @@ The security cabinet agreed on operational and diplomatic measures and discussed
       <pubDate>Sat, 02 Jan 2027 04:57:44 +0000</pubDate>
       <category>geopolitics</category>
       <description>Ballistic missiles were likely used.</description>
-    </item>
-    <item>
-      <title>One person was killed in Dubai when debris from an air defence interception fell on a building</title>
-      <link>https://n.instantnews24.net/n/6178</link>
-      <guid isPermaLink="false">instantnews-6178</guid>
-      <pubDate>Sat, 02 Jan 2027 04:56:20 +0000</pubDate>
-      <category>other</category>
-      <description>Two people were injured, the Dubai Media Office says. It happened in the Nad Al Sheba area.</description>
     </item>
   </channel>
 </rss>
