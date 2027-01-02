@@ -1,5 +1,27 @@
 [
  {
+  "id": "war-0102-39",
+  "until": "2027-01-02T08:55:00Z",
+  "text": "⚡ Saudi Arabia warns of danger in Khobar and Dammam. Right beside them is Dhahran, the home of the oil giant Saudi Aramco $USO",
+  "reply": "Why it matters, in your language: {story}",
+  "news": {
+   "title": "Saudi Arabia warns of danger in Khobar and Dammam, next to the home of the oil giant Saudi Aramco $USO",
+   "content": "The warning comes from the Saudi civil defense. Aramco has its headquarters in Dhahran, right beside the two cities.",
+   "high": false
+  },
+  "unless": [
+   "khobar"
+  ]
+ },
+ {
+  "id": "war-0102-40",
+  "until": "2027-01-02T09:10:00Z",
+  "tg": false,
+  "text": "⚡ Oman's port of Sohar tells ships to leave for international waters, sources say\n\nIran has threatened to strike every oil terminal in the region that still serves tankers after 8:30 AM ET today $USO",
+  "check": false,
+  "reply": "What it means, in your language: https://n.instantnews24.net/n/6267"
+ },
+ {
   "id": "war-0102-38",
   "until": "2027-01-02T09:10:00Z",
   "tg": false,
