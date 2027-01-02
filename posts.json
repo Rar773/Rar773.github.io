@@ -1,5 +1,44 @@
 [
  {
+  "id": "tank27-post-1",
+  "until": "2027-01-02T07:30:00Z",
+  "wait": "tank27",
+  "text": "🛢️ How much oil is at stake in Iran's ban on tankers\n\nFrom 8:30 AM ET today Iran's Revolutionary Guard calls every Gulf terminal that still loads tankers a target. Gulf states export about 22 million barrels a day. About 10 million of them are seen passing the Strait of Hormuz.\n\nThe Guard made a similar threat in July, and the oil kept moving.\n\n$USO",
+  "card": {
+   "tag": "Oil",
+   "foot": "Goldman Sachs estimates, middle of December",
+   "title": "How much oil leaves the Gulf every day",
+   "box": "Million barrels a day",
+   "rows": [
+    [
+     "All Gulf exports",
+     "22",
+     1,
+     true
+    ],
+    [
+     "Hormuz, usual",
+     "20",
+     0.91,
+     false
+    ],
+    [
+     "Hormuz, tracked",
+     "10",
+     0.455,
+     false
+    ]
+   ],
+   "side": {
+    "title": "US oil this weekend",
+    "big": "$86.8",
+    "tone": "up",
+    "sub": "+7.7% since Thursday"
+   }
+  },
+  "reply": "What the ban covers, why oil kept moving so far and what comes next: {url}"
+ },
+ {
   "id": "tank27-page-1",
   "until": "2027-01-02T07:30:00Z",
   "page": "tank27",
