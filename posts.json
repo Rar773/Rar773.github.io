@@ -1,5 +1,20 @@
 [
  {
+  "id": "war-0102-21",
+  "until": "2027-01-02T05:50:00Z",
+  "text": "⚡ Cyprus says an air threat set off the alarm near Britain's Akrotiri base; it has ended\n\nPeople in Limassol were told at 6:27 AM local time to stay indoors and away from windows, and 17 minutes later that the incident was over. The Interior Ministry has not said where the threat came from.",
+  "reply": "The whole story, in your language: {story}",
+  "news": {
+   "title": "Cyprus says an air threat set off the alarm near Britain's Akrotiri base; it has ended",
+   "content": "People in Limassol were told at 6:27 AM local time to stay indoors and away from windows, and 17 minutes later that the incident was over. The Interior Ministry has not said where the threat came from.",
+   "high": false
+  },
+  "unless": [
+   "cyprus | all-clear",
+   "limassol"
+  ]
+ },
+ {
   "id": "tank27-post-1",
   "until": "2027-01-02T07:30:00Z",
   "wait": "tank27",
@@ -176,21 +191,6 @@
    "do not travel",
    "travel warning",
    "travel advisory"
-  ]
- },
- {
-  "id": "war-0102-16",
-  "until": "2027-01-02T05:10:00Z",
-  "text": "⚡ Trump says Iran planned to spray fentanyl over large cities, and names it as a reason for the new strikes\n\nHe also accuses Iran of plotting to kill US officials. A week ago Israel's prime minister called the danger from Iran's chemical weapons \"neither direct nor immediate\".",
-  "reply": "The whole story, in your language: {story}",
-  "news": {
-   "title": "Trump says Iran planned to spray fentanyl over large cities, and names it as a reason for the new strikes",
-   "content": "He also accuses Iran of plotting to kill US officials. A week ago Israel's prime minister called the danger from Iran's chemical weapons \"neither direct nor immediate\". Trump also speaks of a new push for a nuclear weapon.",
-   "high": false
-  },
-  "unless": [
-   "fentanyl",
-   "chemical weapons"
   ]
  },
  {
