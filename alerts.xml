@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 14:04:05 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 14:13:49 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Airstrikes on 28 Iranian provinces have killed 161 and wounded 765, Iran&#x27;s ISNA reports</title>
+      <link>https://n.instantnews24.net/n/6424</link>
+      <guid isPermaLink="false">instantnews-6424</guid>
+      <pubDate>Sat, 02 Jan 2027 14:13:49 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Airstrikes on 28 Iranian provinces have killed 161 and wounded 765, Iran&#x27;s ISNA reports</description>
+    </item>
     <item>
       <title>🚨 Iran&#x27;s Foreign Minister Araghchi reports assassination of security council member Saeed Jalili and Ali Bagheri Kani</title>
       <link>https://n.instantnews24.net/n/6419</link>
@@ -241,14 +249,6 @@ The security cabinet agreed on operational and diplomatic measures and discussed
       <pubDate>Sat, 02 Jan 2027 11:09:56 +0000</pubDate>
       <category>geopolitics</category>
       <description>Iran told the IAEA its Isfahan nuclear complex was also hit by aerial and missile attacks early today</description>
-    </item>
-    <item>
-      <title>🚨 Kuwait says it detected Iranian drones, as well as ballistic missiles, within its airspace</title>
-      <link>https://n.instantnews24.net/n/6320</link>
-      <guid isPermaLink="false">instantnews-6320</guid>
-      <pubDate>Sat, 02 Jan 2027 11:08:05 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Kuwait says it detected Iranian drones, as well as ballistic missiles, within its airspace</description>
     </item>
   </channel>
 </rss>
