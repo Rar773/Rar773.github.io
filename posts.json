@@ -1,5 +1,22 @@
 [
  {
+  "id": "war-0102-111",
+  "until": "2027-01-02T16:20:00Z",
+  "text": "🚨 New Iranian attacks across the Gulf region\n\n• Sirens in Bahrain: the interior ministry tells everyone to go to the nearest safe place\n• Explosions reported in Muscat, the capital of Oman\n• Air defenses reported at work over Erbil in northern Iraq",
+  "tg": true,
+  "x": true,
+  "check": false,
+  "news": {
+   "title": "Sirens sound in Bahrain again: the interior ministry tells everyone to go to the nearest safe place",
+   "content": "Air defenses are also reported at work over Erbil in northern Iraq, and explosions in Muscat, the capital of Oman.",
+   "high": false
+  },
+  "unless": [
+   "bahrain",
+   "siren|danger"
+  ]
+ },
+ {
   "id": "war-0102-109",
   "until": "2027-01-02T16:30:00Z",
   "drop": 11638,
