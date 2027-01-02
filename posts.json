@@ -1,5 +1,60 @@
 [
  {
+  "id": "war-0102-14",
+  "until": "2027-01-02T04:25:00Z",
+  "text": "🛢️ Oil is up 6.8% while Wall Street is closed\n\nSome prices trade all weekend on Hyperliquid. This is how far they have moved since the US close on Thursday:\n\n🟢 US oil: $86.1, +6.8%\n🟢 Brent: $95.1, +5.5%\n🔴 Bitcoin: $47,309, −4.0%\n🔴 Ether: $1,545, −2.7%\n🔴 Nasdaq 100: −1.3%\n🔴 S&P 500: −0.9%\n🔴 Gold: −0.5%\n\nAbout a third of the move in oil came after the first strikes on Iran tonight, the rest before them. Weekend trading is thin, so the real test comes on Sunday at 6 PM ET, when the futures open.\n\n$USO $SPY $QQQ $BTC $ETH",
+  "card": {
+   "tag": "Weekend markets",
+   "foot": "Prices on Hyperliquid on Jan 1 at 10:45 PM ET, thin weekend trading",
+   "title": "Oil jumps while Wall Street is closed",
+   "box": "Since the US close on Thursday",
+   "rows": [
+    [
+     "US oil",
+     "+6.8%",
+     1,
+     true
+    ],
+    [
+     "Bitcoin",
+     "−4.0%",
+     0.59,
+     false
+    ],
+    [
+     "Ether",
+     "−2.7%",
+     0.4,
+     false
+    ],
+    [
+     "Nasdaq 100",
+     "−1.3%",
+     0.19,
+     false
+    ],
+    [
+     "S&P 500",
+     "−0.9%",
+     0.13,
+     false
+    ]
+   ],
+   "side": {
+    "title": "US oil",
+    "big": "$86.1",
+    "tone": "up",
+    "sub": "from $80.6 at the close on Thursday"
+   }
+  },
+  "reply": "The whole story of the night, in your language: https://n.instantnews24.net/n/6124",
+  "news": {
+   "title": "Oil is up 6.8% while Wall Street is closed, Bitcoin is down 4% $USO $BTC",
+   "content": "Some prices trade all weekend on Hyperliquid. Since the US close on Thursday US oil is at $86.1 (+6.8%), Brent at $95.1 (+5.5%), the Nasdaq 100 is down 1.3%, the S&P 500 down 0.9% and gold down 0.5%. Weekend trading is thin; the futures open on Sunday at 6 PM ET.",
+   "high": false
+  }
+ },
+ {
   "id": "war-0102-13",
   "until": "2027-01-02T04:05:00Z",
   "text": "⚡ Iran's former chief nuclear negotiator Ali Bagheri Kani was killed in the strikes, Iranian media report\n\nHe was the deputy head of Iran's top security council. Saeed Jalili, another former negotiator, was killed too.",
@@ -70,20 +125,6 @@
    "Udeid|Minhad|bases",
    "Guard|IRGC|Iran",
    "Qatar|UAE"
-  ],
-  "reply": "All our headlines on this story, in your language: {story}"
- },
- {
-  "id": "war-0102-7",
-  "until": "2027-01-02T03:40:00Z",
-  "text": "🚨 HIGH ALERT: Israel told the US it has \"strong indications\" that Iran's supreme leader was in the compound it hit\n\nIt is still checking whether Mojtaba Khamenei was killed. The strike was on the city of Mashhad.",
-  "news": {
-   "title": "Israel told the US it has \"strong indications\" that Iran's supreme leader was in the compound it hit",
-   "content": "It is still checking whether Mojtaba Khamenei was killed. The strike was on the city of Mashhad.",
-   "high": true
-  },
-  "unless": [
-   "strong indications|in the building|in the compound"
   ],
   "reply": "All our headlines on this story, in your language: {story}"
  },
