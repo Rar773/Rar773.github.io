@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 05:23:04 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 05:46:10 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>New explosions over Erbil in northern Iraq, its airport is reportedly hit by Iranian projectiles</title>
+      <link>https://n.instantnews24.net/n/6190</link>
+      <guid isPermaLink="false">instantnews-6190</guid>
+      <pubDate>Sat, 02 Jan 2027 05:46:10 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Iraq has closed its airspace since the strikes on Iran began. Militias close to Iran say they lost 10 men in attacks on their bases in Iraq.</description>
+    </item>
     <item>
       <title>US-Israeli attacks on Iran&#x27;s Fars province killed 13, injured more than 20 so far, deputy governor says</title>
       <link>https://n.instantnews24.net/n/6189</link>
@@ -400,14 +408,6 @@
       <pubDate>Sat, 02 Jan 2027 02:54:30 +0000</pubDate>
       <category>geopolitics</category>
       <description>US Embassy in Bahrain orders all personnel to shelter in place amid Iran conflict</description>
-    </item>
-    <item>
-      <title>🚨 Qatar&#x27;s Defence Ministry says it is intercepting air attacks right now</title>
-      <link>https://n.instantnews24.net/n/6139</link>
-      <guid isPermaLink="false">instantnews-6139</guid>
-      <pubDate>Sat, 02 Jan 2027 02:51:55 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Qatar is one of the world&#x27;s largest exporters of liquefied gas and hosts the biggest US air base in the region.</description>
     </item>
   </channel>
 </rss>
