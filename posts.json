@@ -1,5 +1,13 @@
 [
  {
+  "id": "war-0102-95",
+  "until": "2027-01-02T15:25:00Z",
+  "text": "🚨 Hegseth on Iran: \"We negotiate with bombs now\"\n\nThe US will end this war \"by finishing it through victory,\" he says. The new strikes use twice the air and sea power of the first ones in February, and the aims are shared with Israel.",
+  "tg": false,
+  "x": true,
+  "check": false
+ },
+ {
   "id": "war-fix-11602",
   "until": "2027-01-02T15:40:00Z",
   "edit": 11602,
@@ -35,14 +43,6 @@
    "content": "\"We are not leaving,\" he tells reporters in Florida, and the US will keep going until all military objectives are met.",
    "high": true
   }
- },
- {
-  "id": "war-0102-92",
-  "until": "2027-01-02T15:05:00Z",
-  "text": "🚨 HIGH ALERT: Trump says Iran's leadership has authorized the use of chemical and biological weapons against US forces and bases in the Middle East\n\nHe is speaking to reporters in Florida right now. Iran denies that it has such weapons.",
-  "tg": false,
-  "x": true,
-  "check": false
  },
  {
   "id": "war-fix-11581",
