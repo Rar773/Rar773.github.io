@@ -1,5 +1,18 @@
 [
  {
+  "id": "war-0102-82",
+  "until": "2027-01-02T14:10:00Z",
+  "text": "⚡ Israel's Prime Minister Gadi Eisenkot on the war with Iran: \"This is only the beginning\"\n\nHe calls the first 12 to 14 hours very successful. The main goal is to strike Iran's nuclear capabilities, he says. His cabinet approved the joint operation with the US on Thursday night.",
+  "tg": true,
+  "x": true,
+  "check": false,
+  "news": {
+   "title": "Israel's Prime Minister Gadi Eisenkot on the war with Iran: \"This is only the beginning\"",
+   "content": "He calls the first 12 to 14 hours very successful. The main goal is to strike Iran's nuclear capabilities, he says, and his cabinet approved the joint operation with the US on Thursday night.",
+   "high": false
+  }
+ },
+ {
   "id": "war-0102-81",
   "until": "2027-01-02T13:55:00Z",
   "text": "🚨 HIGH ALERT: Iran's foreign minister Abbas Araghchi says the Strait of Hormuz is now closed\n\nAbout a fifth of the world's oil normally passes through it. Iraq has already halted all oil exports from its southern terminals, and US oil is 13% above Thursday's close $USO",
