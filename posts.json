@@ -1,5 +1,57 @@
 [
  {
+  "id": "war-0102-105",
+  "until": "2027-01-02T16:10:00Z",
+  "text": "⚡ Iran keeps its stock market closed for the rest of the week\n\nTrading in Tehran stays suspended, the country's market regulator says.",
+  "tg": true,
+  "x": false,
+  "check": false,
+  "news": {
+   "title": "Iran keeps its stock market closed for the rest of the week",
+   "content": "Trading in Tehran stays suspended, the country's market regulator says.",
+   "high": false
+  },
+  "unless": [
+   "stock",
+   "tehran|iran",
+   "closed|suspend|halt",
+   "week"
+  ]
+ },
+ {
+  "id": "war-0102-106",
+  "until": "2027-01-02T16:10:00Z",
+  "text": "⚡ Iran's Sarcheshmeh copper mine, one of the largest in the world, was attacked and a worker died, a provincial official says",
+  "tg": true,
+  "x": false,
+  "check": false,
+  "news": {
+   "title": "Iran's Sarcheshmeh copper mine, one of the largest in the world, was attacked and a worker died, a provincial official says",
+   "content": "",
+   "high": false
+  },
+  "unless": [
+   "copper",
+   "mine"
+  ]
+ },
+ {
+  "id": "war-0102-107",
+  "until": "2027-01-02T16:10:00Z",
+  "text": "⚡ Israel has called up about 55,500 reservists for the war with Iran so far, the army says\n\nThey are being deployed on all fronts.",
+  "tg": true,
+  "x": false,
+  "check": false,
+  "news": {
+   "title": "Israel has called up about 55,500 reservists for the war with Iran so far, the army says",
+   "content": "They are being deployed on all fronts.",
+   "high": false
+  },
+  "unless": [
+   "reservists"
+  ]
+ },
+ {
   "id": "war-0102-104",
   "until": "2027-01-02T16:00:00Z",
   "text": "⚡ Saudi Arabia is assessing the damage at the Ras Tanura refinery and the Tanajib gas plant, the energy ministry says $USO\n\nBoth were attacked on Saturday, an official source in the ministry confirms. Ras Tanura is the largest refinery in the country.",
