@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 02:00:41 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 02:14:48 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 US Embassy in Jerusalem says Jerusalem and Tel Aviv consular sections will close Monday January 4</title>
+      <link>https://n.instantnews24.net/n/6132</link>
+      <guid isPermaLink="false">instantnews-6132</guid>
+      <pubDate>Sat, 02 Jan 2027 02:14:48 +0000</pubDate>
+      <category>other</category>
+      <description>US Embassy in Jerusalem says Jerusalem and Tel Aviv consular sections will close Monday January 4</description>
+    </item>
+    <item>
+      <title>🚨 The US dropped its largest non-nuclear bomb on Iran tonight, for the first time in this war</title>
+      <link>https://n.instantnews24.net/n/6130</link>
+      <guid isPermaLink="false">instantnews-6130</guid>
+      <pubDate>Sat, 02 Jan 2027 02:10:12 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>US officials say the strikes also target Iran&#x27;s nuclear sites and suspected chemical weapons sites. The bomb is known as MOAB and weighs about 10 tons.</description>
+    </item>
+    <item>
+      <title>🚨 Explosion heard again in Jordan</title>
+      <link>https://n.instantnews24.net/n/6129</link>
+      <guid isPermaLink="false">instantnews-6129</guid>
+      <pubDate>Sat, 02 Jan 2027 02:10:06 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Explosion heard again in Jordan</description>
+    </item>
     <item>
       <title>🚨 Iranian state TV: Saeed Jalili, Iran&#x27;s former chief nuclear negotiator, was killed in the US-Israeli strikes</title>
       <link>https://n.instantnews24.net/n/6125</link>
@@ -226,31 +250,6 @@
       <description>The strikes began at 2 a.m. and hit four storage facilities in Havana.
 President Trump warned that any Cuban retaliation will be met with a more severe attack.
 No additional strikes or operations are currently planned.</description>
-    </item>
-    <item>
-      <title>🚨 US armed forces hit Cuba in strikes aimed at drone and missile facility</title>
-      <link>https://n.instantnews24.net/n/5608</link>
-      <guid isPermaLink="false">instantnews-5608</guid>
-      <pubDate>Mon, 28 Dec 2026 07:17:03 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>US armed forces hit Cuba in strikes aimed at drone and missile facility</description>
-    </item>
-    <item>
-      <title>🚨 Bitcoin (BTC) hits new record low relative to its 200-week moving average amid ongoing downturn</title>
-      <link>https://n.instantnews24.net/n/5590</link>
-      <guid isPermaLink="false">instantnews-5590</guid>
-      <pubDate>Mon, 28 Dec 2026 04:55:28 +0000</pubDate>
-      <category>crypto</category>
-      <description>Bulls contend the trend has historically been a bullish signal.
-Bears, citing new historical negative phenomena, say this could be only the beginning.</description>
-    </item>
-    <item>
-      <title>🚨 UK maritime agency: tanker hit by unidentified projectile while passing through Strait of Hormuz inbound</title>
-      <link>https://n.instantnews24.net/n/5562</link>
-      <guid isPermaLink="false">instantnews-5562</guid>
-      <pubDate>Sun, 27 Dec 2026 21:32:13 +0000</pubDate>
-      <category>other</category>
-      <description>UK maritime agency: tanker hit by unidentified projectile while passing through Strait of Hormuz inbound</description>
     </item>
   </channel>
 </rss>
