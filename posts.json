@@ -1,5 +1,22 @@
 [
  {
+  "id": "war-0102-78",
+  "until": "2027-01-02T13:58:00Z",
+  "text": "⚡ UK Prime Minister Andy Burnham: \"The UK was not involved in strikes on Iran and we do not support them\"",
+  "tg": true,
+  "x": true,
+  "check": false,
+  "news": {
+   "title": "UK Prime Minister Andy Burnham: \"The UK was not involved in strikes on Iran and we do not support them\"",
+   "content": "Burnham had urged President Trump on Friday evening to look at all alternatives to military action.",
+   "high": false
+  },
+  "unless": [
+   "burnham",
+   "support them|not involved|not support"
+  ]
+ },
+ {
   "id": "tank27-page-5",
   "until": "2027-01-02T16:04:36Z",
   "page": "tank27",
