@@ -1,5 +1,21 @@
 [
  {
+  "id": "war-0102-27",
+  "until": "2027-01-02T06:50:00Z",
+  "text": "⚡ Democrats, who take over Congress on Sunday, want to end the war with Iran by law next week\n\nHakeem Jeffries, who is to lead the House, announces \"binding legislation\" for early next week. Such a law needs Trump's signature or two thirds of both chambers.",
+  "x": false,
+  "reply": "The whole story, in your language: {story}",
+  "news": {
+   "title": "Democrats, who take over Congress on Sunday, want to end the war with Iran by law next week",
+   "content": "Hakeem Jeffries, who is to lead the House, announces \"binding legislation\" for early next week. Such a law needs Trump's signature or two thirds of both chambers.",
+   "high": false
+  },
+  "unless": [
+   "democrats | iran",
+   "jeffries"
+  ]
+ },
+ {
   "id": "war-0102-26",
   "until": "2027-01-02T06:40:00Z",
   "text": "⚡ US moves weapons into place for a possible second strike on Cuba, officials say\n\nTrump has not decided yet and is still open to talks, they say. The first strike hit a shipyard in Havana on Monday.",
