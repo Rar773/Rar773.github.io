@@ -6,9 +6,41 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 07:42:46 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 07:54:59 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Kuwait&#x27;s army says its air defences are currently countering hostile missile attacks from Iran</title>
+      <link>https://n.instantnews24.net/n/6242</link>
+      <guid isPermaLink="false">instantnews-6242</guid>
+      <pubDate>Sat, 02 Jan 2027 07:54:59 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Kuwait&#x27;s army says its air defences are currently countering hostile missile attacks from Iran</description>
+    </item>
+    <item>
+      <title>Riyadh danger is over, Saudi civil defence says</title>
+      <link>https://n.instantnews24.net/n/6241</link>
+      <guid isPermaLink="false">instantnews-6241</guid>
+      <pubDate>Sat, 02 Jan 2027 07:51:29 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Riyadh danger is over, Saudi civil defence says</description>
+    </item>
+    <item>
+      <title>Iran&#x27;s nuclear regulator reports no rise in off-site radiation after the Fordow attack, IAEA says</title>
+      <link>https://n.instantnews24.net/n/6240</link>
+      <guid isPermaLink="false">instantnews-6240</guid>
+      <pubDate>Sat, 02 Jan 2027 07:46:49 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Iran&#x27;s nuclear regulator reports no rise in off-site radiation after the Fordow attack, IAEA says</description>
+    </item>
+    <item>
+      <title>🚨 Iran&#x27;s nuclear regulator INRA told the IAEA aerial and missile attacks hit Fordow early Friday local time</title>
+      <link>https://n.instantnews24.net/n/6239</link>
+      <guid isPermaLink="false">instantnews-6239</guid>
+      <pubDate>Sat, 02 Jan 2027 07:45:27 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Iran&#x27;s nuclear regulator INRA told the IAEA aerial and missile attacks hit Fordow early Friday local time</description>
+    </item>
     <item>
       <title>Iran Civil Aviation Organization keeps its airspace closed until noon Sunday, citing continuing attacks and the need to ensure flight safety</title>
       <link>https://n.instantnews24.net/n/6238</link>
@@ -381,38 +413,6 @@ Markets in these hours: US oil +2.3%, Nasdaq 100 −0.2%, Bitcoin +0.1%, Gold �
       <pubDate>Sat, 02 Jan 2027 05:46:10 +0000</pubDate>
       <category>geopolitics</category>
       <description>Iraq has closed its airspace since the strikes on Iran began. Militias close to Iran say they lost 10 men in attacks on their bases in Iraq.</description>
-    </item>
-    <item>
-      <title>US-Israeli attacks on Iran&#x27;s Fars province killed 13, injured more than 20 so far, deputy governor says</title>
-      <link>https://n.instantnews24.net/n/6189</link>
-      <guid isPermaLink="false">instantnews-6189</guid>
-      <pubDate>Sat, 02 Jan 2027 05:23:04 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>US-Israeli attacks on Iran&#x27;s Fars province killed 13, injured more than 20 so far, deputy governor says</description>
-    </item>
-    <item>
-      <title>Iran began work on a fentanyl weapon only after the February strikes, two people who know US intelligence say</title>
-      <link>https://n.instantnews24.net/n/6188</link>
-      <guid isPermaLink="false">instantnews-6188</guid>
-      <pubDate>Sat, 02 Jan 2027 05:21:41 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>One of them says it has not succeeded so far. President Trump names the weapon as a reason for the new strikes and has shown no evidence in public. Jim Himes, a Democrat who saw the intelligence, says he found no sign of an imminent threat from Iran.</description>
-    </item>
-    <item>
-      <title>Iran&#x27;s army claims mass drone attack on radars and facilities at UAE&#x27;s Al Minhad base</title>
-      <link>https://n.instantnews24.net/n/6187</link>
-      <guid isPermaLink="false">instantnews-6187</guid>
-      <pubDate>Sat, 02 Jan 2027 05:18:17 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Iran&#x27;s army claims mass drone attack on radars and facilities at UAE&#x27;s Al Minhad base</description>
-    </item>
-    <item>
-      <title>Cyprus says an air threat set off the alarm near Britain&#x27;s Akrotiri base; it has ended</title>
-      <link>https://n.instantnews24.net/n/6186</link>
-      <guid isPermaLink="false">instantnews-6186</guid>
-      <pubDate>Sat, 02 Jan 2027 05:14:41 +0000</pubDate>
-      <category>other</category>
-      <description>People in Limassol were told at 6:27 AM local time to stay indoors, and 17 minutes later that it was over. The Interior Ministry has not said where the threat came from.</description>
     </item>
   </channel>
 </rss>
