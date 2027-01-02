@@ -1,0 +1,19 @@
+[
+ {
+  "id": "war-0102-88",
+  "until": "2027-01-02T14:20:00Z",
+  "text": "📄 Declassified US intelligence report: Iran planned to launch attack drones at President Trump's hotel during a NATO summit\n\nIt also names a plot to kill him at the G7 summit of 2027. The White House has published the report, dated September 11, to justify the new strikes.",
+  "tg": true,
+  "x": true,
+  "check": false,
+  "news": {
+   "title": "Declassified US intelligence report: Iran planned to launch attack drones at President Trump's hotel during a NATO summit",
+   "content": "It also names a plot to kill him at the G7 summit of 2027. The White House has published the report, dated September 11, to justify the new strikes.",
+   "high": false
+  },
+  "unless": [
+   "nato",
+   "drones|hotel"
+  ]
+ }
+]
