@@ -1,5 +1,18 @@
 [
  {
+  "id": "war-0102-81",
+  "until": "2027-01-02T13:55:00Z",
+  "text": "🚨 HIGH ALERT: Iran's foreign minister Abbas Araghchi says the Strait of Hormuz is now closed\n\nAbout a fifth of the world's oil normally passes through it. Iraq has already halted all oil exports from its southern terminals, and US oil is 13% above Thursday's close $USO",
+  "tg": true,
+  "x": true,
+  "check": false,
+  "news": {
+   "title": "Iran's foreign minister Abbas Araghchi says the Strait of Hormuz is now closed $USO",
+   "content": "About a fifth of the world's oil normally passes through it. Iraq has already halted all oil exports from its southern terminals, and US oil is 13% above Thursday's close.",
+   "high": true
+  }
+ },
+ {
   "id": "war-0102-80",
   "until": "2027-01-02T13:50:00Z",
   "text": "🚨 HIGH ALERT: Iran has fired new ballistic missiles at Israel, and sirens are expected in the center of the country, the Israeli military says",
