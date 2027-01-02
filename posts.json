@@ -1,5 +1,13 @@
 [
  {
+  "id": "war-0102-92",
+  "until": "2027-01-02T15:05:00Z",
+  "text": "🚨 HIGH ALERT: Trump says Iran's leadership has authorized the use of chemical and biological weapons against US forces and bases in the Middle East\n\nHe is speaking to reporters in Florida right now. Iran denies that it has such weapons.",
+  "tg": false,
+  "x": true,
+  "check": false
+ },
+ {
   "id": "war-0102-91",
   "until": "2027-01-02T15:00:00Z",
   "text": "🚨 Kuwait tells everyone in the country to stay at home and to go out only in cases of extreme necessity\n\nIts army is fighting off Iranian missile and drone attacks, and schools have switched to remote learning.",
@@ -39,14 +47,6 @@
    "content": "",
    "high": false
   }
- },
- {
-  "id": "tsla-0102-1",
-  "until": "2027-01-02T14:40:00Z",
-  "text": "🚗 Two records for Tesla: it delivered 511,037 cars in the fourth quarter, 6% more than analysts expected (481,871)\n\nTogether with the first three quarters that makes 1,835,718 cars in 2026, more than in its record year 2023 (1,808,581) $TSLA",
-  "tg": false,
-  "x": true,
-  "check": false
  },
  {
   "id": "war-fix-11511b",
