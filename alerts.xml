@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 06:13:49 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 06:37:28 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Saudi Arabia says it intercepted seven missiles fired from Iran and may respond</title>
+      <link>https://n.instantnews24.net/n/6216</link>
+      <guid isPermaLink="false">instantnews-6216</guid>
+      <pubDate>Sat, 02 Jan 2027 06:37:28 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Saudi Arabia says it intercepted seven missiles fired from Iran and may respond</description>
+    </item>
+    <item>
+      <title>🚨 Iraq Defence Ministry says hostile airstrikes on army site in Anbar killed 3 soldiers, wounded 14</title>
+      <link>https://n.instantnews24.net/n/6215</link>
+      <guid isPermaLink="false">instantnews-6215</guid>
+      <pubDate>Sat, 02 Jan 2027 06:35:55 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>The strikes targeted an army headquarters in Rutba district.</description>
+    </item>
+    <item>
+      <title>🚨 Trump says new Iran campaign is twice as powerful, rejects further talks; Democrats threaten impeachment</title>
+      <link>https://n.instantnews24.net/n/6214</link>
+      <guid isPermaLink="false">instantnews-6214</guid>
+      <pubDate>Sat, 02 Jan 2027 06:34:48 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Trump says new Iran campaign is twice as powerful, rejects further talks; Democrats threaten impeachment</description>
+    </item>
     <item>
       <title>🚨 Missile attacks on US positions in Oman reported by Arab sources, Iranian state-linked media say</title>
       <link>https://n.instantnews24.net/n/6202</link>
@@ -224,30 +248,6 @@
       <pubDate>Fri, 01 Jan 2027 22:38:52 +0000</pubDate>
       <category>geopolitics</category>
       <description>Iran state media reports multiple explosions in Tehran</description>
-    </item>
-    <item>
-      <title>🚨 Bitcoin falls under $48,000 on Trump Iran strike reports; over $100,000,000 in crypto longs liquidated</title>
-      <link>https://n.instantnews24.net/n/6107</link>
-      <guid isPermaLink="false">instantnews-6107</guid>
-      <pubDate>Fri, 01 Jan 2027 21:23:32 +0000</pubDate>
-      <category>crypto</category>
-      <description>Bitcoin falls under $48,000 on Trump Iran strike reports; over $100,000,000 in crypto longs liquidated</description>
-    </item>
-    <item>
-      <title>Trump is due to meet his national security team on Iran again today, as the UK pulls its staff out</title>
-      <link>https://n.instantnews24.net/n/6105</link>
-      <guid isPermaLink="false">instantnews-6105</guid>
-      <pubDate>Fri, 01 Jan 2027 18:36:11 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>President Trump is weighing new major strikes on Iran and is due to meet his national security team about it again today. On Thursday he said there was no decision yet and &quot;nothing imminent&quot;. Israel&#x27;s military is on high alert. The UK Foreign Office has pulled its staff out of Iran because of the security situation. Last year London did the same in January and again on February 27, one day before the US strikes began. Oil jumped more than 5% on Thursday. Futures are closed until Sunday, 6 PM ET, so Bitcoin is one of the few big markets that can react now.</description>
-    </item>
-    <item>
-      <title>🚨 UK maritime agency: tanker reports explosion from unidentified projectile 9 nautical miles north of Sohar, Oman on port side</title>
-      <link>https://n.instantnews24.net/n/6080</link>
-      <guid isPermaLink="false">instantnews-6080</guid>
-      <pubDate>Fri, 01 Jan 2027 00:11:21 +0000</pubDate>
-      <category>other</category>
-      <description>UK maritime agency: tanker reports explosion from unidentified projectile 9 nautical miles north of Sohar, Oman on port side</description>
     </item>
   </channel>
 </rss>

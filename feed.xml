@@ -6,9 +6,49 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 06:31:42 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 06:41:36 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Iran&#x27;s Revolutionary Guards claim strikes on US Fifth Fleet infrastructure in Bahrain and radar sites in Oman</title>
+      <link>https://n.instantnews24.net/n/6217</link>
+      <guid isPermaLink="false">instantnews-6217</guid>
+      <pubDate>Sat, 02 Jan 2027 06:41:36 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Iran&#x27;s Revolutionary Guards claim strikes on US Fifth Fleet infrastructure in Bahrain and radar sites in Oman</description>
+    </item>
+    <item>
+      <title>🚨 Saudi Arabia says it intercepted seven missiles fired from Iran and may respond</title>
+      <link>https://n.instantnews24.net/n/6216</link>
+      <guid isPermaLink="false">instantnews-6216</guid>
+      <pubDate>Sat, 02 Jan 2027 06:37:28 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Saudi Arabia says it intercepted seven missiles fired from Iran and may respond</description>
+    </item>
+    <item>
+      <title>🚨 Iraq Defence Ministry says hostile airstrikes on army site in Anbar killed 3 soldiers, wounded 14</title>
+      <link>https://n.instantnews24.net/n/6215</link>
+      <guid isPermaLink="false">instantnews-6215</guid>
+      <pubDate>Sat, 02 Jan 2027 06:35:55 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>The strikes targeted an army headquarters in Rutba district.</description>
+    </item>
+    <item>
+      <title>🚨 Trump says new Iran campaign is twice as powerful, rejects further talks; Democrats threaten impeachment</title>
+      <link>https://n.instantnews24.net/n/6214</link>
+      <guid isPermaLink="false">instantnews-6214</guid>
+      <pubDate>Sat, 02 Jan 2027 06:34:48 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Trump says new Iran campaign is twice as powerful, rejects further talks; Democrats threaten impeachment</description>
+    </item>
+    <item>
+      <title>UAE says its defense systems picked up a missile threat aimed at the country</title>
+      <link>https://n.instantnews24.net/n/6213</link>
+      <guid isPermaLink="false">instantnews-6213</guid>
+      <pubDate>Sat, 02 Jan 2027 06:32:20 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>UAE says its defense systems picked up a missile threat aimed at the country</description>
+    </item>
     <item>
       <title>Saudia suspends flights to and from Kuwait, Abu Dhabi, Doha and Bahrain</title>
       <link>https://n.instantnews24.net/n/6212</link>
@@ -373,46 +413,6 @@ Markets in these hours: US oil +2.3%, Nasdaq 100 −0.2%, Bitcoin +0.1%, Gold �
       <pubDate>Sat, 02 Jan 2027 03:49:12 +0000</pubDate>
       <category>geopolitics</category>
       <description>Jordan&#x27;s military says it destroyed 7 ballistic missiles launched from Iran</description>
-    </item>
-    <item>
-      <title>Trump says Iran does not need to surrender in US strikes, reportedly will know when victory comes</title>
-      <link>https://n.instantnews24.net/n/6166</link>
-      <guid isPermaLink="false">instantnews-6166</guid>
-      <pubDate>Sat, 02 Jan 2027 03:47:55 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Trump says Iran does not need to surrender in US strikes, reportedly will know when victory comes</description>
-    </item>
-    <item>
-      <title>Oil is up 6.8% while Wall Street is closed, Bitcoin is down 4%</title>
-      <link>https://n.instantnews24.net/n/6165</link>
-      <guid isPermaLink="false">instantnews-6165</guid>
-      <pubDate>Sat, 02 Jan 2027 03:44:26 +0000</pubDate>
-      <category>energy</category>
-      <description>Some prices trade all weekend on Hyperliquid. Since the US close on Thursday US oil is at $86.1 (+6.8%), Brent at $95.1 (+5.5%), the Nasdaq 100 is down 1.3%, the S&amp;P 500 down 0.9% and gold down 0.5%. Weekend trading is thin; the futures open on Sunday at 6 PM ET.</description>
-    </item>
-    <item>
-      <title>The US &quot;Mother of All Bombs&quot; dropped on Iran reportedly struck Farsi Island</title>
-      <link>https://n.instantnews24.net/n/6164</link>
-      <guid isPermaLink="false">instantnews-6164</guid>
-      <pubDate>Sat, 02 Jan 2027 03:42:37 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>The US &quot;Mother of All Bombs&quot; dropped on Iran reportedly struck Farsi Island</description>
-    </item>
-    <item>
-      <title>🚨 Bahrain says it intercepted air attacks from Iran</title>
-      <link>https://n.instantnews24.net/n/6163</link>
-      <guid isPermaLink="false">instantnews-6163</guid>
-      <pubDate>Sat, 02 Jan 2027 03:41:44 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Bahrain says it intercepted air attacks from Iran</description>
-    </item>
-    <item>
-      <title>Qatar&#x27;s Interior Ministry says the attacks on Qatar were intercepted and caused no damage</title>
-      <link>https://n.instantnews24.net/n/6162</link>
-      <guid isPermaLink="false">instantnews-6162</guid>
-      <pubDate>Sat, 02 Jan 2027 03:38:48 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Qatar&#x27;s Interior Ministry says the attacks on Qatar were intercepted and caused no damage</description>
     </item>
   </channel>
 </rss>
