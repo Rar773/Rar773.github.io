@@ -1,5 +1,115 @@
 [
  {
+  "id": "qatargas-page-2",
+  "until": "2027-01-02T10:59:00Z",
+  "page": "qatargas",
+  "news": 6275,
+  "title": "Qatar clears its gas ports: why Ras Laffan matters for gas prices in Europe and Asia",
+  "dek": "Ships must leave the port that handles about a fifth of the world's LNG. When Qatar stopped in March, Europe's gas price rose by up to 54% in a day.",
+  "category": "energy",
+  "tickers": "$UNG, $LNG",
+  "body": [
+   "QatarEnergy stopped the work of its ports Ras Laffan and Mesaieed on Saturday morning until further notice. It speaks of a direct threat to the ports of the region[[14]]. All ships, tankers for oil and gas among them, were told to leave at once[[1]]. The order came while Qatar's armed forces were fighting off new attacks from the air[[2]]. Soon afterwards the Interior Ministry said that the threat was over[[3]]. For the markets the question is how long the ports stay empty.",
+   "Ras Laffan is the only port from which Qatar ships liquefied natural gas, LNG for short. In 2025 it sent out 80.5 million tonnes, which was 19% of the world's trade[[4]].",
+   "The port was not yet back to its full strength. Iranian strikes in March 2026 put two of its 14 production lines out of action and with them about 17% of Qatar's export capacity[[5]]. But the tankers had begun to return: in November more of them called at Ras Laffan than in any other month since the war began[[6]]. By the middle of December almost all undamaged units were working again[[5]].",
+   "Qatar has stopped once before in this war. On March 2, 2026 it halted the production of LNG after an Iranian drone attack. The European gas price rose by up to 54% during that day[[7]] and closed 39% higher. In the following days it passed €60 per megawatt-hour, almost twice the price of the week before[[8]].",
+   "The order of Saturday is about the ports. But a plant needs ships: when nothing is loaded, the storage tanks fill up, and after a while the plant has to slow down.",
+   "Prices start from a high level. The European benchmark TTF closed at €66.62 on December 31, 4.2% higher than the day before[[9]]. In 2026 it rose by about 132%, and the EU's gas storage was only about 55% full at the end of the year[[10]].",
+   "European gas does not trade at the weekend. On the exchange Hyperliquid, where some prices move around the clock, US natural gas was 2.0% higher at 3:57 AM New York time on Saturday than at Thursday's US close, and US oil 8.8% higher[[11]].",
+   "Shares of US gas exporters are no simple bet on this. Cheniere, for example, has sold about 90% of its output under long contracts that are tied to the US gas price, so little of a price jump in Europe reaches it[[12]].",
+   "What to watch now: whether the ports open again, what Qatar tells its customers, and 8:30 AM ET, when Iran's ban on tankers at the oil terminals of the Gulf begins[[13]]. US gas and oil futures open on Sunday at 6 PM ET, European gas on Monday morning."
+  ],
+  "sources": [
+   {
+    "url": "https://t.me/marketfeed/1103924",
+    "title": "Statement: all vessels to clear the ports of Ras Laffan and Mesaieed at once - Market News Feed"
+   },
+   {
+    "url": "https://t.me/ajanews/530347",
+    "title": "Qatar's Defense Ministry: armed forces counter attacks from the air - Al Jazeera"
+   },
+   {
+    "url": "https://t.me/ajanews/530351",
+    "title": "Qatar's Interior Ministry: the security threat is over - Al Jazeera"
+   },
+   {
+    "url": "https://www.oilandgasmiddleeast.com/news/ras-laffan",
+    "title": "Ras Laffan: Qatar's LNG and GTL hub - Oil & Gas Middle East"
+   },
+   {
+    "url": "https://discoveryalert.com/news/petronet-lng-force-majeure-january-2027/",
+    "title": "Petronet LNG Declares Force Majeure as Qatar Supply Stays Uncertain - Discovery Alert"
+   },
+   {
+    "url": "https://dataportuaria.com/en/destacadas/qatarenergy-expects-more-contracted-lng-deliveries-in-2027-after-months-of-disruptions-627dd8",
+    "title": "QatarEnergy Expects More Contracted LNG Deliveries in 2027 After Months of Disruptions - DataPortuaria"
+   },
+   {
+    "url": "https://news.bloomberglaw.com/environment-and-energy/gas-prices-surge-as-qatar-shuts-worlds-largest-lng-export-plant",
+    "title": "Gas Prices Surge as Qatar Shuts World's Largest LNG Export Plant - Bloomberg"
+   },
+   {
+    "url": "https://www.ibtimes.co.uk/qatars-lng-halt-sparks-energy-market-turmoil-1783132",
+    "title": "Qatar LNG Halt Triggers 70% Spike in European Gas Prices - IBTimes UK"
+   },
+   {
+    "url": "https://serbia-energy.eu/front-month-european-gas-rises-4-2-to-e66-62-mwh-on-iran-strike-risk/",
+    "title": "Front-month European gas rises 4.2% to €66.62/MWh on Iran strike risk - Serbia Energy"
+   },
+   {
+    "url": "https://startupfortune.com/european-gas-ends-2026-up-132-with-storage-far-below-its-normal-level/",
+    "title": "European gas ends 2026 up 132% with storage far below its normal level - Startup Fortune"
+   },
+   {
+    "url": "https://app.hyperliquid.xyz/trade",
+    "title": "Hyperliquid, prices of January 2, 2027, 3:57 AM New York time"
+   },
+   {
+    "url": "https://finance.yahoo.com/energy/articles/90-contracted-cheniere-gets-little-133145226.html",
+    "title": "90% Contracted, Cheniere Gets Little From Europe's Gas Spike - Trefis, Yahoo Finance"
+   },
+   {
+    "url": "https://t.me/tasnimnews_en/57084",
+    "title": "Statement of Iran's Revolutionary Guard on oil terminals, January 2, 2027 - Tasnim"
+   },
+   {
+    "url": "https://t.me/clashreport/112688",
+    "title": "QatarEnergy suspends all operations at Ras Laffan and Mesaieed until further notice - Clash Report"
+   }
+  ],
+  "figures": [
+   {
+    "after": 4,
+    "cap": "What happened the last time, on March 2, 2026",
+    "parts": [
+     {
+      "k": "big",
+      "title": "Ras Laffan",
+      "value": "19%",
+      "text": "of the world's LNG trade in 2025"
+     },
+     {
+      "k": "bars",
+      "title": "European gas price on that day",
+      "rows": [
+       [
+        "During the day",
+        54,
+        "+54%"
+       ],
+       [
+        "At the close",
+        39,
+        "+39%"
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "photo": "LNG carrier ship at sea | LNG tanker | liquefied natural gas terminal"
+ },
+ {
   "id": "qatargas-page-1",
   "until": "2027-01-02T10:57:48Z",
   "page": "qatargas",
