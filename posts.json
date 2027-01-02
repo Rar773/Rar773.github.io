@@ -1,5 +1,18 @@
 [
  {
+  "id": "war-0102-85",
+  "until": "2027-01-02T14:15:00Z",
+  "text": "🚨 HIGH ALERT: The US embassy in the United Arab Emirates directs all of its staff to stay in their homes until further notice",
+  "tg": true,
+  "x": true,
+  "check": false,
+  "news": {
+   "title": "The US embassy in the United Arab Emirates directs all of its staff to stay in their homes until further notice",
+   "content": "",
+   "high": true
+  }
+ },
+ {
   "id": "war-fix-11549",
   "until": "2027-01-02T14:30:00Z",
   "edit": 11549,
