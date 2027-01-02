@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 02:27:14 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 02:48:36 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Trump puts the chance that Iran&#x27;s supreme leader was killed at &quot;50-50, maybe 70-30&quot;</title>
+      <link>https://n.instantnews24.net/n/6138</link>
+      <guid isPermaLink="false">instantnews-6138</guid>
+      <pubDate>Sat, 02 Jan 2027 02:48:36 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>In an interview he also says the strikes have &quot;no time limit&quot; and that he is not looking for a deal with Iran.</description>
+    </item>
+    <item>
+      <title>Emirates temporarily halts check-in for flights leaving Dubai</title>
+      <link>https://n.instantnews24.net/n/6137</link>
+      <guid isPermaLink="false">instantnews-6137</guid>
+      <pubDate>Sat, 02 Jan 2027 02:39:30 +0000</pubDate>
+      <category>other</category>
+      <description>Emirates temporarily halts check-in for flights leaving Dubai</description>
+    </item>
     <item>
       <title>Four people were killed in US-Israeli attacks on Bandar Abbas in southern Iran</title>
       <link>https://n.instantnews24.net/n/6136</link>
@@ -400,22 +416,6 @@ Yamal LNG will start redirecting its shipments from the EU to other destinations
       <pubDate>Fri, 01 Jan 2027 09:18:10 +0000</pubDate>
       <category>geopolitics</category>
       <description>Russian army strictly observing ceasefire in Ukraine: Interfax cites Russian defence ministry</description>
-    </item>
-    <item>
-      <title>Yemen’s Houthi-run Al Masirah: 11 killed, 17 wounded in Saudi strike on housing near cement factory north of Sanaa; Saudi Arabia silent</title>
-      <link>https://n.instantnews24.net/n/6088</link>
-      <guid isPermaLink="false">instantnews-6088</guid>
-      <pubDate>Fri, 01 Jan 2027 08:48:45 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Yemen’s Houthi-run Al Masirah: 11 killed, 17 wounded in Saudi strike on housing near cement factory north of Sanaa; Saudi Arabia silent</description>
-    </item>
-    <item>
-      <title>Relay protocol may have been exploited for $10.9 million on evm chains, zachxbt says</title>
-      <link>https://n.instantnews24.net/n/6087</link>
-      <guid isPermaLink="false">instantnews-6087</guid>
-      <pubDate>Fri, 01 Jan 2027 08:39:11 +0000</pubDate>
-      <category>other</category>
-      <description>Relay protocol may have been exploited for $10.9 million on evm chains, zachxbt says</description>
     </item>
   </channel>
 </rss>

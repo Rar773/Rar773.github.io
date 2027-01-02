@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 02:14:48 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 02:48:36 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Trump puts the chance that Iran&#x27;s supreme leader was killed at &quot;50-50, maybe 70-30&quot;</title>
+      <link>https://n.instantnews24.net/n/6138</link>
+      <guid isPermaLink="false">instantnews-6138</guid>
+      <pubDate>Sat, 02 Jan 2027 02:48:36 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>In an interview he also says the strikes have &quot;no time limit&quot; and that he is not looking for a deal with Iran.</description>
+    </item>
     <item>
       <title>🚨 US Embassy in Jerusalem says Jerusalem and Tel Aviv consular sections will close Monday January 4</title>
       <link>https://n.instantnews24.net/n/6132</link>
@@ -240,16 +248,6 @@
       <pubDate>Mon, 28 Dec 2026 10:38:08 +0000</pubDate>
       <category>crypto</category>
       <description>A significant equities downturn could weigh on cryptocurrency values, he suggests. The potential for a stock market crash is raising concerns among digital asset investors as the correlation between traditional and crypto markets becomes increasingly evident. Caution is advised, with uncertainties looming in both sectors.</description>
-    </item>
-    <item>
-      <title>🚨 U.S. launches airstrikes on Cuba targeting offensive missiles and drones</title>
-      <link>https://n.instantnews24.net/n/5611</link>
-      <guid isPermaLink="false">instantnews-5611</guid>
-      <pubDate>Mon, 28 Dec 2026 07:27:16 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>The strikes began at 2 a.m. and hit four storage facilities in Havana.
-President Trump warned that any Cuban retaliation will be met with a more severe attack.
-No additional strikes or operations are currently planned.</description>
     </item>
   </channel>
 </rss>
