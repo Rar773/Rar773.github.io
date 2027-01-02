@@ -1,5 +1,18 @@
 [
  {
+  "id": "war-0102-77",
+  "until": "2027-01-02T13:55:00Z",
+  "text": "⚡ The US embassy in Cyprus has told its staff to shelter in place\n\nIt calls this a precaution. In Akrotiri, next to the British air base, people were ordered to leave after explosions were heard, and in nearby Limassol air defenses were activated.",
+  "tg": true,
+  "x": true,
+  "check": false,
+  "news": {
+   "title": "US embassy in Cyprus tells its staff to shelter in place",
+   "content": "It calls this a precaution. In Akrotiri, next to the British air base, people were ordered to leave after explosions were heard, and in nearby Limassol air defenses were activated.",
+   "high": false
+  }
+ },
+ {
   "id": "war-0102-76",
   "until": "2027-01-02T13:50:00Z",
   "text": "⚡ Iran's foreign minister Abbas Araghchi on supreme leader Mojtaba Khamenei: \"I have not spoken with him personally, but I am sure he is fine\"\n\nIsrael says it is too early to tell whether its strike in Mashhad killed him.",
