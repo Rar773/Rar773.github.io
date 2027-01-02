@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 11:35:10 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 11:50:24 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Explosions reported inside Baghdad&#x27;s Green Zone</title>
+      <link>https://n.instantnews24.net/n/6340</link>
+      <guid isPermaLink="false">instantnews-6340</guid>
+      <pubDate>Sat, 02 Jan 2027 11:50:24 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Explosions reported inside Baghdad&#x27;s Green Zone</description>
+    </item>
+    <item>
+      <title>🚨 Saudi Arabia says no injuries were reported after the attack on the US embassy in Riyadh</title>
+      <link>https://n.instantnews24.net/n/6338</link>
+      <guid isPermaLink="false">instantnews-6338</guid>
+      <pubDate>Sat, 02 Jan 2027 11:44:08 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Saudi Arabia says no injuries were reported after the attack on the US embassy in Riyadh</description>
+    </item>
     <item>
       <title>🚨 Germany&#x27;s security cabinet holds emergency meeting on Iran situation</title>
       <link>https://n.instantnews24.net/n/6335</link>
@@ -233,22 +249,6 @@ The security cabinet agreed on operational and diplomatic measures and discussed
       <pubDate>Sat, 02 Jan 2027 03:12:15 +0000</pubDate>
       <category>geopolitics</category>
       <description>Kuwait&#x27;s Defence Ministry says its air defences are intercepting hostile missile attacks from Iran</description>
-    </item>
-    <item>
-      <title>🚨 Several explosions reported in Erbil, Iraqi Kurdistan</title>
-      <link>https://n.instantnews24.net/n/6150</link>
-      <guid isPermaLink="false">instantnews-6150</guid>
-      <pubDate>Sat, 02 Jan 2027 03:11:50 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Several explosions reported in Erbil, Iraqi Kurdistan</description>
-    </item>
-    <item>
-      <title>🚨 Iran&#x27;s Revolutionary Guard says it has hit US air bases in Qatar and the UAE</title>
-      <link>https://n.instantnews24.net/n/6144</link>
-      <guid isPermaLink="false">instantnews-6144</guid>
-      <pubDate>Sat, 02 Jan 2027 03:04:49 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>It claims to have destroyed fuel tanks and radars at Al Udeid and fuel tanks at Al Minhad.</description>
     </item>
   </channel>
 </rss>

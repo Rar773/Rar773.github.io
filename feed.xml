@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 11:41:11 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 11:50:24 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Explosions reported inside Baghdad&#x27;s Green Zone</title>
+      <link>https://n.instantnews24.net/n/6340</link>
+      <guid isPermaLink="false">instantnews-6340</guid>
+      <pubDate>Sat, 02 Jan 2027 11:50:24 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Explosions reported inside Baghdad&#x27;s Green Zone</description>
+    </item>
+    <item>
+      <title>Iran&#x27;s Revolutionary Guards say US opened way to oil and petrochemical strikes, response coming, state media says</title>
+      <link>https://n.instantnews24.net/n/6339</link>
+      <guid isPermaLink="false">instantnews-6339</guid>
+      <pubDate>Sat, 02 Jan 2027 11:47:51 +0000</pubDate>
+      <category>energy</category>
+      <description>Iran&#x27;s Revolutionary Guards say US opened way to oil and petrochemical strikes, response coming, state media says</description>
+    </item>
+    <item>
+      <title>🚨 Saudi Arabia says no injuries were reported after the attack on the US embassy in Riyadh</title>
+      <link>https://n.instantnews24.net/n/6338</link>
+      <guid isPermaLink="false">instantnews-6338</guid>
+      <pubDate>Sat, 02 Jan 2027 11:44:08 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Saudi Arabia says no injuries were reported after the attack on the US embassy in Riyadh</description>
+    </item>
     <item>
       <title>Trump says US launched new strikes, warns it will obliterate Iran&#x27;s infrastructure if regional energy targeted</title>
       <link>https://n.instantnews24.net/n/6337</link>
@@ -385,30 +409,6 @@ The security cabinet agreed on operational and diplomatic measures and discussed
       <pubDate>Sat, 02 Jan 2027 09:49:13 +0000</pubDate>
       <category>geopolitics</category>
       <description>Trump says he wants &quot;victory,&quot; not a deal, after strikes aimed at Iran&#x27;s leadership</description>
-    </item>
-    <item>
-      <title>Lufthansa suspends flights to Tel Aviv, Beirut, Dubai and Amman</title>
-      <link>https://n.instantnews24.net/n/6290</link>
-      <guid isPermaLink="false">instantnews-6290</guid>
-      <pubDate>Sat, 02 Jan 2027 09:46:22 +0000</pubDate>
-      <category>other</category>
-      <description>Lufthansa suspends flights to Tel Aviv, Beirut, Dubai and Amman</description>
-    </item>
-    <item>
-      <title>Lufthansa halts flights to Erbil and Baghdad too</title>
-      <link>https://n.instantnews24.net/n/6289</link>
-      <guid isPermaLink="false">instantnews-6289</guid>
-      <pubDate>Sat, 02 Jan 2027 09:46:18 +0000</pubDate>
-      <category>other</category>
-      <description>Lufthansa halts flights to Erbil and Baghdad too</description>
-    </item>
-    <item>
-      <title>Qatar&#x27;s Interior Ministry says a drone targeted a building in Education City, with no injuries reported</title>
-      <link>https://n.instantnews24.net/n/6288</link>
-      <guid isPermaLink="false">instantnews-6288</guid>
-      <pubDate>Sat, 02 Jan 2027 09:45:42 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Qatar&#x27;s Interior Ministry says a drone targeted a building in Education City, with no injuries reported</description>
     </item>
   </channel>
 </rss>
