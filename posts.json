@@ -1,5 +1,19 @@
 [
  {
+  "id": "war-0102-7",
+  "until": "2027-01-02T03:40:00Z",
+  "text": "🚨 HIGH ALERT: Israel told the US it has \"strong indications\" that Iran's supreme leader was in the compound it hit\n\nIt is still checking whether Mojtaba Khamenei was killed. The strike was on the city of Mashhad.",
+  "news": {
+   "title": "Israel told the US it has \"strong indications\" that Iran's supreme leader was in the compound it hit",
+   "content": "It is still checking whether Mojtaba Khamenei was killed. The strike was on the city of Mashhad.",
+   "high": true
+  },
+  "unless": [
+   "strong indications|in the building|in the compound"
+  ],
+  "reply": "All our headlines on this story, in your language: {story}"
+ },
+ {
   "id": "war-0102-6",
   "until": "2027-01-02T03:20:00Z",
   "text": "🚨 HIGH ALERT: Qatar's Defence Ministry says it is intercepting air attacks right now\n\nQatar is one of the world's largest exporters of liquefied gas and hosts the biggest US air base in the region.",
