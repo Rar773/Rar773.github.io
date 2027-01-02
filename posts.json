@@ -1,5 +1,17 @@
 [
  {
+  "id": "war-0102-57",
+  "until": "2027-01-02T12:20:00Z",
+  "text": "Clarification: the report that Israel bombed Iran's Pickaxe Mountain comes from unnamed sources. Israel has not confirmed it. Trump said last night that the US had not hit the site yet.",
+  "tg": true,
+  "x": true,
+  "news": {
+   "title": "Israeli strike on Iran's Pickaxe Mountain is not confirmed, the report comes from unnamed sources",
+   "content": "Israel's military has confirmed its strike near Natanz, and Iran has confirmed hits on Natanz, Fordow and Isfahan. Trump said last night that the US had not hit Pickaxe Mountain yet, but that it was very likely.",
+   "high": false
+  }
+ },
+ {
   "id": "article-53-right-1",
   "until": "2027-01-02T12:16:04Z",
   "article": 53,
