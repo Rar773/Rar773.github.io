@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 10:12:46 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 10:48:25 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Iran&#x27;s supreme leader Mojtaba Khamenei has been killed, Israeli security sources say</title>
+      <link>https://n.instantnews24.net/n/6311</link>
+      <guid isPermaLink="false">instantnews-6311</guid>
+      <pubDate>Sat, 02 Jan 2027 10:48:25 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Ahmad Vahidi, the head of the Revolutionary Guards, is dead too, they say. Iran&#x27;s foreign minister said earlier today that Khamenei is alive.</description>
+    </item>
     <item>
       <title>Iran&#x27;s supreme leader Mojtaba Khamenei is alive, Iran&#x27;s foreign minister has told leaders in the region</title>
       <link>https://n.instantnews24.net/n/6297</link>
@@ -240,14 +248,6 @@
       <pubDate>Sat, 02 Jan 2027 02:10:06 +0000</pubDate>
       <category>geopolitics</category>
       <description>Explosion heard again in Jordan</description>
-    </item>
-    <item>
-      <title>🚨 Iranian state TV: Saeed Jalili, Iran&#x27;s former chief nuclear negotiator, was killed in the US-Israeli strikes</title>
-      <link>https://n.instantnews24.net/n/6125</link>
-      <guid isPermaLink="false">instantnews-6125</guid>
-      <pubDate>Sat, 02 Jan 2027 02:00:41 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Jalili represented Supreme Leader Mojtaba Khamenei on Iran&#x27;s Supreme National Security Council. Khamenei was a target of the strikes too, his fate is unknown.</description>
     </item>
   </channel>
 </rss>

@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 10:38:08 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 10:48:25 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Iran&#x27;s supreme leader Mojtaba Khamenei has been killed, Israeli security sources say</title>
+      <link>https://n.instantnews24.net/n/6311</link>
+      <guid isPermaLink="false">instantnews-6311</guid>
+      <pubDate>Sat, 02 Jan 2027 10:48:25 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Ahmad Vahidi, the head of the Revolutionary Guards, is dead too, they say. Iran&#x27;s foreign minister said earlier today that Khamenei is alive.</description>
+    </item>
+    <item>
+      <title>Kuwait&#x27;s army says debris from falling objects has killed three people and wounded three others</title>
+      <link>https://n.instantnews24.net/n/6310</link>
+      <guid isPermaLink="false">instantnews-6310</guid>
+      <pubDate>Sat, 02 Jan 2027 10:47:21 +0000</pubDate>
+      <category>other</category>
+      <description>Kuwait&#x27;s army says debris from falling objects has killed three people and wounded three others</description>
+    </item>
     <item>
       <title>Dozens killed or wounded in strikes on several sites across Iraqi provinces since yesterday, security source says</title>
       <link>https://n.instantnews24.net/n/6309</link>
@@ -392,22 +408,6 @@
       <pubDate>Sat, 02 Jan 2027 08:25:08 +0000</pubDate>
       <category>geopolitics</category>
       <description>Israeli military says it targeted Iran Supreme Leader Mojtaba Khamenei and military commanders</description>
-    </item>
-    <item>
-      <title>Office of Saeed Jalili, Iran Supreme Leader&#x27;s security envoy, says he was killed in Tehran this morning</title>
-      <link>https://n.instantnews24.net/n/6260</link>
-      <guid isPermaLink="false">instantnews-6260</guid>
-      <pubDate>Sat, 02 Jan 2027 08:21:15 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Office of Saeed Jalili, Iran Supreme Leader&#x27;s security envoy, says he was killed in Tehran this morning</description>
-    </item>
-    <item>
-      <title>Fire at the US embassy in Riyadh. Saudi Arabia says it shot down two Iranian ballistic missiles aimed at the Riyadh region</title>
-      <link>https://n.instantnews24.net/n/6259</link>
-      <guid isPermaLink="false">instantnews-6259</guid>
-      <pubDate>Sat, 02 Jan 2027 08:20:55 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Two officials had said before that the embassy was hit on Saturday. The Saudi defence ministry reports the two missiles.</description>
     </item>
   </channel>
 </rss>
