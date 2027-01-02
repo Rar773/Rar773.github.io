@@ -1,5 +1,16 @@
 [
  {
+  "id": "war-0102-109",
+  "until": "2027-01-02T16:30:00Z",
+  "drop": 11638,
+  "words": "Ras Tanura refinery is under Iranian attack"
+ },
+ {
+  "id": "war-0102-110",
+  "until": "2027-01-02T16:30:00Z",
+  "hide": 6495
+ },
+ {
   "id": "iran27-page-11",
   "until": "2027-01-02T16:27:49Z",
   "page": "iran27",
@@ -710,40 +721,6 @@
    "content": "• Trump: \"We are not leaving.\" Victory means for him that Iran never has a nuclear weapon. The sanctions will last a long time, and more intelligence documents will be released\n• The plan was to strike more than 1,000 targets in more than 350 missions, top US general Dan Caine says. US drones are still over Iran, and the strikes will widen to its military industry. So far there are no US casualties, the White House says\n• Defense Secretary Hegseth: \"Now we negotiate with bombs.\" The US has \"only just begun\"\n• Secretary of State Rubio: Iran rejected diplomacy, now is the time to \"finish the job\"\n• CIA Director Ratcliffe: Iran goes on working on a nuclear weapon, and for two months it has been speeding up the work on chemical warheads\n• Trump: supreme leader Mojtaba Khamenei authorized chemical weapons against US troops. Iran denies that it has such weapons\n\nWhile they spoke, Saudi Arabia confirmed Iranian attacks on the Ras Tanura refinery and the Tanajib gas plant, and Brent oil rose above $100 a barrel.",
    "high": false
   }
- },
- {
-  "id": "war-0102-100",
-  "until": "2027-01-02T15:50:00Z",
-  "text": "⚡ Air defenses intercept an attack over Dubai: loud sounds were heard in several parts of the city, UAE authorities say",
-  "tg": true,
-  "x": true,
-  "check": false,
-  "news": {
-   "title": "Air defenses intercept an attack over Dubai: loud sounds were heard in several parts of the city, UAE authorities say",
-   "content": "",
-   "high": false
-  },
-  "unless": [
-   "dubai",
-   "intercept|sounds"
-  ]
- },
- {
-  "id": "war-0102-101",
-  "until": "2027-01-02T15:50:00Z",
-  "text": "⚡ Iran's longest-range missile can now fly about 2,500 miles (4,000 km), CIA Director Ratcliffe says\n\nFrom Tehran that is far enough to reach Berlin, Rome or Vienna.",
-  "tg": true,
-  "x": false,
-  "check": false,
-  "news": {
-   "title": "Iran's longest-range missile can now fly about 2,500 miles (4,000 km), CIA Director Ratcliffe says",
-   "content": "From Tehran that is far enough to reach Berlin, Rome or Vienna.",
-   "high": false
-  },
-  "unless": [
-   "ratcliffe",
-   "miles|km|kilomet"
-  ]
  },
  {
   "id": "tank27-page-6",
