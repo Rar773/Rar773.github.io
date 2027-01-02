@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 03:56:36 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 04:12:37 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Trump says Iran planned to spray fentanyl over large cities, and names it as a reason for the new strikes</title>
+      <link>https://n.instantnews24.net/n/6169</link>
+      <guid isPermaLink="false">instantnews-6169</guid>
+      <pubDate>Sat, 02 Jan 2027 04:12:37 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>He also accuses Iran of plotting to kill US officials. A week ago Israel&#x27;s prime minister called the danger from Iran&#x27;s chemical weapons &quot;neither direct nor immediate&quot;. Trump also speaks of a new push for a nuclear weapon.</description>
+    </item>
     <item>
       <title>Three people were killed in attacks on the Iranian city of Tabriz</title>
       <link>https://n.instantnews24.net/n/6168</link>
@@ -400,14 +408,6 @@
       <pubDate>Sat, 02 Jan 2027 00:17:52 +0000</pubDate>
       <category>crypto</category>
       <description>Bitcoin falls under $47,000 amid US-Israel-Iran war; $350,000,000 liquidated from crypto in past 3 hours</description>
-    </item>
-    <item>
-      <title>🚨 Iran&#x27;s top joint military command says its forces began a &#x27;crushing and decisive&#x27; response to US-Israel attacks</title>
-      <link>https://n.instantnews24.net/n/6118</link>
-      <guid isPermaLink="false">instantnews-6118</guid>
-      <pubDate>Sat, 02 Jan 2027 00:02:11 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Iran&#x27;s top joint military command says its forces began a &#x27;crushing and decisive&#x27; response to US-Israel attacks</description>
     </item>
   </channel>
 </rss>
