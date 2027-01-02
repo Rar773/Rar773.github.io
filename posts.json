@@ -1,5 +1,37 @@
 [
  {
+  "id": "war-0102-30",
+  "until": "2027-01-02T07:15:00Z",
+  "text": "⚡ Qatar says a drone hit a site in a logistics area and caused damage",
+  "x": false,
+  "reply": "The whole story, in your language: {story}",
+  "news": {
+   "title": "Qatar says a drone hit a site in a logistics area and caused damage",
+   "content": "The site is in the Wadi Aba Al-Salil logistics area.",
+   "high": false
+  },
+  "unless": [
+   "qatar",
+   "drone",
+   "logistics|damage"
+  ]
+ },
+ {
+  "id": "war-0102-31",
+  "until": "2027-01-02T09:19:41Z",
+  "text": "⚡ Three Iranian missiles set off this morning's alarm in Cyprus, a source in its defence ministry says\n\nTwo fell into the sea, a US aircraft shot down the third. It is not clear that Cyprus was the target.",
+  "reply": "The whole story, in your language: {story}",
+  "news": {
+   "title": "Three Iranian missiles set off this morning's alarm in Cyprus, a source in its defence ministry says",
+   "content": "Two fell into the sea, a US aircraft shot down the third. It is not clear that Cyprus was the target. The island's interior ministry had spoken of an air threat.",
+   "high": false
+  },
+  "unless": [
+   "cyprus|cypriot",
+   "shot down|into the sea"
+  ]
+ },
+ {
   "id": "war-0102-29",
   "until": "2027-01-02T07:10:00Z",
   "text": "🚨 Saudi Arabia warns of danger in Abqaiq, home of the world's largest oil processing plant $USO\n\nAn attack there and at Khurais in 2019 cut 5.7 million barrels a day, and Brent jumped almost 15% in one day.",
