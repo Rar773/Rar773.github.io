@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 04:21:33 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 04:30:36 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>The US now tells its citizens not to travel to seven countries in the Middle East</title>
+      <link>https://n.instantnews24.net/n/6174</link>
+      <guid isPermaLink="false">instantnews-6174</guid>
+      <pubDate>Sat, 02 Jan 2027 04:30:36 +0000</pubDate>
+      <category>other</category>
+      <description>Bahrain, Jordan, Kuwait, Oman, Qatar, Saudi Arabia and the UAE are at the highest warning level. The State Department gives the armed conflict as a reason.</description>
+    </item>
     <item>
       <title>Saudi Civil Defense issues early warning alert in Dammam and Khobar</title>
       <link>https://n.instantnews24.net/n/6173</link>
@@ -400,14 +408,6 @@
       <pubDate>Sat, 02 Jan 2027 02:00:41 +0000</pubDate>
       <category>geopolitics</category>
       <description>Jalili represented Supreme Leader Mojtaba Khamenei on Iran&#x27;s Supreme National Security Council. Khamenei was a target of the strikes too, his fate is unknown.</description>
-    </item>
-    <item>
-      <title>🚨 US military says it has begun &quot;major combat operations&quot; against Iran&#x27;s Revolutionary Guard</title>
-      <link>https://n.instantnews24.net/n/6124</link>
-      <guid isPermaLink="false">instantnews-6124</guid>
-      <pubDate>Sat, 02 Jan 2027 01:58:21 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>US and Israeli strikes hit Tehran, Mashhad, Isfahan and Tabriz. Supreme Leader Mojtaba Khamenei was a target, his fate is unknown. Trump told Fox News that the attack is far from finished: B-1 bombers flew tonight, B-2s are ready, and the US will very likely hit Pickaxe Mountain, a suspected nuclear site. Iran has fired six waves of missiles at Israel and says it is sending drones at US bases in the region. Saudi Arabia says it shot down five ballistic missiles. US staff in the UAE and Qatar must take shelter. Iran, Israel and Iraq have closed their airspace. Trump holds a news conference on Saturday at 9 AM ET. Futures open on Sunday at 6 PM ET.</description>
     </item>
   </channel>
 </rss>
