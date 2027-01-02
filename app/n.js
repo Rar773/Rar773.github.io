@@ -101,7 +101,7 @@ const ASK = {
   data: ['data|fed', 'Get these numbers seconds after they are out', 'US numbers and Fed news as a message, with what was expected. Free, in your language.', 'Send me US numbers on Telegram'],
   week: ['week|data|fed', 'Get the next outlook and these numbers', 'The outlook every Sunday, US numbers and Fed news seconds after they are out. Free, in your language.', 'Get it on Telegram'],
   bell: ['imbalance', 'Get these numbers every trading day', 'One message at the open and one before the close, with what it means. Free, in your language.', 'Get it on Telegram'],
-  funds: ['funds', 'Get the next report as a message', 'Once a week, in plain words: what big funds bought and sold. Free, in your language.', 'Get it on Telegram'],
+  funds: ['funds', 'Get the next report as a message', 'Twice a week, in plain words: what big funds bought and sold. Free, in your language.', 'Get it on Telegram'],
   five: ['five', 'Get the five stories every evening', 'One message a day with what mattered and why. Free, in your language.', 'Get it on Telegram'],
   crypto: ['crypto', 'Get crypto news as a message', 'News about Bitcoin and Ether, and sharp moves with the likely reason. Free, in your language.', 'Get it on Telegram']
 };
