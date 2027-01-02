@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 07:22:25 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 07:29:38 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Qatar&#x27;s Foreign Ministry says it is ready to continue mediating with Pakistan and regional, international partners</title>
+      <link>https://n.instantnews24.net/n/6234</link>
+      <guid isPermaLink="false">instantnews-6234</guid>
+      <pubDate>Sat, 02 Jan 2027 07:29:38 +0000</pubDate>
+      <category>other</category>
+      <description>Qatar&#x27;s Foreign Ministry says it is ready to continue mediating with Pakistan and regional, international partners</description>
+    </item>
     <item>
       <title>Qatar calls for immediate de-escalation and return to diplomacy</title>
       <link>https://n.instantnews24.net/n/6233</link>
@@ -405,14 +413,6 @@ Markets in these hours: US oil +2.3%, Nasdaq 100 −0.2%, Bitcoin +0.1%, Gold �
       <pubDate>Sat, 02 Jan 2027 05:03:06 +0000</pubDate>
       <category>geopolitics</category>
       <description>Israeli military says it began a wave of strikes on Iran&#x27;s ballistic missile array and air defenses</description>
-    </item>
-    <item>
-      <title>🚨 Iran&#x27;s Revolutionary Guard bans oil tankers from every oil terminal in the Gulf from 5 PM Tehran time today (8:30 AM ET)</title>
-      <link>https://n.instantnews24.net/n/6181</link>
-      <guid isPermaLink="false">instantnews-6181</guid>
-      <pubDate>Sat, 02 Jan 2027 04:58:40 +0000</pubDate>
-      <category>energy</category>
-      <description>A terminal that still serves tankers will be a &quot;legitimate target&quot;, it says. The ban covers the Persian Gulf and the Sea of Oman. Saudi Arabia, Iraq, Kuwait, the UAE and Qatar load most of their oil there.</description>
     </item>
   </channel>
 </rss>
