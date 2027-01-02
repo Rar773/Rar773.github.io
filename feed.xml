@@ -6,9 +6,49 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 12:55:50 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 13:07:22 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Iranian state TV says former acting defense minister Ebn al-Reza was killed in US-Israeli attack</title>
+      <link>https://n.instantnews24.net/n/6375</link>
+      <guid isPermaLink="false">instantnews-6375</guid>
+      <pubDate>Sat, 02 Jan 2027 13:07:22 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>His wife was also killed with him.</description>
+    </item>
+    <item>
+      <title>🚨 Cyprus orders people to leave Akrotiri, the village next to the British air base, after explosions</title>
+      <link>https://n.instantnews24.net/n/6374</link>
+      <guid isPermaLink="false">instantnews-6374</guid>
+      <pubDate>Sat, 02 Jan 2027 13:04:10 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>The order comes from the municipality. Witnesses heard three explosions, and air defenses were activated over nearby Limassol.</description>
+    </item>
+    <item>
+      <title>UAE air defenses detected a missile threat</title>
+      <link>https://n.instantnews24.net/n/6373</link>
+      <guid isPermaLink="false">instantnews-6373</guid>
+      <pubDate>Sat, 02 Jan 2027 13:02:59 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>UAE air defenses detected a missile threat</description>
+    </item>
+    <item>
+      <title>Iranian state TV: Revolutionary Guard navy gives all tankers under an hour to leave Gulf, Oman docks</title>
+      <link>https://n.instantnews24.net/n/6372</link>
+      <guid isPermaLink="false">instantnews-6372</guid>
+      <pubDate>Sat, 02 Jan 2027 13:01:30 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Iranian state TV: Revolutionary Guard navy gives all tankers under an hour to leave Gulf, Oman docks</description>
+    </item>
+    <item>
+      <title>Saudi Arabia reportedly says 12 died in Riyadh overnight in joint Houthi and Iranian attacks</title>
+      <link>https://n.instantnews24.net/n/6371</link>
+      <guid isPermaLink="false">instantnews-6371</guid>
+      <pubDate>Sat, 02 Jan 2027 13:00:22 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Saudi Arabia reportedly says 12 died in Riyadh overnight in joint Houthi and Iranian attacks</description>
+    </item>
     <item>
       <title>The first 14 hours of the new war with Iran: what was hit, and what has stopped</title>
       <link>https://n.instantnews24.net/n/6370</link>
@@ -374,46 +414,6 @@ The security cabinet agreed on operational and diplomatic measures and discussed
       <pubDate>Sat, 02 Jan 2027 11:19:07 +0000</pubDate>
       <category>geopolitics</category>
       <description>Iran&#x27;s atomic energy agency says the Natanz enrichment site was hit, state media report. Israel&#x27;s military said at 11:06 UTC that it was striking the site, which it says was secretly being rebuilt.</description>
-    </item>
-    <item>
-      <title>Saudi civil defence warns of potential danger in Jazan</title>
-      <link>https://n.instantnews24.net/n/6324</link>
-      <guid isPermaLink="false">instantnews-6324</guid>
-      <pubDate>Sat, 02 Jan 2027 11:17:25 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Saudi civil defence warns of potential danger in Jazan</description>
-    </item>
-    <item>
-      <title>Iran&#x27;s Atomic Energy Agency says the Fordow nuclear facility was hit in US-Israeli strikes</title>
-      <link>https://n.instantnews24.net/n/6323</link>
-      <guid isPermaLink="false">instantnews-6323</guid>
-      <pubDate>Sat, 02 Jan 2027 11:16:35 +0000</pubDate>
-      <category>energy</category>
-      <description>Iran&#x27;s Atomic Energy Agency says the Fordow nuclear facility was hit in US-Israeli strikes</description>
-    </item>
-    <item>
-      <title>Iranian official says strike on Shazand petrochemical plant in central Iran left eight dead or injured</title>
-      <link>https://n.instantnews24.net/n/6322</link>
-      <guid isPermaLink="false">instantnews-6322</guid>
-      <pubDate>Sat, 02 Jan 2027 11:15:39 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Iranian official says strike on Shazand petrochemical plant in central Iran left eight dead or injured</description>
-    </item>
-    <item>
-      <title>🚨 Iran told the IAEA its Isfahan nuclear complex was also hit by aerial and missile attacks early today</title>
-      <link>https://n.instantnews24.net/n/6321</link>
-      <guid isPermaLink="false">instantnews-6321</guid>
-      <pubDate>Sat, 02 Jan 2027 11:09:56 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Iran told the IAEA its Isfahan nuclear complex was also hit by aerial and missile attacks early today</description>
-    </item>
-    <item>
-      <title>🚨 Kuwait says it detected Iranian drones, as well as ballistic missiles, within its airspace</title>
-      <link>https://n.instantnews24.net/n/6320</link>
-      <guid isPermaLink="false">instantnews-6320</guid>
-      <pubDate>Sat, 02 Jan 2027 11:08:05 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Kuwait says it detected Iranian drones, as well as ballistic missiles, within its airspace</description>
     </item>
   </channel>
 </rss>
