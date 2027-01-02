@@ -1,5 +1,21 @@
 [
  {
+  "id": "war-0102-8",
+  "until": "2027-01-02T03:45:00Z",
+  "text": "🚨 HIGH ALERT: Iran's Revolutionary Guard says it has hit US air bases in Qatar and the UAE\n\nIt claims to have destroyed fuel tanks and radars at Al Udeid and fuel tanks at Al Minhad.",
+  "news": {
+   "title": "Iran's Revolutionary Guard says it has hit US air bases in Qatar and the UAE",
+   "content": "It claims to have destroyed fuel tanks and radars at Al Udeid and fuel tanks at Al Minhad.",
+   "high": true
+  },
+  "unless": [
+   "Udeid|Minhad|bases",
+   "Guard|IRGC|Iran",
+   "Qatar|UAE"
+  ],
+  "reply": "All our headlines on this story, in your language: {story}"
+ },
+ {
   "id": "war-0102-7",
   "until": "2027-01-02T03:40:00Z",
   "text": "🚨 HIGH ALERT: Israel told the US it has \"strong indications\" that Iran's supreme leader was in the compound it hit\n\nIt is still checking whether Mojtaba Khamenei was killed. The strike was on the city of Mashhad.",
