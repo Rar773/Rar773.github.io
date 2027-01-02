@@ -1,5 +1,20 @@
 [
  {
+  "id": "war-0102-91",
+  "until": "2027-01-02T15:00:00Z",
+  "text": "🚨 Kuwait tells everyone in the country to stay at home and to go out only in cases of extreme necessity\n\nIts army is fighting off Iranian missile and drone attacks, and schools have switched to remote learning.",
+  "tg": false,
+  "x": true,
+  "check": false
+ },
+ {
+  "id": "war-fix-11581",
+  "until": "2027-01-02T15:30:00Z",
+  "edit": 11581,
+  "old": "Trump says Iran has unleashed the Houthis to attack several areas, including vital shipping lanes",
+  "now": "Trump lists what he accuses Iran of: it unleashed the Houthis on vital shipping lanes and backed the attack of October 7"
+ },
+ {
   "id": "war-0102-90",
   "until": "2027-01-02T14:50:00Z",
   "text": "🏛️ Democrats want to file articles of impeachment against President Trump on Sunday over the strikes on Iran and Cuba, Rep. Ro Khanna says\n\nA vote would come only once the party agrees. Incoming Speaker Hakeem Jeffries plans a resolution to limit Trump's war powers.",
@@ -39,22 +54,5 @@
   "edit": 11511,
   "old": "US-Israeli attack reportedly targets Shalamcheh border crossing between Iran's Khuzestan and Iraq's Basra",
   "now": "Iran denies reports that the Shalamcheh border crossing between Khuzestan and Iraq's Basra was attacked"
- },
- {
-  "id": "war-0102-88",
-  "until": "2027-01-02T14:20:00Z",
-  "text": "📄 Declassified US intelligence report: Iran planned to launch attack drones at President Trump's hotel during a NATO summit\n\nIt also names a plot to kill him at the G7 summit of 2027. The White House has published the report, dated September 11, to justify the new strikes.",
-  "tg": true,
-  "x": true,
-  "check": false,
-  "news": {
-   "title": "Declassified US intelligence report: Iran planned to launch attack drones at President Trump's hotel during a NATO summit",
-   "content": "It also names a plot to kill him at the G7 summit of 2027. The White House has published the report, dated September 11, to justify the new strikes.",
-   "high": false
-  },
-  "unless": [
-   "nato",
-   "drones|hotel"
-  ]
  }
 ]
