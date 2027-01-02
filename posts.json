@@ -1,5 +1,21 @@
 [
  {
+  "id": "war-0102-44",
+  "until": "2027-01-02T09:35:00Z",
+  "text": "⚡ An Iranian news agency publishes a list of 43 oil and gas terminals \"within Iran's reach\": UAE 16, Saudi Arabia 6, Qatar 5, Oman 5, Iraq 4, Kuwait 4, Bahrain 3\n\nAt 8:30 AM ET today the Guards' ban on tankers at Gulf terminals begins $USO",
+  "check": false,
+  "reply": "What it means, in your language: {story}",
+  "news": {
+   "title": "An Iranian news agency publishes a list of 43 oil and gas terminals in seven countries \"within Iran's reach\" $USO",
+   "content": "UAE 16, Saudi Arabia 6, Qatar 5, Oman 5, Iraq 4, Kuwait 4, Bahrain 3. At 8:30 AM ET today the Guards' ban on tankers at Gulf terminals begins.",
+   "high": false
+  },
+  "unless": [
+   "43",
+   "terminals"
+  ]
+ },
+ {
   "id": "war-0102-43",
   "until": "2027-01-02T09:30:00Z",
   "text": "⚡ Iranian media publish a new message from Revolutionary Guards chief Ahmad Vahidi: \"only the Iranian nation will determine when the war ends\"\n\nHe was a target of last night's strike on Mashhad. Trump had put the chance that he and Iran's supreme leader were killed at 50-50.",
@@ -261,22 +277,6 @@
    "trump",
    "map"
   ]
- },
- {
-  "id": "war-0102-40",
-  "until": "2027-01-02T09:10:00Z",
-  "tg": false,
-  "text": "⚡ Oman's port of Sohar tells ships to leave for international waters, sources say\n\nIran has threatened to strike every oil terminal in the region that still serves tankers after 8:30 AM ET today $USO",
-  "check": false,
-  "reply": "What it means, in your language: https://n.instantnews24.net/n/6267"
- },
- {
-  "id": "war-0102-38",
-  "until": "2027-01-02T09:10:00Z",
-  "tg": false,
-  "text": "⚡ Israel confirms: its strike on the city of Mashhad was aimed at Iran's supreme leader, Mojtaba Khamenei. The army is still waiting for the result\n\nMore than 200 aircraft hit hundreds of targets in Iran overnight.",
-  "check": false,
-  "reply": "What has happened so far and how oil, stocks and Bitcoin react, in your language: https://instantnews24.net/articles/us-and-israel-strike-iran-again-what-has-happened-and-how-oil-stocks-77.html"
  },
  {
   "id": "war-0102-37",
