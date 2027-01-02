@@ -43,6 +43,17 @@ URL:https://instantnews24.net/calendar.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:d23b5c16bd9160893885@instantnews24.net
+DTSTAMP:20261228T143000Z
+DTSTART:20270102T140000Z
+DTEND:20270102T141500Z
+SUMMARY:🇺🇸 President Trump Speaks
+DESCRIPTION:Impact: Medium\nActual number the second it is out: https://t.m
+ e/FastestNewsFeed\nLive calendar: https://instantnews24.net/calendar.html
+URL:https://instantnews24.net/calendar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:be03619689afbb99d510@instantnews24.net
 DTSTAMP:20261228T143000Z
 DTSTART:20270105T150000Z

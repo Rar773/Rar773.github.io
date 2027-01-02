@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 04:14:37 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 04:21:33 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Saudi Civil Defense issues early warning alert in Dammam and Khobar</title>
+      <link>https://n.instantnews24.net/n/6173</link>
+      <guid isPermaLink="false">instantnews-6173</guid>
+      <pubDate>Sat, 02 Jan 2027 04:21:33 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Saudi Civil Defense issues early warning alert in Dammam and Khobar</description>
+    </item>
+    <item>
+      <title>Israel&#x27;s transport minister says airspace is closed and airports have been cleared of planes</title>
+      <link>https://n.instantnews24.net/n/6172</link>
+      <guid isPermaLink="false">instantnews-6172</guid>
+      <pubDate>Sat, 02 Jan 2027 04:20:19 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Israel&#x27;s transport minister says airspace is closed and airports have been cleared of planes</description>
+    </item>
+    <item>
+      <title>Iranian Red Crescent says US-Israeli strikes have hit 27 of Iran&#x27;s 31 provinces</title>
+      <link>https://n.instantnews24.net/n/6171</link>
+      <guid isPermaLink="false">instantnews-6171</guid>
+      <pubDate>Sat, 02 Jan 2027 04:18:58 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Iranian Red Crescent says US-Israeli strikes have hit 27 of Iran&#x27;s 31 provinces</description>
+    </item>
     <item>
       <title>Iran says it has launched a fourth wave of attacks, on US bases in four Gulf states and on Haifa</title>
       <link>https://n.instantnews24.net/n/6170</link>
@@ -384,30 +408,6 @@
       <pubDate>Sat, 02 Jan 2027 01:58:21 +0000</pubDate>
       <category>geopolitics</category>
       <description>US and Israeli strikes hit Tehran, Mashhad, Isfahan and Tabriz. Supreme Leader Mojtaba Khamenei was a target, his fate is unknown. Trump told Fox News that the attack is far from finished: B-1 bombers flew tonight, B-2s are ready, and the US will very likely hit Pickaxe Mountain, a suspected nuclear site. Iran has fired six waves of missiles at Israel and says it is sending drones at US bases in the region. Saudi Arabia says it shot down five ballistic missiles. US staff in the UAE and Qatar must take shelter. Iran, Israel and Iraq have closed their airspace. Trump holds a news conference on Saturday at 9 AM ET. Futures open on Sunday at 6 PM ET.</description>
-    </item>
-    <item>
-      <title>US mission to UAE orders all personnel to shelter in place</title>
-      <link>https://n.instantnews24.net/n/6123</link>
-      <guid isPermaLink="false">instantnews-6123</guid>
-      <pubDate>Sat, 02 Jan 2027 01:53:47 +0000</pubDate>
-      <category>other</category>
-      <description>US mission to UAE orders all personnel to shelter in place</description>
-    </item>
-    <item>
-      <title>Saudi Defence Ministry says it intercepted and destroyed five ballistic missiles fired from Iran toward Al Kharj</title>
-      <link>https://n.instantnews24.net/n/6122</link>
-      <guid isPermaLink="false">instantnews-6122</guid>
-      <pubDate>Sat, 02 Jan 2027 01:44:43 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Saudi Defence Ministry says it intercepted and destroyed five ballistic missiles fired from Iran toward Al Kharj</description>
-    </item>
-    <item>
-      <title>Trump, Defense Secretary Hegseth, CIA Director to address Iran strikes Saturday, January 2, 9 AM ET</title>
-      <link>https://n.instantnews24.net/n/6121</link>
-      <guid isPermaLink="false">instantnews-6121</guid>
-      <pubDate>Sat, 02 Jan 2027 01:29:46 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Trump, Defense Secretary Hegseth, CIA Director to address Iran strikes Saturday, January 2, 9 AM ET</description>
     </item>
   </channel>
 </rss>
