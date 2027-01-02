@@ -1,5 +1,13 @@
 [
  {
+  "id": "war-0102-50",
+  "until": "2027-01-02T10:48:43Z",
+  "text": "🚨 Iraq's Basra Oil Company has stopped pumping crude through its floating loading platforms as a precaution, a company source says $USO\n\nEarlier today two drones exploded above one of them. Most of Iraq's oil exports leave from the ports near Basra.",
+  "tg": false,
+  "reply": "What the war has stopped in oil and gas so far: https://n.instantnews24.net/n/6294",
+  "check": false
+ },
+ {
   "id": "war-0102-49",
   "until": "2027-01-02T10:38:07Z",
   "text": "⚡ UAE says its air defenses have picked up another missile threat aimed at the country",
@@ -67,22 +75,6 @@
     "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/trump-to-hold-news-conference-at-9-a-m-et-saturday-xACXAyz52JQUHmdRmoWF",
     "title": "Trump to Hold News Conference at 9 a.m. ET Saturday - The Wall Street Journal"
    }
-  ]
- },
- {
-  "id": "war-0102-48",
-  "until": "2027-01-02T10:32:22Z",
-  "text": "🚨 HIGH ALERT: Iran's supreme leader Mojtaba Khamenei is alive, Iran's foreign minister has told leaders in the region $USO\n\nThere is no independent confirmation. Israel says he was the target of its strike on Mashhad, and Trump put the chance that he was killed at 50-50.",
-  "check": false,
-  "reply": "What it means, in your language: {story}",
-  "news": {
-   "title": "Iran's supreme leader Mojtaba Khamenei is alive, Iran's foreign minister has told leaders in the region",
-   "content": "There is no independent confirmation. Israel says he was the target of its strike on Mashhad, and Trump put the chance that he was killed at 50-50.",
-   "high": true
-  },
-  "unless": [
-   "khamenei|supreme leader",
-   "alive|not killed|not dead|survived"
   ]
  },
  {
@@ -733,240 +725,6 @@
    }
   ],
   "photo": "LNG carrier ship at sea | LNG tanker | liquefied natural gas terminal"
- },
- {
-  "id": "hide-0102c-6269",
-  "until": "2027-01-02T10:30:00Z",
-  "hide": 6269
- },
- {
-  "id": "iran27-page-3",
-  "until": "2027-01-02T10:30:00Z",
-  "page": "iran27",
-  "news": 6124,
-  "title": "US and Israel strike Iran again: what has happened and how oil, stocks and Bitcoin react",
-  "dek": "Iran fires missiles at Israel and Gulf states and bans tankers from Gulf oil terminals. In weekend trading oil is up 9.4% and Bitcoin is down 4.9%.",
-  "category": "geopolitics",
-  "tickers": "$USO, $BTC, $SPY",
-  "body": [
-   "The United States and Israel attacked Iran again on the evening of January 1, New York time. The US military speaks of \"major combat operations\" against Iran's Revolutionary Guard[[1]], and the attacks are expected to last at least two or three days[[30]]. Explosions were reported in Tehran, Isfahan and Mashhad[[2]]. Iran says places in 27 of its 31 provinces were hit[[6]], among them its nuclear site at Fordo. The nuclear agency of the United Nations knows of no higher radiation outside that site[[1]].",
-   "One target was Iran's supreme leader, Mojtaba Khamenei. The Israeli military confirms that it tried to kill him in the city of Mashhad and says that it is still waiting for the result[[24]]. Israel has told the US that it thinks he is dead[[3]], but there is no proof so far. President Trump put the chance at \"50-50, maybe 70-30\" and expects to know more within two days[[1]]. Two former nuclear negotiators, Saeed Jalili and Ali Bagheri Kani, were killed, Iranian media report[[4]].",
-   "Local officials in Iran report 13 dead in the province of Fars[[7]] and four in the port city of Bandar Abbas[[6]]. In Dubai one person was killed when debris of an interception fell on a building[[8]]. In Iraq an alliance of militias says that it lost ten men[[9]].",
-   "Iran answered with missiles and drones at Israel and at countries that host US forces. The US embassy in the Saudi capital Riyadh was hit, and one official says that it was on fire[[25]]. Saudi Arabia says it destroyed five ballistic missiles that were fired at the area of the Prince Sultan Air Base[[1]] and two more that flew toward Riyadh[[28]]. In Qatar a drone hit a logistics area, and nobody was hurt[[26]]. Air defenses were at work in Kuwait and the United Arab Emirates too, and many flights in the region were canceled[[5]]. The US now tells its citizens not to travel to Bahrain, Jordan, Kuwait, Oman, Qatar, Saudi Arabia and the United Arab Emirates[[10]].",
-   "The step that matters most for oil came on Friday just before midnight, New York time. Iran's Revolutionary Guard bans tankers from every oil terminal in the Gulf from 8:30 AM ET on Saturday and calls a terminal that still serves them a target[[11]]. Its navy says that it will no longer look for single ships but strike the places where they load[[23]]. The US military, for its part, has stopped its security support for ships in the Strait of Hormuz[[27]]. The Gulf states export about 22 million barrels a day, Goldman Sachs estimates[[12]].",
-   "Energy sites are already in danger. In Iran the petrochemical complex of Shazand was hit, a local official says[[29]]. Saudi Arabia warned of a danger in Abqaiq, home of the largest oil processing plant in the world, and lifted the warning a few minutes later[[31]]. Trump has said that Iran's own energy plants will be destroyed if it attacks energy sites in the region[[2]].",
-   "Washington and Israel give several reasons for the strikes: plots to kill US officials, a new push for a nuclear weapon[[1]] and a plan to spray the drug fentanyl over large cities[[13]]. Two people who know US intelligence say that Iran began to work on fentanyl as a weapon only after the strikes of February[[14]].",
-   "Wall Street is closed until Monday, but some prices trade all weekend on the exchange Hyperliquid. At 3:30 AM New York time on Saturday US oil cost $88.2 there, 9.4% more than at the US close on Thursday, and Brent $97.4, up 8.1%. Bitcoin was down 4.9% and stood near $46,900. The Nasdaq 100 had lost 1.9%, the S&P 500 1.5% and gold 0.4%[[15]]. Weekend trading is thin, so the first prices of the futures can be different.",
-   "Most of the rise in oil came before the first bombs. On Thursday US crude closed 5.9% higher at $80.87 a barrel[[16]], and Brent gained 7.1% to $90.33, after reports that Trump was weighing new strikes[[17]].",
-   "The war itself also began on a weekend, on Saturday, February 28, 2026. Bitcoin fell by up to 3.8% within hours[[18]] and had made up the loss by Sunday morning[[19]]. On the Monday after the attack Brent rose 6.7%, while the S&P 500 lost up to 1.2%[[20]] and then closed almost unchanged[[21]]. The larger move in oil came a week later, when hardly any tankers passed the Strait of Hormuz: on March 9 Brent briefly reached $119.50[[22]].",
-   "Two times matter on Saturday: the ban on tankers begins at 8:30 AM ET, and Trump speaks at 9 AM ET together with his defense secretary, his top general and the head of the CIA[[1]]. US futures open on Sunday at 6 PM ET, US stocks on Monday at 9:30 AM ET. For the price of oil two questions count most: do tankers still load in the Gulf, and are oil plants there hit?"
-  ],
-  "sources": [
-   {
-    "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
-    "title": "U.S., Israel launch renewed airstrikes on Iran targeting Iranian supreme leader - CBS News"
-   },
-   {
-    "url": "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation",
-    "title": "US and Israel resume major combat operations against Iran - Euronews"
-   },
-   {
-    "url": "https://www.axios.com/2027/01/01/khameni-assassination-attempt-israel",
-    "title": "Israel tells U.S. Khamenei was in building it \"flattened\" - Axios"
-   },
-   {
-    "url": "https://www.businesstoday.com.my/2027/01/02/unverified-reports-of-iran-supreme-leader-killed-in-us-attack/",
-    "title": "Unverified Reports Of Iran Supreme Leader Killed In US Attack - BusinessToday"
-   },
-   {
-    "url": "https://english.gujaratsamachar.com/news/international/blasts-over-dubai-missiles-over-kuwait-irans-revenge-strikes-reach-the-gulf-flights-to-india-hit-dubai-43405416578",
-    "title": "Blasts over Dubai, Missiles Over Kuwait: Iran's Revenge Strikes Reach The Gulf - Gujarat Samachar"
-   },
-   {
-    "url": "https://t.me/presstv/221500",
-    "title": "US, Israel hit 27 provinces, four dead in Bandar Abbas - Press TV, Iranian state television"
-   },
-   {
-    "url": "https://t.me/marketfeed/1103781",
-    "title": "13 people killed in Iran's Fars province, deputy governor to the state agency IRNA - Market News Feed"
-   },
-   {
-    "url": "https://gulfnews.com/uae/1-dead-2-hurt-by-debris-caused-by-irans-attack-1.500803068",
-    "title": "Dubai: 1 dead, 2 hurt by debris caused by Iran's attack - Gulf News"
-   },
-   {
-    "url": "https://t.me/ajanews/530223",
-    "title": "Iraq's Popular Mobilisation Forces say 10 of their men were killed - Al Jazeera"
-   },
-   {
-    "url": "https://travel.state.gov/",
-    "title": "Travel advisories - US State Department"
-   },
-   {
-    "url": "https://t.me/tasnimnews_en/57084",
-    "title": "Statement of Iran's Revolutionary Guard on oil terminals, January 2, 2027 - Tasnim"
-   },
-   {
-    "url": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Middle-East-Oil-Exports-Hold-Up-Despite-Hormuz-Slowdown.html",
-    "title": "Goldman: Middle East Oil Exports Hold Up Despite Hormuz Slowdown - OilPrice"
-   },
-   {
-    "url": "https://wtnh.com/news/politics/ap-trump-cites-threat-of-chemical-weapons-and-aerosolized-fentanyl-in-justifying-new-iran-strikes/",
-    "title": "Trump cites threat of chemical weapons and aerosolized fentanyl in justifying new Iran strikes - AP, WTNH"
-   },
-   {
-    "url": "https://t.me/marketfeed/1103775",
-    "title": "Iran reportedly explored weaponising fentanyl after the February strikes - Market News Feed"
-   },
-   {
-    "url": "https://app.hyperliquid.xyz/trade",
-    "title": "Hyperliquid, prices of January 2, 2027, 3:30 AM New York time"
-   },
-   {
-    "url": "https://www.riotimesonline.com/oil-markets-latam-thursday-december-31-2026/",
-    "title": "US Oil Jumps 5.9% to US$80.87 a Barrel on Iran Fears - The Rio Times"
-   },
-   {
-    "url": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-strikes-red-sea-mines-31-december-2026/",
-    "title": "Brent Crude Price: $90.33 Close as Trump Weighs Iran Strikes"
-   },
-   {
-    "url": "https://www.tradingview.com/news/newsbtc:8c33f1fcc094b:0-bitcoin-in-the-line-of-fire-price-dips-to-63k-as-us-israel-launch-strikes-on-iran/",
-    "title": "Bitcoin In The Line Of Fire: Price Dips To $63k As US, Israel Launch Strikes On Iran - NewsBTC"
-   },
-   {
-    "url": "https://cointelegraph.com/news/bitcoin-recovers-to-68k-following-reported-death-of-iranian-supreme-leader",
-    "title": "Bitcoin recovers to $68K following reported death of Iranian Supreme Leader - Cointelegraph"
-   },
-   {
-    "url": "https://www.pbs.org/newshour/economy/u-s-stocks-rebound-from-sharp-losses-while-oil-prices-leap-on-worries-about-iran-war",
-    "title": "U.S. stocks rebound from sharp losses, while oil prices leap on worries about Iran war - PBS News, AP"
-   },
-   {
-    "url": "https://abc13.com/amp/post/oil-prices-soar-stock-fall-us-israel-war-iran-rattles-markets/18667152/",
-    "title": "US stocks erase sharp losses, while oil prices leap on worries about Iran war - ABC13, AP"
-   },
-   {
-    "url": "https://www.bnnbloomberg.ca/investing/commodities/2026/03/09/crude-oil-prices-spike-near-us120-a-barrel-as-the-iran-war-impedes-production-and-shipping/",
-    "title": "Crude oil prices spike near US$120 a barrel as the Iran war impedes production and shipping - BNN Bloomberg, AP"
-   },
-   {
-    "url": "https://t.me/tasnimnews_en/57094",
-    "title": "Statement of the navy of Iran's Revolutionary Guard on loading ports, January 2, 2027 - Tasnim"
-   },
-   {
-    "url": "https://t.me/manniefabian/59962",
-    "title": "Israeli military confirms the attempt to kill Iran's supreme leader in Mashhad - Emanuel Fabian, The Times of Israel"
-   },
-   {
-    "url": "https://www.nbcsandiego.com/news/national-international/us-israel-joint-strikes-iran/4120525/",
-    "title": "US and Israel launch new joint strikes on Iran - AP, NBC 7 San Diego"
-   },
-   {
-    "url": "https://www.wam.ae/en/article/cekb0wu-drone-attack-targets-qatars-wadi-aba-saleel",
-    "title": "Drone attack targets Qatar's Wadi Aba Saleel logistics facility, no casualties - WAM"
-   },
-   {
-    "url": "https://www.bloomberg.com/news/articles/2027-01-02/us-suspends-hormuz-transit-support-as-iran-conflict-reignites",
-    "title": "US Suspends Hormuz Transit Support as Iran Conflict Reignites - Bloomberg"
-   },
-   {
-    "url": "https://t.me/ajanews/530317",
-    "title": "Saudi defense ministry: two missiles toward the Riyadh region shot down - Al Jazeera"
-   },
-   {
-    "url": "https://t.me/tasnimnews_en/57156",
-    "title": "Explosion at Shazand petrochemical complex - Tasnim"
-   },
-   {
-    "url": "https://www.nbcnews.com/world/middle-east/live-blog/live-updates-iran-trump-us-israel-launch-attack-mojtaba-khamenei-rcna617414",
-    "title": "Live updates: US and Israel launch attack on Iran - NBC News"
-   },
-   {
-    "url": "https://t.me/marketfeed/1103844",
-    "title": "Saudi Arabia says the danger in Abqaiq has passed - Market News Feed"
-   }
-  ],
-  "figures": [
-   {
-    "after": 8,
-    "cap": "Prices on Hyperliquid on January 2, 3:30 AM New York time",
-    "parts": [
-     {
-      "k": "bars",
-      "title": "Since the US close on Thursday",
-      "rows": [
-       [
-        "US oil",
-        9.4,
-        "+9.4%"
-       ],
-       [
-        "Brent",
-        8.1,
-        "+8.1%"
-       ],
-       [
-        "Bitcoin",
-        4.9,
-        "−4.9%"
-       ],
-       [
-        "Nasdaq 100",
-        1.9,
-        "−1.9%"
-       ],
-       [
-        "S&P 500",
-        1.5,
-        "−1.5%"
-       ]
-      ]
-     },
-     {
-      "k": "big",
-      "title": "US oil",
-      "value": "$88.2",
-      "text": "From $80.6 at the US close on Thursday"
-     }
-    ]
-   },
-   {
-    "after": 10,
-    "cap": "The first days after the attack of February 28, 2026",
-    "parts": [
-     {
-      "k": "table",
-      "cols": [
-       [
-        "First reaction"
-       ],
-       [
-        "What followed"
-       ]
-      ],
-      "rows": [
-       [
-        "Bitcoin",
-        "−3.8% on Saturday",
-        "made up by Sunday"
-       ],
-       [
-        "S&P 500",
-        "−1.2% on Monday",
-        "+0.04% at the close"
-       ],
-       [
-        "Brent oil",
-        "+6.7% on Monday",
-        "$119.50 on March 9"
-       ]
-      ]
-     }
-    ]
-   }
-  ],
-  "photo": "oil tanker at sea | Strait of Hormuz | oil terminal"
  },
  {
   "id": "article-80-right-1",
