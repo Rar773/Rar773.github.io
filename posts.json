@@ -1,5 +1,18 @@
 [
  {
+  "id": "war-0102-84",
+  "until": "2027-01-02T14:10:00Z",
+  "text": "✈️ Qatar Airways cancels all flights to Doha for the rest of Saturday, except those from London Heathrow, Bangkok, Casablanca, Cairo, Istanbul and Paris\n\nCheck-in at Doha's Hamad airport is paused until at least 9 PM local time (1 PM ET).",
+  "tg": true,
+  "x": true,
+  "check": false,
+  "news": {
+   "title": "Qatar Airways cancels all flights to Doha for the rest of Saturday, except those from six cities",
+   "content": "London Heathrow, Bangkok, Casablanca, Cairo, Istanbul and Paris are the exceptions. Check-in at Doha's Hamad airport is paused until at least 9 PM local time (1 PM ET).",
+   "high": false
+  }
+ },
+ {
   "id": "war-0102-83",
   "until": "2027-01-02T14:00:00Z",
   "text": "🚨 HIGH ALERT: Sirens in Israel, Jordan and Kuwait at the same time as Iran fires a new wave of missiles\n\nIn Jordan they sounded in the capital Amman. Kuwait's army says it is fighting off an Iranian missile attack.",
