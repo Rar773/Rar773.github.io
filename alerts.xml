@@ -6,9 +6,41 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 13:12:38 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 13:27:35 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Iranian state TV shows footage it presents as the US embassy in Baghdad being targeted</title>
+      <link>https://n.instantnews24.net/n/6389</link>
+      <guid isPermaLink="false">instantnews-6389</guid>
+      <pubDate>Sat, 02 Jan 2027 13:27:35 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Iranian state TV shows footage it presents as the US embassy in Baghdad being targeted</description>
+    </item>
+    <item>
+      <title>🚨 Iran says Mojtaba Khamenei is not dead; Trump puts chance assassination attempt succeeded at 50-70%</title>
+      <link>https://n.instantnews24.net/n/6386</link>
+      <guid isPermaLink="false">instantnews-6386</guid>
+      <pubDate>Sat, 02 Jan 2027 13:26:20 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Iran says Mojtaba Khamenei is not dead; Trump puts chance assassination attempt succeeded at 50-70%</description>
+    </item>
+    <item>
+      <title>🚨 Iranian state media say Iran has closed the Strait of Hormuz to traffic</title>
+      <link>https://n.instantnews24.net/n/6385</link>
+      <guid isPermaLink="false">instantnews-6385</guid>
+      <pubDate>Sat, 02 Jan 2027 13:26:10 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Iranian state media say Iran has closed the Strait of Hormuz to traffic</description>
+    </item>
+    <item>
+      <title>Iran&#x27;s Revolutionary Guard says it has attacked the Ras Tanura refinery and Jubail petrochemicals in Saudi Arabia and the Ruwais refinery in the UAE</title>
+      <link>https://n.instantnews24.net/n/6380</link>
+      <guid isPermaLink="false">instantnews-6380</guid>
+      <pubDate>Sat, 02 Jan 2027 13:23:12 +0000</pubDate>
+      <category>energy</category>
+      <description>It calls this a first answer to the strikes on Iran&#x27;s oil plants and claims that the three sites were destroyed. Explosions were reported over Ras Tanura; Saudi civil defense now says that the danger there has passed.</description>
+    </item>
     <item>
       <title>🚨 Explosions reported over Ras Tanura, Saudi site of world&#x27;s largest crude export terminal</title>
       <link>https://n.instantnews24.net/n/6377</link>
@@ -217,38 +249,6 @@ The security cabinet agreed on operational and diplomatic measures and discussed
       <pubDate>Sat, 02 Jan 2027 07:05:44 +0000</pubDate>
       <category>geopolitics</category>
       <description>Israel still assessing whether Mojtaba Khamenei and other Iranian leaders were killed in strikes</description>
-    </item>
-    <item>
-      <title>🚨 Iran&#x27;s Revolutionary Guards claim naval attacks on bases in Qatar, the UAE and Kuwait</title>
-      <link>https://n.instantnews24.net/n/6224</link>
-      <guid isPermaLink="false">instantnews-6224</guid>
-      <pubDate>Sat, 02 Jan 2027 06:59:46 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Iran&#x27;s Revolutionary Guards claim naval attacks on bases in Qatar, the UAE and Kuwait</description>
-    </item>
-    <item>
-      <title>🚨 Saudi Arabia says it intercepted seven missiles fired from Iran and may respond</title>
-      <link>https://n.instantnews24.net/n/6216</link>
-      <guid isPermaLink="false">instantnews-6216</guid>
-      <pubDate>Sat, 02 Jan 2027 06:37:28 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Saudi Arabia says it intercepted seven missiles fired from Iran and may respond</description>
-    </item>
-    <item>
-      <title>🚨 Iraq Defence Ministry says hostile airstrikes on army site in Anbar killed 3 soldiers, wounded 14</title>
-      <link>https://n.instantnews24.net/n/6215</link>
-      <guid isPermaLink="false">instantnews-6215</guid>
-      <pubDate>Sat, 02 Jan 2027 06:35:55 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>The strikes targeted an army headquarters in Rutba district.</description>
-    </item>
-    <item>
-      <title>🚨 Trump says new Iran campaign is twice as powerful, rejects further talks; Democrats threaten impeachment</title>
-      <link>https://n.instantnews24.net/n/6214</link>
-      <guid isPermaLink="false">instantnews-6214</guid>
-      <pubDate>Sat, 02 Jan 2027 06:34:48 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Trump says new Iran campaign is twice as powerful, rejects further talks; Democrats threaten impeachment</description>
     </item>
   </channel>
 </rss>
