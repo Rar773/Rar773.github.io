@@ -1,27 +1,70 @@
 [
  {
+  "id": "article-82-right-2",
+  "until": "2027-01-02T11:18:59Z",
+  "article": 82,
+  "title": "Trump wants victory over Iran, not a deal: what he said and what it means for oil",
+  "dek": "He sets no time limit and puts the chance that Iran's leader is dead at 50-50 or higher. Iran says he is alive. Trump speaks again at 9 AM ET.",
+  "category": "geopolitics",
+  "tickers": "$USO, $SPY",
+  "body": [
+   "Donald Trump says the US now wants victory over Iran, not an agreement. He said so in a 15-minute talk with the New York Times shortly after the first strikes of the night. He did not say what victory would look like[[1]].",
+   "Asked how long the strikes will go on, he answered: \"As long as it takes. There's no time limit.\"[[2]] He expects them to last a long time[[1]].",
+   "Why he does not wait for sanctions to work: the naval blockade and the US Treasury have cut off nearly all of Iran's oil income, he said, but it would take too long to win that way[[1]].",
+   "The fate of Iran's leader is open. Trump says the strikes hit what was believed to be a meeting of Supreme Leader Mojtaba Khamenei and the head of the Revolutionary Guard. He puts the chance that both are dead at 50-50, maybe 70-30, and expects to know within 24 to 48 hours[[1]]. Iran's foreign minister has told leaders in the region that Khamenei is alive. There is no independent confirmation[[3]].",
+   "On Iran's nuclear material, Trump said the US has seen no sign that Iran tried to reach its stock of about 20,000 pounds. Some 1,000 pounds of it are enriched to near bomb grade[[1]].",
+   "Iran says its nuclear site in Fordow was hit early on Saturday. The UN's nuclear agency passes on that no higher radiation was measured outside it[[9]]. Israel itself has not attacked nuclear sites so far, a security source told the country's army radio[[4]].",
+   "Iran is widening its threats. If the attacks go on, it wants to hit ports, oil terminals, undersea internet cables and more ships, a senior Iranian official said on Saturday[[5]]. From 8:30 AM ET the Revolutionary Guard wants no tanker at any oil terminal in the Gulf[[6]].",
+   "In Washington, Democrats want to use war powers to limit the campaign. They take control of both chambers of Congress within days[[2]].",
+   "Wall Street is closed until Monday, but some prices move at the weekend. On a crypto exchange, US oil is up 10.7% since Thursday's close. The Nasdaq 100 is down 1.9% and Bitcoin 4.3%[[7]]. A war without a time limit keeps the oil of the Gulf at risk for longer, and higher oil prices push up costs for companies and households.",
+   "What comes next: Trump holds a news conference at 9 AM ET at his Mar-a-Lago resort[[8]]. Futures on US stocks and oil trade again on Sunday at 6 PM ET."
+  ],
+  "sources": [
+   {
+    "url": "https://www.khaleejtimes.com/world/mena/iran-israel-us-war-resumes-what-trump-irgc-eisenkot-said",
+    "title": "US, Israel resume Iran war: Full statements from Trump, Eisenkot, Iranian leaders - Khaleej Times"
+   },
+   {
+    "url": "https://www.businesstoday.in/world/story/as-long-as-it-takes-trump-rules-out-iran-deal-after-strikes-says-70-chance-of-mojtaba-khamenei-killed-576800-2027-01-02",
+    "title": "'As long as it takes...': Trump rules out Iran deal, gives odds on Mojtaba Khamenei's death - BusinessToday"
+   },
+   {
+    "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+    "title": "Iran's foreign minister tells regional leaders Khamenei is alive - The Guardian, live page"
+   },
+   {
+    "url": "https://t.me/ajanews/530395",
+    "title": "Israeli Army Radio, citing a security source: nuclear sites in Fordow, Natanz and Pickaxe Mountain not attacked so far - Al Jazeera"
+   },
+   {
+    "url": "https://t.me/marketfeed/1103978",
+    "title": "Senior Iranian official: Iran has revised its list of military targets - Market News Feed"
+   },
+   {
+    "url": "https://t.me/tasnimnews_en/57084",
+    "title": "Statement of Iran's Revolutionary Guard on oil terminals, January 2, 2027 - Tasnim"
+   },
+   {
+    "url": "https://app.hyperliquid.xyz/trade",
+    "title": "Hyperliquid, prices of January 2, 2027, 5:23 AM New York time"
+   },
+   {
+    "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/trump-to-hold-news-conference-at-9-a-m-et-saturday-xACXAyz52JQUHmdRmoWF",
+    "title": "Trump to Hold News Conference at 9 a.m. ET Saturday - The Wall Street Journal"
+   },
+   {
+    "url": "https://t.me/clashreport/112687",
+    "title": "IAEA: Fordow was hit from the air, no increase in radiation outside the site - Clash Report"
+   }
+  ]
+ },
+ {
   "id": "war-0102-50",
   "until": "2027-01-02T10:48:43Z",
   "text": "🚨 Iraq's Basra Oil Company has stopped pumping crude through its floating loading platforms as a precaution, a company source says $USO\n\nEarlier today two drones exploded above one of them. Most of Iraq's oil exports leave from the ports near Basra.",
   "tg": false,
   "reply": "What the war has stopped in oil and gas so far: https://n.instantnews24.net/n/6294",
   "check": false
- },
- {
-  "id": "war-0102-49",
-  "until": "2027-01-02T10:38:07Z",
-  "text": "⚡ UAE says its air defenses have picked up another missile threat aimed at the country",
-  "x": false,
-  "reply": "What it means, in your language: {story}",
-  "check": false,
-  "news": {
-   "title": "UAE says its air defenses have picked up another missile threat aimed at the country",
-   "high": false
-  },
-  "unless": [
-   "uae|emirates|abu dhabi|dubai",
-   "threat is over|danger has passed|all clear|danger is over|threat has ended"
-  ]
  },
  {
   "id": "article-82-right-1",
