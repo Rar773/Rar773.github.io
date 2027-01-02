@@ -6,9 +6,41 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 14:48:25 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 15:01:01 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Saudi Defense Ministry says Tanajib gas plant was hit by an attack from Iran</title>
+      <link>https://n.instantnews24.net/n/6461</link>
+      <guid isPermaLink="false">instantnews-6461</guid>
+      <pubDate>Sat, 02 Jan 2027 15:01:01 +0000</pubDate>
+      <category>energy</category>
+      <description>Saudi Defense Ministry says Tanajib gas plant was hit by an attack from Iran</description>
+    </item>
+    <item>
+      <title>🚨 Hegseth says Iran&#x27;s terror began with attacks on the US embassy in Tehran, then on US troops in Lebanon and Iraq</title>
+      <link>https://n.instantnews24.net/n/6459</link>
+      <guid isPermaLink="false">instantnews-6459</guid>
+      <pubDate>Sat, 02 Jan 2027 14:59:16 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Hegseth says Iran&#x27;s terror began with attacks on the US embassy in Tehran, then on US troops in Lebanon and Iraq</description>
+    </item>
+    <item>
+      <title>🚨 Iran claims Mojtaba Khamenei is alive; Trump puts chance the assassination attempt succeeded at 50-70%</title>
+      <link>https://n.instantnews24.net/n/6457</link>
+      <guid isPermaLink="false">instantnews-6457</guid>
+      <pubDate>Sat, 02 Jan 2027 14:56:20 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Chuck Schumer says he told Secretary of State Marco Rubio the military campaign in Iran must end immediately.</description>
+    </item>
+    <item>
+      <title>🚨 Saudi Arabia confirms that Iran has attacked the Ras Tanura refinery, one of the largest oil sites in the world, the defense ministry says</title>
+      <link>https://n.instantnews24.net/n/6455</link>
+      <guid isPermaLink="false">instantnews-6455</guid>
+      <pubDate>Sat, 02 Jan 2027 14:52:49 +0000</pubDate>
+      <category>energy</category>
+      <description>Iran&#x27;s Revolutionary Guard had claimed the attack an hour and a half earlier.</description>
+    </item>
     <item>
       <title>🚨 Trump says the US military will continue until it has destroyed Iran&#x27;s &quot;war machine&quot;</title>
       <link>https://n.instantnews24.net/n/6453</link>
@@ -216,38 +248,6 @@
       <pubDate>Sat, 02 Jan 2027 12:16:08 +0000</pubDate>
       <category>geopolitics</category>
       <description>UKMTO says tanker hit by two unknown projectiles in Gulf of Oman, crew safe</description>
-    </item>
-    <item>
-      <title>🚨 US embassy in Bahrain hit in a strike, witnesses reportedly say</title>
-      <link>https://n.instantnews24.net/n/6346</link>
-      <guid isPermaLink="false">instantnews-6346</guid>
-      <pubDate>Sat, 02 Jan 2027 12:12:53 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>US embassy in Bahrain hit in a strike, witnesses reportedly say</description>
-    </item>
-    <item>
-      <title>🚨 Iran&#x27;s Revolutionary Guards ban oil tanker berthing in Persian Gulf and Sea of Oman, state TV says</title>
-      <link>https://n.instantnews24.net/n/6344</link>
-      <guid isPermaLink="false">instantnews-6344</guid>
-      <pubDate>Sat, 02 Jan 2027 12:07:49 +0000</pubDate>
-      <category>energy</category>
-      <description>The Guards warn that violating vessels will be considered legitimate targets and will be hit.</description>
-    </item>
-    <item>
-      <title>🚨 Ships have almost stopped crossing the Strait of Hormuz, oil loading appears halted at Fujairah and Sohar too</title>
-      <link>https://n.instantnews24.net/n/6343</link>
-      <guid isPermaLink="false">instantnews-6343</guid>
-      <pubDate>Sat, 02 Jan 2027 12:06:50 +0000</pubDate>
-      <category>energy</category>
-      <description>The US military has suspended its security support for ships and advises against passage. Several shipowners have canceled today&#x27;s trips. From September to mid-December about 10 million barrels of crude a day went through the strait. Iran&#x27;s ban on tankers at Gulf terminals begins at 8:30 AM ET.</description>
-    </item>
-    <item>
-      <title>🚨 Explosions reported inside Baghdad&#x27;s Green Zone</title>
-      <link>https://n.instantnews24.net/n/6340</link>
-      <guid isPermaLink="false">instantnews-6340</guid>
-      <pubDate>Sat, 02 Jan 2027 11:50:24 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Explosions reported inside Baghdad&#x27;s Green Zone</description>
     </item>
   </channel>
 </rss>
