@@ -1,42 +1,34 @@
 [
  {
-  "id": "iran-history-1",
-  "until": "2027-01-01T21:49:34Z",
-  "text": "📊 What Bitcoin, oil and stocks did when the Iran war began $BTC $ETH\n\nThe US and Israel attacked on a Saturday, February 28, 2026. Only crypto was open.\n\n• Bitcoin fell by up to 3.8% within hours, to about $63,000. By Sunday morning it had made up all of it\n• Brent oil jumped 6.7% on Monday. On March 9 it briefly hit $119.50\n• The S&P 500 lost up to 1.2% after Monday's open and closed 0.04% higher\n\nTrump is weighing new major strikes now. Futures are closed until Sunday, 6 PM ET. Bitcoin trades at about $48,400",
+  "id": "war-0102-1",
+  "until": "2027-01-02T02:27:37Z",
+  "text": "🚨 HIGH ALERT: US military says it has begun \"major combat operations\" against Iran's Revolutionary Guard\n\nWhat we know at 9 PM in New York:\n\n• US and Israeli strikes hit Tehran, Mashhad, Isfahan and Tabriz. Supreme Leader Mojtaba Khamenei was a target, his fate is unknown\n• Trump told Fox News that the attack is far from finished. B-1 bombers flew tonight, B-2s are ready\n• Iran has fired six waves of missiles at Israel and says it is sending drones at US bases\n• Saudi Arabia shot down five missiles. US staff in the UAE and Qatar must take shelter\n• Iran, Israel and Iraq have closed their airspace\n• Bitcoin is down about 4% since Friday afternoon, at $47,200. US oil rose 6% in weekend trading\n\nTrump speaks on Saturday at 9 AM ET. Futures open on Sunday at 6 PM ET $BTC",
   "card": {
-   "tag": "Iran",
-   "foot": "Bitcoin on February 28, 2026, oil and stocks on Monday, March 2",
-   "title": "What Bitcoin, oil and stocks did when the Iran war began",
-   "box": "First reaction",
-   "rows": [
-    [
-     "Bitcoin, Saturday",
-     "−3.8%",
-     0.57
-    ],
-    [
-     "Brent oil, Monday",
-     "+6.7%",
-     1,
-     true
-    ],
-    [
-     "S&P 500, Monday",
-     "−1.2%",
-     0.18
-    ]
+   "tag": "US-Iran war",
+   "foot": "January 1, 2027, 9 PM in New York",
+   "title": "US and Israel strike Iran again: what we know",
+   "box": "So far tonight",
+   "lines": [
+    "US military: \"major combat operations\" are under way",
+    "Iran fires missiles at Israel and at Saudi Arabia",
+    "Trump speaks on Saturday at 9 AM ET"
    ],
    "side": {
-    "title": "Bitcoin on Sunday",
-    "big": "$68,000",
-    "tone": "up",
-    "sub": "The whole loss was made up within a day"
+    "title": "Bitcoin",
+    "big": "$47,200",
+    "tone": "down",
+    "sub": "About 4% lower than on Friday afternoon"
    }
   },
+  "news": {
+   "title": "US military says it has begun \"major combat operations\" against Iran's Revolutionary Guard",
+   "high": true,
+   "content": "US and Israeli strikes hit Tehran, Mashhad, Isfahan and Tabriz. Supreme Leader Mojtaba Khamenei was a target, his fate is unknown. Trump told Fox News that the attack is far from finished: B-1 bombers flew tonight, B-2s are ready, and the US will very likely hit Pickaxe Mountain, a suspected nuclear site. Iran has fired six waves of missiles at Israel and says it is sending drones at US bases in the region. Saudi Arabia says it shot down five ballistic missiles. US staff in the UAE and Qatar must take shelter. Iran, Israel and Iraq have closed their airspace. Trump holds a news conference on Saturday at 9 AM ET. Futures open on Sunday at 6 PM ET."
+  },
   "unless": [
-   "strikes|struck|attacks|bombs|launches|launched|begins|began|ceasefire|deal",
-   "iran|tehran"
+   "major combat",
+   "iran"
   ],
-  "reply": "The whole story, in your language: https://instantnews24.net/articles/trump-to-hold-new-iran-meeting-with-security-team-as-uk-withdraws-75.html"
+  "reply": "All our headlines on this story, in your language: {story}"
  }
 ]
