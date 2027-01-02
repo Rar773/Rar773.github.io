@@ -1,5 +1,22 @@
 [
  {
+  "id": "war-0102-55",
+  "until": "2027-01-02T12:00:00Z",
+  "text": "Iran confirms Natanz, its largest uranium enrichment site, was hit in the US-Israeli strikes",
+  "tg": true,
+  "x": false,
+  "news": {
+   "title": "Iran confirms Natanz, its largest uranium enrichment site, was hit in the US-Israeli strikes",
+   "content": "Iran's atomic energy agency says the Natanz enrichment site was hit, state media report. Israel's military said at 11:06 UTC that it was striking the site, which it says was secretly being rebuilt.",
+   "high": false
+  },
+  "unless": [
+   "Iran confirms Natanz",
+   "Iran says Natanz",
+   "Natanz was hit"
+  ]
+ },
+ {
   "id": "iran27-page-6",
   "until": "2027-01-02T11:51:14Z",
   "page": "iran27",
