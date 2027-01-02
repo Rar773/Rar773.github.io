@@ -1,5 +1,21 @@
 [
  {
+  "id": "war-0102-48",
+  "until": "2027-01-02T10:32:22Z",
+  "text": "🚨 HIGH ALERT: Iran's supreme leader Mojtaba Khamenei is alive, Iran's foreign minister has told leaders in the region $USO\n\nThere is no independent confirmation. Israel says he was the target of its strike on Mashhad, and Trump put the chance that he was killed at 50-50.",
+  "check": false,
+  "reply": "What it means, in your language: {story}",
+  "news": {
+   "title": "Iran's supreme leader Mojtaba Khamenei is alive, Iran's foreign minister has told leaders in the region",
+   "content": "There is no independent confirmation. Israel says he was the target of its strike on Mashhad, and Trump put the chance that he was killed at 50-50.",
+   "high": true
+  },
+  "unless": [
+   "khamenei|supreme leader",
+   "alive|not killed|not dead|survived"
+  ]
+ },
+ {
   "id": "tank27-page-3",
   "until": "2027-01-02T12:32:30Z",
   "page": "tank27",
@@ -323,21 +339,6 @@
   "edit": 11417,
   "old": "HIGH ALERT: BREAKING: QatarEnergy",
   "now": "HIGH ALERT: QatarEnergy"
- },
- {
-  "id": "war-0102-46",
-  "until": "2027-01-02T10:07:42Z",
-  "text": "⚡ UAE's Dana Gas has stopped its gas output in Iraqi Kurdistan since the war on Iran resumed, the region's electricity ministry says",
-  "x": false,
-  "news": {
-   "title": "UAE's Dana Gas has stopped its gas output in Iraqi Kurdistan since the war on Iran resumed, the region's electricity ministry says",
-   "high": false
-  },
-  "check": false,
-  "unless": [
-   "dana gas|kurdistan",
-   "gas|output"
-  ]
  },
  {
   "id": "tank27-page-2",
