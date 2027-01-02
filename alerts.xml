@@ -6,16 +6,25 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 11:24:31 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 11:35:10 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
     <item>
-      <title>🚨 Israel also bombed Iran&#x27;s Pickaxe Mountain site, along with Fordow, Isfahan and Natanz</title>
+      <title>🚨 Germany&#x27;s security cabinet holds emergency meeting on Iran situation</title>
+      <link>https://n.instantnews24.net/n/6335</link>
+      <guid isPermaLink="false">instantnews-6335</guid>
+      <pubDate>Sat, 02 Jan 2027 11:35:10 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>German Chancellor Friedrich Merz and members of the country&#x27;s security cabinet met for 45 minutes on Saturday to discuss the escalating situation in Iran and its regional implications. A German government spokesperson confirmed the meeting focused on assessing developments and coordinating Germany&#x27;s response to the ongoing crisis.
+The security cabinet agreed on operational and diplomatic measures and discussed the protection of German citizens in the Middle East, as well as the security of German military personnel deployed in the region and embassy staff. The government did not disclose further details of the planned measures.</description>
+    </item>
+    <item>
+      <title>🚨 Israel reportedly also bombed Iran&#x27;s Pickaxe Mountain site; it has confirmed only its strike near Natanz</title>
       <link>https://n.instantnews24.net/n/6329</link>
       <guid isPermaLink="false">instantnews-6329</guid>
       <pubDate>Sat, 02 Jan 2027 11:24:31 +0000</pubDate>
       <category>geopolitics</category>
-      <description>Israel also bombed Iran&#x27;s Pickaxe Mountain site, along with Fordow, Isfahan and Natanz</description>
+      <description>Israel reportedly also bombed Iran&#x27;s Pickaxe Mountain site; it has confirmed only its strike near Natanz</description>
     </item>
     <item>
       <title>🚨 Iran told the IAEA its Isfahan nuclear complex was also hit by aerial and missile attacks early today</title>
@@ -240,14 +249,6 @@
       <pubDate>Sat, 02 Jan 2027 03:04:49 +0000</pubDate>
       <category>geopolitics</category>
       <description>It claims to have destroyed fuel tanks and radars at Al Udeid and fuel tanks at Al Minhad.</description>
-    </item>
-    <item>
-      <title>Israel told the US it has &quot;strong indications&quot; that Iran&#x27;s supreme leader was in the compound it hit</title>
-      <link>https://n.instantnews24.net/n/6141</link>
-      <guid isPermaLink="false">instantnews-6141</guid>
-      <pubDate>Sat, 02 Jan 2027 02:56:04 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>It is still checking whether Mojtaba Khamenei was killed. The strike was on the city of Mashhad.</description>
     </item>
   </channel>
 </rss>

@@ -6,9 +6,34 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 11:32:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 11:41:11 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Trump says US launched new strikes, warns it will obliterate Iran&#x27;s infrastructure if regional energy targeted</title>
+      <link>https://n.instantnews24.net/n/6337</link>
+      <guid isPermaLink="false">instantnews-6337</guid>
+      <pubDate>Sat, 02 Jan 2027 11:41:11 +0000</pubDate>
+      <category>energy</category>
+      <description>Trump says US launched new strikes, warns it will obliterate Iran&#x27;s infrastructure if regional energy targeted</description>
+    </item>
+    <item>
+      <title>US oil is above $92 a barrel, close to the most that weekend trading allows</title>
+      <link>https://n.instantnews24.net/n/6336</link>
+      <guid isPermaLink="false">instantnews-6336</guid>
+      <pubDate>Sat, 02 Jan 2027 11:38:20 +0000</pubDate>
+      <category>energy</category>
+      <description>Oil is up 15% since the US close on Thursday. The oil futures are closed until Sunday, and Hyperliquid, where oil still trades, allows a rise of about 15.8% since the last close. Brent has been held at a limit of $99.5 since 6:26 AM ET. So the first price on Sunday at 6 PM ET can be higher than the one you see now.</description>
+    </item>
+    <item>
+      <title>🚨 Germany&#x27;s security cabinet holds emergency meeting on Iran situation</title>
+      <link>https://n.instantnews24.net/n/6335</link>
+      <guid isPermaLink="false">instantnews-6335</guid>
+      <pubDate>Sat, 02 Jan 2027 11:35:10 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>German Chancellor Friedrich Merz and members of the country&#x27;s security cabinet met for 45 minutes on Saturday to discuss the escalating situation in Iran and its regional implications. A German government spokesperson confirmed the meeting focused on assessing developments and coordinating Germany&#x27;s response to the ongoing crisis.
+The security cabinet agreed on operational and diplomatic measures and discussed the protection of German citizens in the Middle East, as well as the security of German military personnel deployed in the region and embassy staff. The government did not disclose further details of the planned measures.</description>
+    </item>
     <item>
       <title>Israeli strike on Iran&#x27;s Pickaxe Mountain is not confirmed, the report comes from unnamed sources</title>
       <link>https://n.instantnews24.net/n/6334</link>
@@ -50,12 +75,12 @@
       <description>Since that close: US oil +12.3%, Brent +10.3%, Nasdaq 100 −1.9%, S&amp;P 500 −1.4%, Gold −0.4%, Bitcoin −4.2%, Ether −3.5%. These prices trade on Hyperliquid day and night.</description>
     </item>
     <item>
-      <title>🚨 Israel also bombed Iran&#x27;s Pickaxe Mountain site, along with Fordow, Isfahan and Natanz</title>
+      <title>🚨 Israel reportedly also bombed Iran&#x27;s Pickaxe Mountain site; it has confirmed only its strike near Natanz</title>
       <link>https://n.instantnews24.net/n/6329</link>
       <guid isPermaLink="false">instantnews-6329</guid>
       <pubDate>Sat, 02 Jan 2027 11:24:31 +0000</pubDate>
       <category>geopolitics</category>
-      <description>Israel also bombed Iran&#x27;s Pickaxe Mountain site, along with Fordow, Isfahan and Natanz</description>
+      <description>Israel reportedly also bombed Iran&#x27;s Pickaxe Mountain site; it has confirmed only its strike near Natanz</description>
     </item>
     <item>
       <title>Strikes hit four petrochemical plants in Mahshahr, Iran&#x27;s main petrochemical hub, Iranian state TV says</title>
@@ -74,12 +99,12 @@
       <description>Iran&#x27;s Health Ministry says 97 people have been killed so far in US-Israeli strikes</description>
     </item>
     <item>
-      <title>Saudi Civil Defence Says Danger Has Passed in Jazan</title>
+      <title>Saudi civil defence says the danger in Jazan has passed</title>
       <link>https://n.instantnews24.net/n/6326</link>
       <guid isPermaLink="false">instantnews-6326</guid>
       <pubDate>Sat, 02 Jan 2027 11:21:21 +0000</pubDate>
       <category>geopolitics</category>
-      <description>Saudi Civil Defence Says Danger Has Passed in Jazan</description>
+      <description>Saudi civil defence says the danger in Jazan has passed</description>
     </item>
     <item>
       <title>Iran confirms Natanz, its largest uranium enrichment site, was hit in the US-Israeli strikes</title>
@@ -90,12 +115,12 @@
       <description>Iran&#x27;s atomic energy agency says the Natanz enrichment site was hit, state media report. Israel&#x27;s military said at 11:06 UTC that it was striking the site, which it says was secretly being rebuilt.</description>
     </item>
     <item>
-      <title>Saudi Civil Defence Warns of Potential Danger in Jazan</title>
+      <title>Saudi civil defence warns of potential danger in Jazan</title>
       <link>https://n.instantnews24.net/n/6324</link>
       <guid isPermaLink="false">instantnews-6324</guid>
       <pubDate>Sat, 02 Jan 2027 11:17:25 +0000</pubDate>
       <category>geopolitics</category>
-      <description>Saudi Civil Defence Warns of Potential Danger in Jazan</description>
+      <description>Saudi civil defence warns of potential danger in Jazan</description>
     </item>
     <item>
       <title>Iran&#x27;s Atomic Energy Agency says the Fordow nuclear facility was hit in US-Israeli strikes</title>
@@ -384,30 +409,6 @@
       <pubDate>Sat, 02 Jan 2027 09:45:42 +0000</pubDate>
       <category>geopolitics</category>
       <description>Qatar&#x27;s Interior Ministry says a drone targeted a building in Education City, with no injuries reported</description>
-    </item>
-    <item>
-      <title>UAE&#x27;s Dana Gas has stopped its gas output in Iraqi Kurdistan since the war on Iran resumed, the region&#x27;s electricity ministry says</title>
-      <link>https://n.instantnews24.net/n/6287</link>
-      <guid isPermaLink="false">instantnews-6287</guid>
-      <pubDate>Sat, 02 Jan 2027 09:43:05 +0000</pubDate>
-      <category>energy</category>
-      <description>UAE&#x27;s Dana Gas has stopped its gas output in Iraqi Kurdistan since the war on Iran resumed, the region&#x27;s electricity ministry says</description>
-    </item>
-    <item>
-      <title>On Iran&#x27;s attack, UAE Foreign Ministry says it will not hesitate to protect security and sovereignty</title>
-      <link>https://n.instantnews24.net/n/6286</link>
-      <guid isPermaLink="false">instantnews-6286</guid>
-      <pubDate>Sat, 02 Jan 2027 09:39:27 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>On Iran&#x27;s attack, UAE Foreign Ministry says it will not hesitate to protect security and sovereignty</description>
-    </item>
-    <item>
-      <title>UAE Foreign Ministry says Iranian attack killed one Indian national and injured 13</title>
-      <link>https://n.instantnews24.net/n/6285</link>
-      <guid isPermaLink="false">instantnews-6285</guid>
-      <pubDate>Sat, 02 Jan 2027 09:38:03 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>UAE Foreign Ministry says Iranian attack killed one Indian national and injured 13</description>
     </item>
   </channel>
 </rss>
