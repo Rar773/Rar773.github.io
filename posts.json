@@ -1,5 +1,20 @@
 [
  {
+  "id": "war-0102-3",
+  "until": "2027-01-02T02:37:03Z",
+  "text": "🛢️ US intelligence expects Iran to answer the strikes with attacks on Gulf oil facilities $USO\n\nTrump warned that Iran's own energy sites would then be \"obliterated\". Brent closed at $90.33 on Thursday, up 7%, before the strikes. Oil futures open on Sunday at 6 PM ET.",
+  "news": {
+   "title": "US intelligence expects Iran to answer the strikes with attacks on Gulf oil facilities $USO",
+   "content": "Trump warned that Iran's own energy sites would then be \"obliterated\". Brent closed at $90.33 on Thursday, up 7%, before the strikes. Oil futures open on Sunday at 6 PM ET."
+  },
+  "unless": [
+   "intelligence",
+   "oil|energy",
+   "Iran"
+  ],
+  "reply": "All our headlines on this story, in your language: {story}"
+ },
+ {
   "id": "war-0102-2",
   "until": "2027-01-02T02:25:27Z",
   "text": "🚨 HIGH ALERT: Iranian state TV says Saeed Jalili, Iran's former chief nuclear negotiator, was killed in the US-Israeli strikes\n\nHe represented Supreme Leader Mojtaba Khamenei on Iran's top security council. Khamenei was a target too, his fate is unknown.",
