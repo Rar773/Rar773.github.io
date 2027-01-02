@@ -1,5 +1,20 @@
 [
  {
+  "id": "war-0102-43",
+  "until": "2027-01-02T09:30:00Z",
+  "text": "⚡ Iranian media publish a new message from Revolutionary Guards chief Ahmad Vahidi: \"only the Iranian nation will determine when the war ends\"\n\nHe was a target of last night's strike on Mashhad. Trump had put the chance that he and Iran's supreme leader were killed at 50-50.",
+  "check": false,
+  "reply": "More on this, in your language: {story}",
+  "news": {
+   "title": "Iranian media publish a new message from Revolutionary Guards chief Ahmad Vahidi, a target of last night's strike",
+   "content": "\"Only the Iranian nation will determine when the war ends,\" it says. Trump had put the chance that he and Iran's supreme leader were killed at 50-50.",
+   "high": false
+  },
+  "unless": [
+   "vahidi"
+  ]
+ },
+ {
   "id": "qatargas-page-2",
   "until": "2027-01-02T10:59:00Z",
   "page": "qatargas",
