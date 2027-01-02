@@ -1,5 +1,22 @@
 [
  {
+  "id": "war-0102-76",
+  "until": "2027-01-02T13:50:00Z",
+  "text": "⚡ Iran's foreign minister Abbas Araghchi on supreme leader Mojtaba Khamenei: \"I have not spoken with him personally, but I am sure he is fine\"\n\nIsrael says it is too early to tell whether its strike in Mashhad killed him.",
+  "tg": true,
+  "x": true,
+  "check": false,
+  "news": {
+   "title": "Iran's foreign minister on supreme leader Khamenei: \"I have not spoken with him personally, but I am sure he is fine\"",
+   "content": "Abbas Araghchi said this in an interview. Israel says it is too early to tell whether its strike in Mashhad killed him.",
+   "high": false
+  },
+  "unless": [
+   "araghchi",
+   "spoken|personally"
+  ]
+ },
+ {
   "id": "war-0102-74",
   "until": "2027-01-02T13:50:00Z",
   "text": "🚨 HIGH ALERT: Iran says it has attacked three of the largest oil sites in the Gulf: the Ras Tanura refinery and the Jubail petrochemical complex in Saudi Arabia, and the Ruwais refinery in the UAE\n\nThe Revolutionary Guard calls it a first answer to the strikes on Iran's oil plants and claims that the three sites were destroyed. Explosions were reported over Ras Tanura; Saudi civil defense now says that the danger there has passed.\n\n$USO",
@@ -18,22 +35,6 @@
   "text": "🚨 HIGH ALERT: Iran says it has attacked the Ras Tanura refinery and Jubail petrochemicals in Saudi Arabia, and the Ruwais refinery in the UAE\n\nThe Guard claims they are destroyed. Explosions were reported over Ras Tanura; Saudi Arabia now says the danger there has passed $USO",
   "tg": false,
   "x": true
- },
- {
-  "id": "war-0102-73",
-  "until": "2027-01-02T13:25:00Z",
-  "text": "🚨 HIGH ALERT: Cyprus orders people to leave Akrotiri, the village next to the British air base, after explosions\n\nThe order comes from the municipality. Witnesses heard three explosions, and air defenses were activated over nearby Limassol.",
-  "tg": true,
-  "x": true,
-  "news": {
-   "title": "Cyprus orders people to leave Akrotiri, the village next to the British air base, after explosions",
-   "content": "The order comes from the municipality. Witnesses heard three explosions, and air defenses were activated over nearby Limassol.",
-   "high": true
-  },
-  "unless": [
-   "akrotiri",
-   "evacuat|leave"
-  ]
  },
  {
   "id": "war-map-1",
