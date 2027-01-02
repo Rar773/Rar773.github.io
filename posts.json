@@ -1,5 +1,22 @@
 [
  {
+  "id": "war-0102-79",
+  "until": "2027-01-02T14:05:00Z",
+  "text": "🚢 White House: Iran tried three times in the past month to lay mines in the Strait of Hormuz, and US forces stopped it\n\nThe US will not let the world's shipping routes be turned into a tool of intimidation, it says $USO",
+  "tg": true,
+  "x": true,
+  "check": false,
+  "news": {
+   "title": "White House: Iran tried three times in the past month to lay mines in the Strait of Hormuz, and US forces stopped it $USO",
+   "content": "The US will not let the world's shipping routes be turned into a tool of intimidation, it says.",
+   "high": false
+  },
+  "unless": [
+   "white house",
+   "mine|mines"
+  ]
+ },
+ {
   "id": "war-0102-78",
   "until": "2027-01-02T13:58:00Z",
   "text": "⚡ UK Prime Minister Andy Burnham: \"The UK was not involved in strikes on Iran and we do not support them\"",
