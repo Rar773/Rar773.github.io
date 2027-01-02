@@ -1,5 +1,19 @@
 [
  {
+  "id": "war-0102-2",
+  "until": "2027-01-02T02:25:27Z",
+  "text": "🚨 HIGH ALERT: Iranian state TV says Saeed Jalili, Iran's former chief nuclear negotiator, was killed in the US-Israeli strikes\n\nHe represented Supreme Leader Mojtaba Khamenei on Iran's top security council. Khamenei was a target too, his fate is unknown.",
+  "news": {
+   "title": "Iranian state TV: Saeed Jalili, Iran's former chief nuclear negotiator, was killed in the US-Israeli strikes",
+   "high": true,
+   "content": "Jalili represented Supreme Leader Mojtaba Khamenei on Iran's Supreme National Security Council. Khamenei was a target of the strikes too, his fate is unknown."
+  },
+  "unless": [
+   "Jalili|Jalil"
+  ],
+  "reply": "All our headlines on this story, in your language: {story}"
+ },
+ {
   "id": "war-0102-1",
   "until": "2027-01-02T02:27:37Z",
   "text": "🚨 HIGH ALERT: US military says it has begun \"major combat operations\" against Iran's Revolutionary Guard\n\nWhat we know at 9 PM in New York:\n\n• US and Israeli strikes hit Tehran, Mashhad, Isfahan and Tabriz. Supreme Leader Mojtaba Khamenei was a target, his fate is unknown\n• Trump told Fox News that the attack is far from finished. B-1 bombers flew tonight, B-2s are ready\n• Iran has fired six waves of missiles at Israel and says it is sending drones at US bases\n• Saudi Arabia shot down five missiles. US staff in the UAE and Qatar must take shelter\n• Iran, Israel and Iraq have closed their airspace\n• Bitcoin is down about 4% since Friday afternoon, at $47,200. US oil rose 6% in weekend trading\n\nTrump speaks on Saturday at 9 AM ET. Futures open on Sunday at 6 PM ET $BTC",
