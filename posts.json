@@ -1,5 +1,19 @@
 [
  {
+  "id": "war-0102-13",
+  "until": "2027-01-02T04:05:00Z",
+  "text": "⚡ Iran's former chief nuclear negotiator Ali Bagheri Kani was killed in the strikes, Iranian media report\n\nHe was the deputy head of Iran's top security council. Saeed Jalili, another former negotiator, was killed too.",
+  "reply": "The whole story, in your language: {story}",
+  "news": {
+   "title": "Iran's former chief nuclear negotiator Ali Bagheri Kani was killed in the strikes, Iranian media report",
+   "content": "He was the deputy head of Iran's top security council. Saeed Jalili, another former negotiator, was killed too.",
+   "high": false
+  },
+  "unless": [
+   "bagheri"
+  ]
+ },
+ {
   "id": "war-0102-12",
   "until": "2027-01-02T03:58:00Z",
   "text": "🚨 HIGH ALERT: Israel told the US it thinks Iran's supreme leader was killed\n\nThis is not confirmed. \"If he was in that building, he's dead,\" a US official says about Mojtaba Khamenei.",
