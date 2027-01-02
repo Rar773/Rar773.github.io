@@ -1,5 +1,39 @@
 [
  {
+  "id": "war-0102-100",
+  "until": "2027-01-02T15:50:00Z",
+  "text": "⚡ Air defenses intercept an attack over Dubai: loud sounds were heard in several parts of the city, UAE authorities say",
+  "tg": true,
+  "x": true,
+  "check": false,
+  "news": {
+   "title": "Air defenses intercept an attack over Dubai: loud sounds were heard in several parts of the city, UAE authorities say",
+   "content": "",
+   "high": false
+  },
+  "unless": [
+   "dubai",
+   "intercept|sounds"
+  ]
+ },
+ {
+  "id": "war-0102-101",
+  "until": "2027-01-02T15:50:00Z",
+  "text": "⚡ Iran's longest-range missile can now fly about 2,500 miles (4,000 km), CIA Director Ratcliffe says\n\nFrom Tehran that is far enough to reach Berlin, Rome or Vienna.",
+  "tg": true,
+  "x": false,
+  "check": false,
+  "news": {
+   "title": "Iran's longest-range missile can now fly about 2,500 miles (4,000 km), CIA Director Ratcliffe says",
+   "content": "From Tehran that is far enough to reach Berlin, Rome or Vienna.",
+   "high": false
+  },
+  "unless": [
+   "ratcliffe",
+   "miles|km|kilomet"
+  ]
+ },
+ {
   "id": "tank27-page-6",
   "until": "2027-01-02T17:57:42Z",
   "page": "tank27",
