@@ -1,5 +1,31 @@
 [
  {
+  "id": "war-0102-86",
+  "until": "2027-01-02T14:20:00Z",
+  "text": "🚨 HIGH ALERT: The US embassy in Jerusalem tells all of its staff to shelter in place because of the escalating hostilities\n\nThe US embassy in the UAE has told its staff to stay at home, and the one in Cyprus to shelter in place.",
+  "tg": true,
+  "x": true,
+  "check": false,
+  "news": {
+   "title": "The US embassy in Jerusalem tells all of its staff to shelter in place because of the escalating hostilities",
+   "content": "The US embassy in the UAE has told its staff to stay at home, and the one in Cyprus to shelter in place.",
+   "high": true
+  }
+ },
+ {
+  "id": "war-0102-87",
+  "until": "2027-01-02T14:20:00Z",
+  "text": "⚡ Two projectiles were intercepted over a British base in Cyprus, a spokesman of the Cypriot government says",
+  "tg": true,
+  "x": true,
+  "check": false,
+  "news": {
+   "title": "Two projectiles were intercepted over a British base in Cyprus, a spokesman of the Cypriot government says",
+   "content": "",
+   "high": false
+  }
+ },
+ {
   "id": "war-fix-11553",
   "until": "2027-01-02T14:40:00Z",
   "edit": 11553,
