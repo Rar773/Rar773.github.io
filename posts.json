@@ -1,5 +1,22 @@
 [
  {
+  "id": "war-0102-35",
+  "until": "2027-01-02T08:45:00Z",
+  "text": "⚡ Fire at the US embassy in Riyadh. Saudi Arabia says it shot down two Iranian ballistic missiles aimed at the Riyadh region",
+  "x": false,
+  "check": false,
+  "reply": "The whole story, in your language: {story}",
+  "news": {
+   "title": "Fire at the US embassy in Riyadh. Saudi Arabia says it shot down two Iranian ballistic missiles aimed at the Riyadh region",
+   "content": "Two officials had said before that the embassy was hit on Saturday. The Saudi defence ministry reports the two missiles.",
+   "high": false
+  },
+  "unless": [
+   "riyadh",
+   "fire|burn|two"
+  ]
+ },
+ {
   "id": "war-0102-34",
   "until": "2027-01-02T08:50:00Z",
   "text": "🚨 HIGH ALERT: US and Israeli projectiles hit Iran's petrochemical complex in Shazand, an Iranian official says $USO\n\nTrump warned this morning that the US will obliterate Iran's infrastructure if Tehran attacks energy sites in the region.",
