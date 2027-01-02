@@ -1,5 +1,21 @@
 [
  {
+  "id": "war-0102-24",
+  "until": "2027-01-02T06:25:00Z",
+  "text": "⚡ New explosions over Erbil in northern Iraq, its airport is reportedly hit by Iranian projectiles\n\nIraq has closed its airspace since the strikes on Iran began. Militias close to Iran say they lost 10 men in attacks on their bases in Iraq.",
+  "x": false,
+  "reply": "The whole story, in your language: {story}",
+  "news": {
+   "title": "New explosions over Erbil in northern Iraq, its airport is reportedly hit by Iranian projectiles",
+   "content": "Iraq has closed its airspace since the strikes on Iran began. Militias close to Iran say they lost 10 men in attacks on their bases in Iraq.",
+   "high": false
+  },
+  "unless": [
+   "erbil",
+   "arbil"
+  ]
+ },
+ {
   "id": "iran27-page-2",
   "until": "2027-01-02T08:20:00Z",
   "page": "iran27",
@@ -372,35 +388,6 @@
   "id": "hide-6179",
   "until": "2027-01-02T06:30:00Z",
   "hide": 6179
- },
- {
-  "id": "war-0102-20",
-  "until": "2027-01-02T05:40:00Z",
-  "text": "🚨 HIGH ALERT: Iran's Revolutionary Guard bans oil tankers from every oil terminal in the Gulf from 5 PM Tehran time today (8:30 AM ET) $USO\n\nA terminal that still serves tankers will be a \"legitimate target\", it says. The ban covers the Persian Gulf and the Sea of Oman.",
-  "reply": "The whole story, in your language: {story}",
-  "news": {
-   "title": "Iran's Revolutionary Guard bans oil tankers from every oil terminal in the Gulf from 5 PM Tehran time today (8:30 AM ET) $USO",
-   "content": "A terminal that still serves tankers will be a \"legitimate target\", it says. The ban covers the Persian Gulf and the Sea of Oman. Saudi Arabia, Iraq, Kuwait, the UAE and Qatar load most of their oil there.",
-   "high": true
-  },
-  "unless": [
-   "8 30 am et"
-  ]
- },
- {
-  "id": "war-0102-19",
-  "until": "2027-01-02T05:40:00Z",
-  "text": "🚨 HIGH ALERT: One person was killed in Dubai when debris from an air defence interception fell on a building\n\nTwo people were injured, the Dubai Media Office says. It happened in the Nad Al Sheba area.",
-  "reply": "The whole story, in your language: {story}",
-  "news": {
-   "title": "One person was killed in Dubai when debris from an air defence interception fell on a building",
-   "content": "Two people were injured, the Dubai Media Office says. It happened in the Nad Al Sheba area.",
-   "high": true
-  },
-  "unless": [
-   "nad al sheba",
-   "killed in dubai"
-  ]
  },
  {
   "id": "iran27-page-1",
