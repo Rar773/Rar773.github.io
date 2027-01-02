@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 16:13:30 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 16:17:45 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Russia&#x27;s Foreign Minister Lavrov tells Iran&#x27;s Araghchi Moscow regrets the assassination of prominent Iranian officials</title>
+      <link>https://n.instantnews24.net/n/6516</link>
+      <guid isPermaLink="false">instantnews-6516</guid>
+      <pubDate>Sat, 02 Jan 2027 16:17:45 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Russia&#x27;s Foreign Minister Lavrov tells Iran&#x27;s Araghchi Moscow regrets the assassination of prominent Iranian officials</description>
+    </item>
+    <item>
+      <title>🚨 UAE Defense Ministry says an Indian national was killed and 14 people injured in Iranian attack</title>
+      <link>https://n.instantnews24.net/n/6515</link>
+      <guid isPermaLink="false">instantnews-6515</guid>
+      <pubDate>Sat, 02 Jan 2027 16:16:37 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>UAE Defense Ministry says an Indian national was killed and 14 people injured in Iranian attack</description>
+    </item>
     <item>
       <title>🚨 UK maritime agency reports tanker hit by three unknown projectiles near Fujairah, UAE, causing a fire</title>
       <link>https://n.instantnews24.net/n/6512</link>
@@ -23,7 +39,7 @@
       <guid isPermaLink="false">instantnews-6509</guid>
       <pubDate>Sat, 02 Jan 2027 16:07:26 +0000</pubDate>
       <category>geopolitics</category>
-      <description>They report a column of smoke at the embassy. Observers had reported explosions in the city shortly before. The White House has confirmed damage at the embassies in Bahrain, Iraq and Saudi Arabia.</description>
+      <description>Nobody else has confirmed it. An observer who checked a photo of the smoke says it was taken in Seeb, about 27 miles from the embassy. The White House has confirmed damage at the embassies in Bahrain, Iraq and Saudi Arabia.</description>
     </item>
     <item>
       <title>🚨 Trump takes military action against Iran, citing threats to Americans</title>
@@ -237,22 +253,6 @@ Read straight from the fact sheet on the White House website.</description>
       <pubDate>Sat, 02 Jan 2027 13:26:20 +0000</pubDate>
       <category>geopolitics</category>
       <description>Iran says Mojtaba Khamenei is not dead; Trump puts chance assassination attempt succeeded at 50-70%</description>
-    </item>
-    <item>
-      <title>🚨 Iranian state media say Iran has closed the Strait of Hormuz to traffic</title>
-      <link>https://n.instantnews24.net/n/6385</link>
-      <guid isPermaLink="false">instantnews-6385</guid>
-      <pubDate>Sat, 02 Jan 2027 13:26:10 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Iranian state media say Iran has closed the Strait of Hormuz to traffic</description>
-    </item>
-    <item>
-      <title>Iran&#x27;s Revolutionary Guard says it has attacked the Ras Tanura refinery and Jubail petrochemicals in Saudi Arabia and the Ruwais refinery in the UAE</title>
-      <link>https://n.instantnews24.net/n/6380</link>
-      <guid isPermaLink="false">instantnews-6380</guid>
-      <pubDate>Sat, 02 Jan 2027 13:23:12 +0000</pubDate>
-      <category>energy</category>
-      <description>It calls this a first answer to the strikes on Iran&#x27;s oil plants and claims that the three sites were destroyed. Explosions were reported over Ras Tanura; Saudi civil defense now says that the danger there has passed.</description>
     </item>
   </channel>
 </rss>
