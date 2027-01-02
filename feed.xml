@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 07:12:09 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 07:22:25 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Qatar calls for immediate de-escalation and return to diplomacy</title>
+      <link>https://n.instantnews24.net/n/6233</link>
+      <guid isPermaLink="false">instantnews-6233</guid>
+      <pubDate>Sat, 02 Jan 2027 07:22:25 +0000</pubDate>
+      <category>other</category>
+      <description>Qatar calls for immediate de-escalation and return to diplomacy</description>
+    </item>
+    <item>
+      <title>Lebanon&#x27;s President Aoun urges all Lebanese not to drag their country into the current confrontation</title>
+      <link>https://n.instantnews24.net/n/6232</link>
+      <guid isPermaLink="false">instantnews-6232</guid>
+      <pubDate>Sat, 02 Jan 2027 07:20:45 +0000</pubDate>
+      <category>other</category>
+      <description>Lebanon&#x27;s President Aoun urges all Lebanese not to drag their country into the current confrontation</description>
+    </item>
+    <item>
+      <title>White House reportedly told Iran privately after strikes began that fighting could end quickly without escalation</title>
+      <link>https://n.instantnews24.net/n/6231</link>
+      <guid isPermaLink="false">instantnews-6231</guid>
+      <pubDate>Sat, 02 Jan 2027 07:14:51 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>White House reportedly told Iran privately after strikes began that fighting could end quickly without escalation</description>
+    </item>
     <item>
       <title>Trump warns US will obliterate Iran&#x27;s infrastructure if Tehran targets regional energy assets in retaliation</title>
       <link>https://n.instantnews24.net/n/6230</link>
@@ -389,30 +413,6 @@ Markets in these hours: US oil +2.3%, Nasdaq 100 −0.2%, Bitcoin +0.1%, Gold �
       <pubDate>Sat, 02 Jan 2027 04:58:40 +0000</pubDate>
       <category>energy</category>
       <description>A terminal that still serves tankers will be a &quot;legitimate target&quot;, it says. The ban covers the Persian Gulf and the Sea of Oman. Saudi Arabia, Iraq, Kuwait, the UAE and Qatar load most of their oil there.</description>
-    </item>
-    <item>
-      <title>🚨 Iranian attack reported on Britain&#x27;s Akrotiri air base in Cyprus, with at least one explosion</title>
-      <link>https://n.instantnews24.net/n/6180</link>
-      <guid isPermaLink="false">instantnews-6180</guid>
-      <pubDate>Sat, 02 Jan 2027 04:57:44 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Ballistic missiles were likely used.</description>
-    </item>
-    <item>
-      <title>🚨 One person was killed in Dubai when debris from an air defence interception fell on a building</title>
-      <link>https://n.instantnews24.net/n/6178</link>
-      <guid isPermaLink="false">instantnews-6178</guid>
-      <pubDate>Sat, 02 Jan 2027 04:56:20 +0000</pubDate>
-      <category>other</category>
-      <description>Two people were injured, the Dubai Media Office says. It happened in the Nad Al Sheba area.</description>
-    </item>
-    <item>
-      <title>Iranian state media: Iran&#x27;s Guards claim missiles destroyed US-made THAAD anti-missile systems in UAE, Saudi Arabia and Jordan</title>
-      <link>https://n.instantnews24.net/n/6177</link>
-      <guid isPermaLink="false">instantnews-6177</guid>
-      <pubDate>Sat, 02 Jan 2027 04:52:06 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Iranian state media: Iran&#x27;s Guards claim missiles destroyed US-made THAAD anti-missile systems in UAE, Saudi Arabia and Jordan</description>
     </item>
   </channel>
 </rss>
