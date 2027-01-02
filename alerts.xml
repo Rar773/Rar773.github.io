@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 00:02:11 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 01:58:21 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 US military says it has begun &quot;major combat operations&quot; against Iran&#x27;s Revolutionary Guard</title>
+      <link>https://n.instantnews24.net/n/6124</link>
+      <guid isPermaLink="false">instantnews-6124</guid>
+      <pubDate>Sat, 02 Jan 2027 01:58:21 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>US and Israeli strikes hit Tehran, Mashhad, Isfahan and Tabriz. Supreme Leader Mojtaba Khamenei was a target, his fate is unknown. Trump told Fox News that the attack is far from finished: B-1 bombers flew tonight, B-2s are ready, and the US will very likely hit Pickaxe Mountain, a suspected nuclear site. Iran has fired six waves of missiles at Israel and says it is sending drones at US bases in the region. Saudi Arabia says it shot down five ballistic missiles. US staff in the UAE and Qatar must take shelter. Iran, Israel and Iraq have closed their airspace. Trump holds a news conference on Saturday at 9 AM ET. Futures open on Sunday at 6 PM ET.</description>
+    </item>
     <item>
       <title>🚨 Iran&#x27;s top joint military command says its forces began a &#x27;crushing and decisive&#x27; response to US-Israel attacks</title>
       <link>https://n.instantnews24.net/n/6118</link>
@@ -243,14 +251,6 @@ Bears, citing new historical negative phenomena, say this could be only the begi
       <pubDate>Sun, 27 Dec 2026 06:45:09 +0000</pubDate>
       <category>geopolitics</category>
       <description>The partnership is intended to strengthen defense cooperation as geopolitical tensions rise.</description>
-    </item>
-    <item>
-      <title>🚨 Mayor Vitali Klitschko: Explosions rattle Ukrainian capital as residents urged to seek shelter</title>
-      <link>https://n.instantnews24.net/n/5497</link>
-      <guid isPermaLink="false">instantnews-5497</guid>
-      <pubDate>Fri, 25 Dec 2026 22:43:56 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Mayor Vitali Klitschko: Explosions rattle Ukrainian capital as residents urged to seek shelter</description>
     </item>
   </channel>
 </rss>

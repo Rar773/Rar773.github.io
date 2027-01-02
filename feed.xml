@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 01:44:43 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 01:58:21 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 US military says it has begun &quot;major combat operations&quot; against Iran&#x27;s Revolutionary Guard</title>
+      <link>https://n.instantnews24.net/n/6124</link>
+      <guid isPermaLink="false">instantnews-6124</guid>
+      <pubDate>Sat, 02 Jan 2027 01:58:21 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>US and Israeli strikes hit Tehran, Mashhad, Isfahan and Tabriz. Supreme Leader Mojtaba Khamenei was a target, his fate is unknown. Trump told Fox News that the attack is far from finished: B-1 bombers flew tonight, B-2s are ready, and the US will very likely hit Pickaxe Mountain, a suspected nuclear site. Iran has fired six waves of missiles at Israel and says it is sending drones at US bases in the region. Saudi Arabia says it shot down five ballistic missiles. US staff in the UAE and Qatar must take shelter. Iran, Israel and Iraq have closed their airspace. Trump holds a news conference on Saturday at 9 AM ET. Futures open on Sunday at 6 PM ET.</description>
+    </item>
+    <item>
+      <title>US mission to UAE orders all personnel to shelter in place</title>
+      <link>https://n.instantnews24.net/n/6123</link>
+      <guid isPermaLink="false">instantnews-6123</guid>
+      <pubDate>Sat, 02 Jan 2027 01:53:47 +0000</pubDate>
+      <category>other</category>
+      <description>US mission to UAE orders all personnel to shelter in place</description>
+    </item>
     <item>
       <title>Saudi Defence Ministry says it intercepted and destroyed five ballistic missiles fired from Iran toward Al Kharj</title>
       <link>https://n.instantnews24.net/n/6122</link>
@@ -400,22 +416,6 @@ Yamal LNG will start redirecting its shipments from the EU to other destinations
       <pubDate>Thu, 31 Dec 2026 21:39:27 +0000</pubDate>
       <category>other</category>
       <description>White House: For Canadian passenger vehicles and core automobile parts that qualify for preferential treatment under USMCA, tariff will only apply to value of non-US content</description>
-    </item>
-    <item>
-      <title>US Stocks and Treasuries Fall as Oil Surges on Final Trading Day of 2026</title>
-      <link>https://n.instantnews24.net/n/6072</link>
-      <guid isPermaLink="false">instantnews-6072</guid>
-      <pubDate>Thu, 31 Dec 2026 21:24:55 +0000</pubDate>
-      <category>energy</category>
-      <description>US stocks and Treasuries fell as crude oil rose on the last day of the year, with Middle East tensions, concerns about the technology sector, and potential Federal Reserve interest-rate hikes clouding the outlook for 2027. The S&amp;P 500 Index fell 0.9%, ending a four-month losing streak, despite the benchmark&#x27;s 6.1% year-to-date gain. The Nasdaq 100 was down 1.1% for the session. The yield on 10-year Treasuries increased to 5.2%, the highest closing level for the last trading day of any year since 1999. Brent crude climbed more than 7% to $90 a barrel after The New York Times reported that Trump was considering restarting attacks on Iran, raising fears that the fragile truce in place since June could collapse. Copper jumped as much as 18% in New York after the US announced a 15% tariff on imports of the refined metal, adding to inflation concerns. Meanwhile, applications for US unemployment benefits remained near historic lows last week. However, cyberattacks disrupting state unemployment insurance systems continued to cloud the figures, according to a report.</description>
-    </item>
-    <item>
-      <title>Trump does not specify effective date for higher Canada tariffs</title>
-      <link>https://n.instantnews24.net/n/6071</link>
-      <guid isPermaLink="false">instantnews-6071</guid>
-      <pubDate>Thu, 31 Dec 2026 21:23:52 +0000</pubDate>
-      <category>other</category>
-      <description>Trump does not specify effective date for higher Canada tariffs</description>
     </item>
   </channel>
 </rss>
