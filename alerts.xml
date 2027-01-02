@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 05:59:55 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 06:13:49 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Missile attacks on US positions in Oman reported by Arab sources, Iranian state-linked media say</title>
+      <link>https://n.instantnews24.net/n/6202</link>
+      <guid isPermaLink="false">instantnews-6202</guid>
+      <pubDate>Sat, 02 Jan 2027 06:13:49 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Missile attacks on US positions in Oman reported by Arab sources, Iranian state-linked media say</description>
+    </item>
     <item>
       <title>🚨 New explosions reported at US embassy in Baghdad, Iranian media say, apparently citing Iraqi sources</title>
       <link>https://n.instantnews24.net/n/6196</link>
@@ -240,14 +248,6 @@
       <pubDate>Fri, 01 Jan 2027 00:11:21 +0000</pubDate>
       <category>other</category>
       <description>UK maritime agency: tanker reports explosion from unidentified projectile 9 nautical miles north of Sohar, Oman on port side</description>
-    </item>
-    <item>
-      <title>🚨 Virginia declares state of emergency as cyberattacks strike government agencies statewide</title>
-      <link>https://n.instantnews24.net/n/6053</link>
-      <guid isPermaLink="false">instantnews-6053</guid>
-      <pubDate>Thu, 31 Dec 2026 17:53:24 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Governor Spanberger warns that AI agents are &quot;working to disrupt essential services.&quot;</description>
     </item>
   </channel>
 </rss>
