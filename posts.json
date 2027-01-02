@@ -1,5 +1,21 @@
 [
  {
+  "id": "war-0102-49",
+  "until": "2027-01-02T10:38:07Z",
+  "text": "⚡ UAE says its air defenses have picked up another missile threat aimed at the country",
+  "x": false,
+  "reply": "What it means, in your language: {story}",
+  "check": false,
+  "news": {
+   "title": "UAE says its air defenses have picked up another missile threat aimed at the country",
+   "high": false
+  },
+  "unless": [
+   "uae|emirates|abu dhabi|dubai",
+   "threat is over|danger has passed|all clear|danger is over|threat has ended"
+  ]
+ },
+ {
   "id": "article-82-right-1",
   "until": "2027-01-02T11:03:49Z",
   "article": 82,
