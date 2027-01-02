@@ -1,5 +1,21 @@
 [
  {
+  "id": "war-0102-112",
+  "until": "2027-01-02T16:30:00Z",
+  "text": "⚡ Israel expects the fighting with Iran to last at least a week, two senior Israeli officials say",
+  "tg": true,
+  "x": false,
+  "check": false,
+  "news": {
+   "title": "Israel expects the fighting with Iran to last at least a week, two senior Israeli officials say",
+   "content": "",
+   "high": false
+  },
+  "unless": [
+   "at least a week"
+  ]
+ },
+ {
   "id": "war-0102-111",
   "until": "2027-01-02T16:20:00Z",
   "text": "🚨 New Iranian attacks across the Gulf region\n\n• Sirens in Bahrain: the interior ministry tells everyone to go to the nearest safe place\n• Explosions reported in Muscat, the capital of Oman\n• Air defenses reported at work over Erbil in northern Iraq",
