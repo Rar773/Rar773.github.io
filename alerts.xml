@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 11:50:24 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 12:12:53 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 US embassy in Bahrain hit in a strike, witnesses reportedly say</title>
+      <link>https://n.instantnews24.net/n/6346</link>
+      <guid isPermaLink="false">instantnews-6346</guid>
+      <pubDate>Sat, 02 Jan 2027 12:12:53 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>US embassy in Bahrain hit in a strike, witnesses reportedly say</description>
+    </item>
+    <item>
+      <title>🚨 Iran&#x27;s Revolutionary Guards ban oil tanker berthing in Persian Gulf and Sea of Oman, state TV says</title>
+      <link>https://n.instantnews24.net/n/6344</link>
+      <guid isPermaLink="false">instantnews-6344</guid>
+      <pubDate>Sat, 02 Jan 2027 12:07:49 +0000</pubDate>
+      <category>energy</category>
+      <description>The Guards warn that violating vessels will be considered legitimate targets and will be hit.</description>
+    </item>
+    <item>
+      <title>🚨 Ships have almost stopped crossing the Strait of Hormuz, oil loading appears halted at Fujairah and Sohar too</title>
+      <link>https://n.instantnews24.net/n/6343</link>
+      <guid isPermaLink="false">instantnews-6343</guid>
+      <pubDate>Sat, 02 Jan 2027 12:06:50 +0000</pubDate>
+      <category>energy</category>
+      <description>The US military has suspended its security support for ships and advises against passage. Several shipowners have canceled today&#x27;s trips. From September to mid-December about 10 million barrels of crude a day went through the strait. Iran&#x27;s ban on tankers at Gulf terminals begins at 8:30 AM ET.</description>
+    </item>
     <item>
       <title>🚨 Explosions reported inside Baghdad&#x27;s Green Zone</title>
       <link>https://n.instantnews24.net/n/6340</link>
@@ -225,30 +249,6 @@ The security cabinet agreed on operational and diplomatic measures and discussed
       <pubDate>Sat, 02 Jan 2027 03:41:44 +0000</pubDate>
       <category>geopolitics</category>
       <description>Bahrain says it intercepted air attacks from Iran</description>
-    </item>
-    <item>
-      <title>🚨 Israel told the US it thinks Iran&#x27;s supreme leader was killed, a US official says</title>
-      <link>https://n.instantnews24.net/n/6159</link>
-      <guid isPermaLink="false">instantnews-6159</guid>
-      <pubDate>Sat, 02 Jan 2027 03:35:17 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>This is not confirmed yet. The building in the city of Mashhad was flattened, the official says: &quot;If he was in that building, he&#x27;s dead.&quot;</description>
-    </item>
-    <item>
-      <title>🚨 Kuwait&#x27;s Defence Ministry says its air defences are intercepting hostile missile attacks from Iran</title>
-      <link>https://n.instantnews24.net/n/6151</link>
-      <guid isPermaLink="false">instantnews-6151</guid>
-      <pubDate>Sat, 02 Jan 2027 03:12:15 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Kuwait&#x27;s Defence Ministry says its air defences are intercepting hostile missile attacks from Iran</description>
-    </item>
-    <item>
-      <title>🚨 Several explosions reported in Erbil, Iraqi Kurdistan</title>
-      <link>https://n.instantnews24.net/n/6150</link>
-      <guid isPermaLink="false">instantnews-6150</guid>
-      <pubDate>Sat, 02 Jan 2027 03:11:50 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Several explosions reported in Erbil, Iraqi Kurdistan</description>
     </item>
   </channel>
 </rss>
