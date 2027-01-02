@@ -1,76 +1,15 @@
 [
  {
-  "id": "war-0102-4",
-  "until": "2027-01-02T02:37:03Z",
-  "text": "🚨 HIGH ALERT: The US dropped its largest non-nuclear bomb on Iran tonight, for the first time in this war\n\nUS officials say the strikes also target Iran's nuclear sites and suspected chemical weapons sites.",
+  "id": "war-0102-5",
+  "until": "2027-01-02T04:30:00Z",
+  "text": "🚨 HIGH ALERT: Trump puts the chance that Iran's supreme leader was killed at \"50-50, maybe 70-30\"\n\nIn an interview he also says the strikes have \"no time limit\" and that he is not looking for a deal with Iran.",
   "news": {
-   "title": "The US dropped its largest non-nuclear bomb on Iran tonight, for the first time in this war",
-   "high": true,
-   "content": "US officials say the strikes also target Iran's nuclear sites and suspected chemical weapons sites. The bomb is known as MOAB and weighs about 10 tons."
+   "title": "Trump puts the chance that Iran's supreme leader was killed at \"50-50, maybe 70-30\"",
+   "content": "In an interview he also says the strikes have \"no time limit\" and that he is not looking for a deal with Iran.",
+   "high": true
   },
   "unless": [
-   "MOAB|non-nuclear bomb|Mother of"
-  ],
-  "reply": "All our headlines on this story, in your language: {story}"
- },
- {
-  "id": "war-0102-3",
-  "until": "2027-01-02T02:37:03Z",
-  "text": "🛢️ US intelligence expects Iran to answer the strikes with attacks on Gulf oil facilities $USO\n\nTrump warned that Iran's own energy sites would then be \"obliterated\". Brent closed at $90.33 on Thursday, up 7%, before the strikes. Oil futures open on Sunday at 6 PM ET.",
-  "news": {
-   "title": "US intelligence expects Iran to answer the strikes with attacks on Gulf oil facilities $USO",
-   "content": "Trump warned that Iran's own energy sites would then be \"obliterated\". Brent closed at $90.33 on Thursday, up 7%, before the strikes. Oil futures open on Sunday at 6 PM ET."
-  },
-  "unless": [
-   "intelligence",
-   "oil|energy",
-   "Iran"
-  ],
-  "reply": "All our headlines on this story, in your language: {story}"
- },
- {
-  "id": "war-0102-2",
-  "until": "2027-01-02T02:25:27Z",
-  "text": "🚨 HIGH ALERT: Iranian state TV says Saeed Jalili, Iran's former chief nuclear negotiator, was killed in the US-Israeli strikes\n\nHe represented Supreme Leader Mojtaba Khamenei on Iran's top security council. Khamenei was a target too, his fate is unknown.",
-  "news": {
-   "title": "Iranian state TV: Saeed Jalili, Iran's former chief nuclear negotiator, was killed in the US-Israeli strikes",
-   "high": true,
-   "content": "Jalili represented Supreme Leader Mojtaba Khamenei on Iran's Supreme National Security Council. Khamenei was a target of the strikes too, his fate is unknown."
-  },
-  "unless": [
-   "Jalili|Jalil"
-  ],
-  "reply": "All our headlines on this story, in your language: {story}"
- },
- {
-  "id": "war-0102-1",
-  "until": "2027-01-02T02:27:37Z",
-  "text": "🚨 HIGH ALERT: US military says it has begun \"major combat operations\" against Iran's Revolutionary Guard\n\nWhat we know at 9 PM in New York:\n\n• US and Israeli strikes hit Tehran, Mashhad, Isfahan and Tabriz. Supreme Leader Mojtaba Khamenei was a target, his fate is unknown\n• Trump told Fox News that the attack is far from finished. B-1 bombers flew tonight, B-2s are ready\n• Iran has fired six waves of missiles at Israel and says it is sending drones at US bases\n• Saudi Arabia shot down five missiles. US staff in the UAE and Qatar must take shelter\n• Iran, Israel and Iraq have closed their airspace\n• Bitcoin is down about 4% since Friday afternoon, at $47,200. US oil rose 6% in weekend trading\n\nTrump speaks on Saturday at 9 AM ET. Futures open on Sunday at 6 PM ET $BTC",
-  "card": {
-   "tag": "US-Iran war",
-   "foot": "January 1, 2027, 9 PM in New York",
-   "title": "US and Israel strike Iran again: what we know",
-   "box": "So far tonight",
-   "lines": [
-    "US military: \"major combat operations\" are under way",
-    "Iran fires missiles at Israel and at Saudi Arabia",
-    "Trump speaks on Saturday at 9 AM ET"
-   ],
-   "side": {
-    "title": "Bitcoin",
-    "big": "$47,200",
-    "tone": "down",
-    "sub": "About 4% lower than on Friday afternoon"
-   }
-  },
-  "news": {
-   "title": "US military says it has begun \"major combat operations\" against Iran's Revolutionary Guard",
-   "high": true,
-   "content": "US and Israeli strikes hit Tehran, Mashhad, Isfahan and Tabriz. Supreme Leader Mojtaba Khamenei was a target, his fate is unknown. Trump told Fox News that the attack is far from finished: B-1 bombers flew tonight, B-2s are ready, and the US will very likely hit Pickaxe Mountain, a suspected nuclear site. Iran has fired six waves of missiles at Israel and says it is sending drones at US bases in the region. Saudi Arabia says it shot down five ballistic missiles. US staff in the UAE and Qatar must take shelter. Iran, Israel and Iraq have closed their airspace. Trump holds a news conference on Saturday at 9 AM ET. Futures open on Sunday at 6 PM ET."
-  },
-  "unless": [
-   "major combat",
-   "iran"
+   "50-50|70-30|70%"
   ],
   "reply": "All our headlines on this story, in your language: {story}"
  }
