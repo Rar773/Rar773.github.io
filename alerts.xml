@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 13:27:35 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 13:35:44 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Iran has fired new ballistic missiles at Israel, and sirens are expected in the center of the country, the Israeli military says</title>
+      <link>https://n.instantnews24.net/n/6399</link>
+      <guid isPermaLink="false">instantnews-6399</guid>
+      <pubDate>Sat, 02 Jan 2027 13:35:44 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Iran has fired new ballistic missiles at Israel, and sirens are expected in the center of the country, the Israeli military says</description>
+    </item>
+    <item>
+      <title>🚨 Cyprus government says explosions at Akrotiri may have been caused by missile interceptions</title>
+      <link>https://n.instantnews24.net/n/6393</link>
+      <guid isPermaLink="false">instantnews-6393</guid>
+      <pubDate>Sat, 02 Jan 2027 13:29:56 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Cyprus government says explosions at Akrotiri may have been caused by missile interceptions</description>
+    </item>
+    <item>
+      <title>🚨 Hezbollah chief vows response to assassination of military commander Abu Isa, Iranian state media report</title>
+      <link>https://n.instantnews24.net/n/6392</link>
+      <guid isPermaLink="false">instantnews-6392</guid>
+      <pubDate>Sat, 02 Jan 2027 13:28:47 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Hezbollah chief vows response to assassination of military commander Abu Isa, Iranian state media report</description>
+    </item>
     <item>
       <title>Iranian state TV shows footage it presents as the US embassy in Baghdad being targeted</title>
       <link>https://n.instantnews24.net/n/6389</link>
@@ -225,30 +249,6 @@ The security cabinet agreed on operational and diplomatic measures and discussed
       <pubDate>Sat, 02 Jan 2027 07:57:39 +0000</pubDate>
       <category>geopolitics</category>
       <description>Shipping companies were told on Saturday, after Washington launched new airstrikes on Iran.</description>
-    </item>
-    <item>
-      <title>🚨 Kuwait&#x27;s army says its air defences are currently countering hostile missile attacks from Iran</title>
-      <link>https://n.instantnews24.net/n/6242</link>
-      <guid isPermaLink="false">instantnews-6242</guid>
-      <pubDate>Sat, 02 Jan 2027 07:54:59 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Kuwait&#x27;s army says its air defences are currently countering hostile missile attacks from Iran</description>
-    </item>
-    <item>
-      <title>🚨 Iran&#x27;s nuclear regulator INRA told the IAEA aerial and missile attacks hit Fordow early Saturday local time</title>
-      <link>https://n.instantnews24.net/n/6239</link>
-      <guid isPermaLink="false">instantnews-6239</guid>
-      <pubDate>Sat, 02 Jan 2027 07:45:27 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Iran&#x27;s nuclear regulator INRA told the IAEA aerial and missile attacks hit Fordow early Saturday local time</description>
-    </item>
-    <item>
-      <title>🚨 Israel still assessing whether Mojtaba Khamenei and other Iranian leaders were killed in strikes</title>
-      <link>https://n.instantnews24.net/n/6228</link>
-      <guid isPermaLink="false">instantnews-6228</guid>
-      <pubDate>Sat, 02 Jan 2027 07:05:44 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Israel still assessing whether Mojtaba Khamenei and other Iranian leaders were killed in strikes</description>
     </item>
   </channel>
 </rss>
