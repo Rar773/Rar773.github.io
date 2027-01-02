@@ -1,5 +1,19 @@
 [
  {
+  "id": "oil-stop-2",
+  "until": "2027-01-02T13:55:00Z",
+  "text": "🛢️ Iran's ban on oil tankers is now in force, and its shipping association says the Strait of Hormuz is closed on the order of the armed forces\n\nThe Revolutionary Guard wants every tanker at least 20 nautical miles away from the loading piers of the Gulf and the Gulf of Oman. Terminals that still serve them are targets, it says.\n\nWhat has already stopped:\n\n• Iraq: all oil exports from its southern terminals\n• Qatar: the gas ports Ras Laffan and Mesaieed\n• Strait of Hormuz: almost no ships\n• Fujairah (UAE) and Sohar (Oman): loading appears halted\n\nIran also claims attacks on Ras Tanura, Jubail and Ruwais. US oil: $91, 13% above Thursday's close $USO",
+  "video": "oil-stop-1.png",
+  "tg": true,
+  "x": true,
+  "check": false,
+  "news": {
+   "title": "Iran's ban on oil tankers is now in force, and its shipping association says the Strait of Hormuz is closed: what has stopped $USO",
+   "content": "The Revolutionary Guard wants every tanker at least 20 nautical miles away from the loading piers of the Gulf and the Gulf of Oman. Iraq has halted all oil exports from its southern terminals, Qatar's gas ports Ras Laffan and Mesaieed are closed, almost no ships cross the Strait of Hormuz, and loading appears halted at Fujairah and Sohar. Iran also claims attacks on Ras Tanura, Jubail and Ruwais. US oil is 13% above Thursday's close.",
+   "high": false
+  }
+ },
+ {
   "id": "war-0102-77",
   "until": "2027-01-02T13:55:00Z",
   "text": "⚡ The US embassy in Cyprus has told its staff to shelter in place\n\nIt calls this a precaution. In Akrotiri, next to the British air base, people were ordered to leave after explosions were heard, and in nearby Limassol air defenses were activated.",
