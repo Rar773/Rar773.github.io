@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 23:20:48 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 00:02:11 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Iran&#x27;s top joint military command says its forces began a &#x27;crushing and decisive&#x27; response to US-Israel attacks</title>
+      <link>https://n.instantnews24.net/n/6118</link>
+      <guid isPermaLink="false">instantnews-6118</guid>
+      <pubDate>Sat, 02 Jan 2027 00:02:11 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Iran&#x27;s top joint military command says its forces began a &#x27;crushing and decisive&#x27; response to US-Israel attacks</description>
+    </item>
+    <item>
+      <title>🚨 US Embassy in UAE warns Americans not to travel to the UAE, citing &#x27;terrorism and armed conflict&#x27;</title>
+      <link>https://n.instantnews24.net/n/6116</link>
+      <guid isPermaLink="false">instantnews-6116</guid>
+      <pubDate>Fri, 01 Jan 2027 23:57:28 +0000</pubDate>
+      <category>other</category>
+      <description>US Embassy in UAE warns Americans not to travel to the UAE, citing &#x27;terrorism and armed conflict&#x27;</description>
+    </item>
     <item>
       <title>🚨 Israel&#x27;s military says it has resumed strikes on Iran to degrade its nuclear program and disrupt rebuilding</title>
       <link>https://n.instantnews24.net/n/6113</link>
@@ -235,22 +251,6 @@ Bears, citing new historical negative phenomena, say this could be only the begi
       <pubDate>Fri, 25 Dec 2026 22:43:56 +0000</pubDate>
       <category>geopolitics</category>
       <description>Mayor Vitali Klitschko: Explosions rattle Ukrainian capital as residents urged to seek shelter</description>
-    </item>
-    <item>
-      <title>🚨 Kyiv currently under ballistic missile strike</title>
-      <link>https://n.instantnews24.net/n/5496</link>
-      <guid isPermaLink="false">instantnews-5496</guid>
-      <pubDate>Fri, 25 Dec 2026 22:41:53 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Kyiv currently under ballistic missile strike</description>
-    </item>
-    <item>
-      <title>🚨 Airstrike hits ship trying to unload fuel at Yemen&#x27;s Ras Isa port without authorization</title>
-      <link>https://n.instantnews24.net/n/5465</link>
-      <guid isPermaLink="false">instantnews-5465</guid>
-      <pubDate>Fri, 25 Dec 2026 11:53:14 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Airstrike hits ship trying to unload fuel at Yemen&#x27;s Ras Isa port without authorization</description>
     </item>
   </channel>
 </rss>
