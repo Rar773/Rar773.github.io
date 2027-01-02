@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 13:07:22 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 13:17:38 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>All oil exports from Iraq&#x27;s southern terminals are halted because of the worsening security situation</title>
+      <link>https://n.instantnews24.net/n/6378</link>
+      <guid isPermaLink="false">instantnews-6378</guid>
+      <pubDate>Sat, 02 Jan 2027 13:17:38 +0000</pubDate>
+      <category>energy</category>
+      <description>All oil exports from Iraq&#x27;s southern terminals are halted because of the worsening security situation</description>
+    </item>
+    <item>
+      <title>🚨 Explosions reported over Ras Tanura, Saudi site of world&#x27;s largest crude export terminal</title>
+      <link>https://n.instantnews24.net/n/6377</link>
+      <guid isPermaLink="false">instantnews-6377</guid>
+      <pubDate>Sat, 02 Jan 2027 13:12:38 +0000</pubDate>
+      <category>energy</category>
+      <description>Ras Tanura, north of Dammam, also has the Middle East&#x27;s largest refinery.</description>
+    </item>
+    <item>
+      <title>Saudi Civil Defense sounds early warning of danger in Dammam and Khobar</title>
+      <link>https://n.instantnews24.net/n/6376</link>
+      <guid isPermaLink="false">instantnews-6376</guid>
+      <pubDate>Sat, 02 Jan 2027 13:08:19 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Saudi Civil Defense sounds early warning of danger in Dammam and Khobar</description>
+    </item>
     <item>
       <title>Iranian state TV says former acting defense minister Ebn al-Reza was killed in US-Israeli attack</title>
       <link>https://n.instantnews24.net/n/6375</link>
@@ -390,30 +414,6 @@ The security cabinet agreed on operational and diplomatic measures and discussed
       <pubDate>Sat, 02 Jan 2027 11:24:20 +0000</pubDate>
       <category>geopolitics</category>
       <description>Karoun, Maroun, Bandar Imam Khomeini and Razi, all on the Gulf coast. A petrochemical plant in Abadan was hit earlier today as well, and one in Shazand in central Iran.</description>
-    </item>
-    <item>
-      <title>Iran&#x27;s Health Ministry says 97 people have been killed so far in US-Israeli strikes</title>
-      <link>https://n.instantnews24.net/n/6327</link>
-      <guid isPermaLink="false">instantnews-6327</guid>
-      <pubDate>Sat, 02 Jan 2027 11:22:46 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Iran&#x27;s Health Ministry says 97 people have been killed so far in US-Israeli strikes</description>
-    </item>
-    <item>
-      <title>Saudi civil defence says the danger in Jazan has passed</title>
-      <link>https://n.instantnews24.net/n/6326</link>
-      <guid isPermaLink="false">instantnews-6326</guid>
-      <pubDate>Sat, 02 Jan 2027 11:21:21 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Saudi civil defence says the danger in Jazan has passed</description>
-    </item>
-    <item>
-      <title>Iran confirms Natanz, its largest uranium enrichment site, was hit in the US-Israeli strikes</title>
-      <link>https://n.instantnews24.net/n/6325</link>
-      <guid isPermaLink="false">instantnews-6325</guid>
-      <pubDate>Sat, 02 Jan 2027 11:19:07 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Iran&#x27;s atomic energy agency says the Natanz enrichment site was hit, state media report. Israel&#x27;s military said at 11:06 UTC that it was striking the site, which it says was secretly being rebuilt.</description>
     </item>
   </channel>
 </rss>
