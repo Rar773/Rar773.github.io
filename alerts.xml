@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 15:01:01 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 15:16:30 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>The US has struck more than 1,000 targets in Iran, top US general Dan Caine says</title>
+      <link>https://n.instantnews24.net/n/6470</link>
+      <guid isPermaLink="false">instantnews-6470</guid>
+      <pubDate>Sat, 02 Jan 2027 15:16:30 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>The plan was for more than 350 missions and sorties with nearly 1,000 munitions. A second wave sent long-range missiles at targets all across Iran.</description>
+    </item>
     <item>
       <title>🚨 Saudi Defense Ministry says Tanajib gas plant was hit by an attack from Iran</title>
       <link>https://n.instantnews24.net/n/6461</link>
@@ -240,14 +248,6 @@
       <pubDate>Sat, 02 Jan 2027 12:16:23 +0000</pubDate>
       <category>geopolitics</category>
       <description>&quot;We will respond firmly, and they will regret it,&quot; he says, according to Iranian state media. About supreme leader Mojtaba Khamenei the two sides still say different things: Israeli security sources call him dead, Iran&#x27;s foreign minister says he is alive.</description>
-    </item>
-    <item>
-      <title>🚨 UKMTO says tanker hit by two unknown projectiles in Gulf of Oman, crew safe</title>
-      <link>https://n.instantnews24.net/n/6348</link>
-      <guid isPermaLink="false">instantnews-6348</guid>
-      <pubDate>Sat, 02 Jan 2027 12:16:08 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>UKMTO says tanker hit by two unknown projectiles in Gulf of Oman, crew safe</description>
     </item>
   </channel>
 </rss>

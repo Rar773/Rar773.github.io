@@ -6,9 +6,41 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 15:11:10 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 15:19:57 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>CIA Director Ratcliffe: Our intelligence shows Iran is continuing to pursue nuclear weapons</title>
+      <link>https://n.instantnews24.net/n/6471</link>
+      <guid isPermaLink="false">instantnews-6471</guid>
+      <pubDate>Sat, 02 Jan 2027 15:19:57 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>CIA Director Ratcliffe: Our intelligence shows Iran is continuing to pursue nuclear weapons</description>
+    </item>
+    <item>
+      <title>The US has struck more than 1,000 targets in Iran, top US general Dan Caine says</title>
+      <link>https://n.instantnews24.net/n/6470</link>
+      <guid isPermaLink="false">instantnews-6470</guid>
+      <pubDate>Sat, 02 Jan 2027 15:16:30 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>The plan was for more than 350 missions and sorties with nearly 1,000 munitions. A second wave sent long-range missiles at targets all across Iran.</description>
+    </item>
+    <item>
+      <title>US military chief says American forces will widen strikes against Iran&#x27;s military complex</title>
+      <link>https://n.instantnews24.net/n/6469</link>
+      <guid isPermaLink="false">instantnews-6469</guid>
+      <pubDate>Sat, 02 Jan 2027 15:15:02 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>US military chief says American forces will widen strikes against Iran&#x27;s military complex</description>
+    </item>
+    <item>
+      <title>US drones are still over Iran right now, top US general Dan Caine says</title>
+      <link>https://n.instantnews24.net/n/6468</link>
+      <guid isPermaLink="false">instantnews-6468</guid>
+      <pubDate>Sat, 02 Jan 2027 15:12:50 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>He describes how the operation began: first attacks from space and in cyberspace, then B-1 bombers hit many of Iran&#x27;s underground sites and air defenses around its nuclear facilities.</description>
+    </item>
     <item>
       <title>Trump says Mojtaba Khamenei specifically authorized chemical weapons, including aerosolized fentanyl, against US troops</title>
       <link>https://n.instantnews24.net/n/6467</link>
@@ -376,38 +408,6 @@
       <pubDate>Sat, 02 Jan 2027 14:10:17 +0000</pubDate>
       <category>geopolitics</category>
       <description>President Trump is about to hold a press conference in Florida on the Iran strikes</description>
-    </item>
-    <item>
-      <title>US embassy in Doha, Qatar, reportedly attacked after US-Israeli strike on Iran</title>
-      <link>https://n.instantnews24.net/n/6421</link>
-      <guid isPermaLink="false">instantnews-6421</guid>
-      <pubDate>Sat, 02 Jan 2027 14:07:29 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>US embassy in Doha, Qatar, reportedly attacked after US-Israeli strike on Iran</description>
-    </item>
-    <item>
-      <title>Zelensky: Spoke to Trump, discussed upcoming ceasefire and air defence supplies to Ukraine</title>
-      <link>https://n.instantnews24.net/n/6420</link>
-      <guid isPermaLink="false">instantnews-6420</guid>
-      <pubDate>Sat, 02 Jan 2027 14:04:16 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Zelensky: Spoke to Trump, discussed upcoming ceasefire and air defence supplies to Ukraine</description>
-    </item>
-    <item>
-      <title>🚨 Iran&#x27;s Foreign Minister Araghchi reports assassination of security council member Saeed Jalili and Ali Bagheri Kani</title>
-      <link>https://n.instantnews24.net/n/6419</link>
-      <guid isPermaLink="false">instantnews-6419</guid>
-      <pubDate>Sat, 02 Jan 2027 14:04:05 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Iran&#x27;s Foreign Minister Araghchi reports assassination of security council member Saeed Jalili and Ali Bagheri Kani</description>
-    </item>
-    <item>
-      <title>FY deliveries 1,835,718 units vs estimates 1,796,224 units</title>
-      <link>https://n.instantnews24.net/n/6418</link>
-      <guid isPermaLink="false">instantnews-6418</guid>
-      <pubDate>Sat, 02 Jan 2027 14:03:51 +0000</pubDate>
-      <category>other</category>
-      <description>FY deliveries 1,835,718 units vs estimates 1,796,224 units</description>
     </item>
   </channel>
 </rss>
