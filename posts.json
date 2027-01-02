@@ -1,5 +1,21 @@
 [
  {
+  "id": "war-0102-37",
+  "until": "2027-01-02T09:15:00Z",
+  "text": "⚡ The new strikes on Iran are expected to last at least two or three days. They could still be going on when oil and stock futures open on Sunday at 6 PM ET\n\nIsrael says its forces are ready for a long campaign.",
+  "reply": "What has happened so far and how oil, stocks and Bitcoin react, in your language: {story}",
+  "news": {
+   "title": "The new strikes on Iran are expected to last at least two or three days, and could still be going on when futures open on Sunday",
+   "content": "Oil and stock futures open on Sunday at 6 PM ET. Israel says its forces are ready for a long campaign.",
+   "high": false
+  },
+  "unless": [
+   "strikes|campaign|operation|attack",
+   "days|weeks",
+   "last|continue"
+  ]
+ },
+ {
   "id": "iran27-page-3",
   "until": "2027-01-02T10:30:00Z",
   "page": "iran27",
