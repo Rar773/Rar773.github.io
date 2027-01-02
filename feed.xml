@@ -6,9 +6,49 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 10:05:21 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 10:21:10 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Senior Iranian official says Iran has warned some neighbouring countries of its attack decision</title>
+      <link>https://n.instantnews24.net/n/6301</link>
+      <guid isPermaLink="false">instantnews-6301</guid>
+      <pubDate>Sat, 02 Jan 2027 10:21:10 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Senior Iranian official says Iran has warned some neighbouring countries of its attack decision</description>
+    </item>
+    <item>
+      <title>Iranian official: Iran to target ports, oil terminals, undersea internet links, more vessels if attacks continue</title>
+      <link>https://n.instantnews24.net/n/6300</link>
+      <guid isPermaLink="false">instantnews-6300</guid>
+      <pubDate>Sat, 02 Jan 2027 10:21:09 +0000</pubDate>
+      <category>energy</category>
+      <description>Iranian official: Iran to target ports, oil terminals, undersea internet links, more vessels if attacks continue</description>
+    </item>
+    <item>
+      <title>Senior Iranian official says Iran has decided to broaden its attacks if attacks on Iran continue</title>
+      <link>https://n.instantnews24.net/n/6299</link>
+      <guid isPermaLink="false">instantnews-6299</guid>
+      <pubDate>Sat, 02 Jan 2027 10:21:08 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Senior Iranian official says Iran has decided to broaden its attacks if attacks on Iran continue</description>
+    </item>
+    <item>
+      <title>Senior Iranian official: Iran revised its military target list at a meeting held a few hours ago</title>
+      <link>https://n.instantnews24.net/n/6298</link>
+      <guid isPermaLink="false">instantnews-6298</guid>
+      <pubDate>Sat, 02 Jan 2027 10:20:34 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Senior Iranian official: Iran revised its military target list at a meeting held a few hours ago</description>
+    </item>
+    <item>
+      <title>Iran&#x27;s supreme leader Mojtaba Khamenei is alive, Iran&#x27;s foreign minister has told leaders in the region</title>
+      <link>https://n.instantnews24.net/n/6297</link>
+      <guid isPermaLink="false">instantnews-6297</guid>
+      <pubDate>Sat, 02 Jan 2027 10:12:46 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>There is no independent confirmation. Israel says he was the target of its strike on Mashhad, and Trump put the chance that he was killed at 50-50.</description>
+    </item>
     <item>
       <title>Israeli army says it has not yet attacked Iran&#x27;s nuclear sites</title>
       <link>https://n.instantnews24.net/n/6296</link>
@@ -368,47 +408,6 @@
       <pubDate>Sat, 02 Jan 2027 08:04:19 +0000</pubDate>
       <category>energy</category>
       <description>South Korea government says it will consider a cap on gasoline prices if oil prices surge</description>
-    </item>
-    <item>
-      <title>Trump says operations against Iran will continue for as long as necessary</title>
-      <link>https://n.instantnews24.net/n/6250</link>
-      <guid isPermaLink="false">instantnews-6250</guid>
-      <pubDate>Sat, 02 Jan 2027 08:03:50 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Trump says operations against Iran will continue for as long as necessary</description>
-    </item>
-    <item>
-      <title>Israel&#x27;s Ben Gurion airport reportedly to stay closed until the middle of the week</title>
-      <link>https://n.instantnews24.net/n/6249</link>
-      <guid isPermaLink="false">instantnews-6249</guid>
-      <pubDate>Sat, 02 Jan 2027 08:03:23 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Israel&#x27;s Ben Gurion airport reportedly to stay closed until the middle of the week</description>
-    </item>
-    <item>
-      <title>Renewed attacks on Iran lift global oil prices</title>
-      <link>https://n.instantnews24.net/n/6248</link>
-      <guid isPermaLink="false">instantnews-6248</guid>
-      <pubDate>Sat, 02 Jan 2027 08:02:58 +0000</pubDate>
-      <category>energy</category>
-      <description>Renewed US and Israeli airstrikes on Iran have heightened concerns over global oil supplies, pushing crude prices higher on fears of further disruption to Middle East energy infrastructure. West Texas Intermediate (WTI) crude futures surged nearly 8% in weekend trading, while Brent crude had already climbed 7.1% to $90.33 per barrel on the last trading day of 2026. Market analysts warned Brent could reach $100 per barrel or higher if tensions escalate.
-Concerns have also grown after Iran&#x27;s Islamic Revolutionary Guard Corps warned that oil tankers would be prohibited from docking at terminals in the Gulf and the Gulf of Oman. Analysts cautioned that further attacks could disrupt shipping routes, particularly the strategically important Strait of Hormuz, and tighten global energy supplies.</description>
-    </item>
-    <item>
-      <title>Russian defence ministry: Our forces struck a ship transporting Ukrainian military cargo in the Black Sea</title>
-      <link>https://n.instantnews24.net/n/6247</link>
-      <guid isPermaLink="false">instantnews-6247</guid>
-      <pubDate>Sat, 02 Jan 2027 07:58:43 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Russian defence ministry: Our forces struck a ship transporting Ukrainian military cargo in the Black Sea</description>
-    </item>
-    <item>
-      <title>🚨 US military reportedly suspends security support for ships crossing Strait of Hormuz</title>
-      <link>https://n.instantnews24.net/n/6246</link>
-      <guid isPermaLink="false">instantnews-6246</guid>
-      <pubDate>Sat, 02 Jan 2027 07:57:39 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Shipping companies were told on Saturday, after Washington launched new airstrikes on Iran.</description>
     </item>
   </channel>
 </rss>
