@@ -1,5 +1,18 @@
 [
  {
+  "id": "war-0102-97",
+  "until": "2027-01-02T15:45:00Z",
+  "text": "⚡ 16 people were killed in last night's attack on Mashhad, the provincial governor says, according to Iranian state media\n\nIt is the city where Israel aimed at supreme leader Mojtaba Khamenei.",
+  "tg": true,
+  "x": false,
+  "check": false,
+  "news": {
+   "title": "16 people were killed in last night's attack on Mashhad, the provincial governor says, according to Iranian state media",
+   "content": "It is the city where Israel aimed at supreme leader Mojtaba Khamenei.",
+   "high": false
+  }
+ },
+ {
   "id": "war-0102-96",
   "until": "2027-01-02T15:35:00Z",
   "text": "⚡ Hegseth on Iran: \"There is no negotiating with these crazy people. That chapter is closed. Now we negotiate with bombs\"\n\nThe US has only just begun, he says, and the strikes use twice the air and sea power of the first ones in February.",
@@ -26,36 +39,6 @@
   "edit": 11602,
   "old": "🚨 HIGH ALERT: Hegseth says Iran's terror began with attacks on the US embassy in Tehran, then on US troops in Lebanon and Iraq",
   "now": "⚡ Hegseth looks back at past attacks by Iran: on the US embassy in Tehran, then on US troops in Lebanon and Iraq"
- },
- {
-  "id": "war-0102-94",
-  "until": "2027-01-02T15:10:00Z",
-  "text": "🚨 HIGH ALERT: Saudi Arabia confirms that Iran has attacked the Ras Tanura refinery, one of the largest oil sites in the world, the defense ministry says $USO",
-  "tg": true,
-  "x": true,
-  "check": false,
-  "news": {
-   "title": "Saudi Arabia confirms that Iran has attacked the Ras Tanura refinery, one of the largest oil sites in the world, the defense ministry says $USO",
-   "content": "Iran's Revolutionary Guard had claimed the attack an hour and a half earlier.",
-   "high": true
-  },
-  "unless": [
-   "ras tanura",
-   "confirm|attacked by iran|ministry"
-  ]
- },
- {
-  "id": "war-0102-93",
-  "until": "2027-01-02T15:10:00Z",
-  "text": "🚨 HIGH ALERT: Trump says the US military will continue until it has destroyed Iran's \"war machine\"\n\n\"We are not leaving,\" he tells reporters in Florida, and the US will keep going until all military objectives are met.",
-  "tg": true,
-  "x": true,
-  "check": false,
-  "news": {
-   "title": "Trump says the US military will continue until it has destroyed Iran's \"war machine\"",
-   "content": "\"We are not leaving,\" he tells reporters in Florida, and the US will keep going until all military objectives are met.",
-   "high": true
-  }
  },
  {
   "id": "war-fix-11581",
