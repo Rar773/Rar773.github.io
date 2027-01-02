@@ -1,5 +1,24 @@
 [
  {
+  "id": "war-0102-60",
+  "until": "2027-01-02T13:20:00Z",
+  "text": "⏰ Two things to watch in the next hour\n\n8:30 AM ET: Iran's ban on oil tankers begins. Its Revolutionary Guard threatens to strike every Gulf terminal that still serves them, and now refineries in the Middle East too.\n\n9:00 AM ET: President Trump speaks at Mar-a-Lago, together with his defense secretary, his top general and the head of the CIA.\n\nUS oil is at $90.9 now, 13% more than at the US close on Thursday. $USO",
+  "tg": true,
+  "x": false,
+  "news": {
+   "title": "Next in the Iran war: the tanker ban starts at 8:30 AM ET, Trump speaks at 9 AM ET $USO",
+   "content": "Iran's Revolutionary Guard threatens to strike every Gulf terminal that still serves oil tankers after 8:30 AM ET, and refineries in the Middle East too. At 9 AM ET President Trump speaks at Mar-a-Lago, together with his defense secretary, his top general and the head of the CIA.",
+   "high": false
+  }
+ },
+ {
+  "id": "war-0102-69",
+  "until": "2027-01-02T13:20:00Z",
+  "text": "⏰ Next in the Iran war\n\n8:30 AM ET: Iran's ban on oil tankers begins. It threatens to strike any Gulf terminal that still serves them\n\n9:00 AM ET: Trump speaks, with his defense secretary, top general and CIA head\n\nUS oil: $90.9, 13% above Thursday's close $USO",
+  "tg": false,
+  "x": true
+ },
+ {
   "id": "war-0102-66",
   "until": "2027-01-02T12:50:00Z",
   "text": "Iran's Revolutionary Guard chief Ahmad Vahidi, live on state TV:\n\n• On reports that he and supreme leader Mojtaba Khamenei were killed: \"This very interview with you shows how much the enemy lies\"\n\n• To tankers: do not load at the oil docks in the Gulf and the Strait of Hormuz or come near them, or you risk being hit\n\n• On the strikes on refineries: Iran did not want to go as far as striking infrastructure, now it will give a firm response\n\n$USO",
@@ -1020,187 +1039,5 @@
    "content": "President Trump neither signed nor vetoed the bill before the deadline. Licenses for the strongest AI chips must now be refused when the buyer is in China, and the fines go up. Beijing has promised countermeasures. Monday is the first day of trading under the new law.",
    "high": false
   }
- },
- {
-  "id": "war-0102-56",
-  "until": "2027-01-02T12:30:00Z",
-  "text": "⚡ Strikes hit four petrochemical plants in Mahshahr, Iran's main petrochemical hub, Iranian state TV says",
-  "tg": true,
-  "x": false,
-  "news": {
-   "title": "Strikes hit four petrochemical plants in Mahshahr, Iran's main petrochemical hub, Iranian state TV says",
-   "content": "Karoun, Maroun, Bandar Imam Khomeini and Razi, all on the Gulf coast. A petrochemical plant in Abadan was hit earlier today as well, and one in Shazand in central Iran.",
-   "high": false
-  },
-  "unless": [
-   "Mahshahr"
-  ]
- },
- {
-  "id": "tank27-page-3",
-  "until": "2027-01-02T12:32:30Z",
-  "page": "tank27",
-  "news": 6181,
-  "title": "Iran bans tankers from every Gulf oil terminal: how much oil is at stake",
-  "dek": "An Iranian agency lists 43 terminals in seven countries. The ban starts at 8:30 AM ET on Saturday. Qatar has closed its gas ports, and oil loading near Basra has stopped.",
-  "category": "energy",
-  "tickers": "$USO, $XLE",
-  "body": [
-   "Iran's Revolutionary Guard has told oil tankers to stay away from every oil terminal in the Persian Gulf and the Sea of Oman. The ban starts on Saturday, January 2, at 5 PM in Tehran, which is 8:30 AM in New York. A terminal that still serves ships will be a \"legitimate target\", the Guard says[[1]].",
-   "It calls the step an answer to the strikes of the night, in which it says bridges and power stations were hit. If such attacks go on, it threatens to strike infrastructure next[[1]].",
-   "On Saturday morning the Iranian agency Fars published a list of 43 oil and gas terminals in seven countries that are \"within Iran's reach\". 16 of them are in the United Arab Emirates, six in Saudi Arabia, five each in Qatar and Oman, four each in Iraq and Kuwait and three in Bahrain. If all of them stopped at once, 19.5 to 20 million barrels of oil and oil products a day would be missing, by Iran's own count[[9]].",
-   "The first ports have reacted hours before the ban begins. QatarEnergy stopped the work of Ras Laffan and Mesaieed until further notice and told all ships to leave[[10]]. The port of Sohar in Oman sent ships out to international waters, sources say[[11]]. The US military, for its part, has stopped its security support for ships in the Strait of Hormuz[[12]].",
-   "Later in the morning the war reached the loading itself. At a platform near the Iraqi oil port of Basra the loading of crude oil was stopped after two drones exploded above it, two oil sources say[[13]]. Israel declared an emergency in its natural gas sector and shut some of its offshore fields[[14]]. In Iraqi Kurdistan the company Dana Gas stopped its gas output, the region's electricity ministry says[[15]].",
-   "A lot of oil is at stake. Goldman Sachs estimates that the Gulf states exported about 22 million barrels a day in the middle of December[[2]]. Trackers saw only about 10 million of them pass the Strait of Hormuz, half of the usual amount, because many tankers switch off their signal or take other routes[[3]]. Estimates differ: for November the International Energy Agency counted 17.8 million barrels a day[[4]].",
-   "The oil has kept moving because tankers load at ports inside the Gulf and hand it over to other ships that wait outside the strait[[5]]. The new ban is aimed at the first step, the loading at the terminals.",
-   "It is not the first threat of this kind. In July the Guard threatened to stop the oil and gas exports of every Gulf state[[6]]. Exports went on, and in early December they were close to the level from before the war[[5]]. What matters now is how many terminals still load when the ban begins, and whether Iran really strikes one of them.",
-   "The price of oil did not jump at once. On the exchange Hyperliquid, which trades all weekend, US oil cost about $88.8 a barrel at 5:02 AM New York time on Saturday. That is 10.2% more than at the US close on Thursday, and most of this rise came before the ban was announced[[7]]. Most large buyers and sellers are away until the futures open on Sunday at 6 PM ET.",
-   "The next hours are close together: the ban begins at 8:30 AM ET, and President Trump speaks at 9 AM ET[[8]]."
-  ],
-  "sources": [
-   {
-    "url": "https://t.me/tasnimnews_en/57084",
-    "title": "Statement of Iran's Revolutionary Guard on oil terminals, January 2, 2027 - Tasnim"
-   },
-   {
-    "url": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Middle-East-Oil-Exports-Hold-Up-Despite-Hormuz-Slowdown.html",
-    "title": "Goldman: Middle East Oil Exports Hold Up Despite Hormuz Slowdown - OilPrice"
-   },
-   {
-    "url": "https://investinglive.com/commodities/hormuz-oil-flows-look-weak-but-gulf-exports-are-holding-up-goldman-sachs-data-shows/",
-    "title": "Hormuz oil flows look weak, but Gulf exports are holding up, Goldman Sachs data shows - investingLive"
-   },
-   {
-    "url": "https://www.ctol.digital/news/strait-of-hormuz-tanker-attacks-gulf-oil-exports-freight-insurance-december-2026/",
-    "title": "Oil jumps over 3% as tanker attacks reach the transfer hubs keeping Gulf crude moving - CTOL Digital Solutions"
-   },
-   {
-    "url": "https://www.rigzone.com/news/wire/mideast_oil_flows_show_resilience_amid_rising_attacks-17-dec-2026-185334-article/",
-    "title": "Iran Widens Tanker Attacks - Rigzone"
-   },
-   {
-    "url": "https://www.techtimes.com/articles/320668/20260715/irgc-threatens-shut-all-gulf-energy-routes-us-daytime-strikes-escalate.htm",
-    "title": "IRGC Threatens to Shut All Gulf Energy Routes as US Daytime Strikes Escalate - Tech Times"
-   },
-   {
-    "url": "https://app.hyperliquid.xyz/trade",
-    "title": "Hyperliquid, prices of January 2, 2027, 5:02 AM New York time"
-   },
-   {
-    "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
-    "title": "U.S., Israel launch renewed airstrikes on Iran - CBS News"
-   },
-   {
-    "url": "https://t.me/tasnimnews_en/57190",
-    "title": "43 oil and gas terminals within Iran's reach - Tasnim, after a list of Fars"
-   },
-   {
-    "url": "https://t.me/clashreport/112688",
-    "title": "QatarEnergy suspends all operations at Ras Laffan and Mesaieed until further notice - Clash Report"
-   },
-   {
-    "url": "https://t.me/marketfeed/1103914",
-    "title": "Oman's Sohar port tells ships to leave to international waters, sources say - Market News Feed"
-   },
-   {
-    "url": "https://www.bloomberg.com/news/articles/2027-01-02/us-suspends-hormuz-transit-support-as-iran-conflict-reignites",
-    "title": "US Suspends Hormuz Transit Support as Iran Conflict Reignites - Bloomberg"
-   },
-   {
-    "url": "https://t.me/marketfeed/1103963",
-    "title": "Crude oil loading suspended at platform near Iraq's Basra oil port after two drones exploded above it, two oil sources say - Market News Feed"
-   },
-   {
-    "url": "https://www.timesofisrael.com/liveblog-january-2-2027/",
-    "title": "Israel declares emergency in natural gas sector, suspends operations at some fields - The Times of Israel"
-   },
-   {
-    "url": "https://t.me/marketfeed/1103944",
-    "title": "Kurdistan's electricity ministry says UAE's Dana Gas halted output - Market News Feed"
-   }
-  ],
-  "figures": [
-   {
-    "after": 3,
-    "cap": "The list of the Iranian agency Fars, January 2, 2027",
-    "parts": [
-     {
-      "k": "bars",
-      "title": "Terminals \"within Iran's reach\"",
-      "rows": [
-       [
-        "UAE",
-        16,
-        "16"
-       ],
-       [
-        "Saudi Arabia",
-        6,
-        "6"
-       ],
-       [
-        "Qatar",
-        5,
-        "5"
-       ],
-       [
-        "Oman",
-        5,
-        "5"
-       ],
-       [
-        "Iraq",
-        4,
-        "4"
-       ],
-       [
-        "Kuwait",
-        4,
-        "4"
-       ],
-       [
-        "Bahrain",
-        3,
-        "3"
-       ]
-      ]
-     }
-    ]
-   },
-   {
-    "after": 6,
-    "cap": "Goldman Sachs estimates for the middle of December 2026, million barrels a day",
-    "parts": [
-     {
-      "k": "bars",
-      "title": "How much oil leaves the Gulf",
-      "rows": [
-       [
-        "All Gulf exports",
-        22,
-        "22"
-       ],
-       [
-        "Hormuz, usual",
-        20,
-        "20"
-       ],
-       [
-        "Hormuz, tracked",
-        10,
-        "10"
-       ]
-      ]
-     },
-     {
-      "k": "big",
-      "title": "US oil",
-      "value": "$88.8",
-      "text": "At 5:02 AM New York time on Saturday, 10.2% above Thursday's close"
-     }
-    ]
-   }
-  ],
-  "photo": "oil tanker loading at terminal | oil tanker at sea | oil terminal"
  }
 ]
