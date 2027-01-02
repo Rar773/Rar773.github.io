@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 06:59:46 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 07:05:44 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Israel still assessing whether Mojtaba Khamenei and other Iranian leaders were killed in strikes</title>
+      <link>https://n.instantnews24.net/n/6228</link>
+      <guid isPermaLink="false">instantnews-6228</guid>
+      <pubDate>Sat, 02 Jan 2027 07:05:44 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Israel still assessing whether Mojtaba Khamenei and other Iranian leaders were killed in strikes</description>
+    </item>
     <item>
       <title>🚨 Iran&#x27;s Revolutionary Guards claim naval attacks on bases in Qatar, the UAE and Kuwait</title>
       <link>https://n.instantnews24.net/n/6224</link>
@@ -56,14 +64,6 @@
       <pubDate>Sat, 02 Jan 2027 05:59:55 +0000</pubDate>
       <category>geopolitics</category>
       <description>New explosions reported at US embassy in Baghdad, Iranian media say, apparently citing Iraqi sources</description>
-    </item>
-    <item>
-      <title>🚨 Saeed Jalili, Supreme Leader&#x27;s security council envoy, reportedly killed in US-Israeli attack, Iranian state media says</title>
-      <link>https://n.instantnews24.net/n/6195</link>
-      <guid isPermaLink="false">instantnews-6195</guid>
-      <pubDate>Sat, 02 Jan 2027 05:58:39 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Saeed Jalili, Supreme Leader&#x27;s security council envoy, reportedly killed in US-Israeli attack, Iranian state media says</description>
     </item>
     <item>
       <title>🚨 Iran&#x27;s Revolutionary Guard bans oil tankers from every oil terminal in the Gulf from 5 PM Tehran time today (8:30 AM ET)</title>
