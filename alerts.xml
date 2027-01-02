@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 02:56:04 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 03:04:49 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Iran&#x27;s Revolutionary Guard says it has hit US air bases in Qatar and the UAE</title>
+      <link>https://n.instantnews24.net/n/6144</link>
+      <guid isPermaLink="false">instantnews-6144</guid>
+      <pubDate>Sat, 02 Jan 2027 03:04:49 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>It claims to have destroyed fuel tanks and radars at Al Udeid and fuel tanks at Al Minhad.</description>
+    </item>
     <item>
       <title>Israel told the US it has &quot;strong indications&quot; that Iran&#x27;s supreme leader was in the compound it hit</title>
       <link>https://n.instantnews24.net/n/6141</link>
@@ -240,14 +248,6 @@
       <pubDate>Tue, 29 Dec 2026 05:15:33 +0000</pubDate>
       <category>geopolitics</category>
       <description>The TRUMP token rose 5%.</description>
-    </item>
-    <item>
-      <title>🚨 Trump again says US has full control of the Strait of Hormuz</title>
-      <link>https://n.instantnews24.net/n/5738</link>
-      <guid isPermaLink="false">instantnews-5738</guid>
-      <pubDate>Tue, 29 Dec 2026 04:10:58 +0000</pubDate>
-      <category>other</category>
-      <description>Iran&#x27;s military reports new explosions involving tankers in the strait.</description>
     </item>
   </channel>
 </rss>
