@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 09:49:13 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 09:56:47 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Israel shuts some of its offshore gas fields: what the war has stopped in oil and gas since this morning</title>
+      <link>https://n.instantnews24.net/n/6294</link>
+      <guid isPermaLink="false">instantnews-6294</guid>
+      <pubDate>Sat, 02 Jan 2027 09:56:47 +0000</pubDate>
+      <category>energy</category>
+      <description>Qatar: the LNG ports Ras Laffan and Mesaieed are closed, all ships were told to leave. Iraq: oil loading at a platform near Basra stopped after two drones exploded above it. Israel: the energy ministry declares an emergency in the gas sector and shuts some fields. Iraqi Kurdistan: Dana Gas has stopped its gas output. Oman: the port of Sohar told ships to leave for international waters. Strait of Hormuz: the US military no longer gives ships security support. At 8:30 AM ET Iran&#x27;s ban on tankers at Gulf terminals begins. US oil is at $88.8 on the weekend market, 10% above Thursday&#x27;s close.</description>
+    </item>
+    <item>
+      <title>Iran&#x27;s army says its Arash-2 drones targeted US Patriot and radar systems in Kuwait, Saudi Arabia</title>
+      <link>https://n.instantnews24.net/n/6293</link>
+      <guid isPermaLink="false">instantnews-6293</guid>
+      <pubDate>Sat, 02 Jan 2027 09:55:21 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Iran&#x27;s army says its Arash-2 drones targeted US Patriot and radar systems in Kuwait, Saudi Arabia</description>
+    </item>
+    <item>
+      <title>🚨 Crude oil loading halted at platform near Iraq&#x27;s Basra oil port after two drones exploded above it</title>
+      <link>https://n.instantnews24.net/n/6292</link>
+      <guid isPermaLink="false">instantnews-6292</guid>
+      <pubDate>Sat, 02 Jan 2027 09:54:17 +0000</pubDate>
+      <category>energy</category>
+      <description>Crude oil loading halted at platform near Iraq&#x27;s Basra oil port after two drones exploded above it</description>
+    </item>
     <item>
       <title>Trump says he wants &quot;victory,&quot; not a deal, after strikes aimed at Iran&#x27;s leadership</title>
       <link>https://n.instantnews24.net/n/6291</link>
@@ -385,30 +409,6 @@ Concerns have also grown after Iran&#x27;s Islamic Revolutionary Guard Corps war
       <pubDate>Sat, 02 Jan 2027 07:56:51 +0000</pubDate>
       <category>other</category>
       <description>Warning sirens reportedly sounding in Bahrain</description>
-    </item>
-    <item>
-      <title>Trump: &#x27;50-50&#x27; chance Iran&#x27;s supreme leader was killed; US says &#x27;mother of all bombs&#x27; hit an Iranian island in the Gulf</title>
-      <link>https://n.instantnews24.net/n/6243</link>
-      <guid isPermaLink="false">instantnews-6243</guid>
-      <pubDate>Sat, 02 Jan 2027 07:56:41 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Trump: &#x27;50-50&#x27; chance Iran&#x27;s supreme leader was killed; US says &#x27;mother of all bombs&#x27; hit an Iranian island in the Gulf</description>
-    </item>
-    <item>
-      <title>🚨 Kuwait&#x27;s army says its air defences are currently countering hostile missile attacks from Iran</title>
-      <link>https://n.instantnews24.net/n/6242</link>
-      <guid isPermaLink="false">instantnews-6242</guid>
-      <pubDate>Sat, 02 Jan 2027 07:54:59 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Kuwait&#x27;s army says its air defences are currently countering hostile missile attacks from Iran</description>
-    </item>
-    <item>
-      <title>Riyadh danger is over, Saudi civil defence says</title>
-      <link>https://n.instantnews24.net/n/6241</link>
-      <guid isPermaLink="false">instantnews-6241</guid>
-      <pubDate>Sat, 02 Jan 2027 07:51:29 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Riyadh danger is over, Saudi civil defence says</description>
     </item>
   </channel>
 </rss>
