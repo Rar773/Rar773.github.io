@@ -1,5 +1,19 @@
 [
  {
+  "id": "war-0102-5b",
+  "until": "2027-01-02T04:30:00Z",
+  "text": "🚨 HIGH ALERT: Trump puts the chance that Iran's supreme leader was killed at \"50-50, maybe 70-30\"\n\nIn an interview he also says the strikes have \"no time limit\" and that he is not looking for a deal with Iran.",
+  "news": {
+   "title": "Trump puts the chance that Iran's supreme leader was killed at \"50-50, maybe 70-30\"",
+   "content": "In an interview he also says the strikes have \"no time limit\" and that he is not looking for a deal with Iran.",
+   "high": true
+  },
+  "unless": [
+   "50-50|70-30|70 percent"
+  ],
+  "reply": "All our headlines on this story, in your language: {story}"
+ },
+ {
   "id": "war-0102-5",
   "until": "2027-01-02T04:30:00Z",
   "text": "🚨 HIGH ALERT: Trump puts the chance that Iran's supreme leader was killed at \"50-50, maybe 70-30\"\n\nIn an interview he also says the strikes have \"no time limit\" and that he is not looking for a deal with Iran.",
