@@ -1,5 +1,19 @@
 [
  {
+  "id": "war-0102-4",
+  "until": "2027-01-02T02:37:03Z",
+  "text": "🚨 HIGH ALERT: The US dropped its largest non-nuclear bomb on Iran tonight, for the first time in this war\n\nUS officials say the strikes also target Iran's nuclear sites and suspected chemical weapons sites.",
+  "news": {
+   "title": "The US dropped its largest non-nuclear bomb on Iran tonight, for the first time in this war",
+   "high": true,
+   "content": "US officials say the strikes also target Iran's nuclear sites and suspected chemical weapons sites. The bomb is known as MOAB and weighs about 10 tons."
+  },
+  "unless": [
+   "MOAB|non-nuclear bomb|Mother of"
+  ],
+  "reply": "All our headlines on this story, in your language: {story}"
+ },
+ {
   "id": "war-0102-3",
   "until": "2027-01-02T02:37:03Z",
   "text": "🛢️ US intelligence expects Iran to answer the strikes with attacks on Gulf oil facilities $USO\n\nTrump warned that Iran's own energy sites would then be \"obliterated\". Brent closed at $90.33 on Thursday, up 7%, before the strikes. Oil futures open on Sunday at 6 PM ET.",
