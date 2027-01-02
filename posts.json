@@ -1,5 +1,21 @@
 [
  {
+  "id": "war-0102-41",
+  "until": "2027-01-02T09:30:00Z",
+  "x": false,
+  "text": "⚡ Trump shares a map of the night's strikes: explosions in 159 places across 27 of Iran's 31 provinces\n\nIt is not an official map. Most places on it are marked as single reports that were not checked.",
+  "reply": "More on this, in your language: {story}",
+  "news": {
+   "title": "Trump shares a map of the night's strikes: explosions in 159 places across 27 of Iran's 31 provinces",
+   "content": "It is not an official map. Most places on it are marked as single reports that were not checked.",
+   "high": false
+  },
+  "unless": [
+   "trump",
+   "map"
+  ]
+ },
+ {
   "id": "war-0102-39",
   "until": "2027-01-02T08:55:00Z",
   "text": "⚡ Saudi Arabia warns of danger in Khobar and Dammam. Right beside them is Dhahran, the home of the oil giant Saudi Aramco $USO",
