@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 09:56:47 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 10:05:21 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Israeli army says it has not yet attacked Iran&#x27;s nuclear sites</title>
+      <link>https://n.instantnews24.net/n/6296</link>
+      <guid isPermaLink="false">instantnews-6296</guid>
+      <pubDate>Sat, 02 Jan 2027 10:05:21 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Israeli army says it has not yet attacked Iran&#x27;s nuclear sites</description>
+    </item>
+    <item>
+      <title>Air France suspends flights to a number of mideast countries</title>
+      <link>https://n.instantnews24.net/n/6295</link>
+      <guid isPermaLink="false">instantnews-6295</guid>
+      <pubDate>Sat, 02 Jan 2027 10:02:23 +0000</pubDate>
+      <category>other</category>
+      <description>Air France suspends flights to a number of mideast countries</description>
+    </item>
     <item>
       <title>Israel shuts some of its offshore gas fields: what the war has stopped in oil and gas since this morning</title>
       <link>https://n.instantnews24.net/n/6294</link>
@@ -393,22 +409,6 @@ Concerns have also grown after Iran&#x27;s Islamic Revolutionary Guard Corps war
       <pubDate>Sat, 02 Jan 2027 07:57:39 +0000</pubDate>
       <category>geopolitics</category>
       <description>Shipping companies were told on Saturday, after Washington launched new airstrikes on Iran.</description>
-    </item>
-    <item>
-      <title>Iraqi military says the US embassy in Baghdad came under five drone attacks on Saturday morning</title>
-      <link>https://n.instantnews24.net/n/6245</link>
-      <guid isPermaLink="false">instantnews-6245</guid>
-      <pubDate>Sat, 02 Jan 2027 07:57:03 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Iraqi military says the US embassy in Baghdad came under five drone attacks on Saturday morning</description>
-    </item>
-    <item>
-      <title>Warning sirens reportedly sounding in Bahrain</title>
-      <link>https://n.instantnews24.net/n/6244</link>
-      <guid isPermaLink="false">instantnews-6244</guid>
-      <pubDate>Sat, 02 Jan 2027 07:56:51 +0000</pubDate>
-      <category>other</category>
-      <description>Warning sirens reportedly sounding in Bahrain</description>
     </item>
   </channel>
 </rss>
