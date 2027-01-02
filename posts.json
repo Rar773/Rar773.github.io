@@ -1,5 +1,23 @@
 [
  {
+  "id": "war-0102-104",
+  "until": "2027-01-02T16:00:00Z",
+  "text": "⚡ Saudi Arabia is assessing the damage at the Ras Tanura refinery and the Tanajib gas plant, the energy ministry says $USO\n\nBoth were attacked on Saturday, an official source in the ministry confirms. Ras Tanura is the largest refinery in the country.",
+  "tg": true,
+  "x": true,
+  "check": false,
+  "news": {
+   "title": "Saudi Arabia is assessing the damage at the Ras Tanura refinery and the Tanajib gas plant, the energy ministry says $USO",
+   "content": "Both were attacked on Saturday, an official source in the ministry confirms. Ras Tanura is the largest refinery in the country.",
+   "high": false
+  },
+  "unless": [
+   "damage",
+   "tanura|tanajib",
+   "assess|energy ministry"
+  ]
+ },
+ {
   "id": "war-0102-103",
   "until": "2027-01-02T16:00:00Z",
   "text": "⚡ The White House on how long the strikes on Iran will go on: \"As long as it takes\"\n\nPress secretary Mike Waltz has nothing to confirm on the fate of supreme leader Khamenei. He only points out that Israel has confirmed it was aiming at him.",
@@ -694,19 +712,6 @@
   "news": {
    "title": "16 people were killed in last night's attack on Mashhad, the provincial governor says, according to Iranian state media",
    "content": "It is the city where Israel aimed at supreme leader Mojtaba Khamenei.",
-   "high": false
-  }
- },
- {
-  "id": "war-0102-96",
-  "until": "2027-01-02T15:35:00Z",
-  "text": "⚡ Hegseth on Iran: \"There is no negotiating with these crazy people. That chapter is closed. Now we negotiate with bombs\"\n\nThe US has only just begun, he says, and the strikes use twice the air and sea power of the first ones in February.",
-  "tg": true,
-  "x": false,
-  "check": false,
-  "news": {
-   "title": "Hegseth on Iran: \"There is no negotiating with these crazy people. That chapter is closed. Now we negotiate with bombs\"",
-   "content": "The US has only just begun, he says, and the strikes use twice the air and sea power of the first ones in February.",
    "high": false
   }
  },
