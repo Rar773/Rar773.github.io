@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 00:13:30 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 00:17:52 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Bitcoin falls under $47,000 amid US-Israel-Iran war; $350,000,000 liquidated from crypto in past 3 hours</title>
+      <link>https://n.instantnews24.net/n/6120</link>
+      <guid isPermaLink="false">instantnews-6120</guid>
+      <pubDate>Sat, 02 Jan 2027 00:17:52 +0000</pubDate>
+      <category>crypto</category>
+      <description>Bitcoin falls under $47,000 amid US-Israel-Iran war; $350,000,000 liquidated from crypto in past 3 hours</description>
+    </item>
     <item>
       <title>Weekend markets snapshot</title>
       <link>https://n.instantnews24.net/n/6119</link>
@@ -408,14 +416,6 @@ Yamal LNG will start redirecting its shipments from the EU to other destinations
       <pubDate>Thu, 31 Dec 2026 21:18:24 +0000</pubDate>
       <category>other</category>
       <description>White House: Strengthening actions taken to adjust imports of automobiles and their parts into the US</description>
-    </item>
-    <item>
-      <title>Iran&#x27;s Foreign Ministry Spokesperson: Planning to hold a meeting in the coming days in Iran with the participation of regional countries</title>
-      <link>https://n.instantnews24.net/n/6068</link>
-      <guid isPermaLink="false">instantnews-6068</guid>
-      <pubDate>Thu, 31 Dec 2026 20:30:59 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Iran&#x27;s Foreign Ministry Spokesperson: Planning to hold a meeting in the coming days in Iran with the participation of regional countries</description>
     </item>
   </channel>
 </rss>
