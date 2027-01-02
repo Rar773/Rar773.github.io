@@ -1,5 +1,16 @@
 [
  {
+  "id": "war-0102-42",
+  "until": "2027-01-02T09:30:00Z",
+  "text": "⚡ Why QatarEnergy's order matters: before the war, about a fifth of the world's LNG was shipped from Ras Laffan\n\nWhen Qatar stopped on March 2, 2026, Europe's gas price rose by up to 54% within a day. US gas futures open on Sunday at 6 PM ET, European gas on Monday $UNG",
+  "check": false,
+  "reply": "How the story goes on, in your language: https://n.instantnews24.net/n/6275",
+  "unless": [
+   "ras laffan",
+   "fifth|19|share of the world"
+  ]
+ },
+ {
   "id": "hide-0102c-6269",
   "until": "2027-01-02T10:30:00Z",
   "hide": 6269
@@ -18,20 +29,6 @@
   "unless": [
    "trump",
    "map"
-  ]
- },
- {
-  "id": "war-0102-39",
-  "until": "2027-01-02T08:55:00Z",
-  "text": "⚡ Saudi Arabia warns of danger in Khobar and Dammam. Right beside them is Dhahran, the home of the oil giant Saudi Aramco $USO",
-  "reply": "Why it matters, in your language: {story}",
-  "news": {
-   "title": "Saudi Arabia warns of danger in Khobar and Dammam, next to the home of the oil giant Saudi Aramco $USO",
-   "content": "The warning comes from the Saudi civil defense. Aramco has its headquarters in Dhahran, right beside the two cities.",
-   "high": false
-  },
-  "unless": [
-   "khobar"
   ]
  },
  {
@@ -354,47 +351,6 @@
   ],
   "tickers": "$USO, $XLE",
   "photo": "File:The Eisenhower Carrier Strike Group Transits the Strait of Hormuz (8170044).jpg"
- },
- {
-  "id": "war-0102-35b",
-  "until": "2027-01-02T08:45:00Z",
-  "text": "⚡ Fire at the US embassy in Riyadh. Saudi Arabia says it shot down two Iranian ballistic missiles aimed at the Riyadh region",
-  "x": false,
-  "check": false,
-  "reply": "The whole story, in your language: {story}",
-  "news": {
-   "title": "Fire at the US embassy in Riyadh. Saudi Arabia says it shot down two Iranian ballistic missiles aimed at the Riyadh region",
-   "content": "Two officials had said before that the embassy was hit on Saturday. The Saudi defence ministry reports the two missiles.",
-   "high": false
-  },
-  "unless": [
-   "riyadh",
-   "fire|burn|shot down|intercept"
-  ]
- },
- {
-  "id": "war-0102-35",
-  "until": "2027-01-02T08:45:00Z",
-  "text": "⚡ Fire at the US embassy in Riyadh. Saudi Arabia says it shot down two Iranian ballistic missiles aimed at the Riyadh region",
-  "x": false,
-  "check": false,
-  "reply": "The whole story, in your language: {story}",
-  "news": {
-   "title": "Fire at the US embassy in Riyadh. Saudi Arabia says it shot down two Iranian ballistic missiles aimed at the Riyadh region",
-   "content": "Two officials had said before that the embassy was hit on Saturday. The Saudi defence ministry reports the two missiles.",
-   "high": false
-  },
-  "unless": [
-   "riyadh",
-   "fire|burn|two"
-  ]
- },
- {
-  "id": "war-0102-34",
-  "until": "2027-01-02T08:50:00Z",
-  "text": "🚨 HIGH ALERT: US and Israeli projectiles hit Iran's petrochemical complex in Shazand, an Iranian official says $USO\n\nTrump warned this morning that the US will obliterate Iran's infrastructure if Tehran attacks energy sites in the region.",
-  "tg": false,
-  "reply": "The whole story, in your language: https://n.instantnews24.net/n/6255"
  },
  {
   "id": "article-79-right-1",
