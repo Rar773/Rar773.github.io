@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 04:37:55 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 04:58:40 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Iran&#x27;s Revolutionary Guard bans oil tankers from every oil terminal in the Gulf from 5 PM Tehran time today (8:30 AM ET)</title>
+      <link>https://n.instantnews24.net/n/6181</link>
+      <guid isPermaLink="false">instantnews-6181</guid>
+      <pubDate>Sat, 02 Jan 2027 04:58:40 +0000</pubDate>
+      <category>energy</category>
+      <description>A terminal that still serves tankers will be a &quot;legitimate target&quot;, it says. The ban covers the Persian Gulf and the Sea of Oman. Saudi Arabia, Iraq, Kuwait, the UAE and Qatar load most of their oil there.</description>
+    </item>
+    <item>
+      <title>🚨 Iranian attack reported on Britain&#x27;s Akrotiri air base in Cyprus, with at least one explosion</title>
+      <link>https://n.instantnews24.net/n/6180</link>
+      <guid isPermaLink="false">instantnews-6180</guid>
+      <pubDate>Sat, 02 Jan 2027 04:57:44 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Ballistic missiles were likely used.</description>
+    </item>
+    <item>
+      <title>🚨 One person was killed in Dubai when debris from an air defence interception fell on a building</title>
+      <link>https://n.instantnews24.net/n/6178</link>
+      <guid isPermaLink="false">instantnews-6178</guid>
+      <pubDate>Sat, 02 Jan 2027 04:56:20 +0000</pubDate>
+      <category>other</category>
+      <description>Two people were injured, the Dubai Media Office says. It happened in the Nad Al Sheba area.</description>
+    </item>
     <item>
       <title>🚨 US Central Command says its new strikes on Iran mark a resumption of Operation Epic Fury</title>
       <link>https://n.instantnews24.net/n/6176</link>
@@ -224,30 +248,6 @@
       <pubDate>Wed, 30 Dec 2026 19:00:44 +0000</pubDate>
       <category>fed</category>
       <description>Fed Minutes: All participants supported a 25-basis-point rate hike</description>
-    </item>
-    <item>
-      <title>U.S. dollar index (DXY) extends its rise as markets expect more Federal Reserve interest rate hikes</title>
-      <link>https://n.instantnews24.net/n/5885</link>
-      <guid isPermaLink="false">instantnews-5885</guid>
-      <pubDate>Wed, 30 Dec 2026 05:38:46 +0000</pubDate>
-      <category>fed</category>
-      <description>The DXY is nearing critical levels.</description>
-    </item>
-    <item>
-      <title>21Shares to close its DOGE, ETH and SOL ETFs, sharply cutting its U.S. crypto ETF lineup on weak demand</title>
-      <link>https://n.instantnews24.net/n/5884</link>
-      <guid isPermaLink="false">instantnews-5884</guid>
-      <pubDate>Wed, 30 Dec 2026 05:35:34 +0000</pubDate>
-      <category>crypto</category>
-      <description>21Shares to close its DOGE, ETH and SOL ETFs, sharply cutting its U.S. crypto ETF lineup on weak demand</description>
-    </item>
-    <item>
-      <title>🚨 Iran says four tankers have hit mines in eastern Hormuz since last night</title>
-      <link>https://n.instantnews24.net/n/5883</link>
-      <guid isPermaLink="false">instantnews-5883</guid>
-      <pubDate>Wed, 30 Dec 2026 05:33:33 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Iran says four tankers have hit mines in eastern Hormuz since last night</description>
     </item>
   </channel>
 </rss>

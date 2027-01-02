@@ -6,9 +6,49 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 04:52:06 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 05:03:06 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Iran&#x27;s Guards threaten infrastructure next if attacks on civilian sites and figures continue, state media say</title>
+      <link>https://n.instantnews24.net/n/6183</link>
+      <guid isPermaLink="false">instantnews-6183</guid>
+      <pubDate>Sat, 02 Jan 2027 05:03:06 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Iran&#x27;s Guards threaten infrastructure next if attacks on civilian sites and figures continue, state media say</description>
+    </item>
+    <item>
+      <title>Israeli military says it began a wave of strikes on Iran&#x27;s ballistic missile array and air defenses</title>
+      <link>https://n.instantnews24.net/n/6182</link>
+      <guid isPermaLink="false">instantnews-6182</guid>
+      <pubDate>Sat, 02 Jan 2027 05:03:06 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Israeli military says it began a wave of strikes on Iran&#x27;s ballistic missile array and air defenses</description>
+    </item>
+    <item>
+      <title>🚨 Iran&#x27;s Revolutionary Guard bans oil tankers from every oil terminal in the Gulf from 5 PM Tehran time today (8:30 AM ET)</title>
+      <link>https://n.instantnews24.net/n/6181</link>
+      <guid isPermaLink="false">instantnews-6181</guid>
+      <pubDate>Sat, 02 Jan 2027 04:58:40 +0000</pubDate>
+      <category>energy</category>
+      <description>A terminal that still serves tankers will be a &quot;legitimate target&quot;, it says. The ban covers the Persian Gulf and the Sea of Oman. Saudi Arabia, Iraq, Kuwait, the UAE and Qatar load most of their oil there.</description>
+    </item>
+    <item>
+      <title>🚨 Iranian attack reported on Britain&#x27;s Akrotiri air base in Cyprus, with at least one explosion</title>
+      <link>https://n.instantnews24.net/n/6180</link>
+      <guid isPermaLink="false">instantnews-6180</guid>
+      <pubDate>Sat, 02 Jan 2027 04:57:44 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Ballistic missiles were likely used.</description>
+    </item>
+    <item>
+      <title>🚨 One person was killed in Dubai when debris from an air defence interception fell on a building</title>
+      <link>https://n.instantnews24.net/n/6178</link>
+      <guid isPermaLink="false">instantnews-6178</guid>
+      <pubDate>Sat, 02 Jan 2027 04:56:20 +0000</pubDate>
+      <category>other</category>
+      <description>Two people were injured, the Dubai Media Office says. It happened in the Nad Al Sheba area.</description>
+    </item>
     <item>
       <title>Iranian state media: Iran&#x27;s Guards claim missiles destroyed US-made THAAD anti-missile systems in UAE, Saudi Arabia and Jordan</title>
       <link>https://n.instantnews24.net/n/6177</link>
@@ -368,46 +408,6 @@
       <pubDate>Sat, 02 Jan 2027 02:15:17 +0000</pubDate>
       <category>geopolitics</category>
       <description>US Embassy in Jerusalem orders all US government employees and families to shelter amid Iran conflict</description>
-    </item>
-    <item>
-      <title>🚨 US Embassy in Jerusalem says Jerusalem and Tel Aviv consular sections will close Monday January 4</title>
-      <link>https://n.instantnews24.net/n/6132</link>
-      <guid isPermaLink="false">instantnews-6132</guid>
-      <pubDate>Sat, 02 Jan 2027 02:14:48 +0000</pubDate>
-      <category>other</category>
-      <description>US Embassy in Jerusalem says Jerusalem and Tel Aviv consular sections will close Monday January 4</description>
-    </item>
-    <item>
-      <title>Israeli military says it has now identified missiles launched from Iran for the eighth time</title>
-      <link>https://n.instantnews24.net/n/6131</link>
-      <guid isPermaLink="false">instantnews-6131</guid>
-      <pubDate>Sat, 02 Jan 2027 02:13:02 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Israeli military says it has now identified missiles launched from Iran for the eighth time</description>
-    </item>
-    <item>
-      <title>🚨 The US dropped its largest non-nuclear bomb on Iran tonight, for the first time in this war</title>
-      <link>https://n.instantnews24.net/n/6130</link>
-      <guid isPermaLink="false">instantnews-6130</guid>
-      <pubDate>Sat, 02 Jan 2027 02:10:12 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>US officials say the strikes also target Iran&#x27;s nuclear sites and suspected chemical weapons sites. The bomb is known as MOAB and weighs about 10 tons.</description>
-    </item>
-    <item>
-      <title>🚨 Explosion heard again in Jordan</title>
-      <link>https://n.instantnews24.net/n/6129</link>
-      <guid isPermaLink="false">instantnews-6129</guid>
-      <pubDate>Sat, 02 Jan 2027 02:10:06 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Explosion heard again in Jordan</description>
-    </item>
-    <item>
-      <title>US embassy in Jordan has instructed personnel to seek overhead cover and shelter in place immediately</title>
-      <link>https://n.instantnews24.net/n/6128</link>
-      <guid isPermaLink="false">instantnews-6128</guid>
-      <pubDate>Sat, 02 Jan 2027 02:09:40 +0000</pubDate>
-      <category>other</category>
-      <description>US embassy in Jordan has instructed personnel to seek overhead cover and shelter in place immediately</description>
     </item>
   </channel>
 </rss>
