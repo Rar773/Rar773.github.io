@@ -1,5 +1,22 @@
 [
  {
+  "id": "war-0102-80",
+  "until": "2027-01-02T13:50:00Z",
+  "text": "🚨 HIGH ALERT: Iran has fired new ballistic missiles at Israel, and sirens are expected in the center of the country, the Israeli military says",
+  "tg": true,
+  "x": true,
+  "check": false,
+  "news": {
+   "title": "Iran has fired new ballistic missiles at Israel, and sirens are expected in the center of the country, the Israeli military says",
+   "content": "",
+   "high": true
+  },
+  "unless": [
+   "fired new|new missile|new salvo|new barrage",
+   "israel"
+  ]
+ },
+ {
   "id": "war-0102-79",
   "until": "2027-01-02T14:05:00Z",
   "text": "🚢 White House: Iran tried three times in the past month to lay mines in the Strait of Hormuz, and US forces stopped it\n\nThe US will not let the world's shipping routes be turned into a tool of intimidation, it says $USO",
