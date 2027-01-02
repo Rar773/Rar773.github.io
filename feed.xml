@@ -6,9 +6,41 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 11:03:07 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 11:09:56 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Iran told the IAEA its Isfahan nuclear complex was also hit by aerial and missile attacks early today</title>
+      <link>https://n.instantnews24.net/n/6321</link>
+      <guid isPermaLink="false">instantnews-6321</guid>
+      <pubDate>Sat, 02 Jan 2027 11:09:56 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Iran told the IAEA its Isfahan nuclear complex was also hit by aerial and missile attacks early today</description>
+    </item>
+    <item>
+      <title>🚨 Kuwait says it detected Iranian drones, as well as ballistic missiles, within its airspace</title>
+      <link>https://n.instantnews24.net/n/6320</link>
+      <guid isPermaLink="false">instantnews-6320</guid>
+      <pubDate>Sat, 02 Jan 2027 11:08:05 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Kuwait says it detected Iranian drones, as well as ballistic missiles, within its airspace</description>
+    </item>
+    <item>
+      <title>Israeli military says it is extensively striking Iran&#x27;s largest uranium enrichment facility, near Natanz, secretly being rebuilt</title>
+      <link>https://n.instantnews24.net/n/6319</link>
+      <guid isPermaLink="false">instantnews-6319</guid>
+      <pubDate>Sat, 02 Jan 2027 11:07:17 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Israeli military says it is extensively striking Iran&#x27;s largest uranium enrichment facility, near Natanz, secretly being rebuilt</description>
+    </item>
+    <item>
+      <title>Qatar says the attack on the US embassy in Doha caused material damage</title>
+      <link>https://n.instantnews24.net/n/6318</link>
+      <guid isPermaLink="false">instantnews-6318</guid>
+      <pubDate>Sat, 02 Jan 2027 11:06:17 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Qatar says the attack on the US embassy in Doha caused material damage</description>
+    </item>
     <item>
       <title>Qatar&#x27;s interior ministry says security forces are handling drone attack on US embassy in Doha</title>
       <link>https://n.instantnews24.net/n/6317</link>
@@ -376,38 +408,6 @@
       <pubDate>Sat, 02 Jan 2027 08:46:35 +0000</pubDate>
       <category>other</category>
       <description>Qatar&#x27;s Interior Ministry says the security threat level is high and orders everyone to stay somewhere safe</description>
-    </item>
-    <item>
-      <title>Saudi civil defense says the danger to Dammam and Khobar has passed</title>
-      <link>https://n.instantnews24.net/n/6271</link>
-      <guid isPermaLink="false">instantnews-6271</guid>
-      <pubDate>Sat, 02 Jan 2027 08:39:55 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Saudi civil defense says the danger to Dammam and Khobar has passed</description>
-    </item>
-    <item>
-      <title>Trump shares a map of the night&#x27;s strikes: explosions in 159 places across 27 of Iran&#x27;s 31 provinces</title>
-      <link>https://n.instantnews24.net/n/6270</link>
-      <guid isPermaLink="false">instantnews-6270</guid>
-      <pubDate>Sat, 02 Jan 2027 08:37:41 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>It is not an official map. Most places on it are marked as single reports that were not checked.</description>
-    </item>
-    <item>
-      <title>Saudi Arabia warns of danger in Khobar and Dammam, next to the home of the oil giant Saudi Aramco</title>
-      <link>https://n.instantnews24.net/n/6268</link>
-      <guid isPermaLink="false">instantnews-6268</guid>
-      <pubDate>Sat, 02 Jan 2027 08:37:00 +0000</pubDate>
-      <category>energy</category>
-      <description>The warning comes from the Saudi civil defense. Aramco has its headquarters in Dhahran, right beside the two cities.</description>
-    </item>
-    <item>
-      <title>Oman&#x27;s Sohar port tells ships to leave for international waters after Iran&#x27;s threat against oil-terminal tankers</title>
-      <link>https://n.instantnews24.net/n/6267</link>
-      <guid isPermaLink="false">instantnews-6267</guid>
-      <pubDate>Sat, 02 Jan 2027 08:36:00 +0000</pubDate>
-      <category>energy</category>
-      <description>Oman&#x27;s Sohar port tells ships to leave for international waters after Iran&#x27;s threat against oil-terminal tankers</description>
     </item>
   </channel>
 </rss>

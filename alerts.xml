@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 10:57:10 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 11:09:56 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Iran told the IAEA its Isfahan nuclear complex was also hit by aerial and missile attacks early today</title>
+      <link>https://n.instantnews24.net/n/6321</link>
+      <guid isPermaLink="false">instantnews-6321</guid>
+      <pubDate>Sat, 02 Jan 2027 11:09:56 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Iran told the IAEA its Isfahan nuclear complex was also hit by aerial and missile attacks early today</description>
+    </item>
+    <item>
+      <title>🚨 Kuwait says it detected Iranian drones, as well as ballistic missiles, within its airspace</title>
+      <link>https://n.instantnews24.net/n/6320</link>
+      <guid isPermaLink="false">instantnews-6320</guid>
+      <pubDate>Sat, 02 Jan 2027 11:08:05 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Kuwait says it detected Iranian drones, as well as ballistic missiles, within its airspace</description>
+    </item>
     <item>
       <title>🚨 Khuzestan deputy governor says US and Israeli attacks targeted Iran&#x27;s Abadan oil refinery</title>
       <link>https://n.instantnews24.net/n/6314</link>
@@ -232,22 +248,6 @@
       <pubDate>Sat, 02 Jan 2027 02:51:55 +0000</pubDate>
       <category>geopolitics</category>
       <description>Qatar is one of the world&#x27;s largest exporters of liquefied gas and hosts the biggest US air base in the region.</description>
-    </item>
-    <item>
-      <title>🚨 Trump puts the chance that Iran&#x27;s supreme leader was killed at &quot;50-50, maybe 70-30&quot;</title>
-      <link>https://n.instantnews24.net/n/6138</link>
-      <guid isPermaLink="false">instantnews-6138</guid>
-      <pubDate>Sat, 02 Jan 2027 02:48:36 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>In an interview he also says the strikes have &quot;no time limit&quot; and that he is not looking for a deal with Iran.</description>
-    </item>
-    <item>
-      <title>🚨 US Embassy in Jerusalem says Jerusalem and Tel Aviv consular sections will close Monday January 4</title>
-      <link>https://n.instantnews24.net/n/6132</link>
-      <guid isPermaLink="false">instantnews-6132</guid>
-      <pubDate>Sat, 02 Jan 2027 02:14:48 +0000</pubDate>
-      <category>other</category>
-      <description>US Embassy in Jerusalem says Jerusalem and Tel Aviv consular sections will close Monday January 4</description>
     </item>
   </channel>
 </rss>
