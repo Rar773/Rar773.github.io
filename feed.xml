@@ -6,9 +6,49 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 06:41:36 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 06:50:52 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Indian PM Modi deeply concerned as renewed West Asia attacks put region&#x27;s peace and stability at risk</title>
+      <link>https://n.instantnews24.net/n/6222</link>
+      <guid isPermaLink="false">instantnews-6222</guid>
+      <pubDate>Sat, 02 Jan 2027 06:50:52 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Indian PM Modi deeply concerned as renewed West Asia attacks put region&#x27;s peace and stability at risk</description>
+    </item>
+    <item>
+      <title>Three Iranian missiles set off this morning&#x27;s alarm in Cyprus, a source in its defence ministry says</title>
+      <link>https://n.instantnews24.net/n/6221</link>
+      <guid isPermaLink="false">instantnews-6221</guid>
+      <pubDate>Sat, 02 Jan 2027 06:49:53 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Two fell into the sea, a US aircraft shot down the third. It is not clear that Cyprus was the target. The island&#x27;s interior ministry had spoken of an air threat.</description>
+    </item>
+    <item>
+      <title>Qatar says a drone hit a site in a logistics area and caused damage</title>
+      <link>https://n.instantnews24.net/n/6220</link>
+      <guid isPermaLink="false">instantnews-6220</guid>
+      <pubDate>Sat, 02 Jan 2027 06:49:53 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>The site is in the Wadi Aba Al-Salil logistics area.</description>
+    </item>
+    <item>
+      <title>Qatar says a drone targeted a facility in Wadi Aba al-Salil area, with no injuries</title>
+      <link>https://n.instantnews24.net/n/6219</link>
+      <guid isPermaLink="false">instantnews-6219</guid>
+      <pubDate>Sat, 02 Jan 2027 06:48:48 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Qatar says a drone targeted a facility in Wadi Aba al-Salil area, with no injuries</description>
+    </item>
+    <item>
+      <title>Saudi Arabia warns of potential danger in Abqaiq</title>
+      <link>https://n.instantnews24.net/n/6218</link>
+      <guid isPermaLink="false">instantnews-6218</guid>
+      <pubDate>Sat, 02 Jan 2027 06:45:31 +0000</pubDate>
+      <category>other</category>
+      <description>Saudi Arabia warns of potential danger in Abqaiq</description>
+    </item>
     <item>
       <title>Iran&#x27;s Revolutionary Guards claim strikes on US Fifth Fleet infrastructure in Bahrain and radar sites in Oman</title>
       <link>https://n.instantnews24.net/n/6217</link>
@@ -373,46 +413,6 @@ Markets in these hours: US oil +2.3%, Nasdaq 100 −0.2%, Bitcoin +0.1%, Gold �
       <pubDate>Sat, 02 Jan 2027 04:20:19 +0000</pubDate>
       <category>geopolitics</category>
       <description>Israel&#x27;s transport minister says airspace is closed and airports have been cleared of planes</description>
-    </item>
-    <item>
-      <title>Iranian Red Crescent says US-Israeli strikes have hit 27 of Iran&#x27;s 31 provinces</title>
-      <link>https://n.instantnews24.net/n/6171</link>
-      <guid isPermaLink="false">instantnews-6171</guid>
-      <pubDate>Sat, 02 Jan 2027 04:18:58 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Iranian Red Crescent says US-Israeli strikes have hit 27 of Iran&#x27;s 31 provinces</description>
-    </item>
-    <item>
-      <title>Iran says it has launched a fourth wave of attacks, on US bases in four Gulf states and on Haifa</title>
-      <link>https://n.instantnews24.net/n/6170</link>
-      <guid isPermaLink="false">instantnews-6170</guid>
-      <pubDate>Sat, 02 Jan 2027 04:14:37 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>The Revolutionary Guard names the bases Al Kharj in Saudi Arabia, Liwa in the UAE, Al Udeid in Qatar and Ali Al Salem in Kuwait. These are the Guard&#x27;s own claims.</description>
-    </item>
-    <item>
-      <title>Trump says Iran planned to spray fentanyl over large cities, and names it as a reason for the new strikes</title>
-      <link>https://n.instantnews24.net/n/6169</link>
-      <guid isPermaLink="false">instantnews-6169</guid>
-      <pubDate>Sat, 02 Jan 2027 04:12:37 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>He also accuses Iran of plotting to kill US officials. A week ago Israel&#x27;s prime minister called the danger from Iran&#x27;s chemical weapons &quot;neither direct nor immediate&quot;. Trump also speaks of a new push for a nuclear weapon.</description>
-    </item>
-    <item>
-      <title>Three people were killed in attacks on the Iranian city of Tabriz</title>
-      <link>https://n.instantnews24.net/n/6168</link>
-      <guid isPermaLink="false">instantnews-6168</guid>
-      <pubDate>Sat, 02 Jan 2027 03:56:36 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Three people were killed in attacks on the Iranian city of Tabriz</description>
-    </item>
-    <item>
-      <title>🚨 Jordan&#x27;s military says it destroyed 7 ballistic missiles launched from Iran</title>
-      <link>https://n.instantnews24.net/n/6167</link>
-      <guid isPermaLink="false">instantnews-6167</guid>
-      <pubDate>Sat, 02 Jan 2027 03:49:12 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Jordan&#x27;s military says it destroyed 7 ballistic missiles launched from Iran</description>
     </item>
   </channel>
 </rss>
