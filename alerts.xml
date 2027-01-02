@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 15:16:30 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 15:40:59 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Iranian state media: Revolutionary Guards say they hit 8 ships, including 6 oil tankers and 2 gas carriers</title>
+      <link>https://n.instantnews24.net/n/6490</link>
+      <guid isPermaLink="false">instantnews-6490</guid>
+      <pubDate>Sat, 02 Jan 2027 15:40:59 +0000</pubDate>
+      <category>energy</category>
+      <description>The Guards warn all oil tankers to leave oil terminals in the Persian Gulf and Sea of Oman immediately or be targeted.</description>
+    </item>
+    <item>
+      <title>🚨 White House says US embassies in Bahrain, Iraq and Saudi Arabia were damaged after Iran strikes</title>
+      <link>https://n.instantnews24.net/n/6488</link>
+      <guid isPermaLink="false">instantnews-6488</guid>
+      <pubDate>Sat, 02 Jan 2027 15:37:19 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>White House says US embassies in Bahrain, Iraq and Saudi Arabia were damaged after Iran strikes</description>
+    </item>
+    <item>
+      <title>🚨 US and Israeli airstrikes on Mashhad killed 16 and injured 68, Iranian state media says</title>
+      <link>https://n.instantnews24.net/n/6483</link>
+      <guid isPermaLink="false">instantnews-6483</guid>
+      <pubDate>Sat, 02 Jan 2027 15:36:04 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>US and Israeli airstrikes on Mashhad killed 16 and injured 68, Iranian state media says</description>
+    </item>
     <item>
       <title>The US has struck more than 1,000 targets in Iran, top US general Dan Caine says</title>
       <link>https://n.instantnews24.net/n/6470</link>
@@ -224,30 +248,6 @@
       <pubDate>Sat, 02 Jan 2027 12:49:58 +0000</pubDate>
       <category>geopolitics</category>
       <description>Explosions reportedly heard over Limassol, Cyprus, as air defences are activated</description>
-    </item>
-    <item>
-      <title>Israel&#x27;s national security spokesman says its army is bombing Iranian nuclear sites right now</title>
-      <link>https://n.instantnews24.net/n/6363</link>
-      <guid isPermaLink="false">instantnews-6363</guid>
-      <pubDate>Sat, 02 Jan 2027 12:44:17 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Israel&#x27;s national security spokesman says its army is bombing Iranian nuclear sites right now</description>
-    </item>
-    <item>
-      <title>🚨 Israeli security official reportedly says opening attack dealt major blow to Natanz and Fordow facilities</title>
-      <link>https://n.instantnews24.net/n/6356</link>
-      <guid isPermaLink="false">instantnews-6356</guid>
-      <pubDate>Sat, 02 Jan 2027 12:28:25 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Israeli security official reportedly says opening attack dealt major blow to Natanz and Fordow facilities</description>
-    </item>
-    <item>
-      <title>🚨 Iran&#x27;s Revolutionary Guard chief Ahmad Vahidi speaks live on state TV, hours after Israeli sources said he was dead</title>
-      <link>https://n.instantnews24.net/n/6349</link>
-      <guid isPermaLink="false">instantnews-6349</guid>
-      <pubDate>Sat, 02 Jan 2027 12:16:23 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>&quot;We will respond firmly, and they will regret it,&quot; he says, according to Iranian state media. About supreme leader Mojtaba Khamenei the two sides still say different things: Israeli security sources call him dead, Iran&#x27;s foreign minister says he is alive.</description>
     </item>
   </channel>
 </rss>
