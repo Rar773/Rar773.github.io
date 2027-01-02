@@ -6,9 +6,41 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 07:29:38 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 07:42:46 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Iran Civil Aviation Organization keeps its airspace closed until noon Sunday, citing continuing attacks and the need to ensure flight safety</title>
+      <link>https://n.instantnews24.net/n/6238</link>
+      <guid isPermaLink="false">instantnews-6238</guid>
+      <pubDate>Sat, 02 Jan 2027 07:42:46 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Iran Civil Aviation Organization keeps its airspace closed until noon Sunday, citing continuing attacks and the need to ensure flight safety</description>
+    </item>
+    <item>
+      <title>Multiple explosions reported in Saudi capital Riyadh</title>
+      <link>https://n.instantnews24.net/n/6237</link>
+      <guid isPermaLink="false">instantnews-6237</guid>
+      <pubDate>Sat, 02 Jan 2027 07:40:44 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Multiple explosions reported in Saudi capital Riyadh</description>
+    </item>
+    <item>
+      <title>Saudi Arabia warns of possible danger in al Kharj</title>
+      <link>https://n.instantnews24.net/n/6236</link>
+      <guid isPermaLink="false">instantnews-6236</guid>
+      <pubDate>Sat, 02 Jan 2027 07:38:43 +0000</pubDate>
+      <category>other</category>
+      <description>Saudi Arabia warns of possible danger in al Kharj</description>
+    </item>
+    <item>
+      <title>Saudi civil defence warns of possible danger in Riyadh</title>
+      <link>https://n.instantnews24.net/n/6235</link>
+      <guid isPermaLink="false">instantnews-6235</guid>
+      <pubDate>Sat, 02 Jan 2027 07:36:03 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Saudi civil defence warns of possible danger in Riyadh</description>
+    </item>
     <item>
       <title>Qatar&#x27;s Foreign Ministry says it is ready to continue mediating with Pakistan and regional, international partners</title>
       <link>https://n.instantnews24.net/n/6234</link>
@@ -381,38 +413,6 @@ Markets in these hours: US oil +2.3%, Nasdaq 100 −0.2%, Bitcoin +0.1%, Gold �
       <pubDate>Sat, 02 Jan 2027 05:14:41 +0000</pubDate>
       <category>other</category>
       <description>People in Limassol were told at 6:27 AM local time to stay indoors, and 17 minutes later that it was over. The Interior Ministry has not said where the threat came from.</description>
-    </item>
-    <item>
-      <title>Iranian state TV says US-Israeli attacks on southern port city Bandar Abbas killed 4</title>
-      <link>https://n.instantnews24.net/n/6185</link>
-      <guid isPermaLink="false">instantnews-6185</guid>
-      <pubDate>Sat, 02 Jan 2027 05:14:09 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Iranian state TV says US-Israeli attacks on southern port city Bandar Abbas killed 4</description>
-    </item>
-    <item>
-      <title>Iraq&#x27;s pmf says 10 killed in attacks on its sites</title>
-      <link>https://n.instantnews24.net/n/6184</link>
-      <guid isPermaLink="false">instantnews-6184</guid>
-      <pubDate>Sat, 02 Jan 2027 05:10:01 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Iraq&#x27;s pmf says 10 killed in attacks on its sites</description>
-    </item>
-    <item>
-      <title>Iran&#x27;s Guards threaten infrastructure next if attacks on civilian sites and figures continue, state media say</title>
-      <link>https://n.instantnews24.net/n/6183</link>
-      <guid isPermaLink="false">instantnews-6183</guid>
-      <pubDate>Sat, 02 Jan 2027 05:03:06 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Iran&#x27;s Guards threaten infrastructure next if attacks on civilian sites and figures continue, state media say</description>
-    </item>
-    <item>
-      <title>Israeli military says it began a wave of strikes on Iran&#x27;s ballistic missile array and air defenses</title>
-      <link>https://n.instantnews24.net/n/6182</link>
-      <guid isPermaLink="false">instantnews-6182</guid>
-      <pubDate>Sat, 02 Jan 2027 05:03:06 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Israeli military says it began a wave of strikes on Iran&#x27;s ballistic missile array and air defenses</description>
     </item>
   </channel>
 </rss>
