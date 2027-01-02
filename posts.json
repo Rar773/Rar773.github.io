@@ -1,5 +1,12 @@
 [
  {
+  "id": "war-0102-52",
+  "until": "2027-01-02T11:20:28Z",
+  "text": "🚨 HIGH ALERT: Iran's supreme leader Mojtaba Khamenei has been killed, Israeli security sources say $USO\n\nIsrael's military is certain of it, Israeli TV reports. Ahmad Vahidi, head of the Revolutionary Guards, is said to be dead too. Iran said earlier today that he is alive.",
+  "tg": false,
+  "check": false
+ },
+ {
   "id": "war-0102-51",
   "until": "2027-01-02T11:03:18Z",
   "text": "🚨 HIGH ALERT: Iran's supreme leader Mojtaba Khamenei has been killed, Israeli security sources say $USO\n\nAhmad Vahidi, the head of the Revolutionary Guards, is dead too, they say. Iran's foreign minister said earlier today that Khamenei is alive.",
@@ -69,14 +76,6 @@
     "title": "IAEA: Fordow was hit from the air, no increase in radiation outside the site - Clash Report"
    }
   ]
- },
- {
-  "id": "war-0102-50",
-  "until": "2027-01-02T10:48:43Z",
-  "text": "🚨 Iraq's Basra Oil Company has stopped pumping crude through its floating loading platforms as a precaution, a company source says $USO\n\nEarlier today two drones exploded above one of them. Most of Iraq's oil exports leave from the ports near Basra.",
-  "tg": false,
-  "reply": "What the war has stopped in oil and gas so far: https://n.instantnews24.net/n/6294",
-  "check": false
  },
  {
   "id": "article-82-right-1",
@@ -780,53 +779,5 @@
    }
   ],
   "photo": "LNG carrier ship at sea | LNG tanker | liquefied natural gas terminal"
- },
- {
-  "id": "article-80-right-1",
-  "until": "2027-01-02T10:52:03Z",
-  "article": 80,
-  "title": "US stops protecting ships in the Strait of Hormuz after new strikes on Iran",
-  "dek": "Shipping companies were told on Saturday. Iran bans tankers from Gulf oil terminals from 8:30 AM ET and calls terminals that defy the order a target.",
-  "body": [
-   "The US military no longer gives security support to ships that cross the Strait of Hormuz. Shipping companies were told on Saturday, after Washington had launched new airstrikes on Iran[[1]].",
-   "The new campaign of the United States and Israel began on Friday evening US time. President Donald Trump said American forces had used missiles, aircraft and drones. The first wave was aimed at military commanders, air defenses and missile sites[[2]].",
-   "The US also dropped the bomb known as the \"mother of all bombs\" on an Iranian island. Central Command says the Revolutionary Guard used it to threaten ships and neighboring states. Two sources say it was Farsi Island, in the middle of the Persian Gulf[[3]].",
-   "Iran has its own threat for shipping. The Guard bans oil tankers from the terminals in the Gulf and the Gulf of Oman from 5 PM Tehran time on Saturday, which is 8:30 AM in New York. It calls any terminal that defies the order a target[[4]]. The British maritime agency UKMTO speaks of significant military activity in the strait and advises ships to pass with caution[[4]].",
-   "Traffic was thin even before the new strikes. On January 1 UKMTO put it about 75% below the level from before the war and counted 217 passages in seven days[[4]]. By December 9 about 4,500 merchant ships had crossed under US protection, according to Central Command[[5]].",
-   "Regular oil markets are closed for the weekend. On the trading platform IG, US crude was up almost 8% after the strikes[[6]].",
-   "The war began on February 28, 2026. A ceasefire in April and a memorandum in June did not last, and the truce broke down on July 8[[7]]."
-  ],
-  "sources": [
-   {
-    "url": "https://www.bloomberg.com/news/articles/2027-01-02/us-suspends-hormuz-transit-support-as-iran-conflict-reignites",
-    "title": "US Suspends Hormuz Transit Support as Iran Conflict Reignites - Bloomberg"
-   },
-   {
-    "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
-    "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates - CNBC"
-   },
-   {
-    "url": "https://cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran",
-    "title": "U.S., Israel launch renewed airstrikes on Iran targeting Iranian supreme leader - CBS News"
-   },
-   {
-    "url": "https://www.logisticsinsider.in/us-iran-war-resumes-shipping-aviation-risks/",
-    "title": "US-Iran War Resumes: Risks for Shipping, Oil and Aviation - Logistics Insider"
-   },
-   {
-    "url": "https://wwd.com/sourcing-journal/logistics/year-in-review-strait-of-hormuz-2026-iran-war-disruptions-cargo-1239515186/",
-    "title": "Year in Review: How the Strait of Hormuz Became Shipping's Defining Crisis of 2026 - Sourcing Journal"
-   },
-   {
-    "url": "https://www.brecorder.com/news/40456446/renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices",
-    "title": "Renewed attacks on Iran put fresh upward pressure on oil prices - Business Recorder"
-   },
-   {
-    "url": "https://hormuz.now/faq",
-    "title": "Strait of Hormuz FAQ: Open or Closed, Ships, Oil, Map and Tolls - hormuz.now"
-   }
-  ],
-  "tickers": "$USO, $XLE",
-  "photo": "File:The Eisenhower Carrier Strike Group Transits the Strait of Hormuz (8170044).jpg"
  }
 ]
