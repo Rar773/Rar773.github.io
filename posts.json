@@ -1,5 +1,12 @@
 [
  {
+  "id": "war-fix-11553",
+  "until": "2027-01-02T14:40:00Z",
+  "edit": 11553,
+  "old": "Oil reportedly jumps 10% in weekend trading as US and Israel attack Iran",
+  "now": "US oil is 13% and Brent 10% above Thursday's close in weekend trading as US and Israel attack Iran"
+ },
+ {
   "id": "war-0102-85",
   "until": "2027-01-02T14:15:00Z",
   "text": "🚨 HIGH ALERT: The US embassy in the United Arab Emirates directs all of its staff to stay in their homes until further notice",
@@ -70,23 +77,6 @@
    "content": "About a fifth of the world's oil normally passes through it. Iraq has already halted all oil exports from its southern terminals, and US oil is 13% above Thursday's close.",
    "high": true
   }
- },
- {
-  "id": "war-0102-80",
-  "until": "2027-01-02T13:50:00Z",
-  "text": "🚨 HIGH ALERT: Iran has fired new ballistic missiles at Israel, and sirens are expected in the center of the country, the Israeli military says",
-  "tg": true,
-  "x": true,
-  "check": false,
-  "news": {
-   "title": "Iran has fired new ballistic missiles at Israel, and sirens are expected in the center of the country, the Israeli military says",
-   "content": "",
-   "high": true
-  },
-  "unless": [
-   "fired new|new missile|new salvo|new barrage",
-   "israel"
-  ]
  },
  {
   "id": "war-0102-79",
@@ -352,43 +342,6 @@
    "content": "It calls this a precaution. In Akrotiri, next to the British air base, people were ordered to leave after explosions were heard, and in nearby Limassol air defenses were activated.",
    "high": false
   }
- },
- {
-  "id": "war-0102-76",
-  "until": "2027-01-02T13:50:00Z",
-  "text": "⚡ Iran's foreign minister Abbas Araghchi on supreme leader Mojtaba Khamenei: \"I have not spoken with him personally, but I am sure he is fine\"\n\nIsrael says it is too early to tell whether its strike in Mashhad killed him.",
-  "tg": true,
-  "x": true,
-  "check": false,
-  "news": {
-   "title": "Iran's foreign minister on supreme leader Khamenei: \"I have not spoken with him personally, but I am sure he is fine\"",
-   "content": "Abbas Araghchi said this in an interview. Israel says it is too early to tell whether its strike in Mashhad killed him.",
-   "high": false
-  },
-  "unless": [
-   "araghchi",
-   "spoken|personally"
-  ]
- },
- {
-  "id": "war-0102-74",
-  "until": "2027-01-02T13:50:00Z",
-  "text": "🚨 HIGH ALERT: Iran says it has attacked three of the largest oil sites in the Gulf: the Ras Tanura refinery and the Jubail petrochemical complex in Saudi Arabia, and the Ruwais refinery in the UAE\n\nThe Revolutionary Guard calls it a first answer to the strikes on Iran's oil plants and claims that the three sites were destroyed. Explosions were reported over Ras Tanura; Saudi civil defense now says that the danger there has passed.\n\n$USO",
-  "tg": true,
-  "x": false,
-  "check": false,
-  "news": {
-   "title": "Iran's Revolutionary Guard says it has attacked the Ras Tanura refinery and Jubail petrochemicals in Saudi Arabia and the Ruwais refinery in the UAE $USO",
-   "content": "It calls this a first answer to the strikes on Iran's oil plants and claims that the three sites were destroyed. Explosions were reported over Ras Tanura; Saudi civil defense now says that the danger there has passed.",
-   "high": true
-  }
- },
- {
-  "id": "war-0102-75",
-  "until": "2027-01-02T13:50:00Z",
-  "text": "🚨 HIGH ALERT: Iran says it has attacked the Ras Tanura refinery and Jubail petrochemicals in Saudi Arabia, and the Ruwais refinery in the UAE\n\nThe Guard claims they are destroyed. Explosions were reported over Ras Tanura; Saudi Arabia now says the danger there has passed $USO",
-  "tg": false,
-  "x": true
  },
  {
   "id": "war-map-1",
