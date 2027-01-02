@@ -1,5 +1,24 @@
 [
  {
+  "id": "war-0102-71",
+  "until": "2027-01-02T13:10:00Z",
+  "text": "⚡ Israel's national spokesman Daniel Hagari on whether Iran's supreme leader Mojtaba Khamenei was killed: \"It is too early to determine the outcome\"\n\nIf he is dead, power would go to senior members of Iran's Supreme National Security Council, with former Guard chief Mohsen Rezaei in a leading role, three senior Iranian sources say.",
+  "tg": true,
+  "x": false,
+  "news": {
+   "title": "Israel's national spokesman on whether Iran's supreme leader was killed: \"It is too early to determine the outcome\"",
+   "content": "If Mojtaba Khamenei is dead, power would go to senior members of Iran's Supreme National Security Council, with former Guard chief Mohsen Rezaei in a leading role, three senior Iranian sources say.",
+   "high": false
+  }
+ },
+ {
+  "id": "war-0102-72",
+  "until": "2027-01-02T13:10:00Z",
+  "text": "⚡ Israel's spokesman Daniel Hagari on whether Iran's supreme leader was killed: \"It is too early to determine the outcome\"\n\nIf Khamenei is dead, senior security officials would take over, with ex-Guard chief Mohsen Rezaei in a leading role, three Iranian sources say",
+  "tg": false,
+  "x": true
+ },
+ {
   "id": "war-0102-70",
   "until": "2027-01-02T13:10:00Z",
   "text": "⚡ Strikes on Iran's port city of Chabahar killed 14 people and wounded 24, the head of its medical school says\n\nIranian state media say a clinic next to a telecom site was hit. The number of wounded may rise, rubble is still being cleared.",
@@ -450,26 +469,6 @@
   "photo": "oil tanker at sea | Strait of Hormuz | oil terminal"
  },
  {
-  "id": "war-0102-64",
-  "until": "2027-01-02T12:45:00Z",
-  "text": "🚨 HIGH ALERT: Iran's Revolutionary Guard chief Ahmad Vahidi speaks live on state TV, hours after Israeli sources said he was dead\n\n\"We will respond firmly, and they will regret it,\" he says, according to Iranian state media.\n\nAbout supreme leader Mojtaba Khamenei the two sides still say different things: Israeli security sources call him dead, Iran's foreign minister says he is alive.",
-  "tg": true,
-  "x": false,
-  "news": {
-   "title": "Iran's Revolutionary Guard chief Ahmad Vahidi speaks live on state TV, hours after Israeli sources said he was dead",
-   "content": "\"We will respond firmly, and they will regret it,\" he says, according to Iranian state media. About supreme leader Mojtaba Khamenei the two sides still say different things: Israeli security sources call him dead, Iran's foreign minister says he is alive.",
-   "high": true
-  },
-  "check": false
- },
- {
-  "id": "war-0102-65",
-  "until": "2027-01-02T12:45:00Z",
-  "text": "🚨 HIGH ALERT: Iran's Revolutionary Guard chief Ahmad Vahidi speaks live on state TV, hours after Israeli sources said he was dead\n\n\"We will respond firmly, and they will regret it,\" he says, according to Iranian state media. $USO",
-  "tg": false,
-  "x": true
- },
- {
   "id": "iran27-page-8",
   "until": "2027-01-02T12:52:25Z",
   "page": "iran27",
@@ -774,13 +773,6 @@
    }
   ],
   "photo": "oil tanker at sea | Strait of Hormuz | oil terminal"
- },
- {
-  "id": "war-0102-63",
-  "until": "2027-01-02T12:45:00Z",
-  "text": "🚨 HIGH ALERT: 12 people killed and 13 injured in the Saudi capital Riyadh by debris of two intercepted Iranian missiles, Saudi civil defense says $USO\n\nDebris had already killed three people in Kuwait and one in Dubai today.",
-  "tg": false,
-  "x": true
  },
  {
   "id": "tank27-page-4",
