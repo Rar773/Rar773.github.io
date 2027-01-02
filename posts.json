@@ -1,5 +1,25 @@
 [
  {
+  "id": "war-0102-74",
+  "until": "2027-01-02T13:50:00Z",
+  "text": "🚨 HIGH ALERT: Iran says it has attacked three of the largest oil sites in the Gulf: the Ras Tanura refinery and the Jubail petrochemical complex in Saudi Arabia, and the Ruwais refinery in the UAE\n\nThe Revolutionary Guard calls it a first answer to the strikes on Iran's oil plants and claims that the three sites were destroyed. Explosions were reported over Ras Tanura; Saudi civil defense now says that the danger there has passed.\n\n$USO",
+  "tg": true,
+  "x": false,
+  "check": false,
+  "news": {
+   "title": "Iran's Revolutionary Guard says it has attacked the Ras Tanura refinery and Jubail petrochemicals in Saudi Arabia and the Ruwais refinery in the UAE $USO",
+   "content": "It calls this a first answer to the strikes on Iran's oil plants and claims that the three sites were destroyed. Explosions were reported over Ras Tanura; Saudi civil defense now says that the danger there has passed.",
+   "high": true
+  }
+ },
+ {
+  "id": "war-0102-75",
+  "until": "2027-01-02T13:50:00Z",
+  "text": "🚨 HIGH ALERT: Iran says it has attacked the Ras Tanura refinery and Jubail petrochemicals in Saudi Arabia, and the Ruwais refinery in the UAE\n\nThe Guard claims they are destroyed. Explosions were reported over Ras Tanura; Saudi Arabia now says the danger there has passed $USO",
+  "tg": false,
+  "x": true
+ },
+ {
   "id": "war-0102-73",
   "until": "2027-01-02T13:25:00Z",
   "text": "🚨 HIGH ALERT: Cyprus orders people to leave Akrotiri, the village next to the British air base, after explosions\n\nThe order comes from the municipality. Witnesses heard three explosions, and air defenses were activated over nearby Limassol.",
@@ -28,59 +48,6 @@
    "content": "27 of Iran's 31 provinces were hit, among them three nuclear sites and the Abadan refinery. Iran fires back at Israel, at US bases and embassies in the Gulf and toward Cyprus. Qatar has closed its gas ports, Iraq has halted oil loading at Basra, and almost no ship crosses the Strait of Hormuz. US oil is up 13% since the US close on Thursday.",
    "high": false
   }
- },
- {
-  "id": "war-0102-71",
-  "until": "2027-01-02T13:10:00Z",
-  "text": "⚡ Israel's national spokesman Daniel Hagari on whether Iran's supreme leader Mojtaba Khamenei was killed: \"It is too early to determine the outcome\"\n\nIf he is dead, power would go to senior members of Iran's Supreme National Security Council, with former Guard chief Mohsen Rezaei in a leading role, three senior Iranian sources say.",
-  "tg": true,
-  "x": false,
-  "news": {
-   "title": "Israel's national spokesman on whether Iran's supreme leader was killed: \"It is too early to determine the outcome\"",
-   "content": "If Mojtaba Khamenei is dead, power would go to senior members of Iran's Supreme National Security Council, with former Guard chief Mohsen Rezaei in a leading role, three senior Iranian sources say.",
-   "high": false
-  }
- },
- {
-  "id": "war-0102-72",
-  "until": "2027-01-02T13:10:00Z",
-  "text": "⚡ Israel's spokesman Daniel Hagari on whether Iran's supreme leader was killed: \"It is too early to determine the outcome\"\n\nIf Khamenei is dead, senior security officials would take over, with ex-Guard chief Mohsen Rezaei in a leading role, three Iranian sources say",
-  "tg": false,
-  "x": true
- },
- {
-  "id": "war-0102-70",
-  "until": "2027-01-02T13:10:00Z",
-  "text": "⚡ Strikes on Iran's port city of Chabahar killed 14 people and wounded 24, the head of its medical school says\n\nIranian state media say a clinic next to a telecom site was hit. The number of wounded may rise, rubble is still being cleared.",
-  "tg": true,
-  "x": true,
-  "news": {
-   "title": "Strikes on Iran's port city of Chabahar killed 14 people and wounded 24, the head of its medical school says",
-   "content": "Iranian state media say a clinic next to a telecom site was hit. The number of wounded may rise, rubble is still being cleared.",
-   "high": false
-  },
-  "unless": [
-   "chabahar | 14"
-  ]
- },
- {
-  "id": "war-0102-60",
-  "until": "2027-01-02T13:20:00Z",
-  "text": "⏰ Two things to watch in the next hour\n\n8:30 AM ET: Iran's ban on oil tankers begins. Its Revolutionary Guard threatens to strike every Gulf terminal that still serves them, and now refineries in the Middle East too.\n\n9:00 AM ET: President Trump speaks at Mar-a-Lago, together with his defense secretary, his top general and the head of the CIA.\n\nUS oil is at $90.9 now, 13% more than at the US close on Thursday. $USO",
-  "tg": true,
-  "x": false,
-  "news": {
-   "title": "Next in the Iran war: the tanker ban starts at 8:30 AM ET, Trump speaks at 9 AM ET $USO",
-   "content": "Iran's Revolutionary Guard threatens to strike every Gulf terminal that still serves oil tankers after 8:30 AM ET, and refineries in the Middle East too. At 9 AM ET President Trump speaks at Mar-a-Lago, together with his defense secretary, his top general and the head of the CIA.",
-   "high": false
-  }
- },
- {
-  "id": "war-0102-69",
-  "until": "2027-01-02T13:20:00Z",
-  "text": "⏰ Next in the Iran war\n\n8:30 AM ET: Iran's ban on oil tankers begins. It threatens to strike any Gulf terminal that still serves them\n\n9:00 AM ET: Trump speaks, with his defense secretary, top general and CIA head\n\nUS oil: $90.9, 13% above Thursday's close $USO",
-  "tg": false,
-  "x": true
  },
  {
   "id": "tg-edit-11454",
