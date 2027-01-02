@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 03:49:12 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 03:56:36 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Three people were killed in attacks on the Iranian city of Tabriz</title>
+      <link>https://n.instantnews24.net/n/6168</link>
+      <guid isPermaLink="false">instantnews-6168</guid>
+      <pubDate>Sat, 02 Jan 2027 03:56:36 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Three people were killed in attacks on the Iranian city of Tabriz</description>
+    </item>
     <item>
       <title>🚨 Jordan&#x27;s military says it destroyed 7 ballistic missiles launched from Iran</title>
       <link>https://n.instantnews24.net/n/6167</link>
@@ -400,18 +408,6 @@
       <pubDate>Sat, 02 Jan 2027 00:02:11 +0000</pubDate>
       <category>geopolitics</category>
       <description>Iran&#x27;s top joint military command says its forces began a &#x27;crushing and decisive&#x27; response to US-Israel attacks</description>
-    </item>
-    <item>
-      <title>Bitcoin closes the day down 4.1%</title>
-      <link>https://n.instantnews24.net/n/6117</link>
-      <guid isPermaLink="false">instantnews-6117</guid>
-      <pubDate>Sat, 02 Jan 2027 00:01:05 +0000</pubDate>
-      <category>crypto</category>
-      <description>Close: $47,359
-High: $49,634 · Low: $47,000
-Since the move started at 4:15 PM ET: -2.2%, from $48,422
-Most likely driver: Bitcoin falls under $48,000 on Trump Iran strike reports; over $100,000,000 in crypto longs liquidated $BTC.
-Does the move hold tomorrow? 👇</description>
     </item>
   </channel>
 </rss>
