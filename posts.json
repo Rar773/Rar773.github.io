@@ -1,5 +1,25 @@
 [
  {
+  "id": "war-0102-64",
+  "until": "2027-01-02T12:45:00Z",
+  "text": "🚨 HIGH ALERT: Iran's Revolutionary Guard chief Ahmad Vahidi speaks live on state TV, hours after Israeli sources said he was dead\n\n\"We will respond firmly, and they will regret it,\" he says, according to Iranian state media.\n\nAbout supreme leader Mojtaba Khamenei the two sides still say different things: Israeli security sources call him dead, Iran's foreign minister says he is alive.",
+  "tg": true,
+  "x": false,
+  "news": {
+   "title": "Iran's Revolutionary Guard chief Ahmad Vahidi speaks live on state TV, hours after Israeli sources said he was dead",
+   "content": "\"We will respond firmly, and they will regret it,\" he says, according to Iranian state media. About supreme leader Mojtaba Khamenei the two sides still say different things: Israeli security sources call him dead, Iran's foreign minister says he is alive.",
+   "high": true
+  },
+  "check": false
+ },
+ {
+  "id": "war-0102-65",
+  "until": "2027-01-02T12:45:00Z",
+  "text": "🚨 HIGH ALERT: Iran's Revolutionary Guard chief Ahmad Vahidi speaks live on state TV, hours after Israeli sources said he was dead\n\n\"We will respond firmly, and they will regret it,\" he says, according to Iranian state media. $USO",
+  "tg": false,
+  "x": true
+ },
+ {
   "id": "iran27-page-8",
   "until": "2027-01-02T12:52:25Z",
   "page": "iran27",
@@ -878,68 +898,6 @@
    "content": "Israel's military has confirmed its strike near Natanz, and Iran has confirmed hits on Natanz, Fordow and Isfahan. Trump said last night that the US had not hit Pickaxe Mountain yet, but that it was very likely.",
    "high": false
   }
- },
- {
-  "id": "article-53-right-1",
-  "until": "2027-01-02T12:16:04Z",
-  "article": 53,
-  "title": "New US chip law in force: what it could do to stocks and crypto",
-  "dek": "Trump did not sign the bill, but it became law anyway. Who has the most to lose, and why China's answer counts more than the law itself.",
-  "body": [
-   "New US limits on selling chips to China are now law. President Trump neither signed nor vetoed the Export Controls Modernization Act before the deadline on January 1, so it became law without him. He had called the bill unnecessary and bad for relations with China. Both chambers of Congress passed it without a single vote against. [[1]]",
-   "Licenses for the strongest AI chips must be refused when the buyer is in China or another country of concern. Weaker chips need a license, and Congress hears about it at least 15 days ahead. Renting such chips over the internet will need a license too, the rules are due within 60 days. Allies such as the Netherlands and Japan get 150 days to set the same limits on machines that make chips. If they don't, the US can limit their machines itself. The highest fine rises to four times the value of the deal. [[2]]",
-   "Makers of these machines have the most to lose. In their latest quarter, 35% of the sales of Lam Research came from China, 34.5% at KLA and 25% at Applied Materials. [[3]] At ASML it was 23% of the machines sold. [[4]] Part of the bad news is already in the price: on December 22, the day after the House passed the bill, Nvidia closed 4.6% lower, and AMD, Lam Research and Applied Materials were down 5% to 7%. [[5]] On the morning of December 28, after Trump had said that he would let the bill pass, Nasdaq 100 futures were down 0.7%. [[6]]",
-   "China's answer could matter more than the law itself. Beijing promises countermeasures but has not named any. [[7]] It is reported to be weighing broad limits on rare earths, even a full ban. These metals are inside car motors, electronics and weapons, so many more companies would feel it. [[8]] Rare earth miners outside China could gain. The trade truce between the two countries was extended to July 10 in December. [[7]]",
-   "The law is not about crypto, but Bitcoin and Ether often fall together with chip stocks. On December 22, Bitcoin dipped below $45,000 and was back above it the same day. Companies that mine Bitcoin and rent out AI chips to clients abroad could feel the new rules directly. [[9]] On December 28, Bitcoin slipped below $48,500, after more than $50,000 the day before. [[10]] Since Friday night, the new war over Iran has weighed on prices as well.",
-   "October 10, 2025 is the warning. China had limited rare earths, the US threatened new tariffs, and Bitcoin fell from about $122,500 to $104,600 in one day. More than $19 billion of bets with borrowed money were closed by force. [[11]]",
-   "If China keeps its answer small, chip stocks and crypto could win back part of the losses. If it limits rare earths, chip stocks, carmakers and crypto could fall first, while US government bonds usually gain in such moments. The dates to watch are January 4, the first trading day with the law, January 27, when the Fed decides on interest rates, early March, when the rules for renting chips are due, and the end of May, when the 150 days for the allies are over."
-  ],
-  "sources": [
-   {
-    "url": "https://www.businessday.co.za/world/2027-01-02-us-restricts-chinas-access-to-ai-chips-after-nvidia-scandal/",
-    "title": "US restricts China's access to AI chips after Nvidia scandal"
-   },
-   {
-    "url": "https://www.kharon.com/brief/chip-export-controls-congress-trump-china",
-    "title": "Congress Just Passed ‘Significant’ New Export-Control Legislation. Here’s What It Would Do."
-   },
-   {
-    "url": "https://www.investorideas.com/news/2026/technology/12221-lam-research-lrcx-and-applied-materials-fall-harder.asp",
-    "title": "Lam Research (LRCX) and Applied Materials Fall Harder Than Nvidia as China Chip Bill Reaches Trump"
-   },
-   {
-    "url": "https://www.sec.gov/Archives/edgar/data/0000937966/000162828026065813/a2026_10x14xpresentation.htm",
-    "title": "ASML 2026 third-quarter results"
-   },
-   {
-    "url": "https://www.nbcnews.com/business/markets/export-controls-nvidia-asml-trump-stocks-rcna615947",
-    "title": "business/markets"
-   },
-   {
-    "url": "https://www.swissinfo.ch/eng/stocks-decline-on-chip-concerns,-treasuries-gain:-markets-wrap/92602665",
-    "title": "Stocks Decline on Chip Concerns, Treasuries Gain: Markets Wrap"
-   },
-   {
-    "url": "https://world.storm.mg/articles/1194349",
-    "title": "A Chip Bill on Trump's Desk Could Unravel His New China Trade Truce"
-   },
-   {
-    "url": "https://polandinsight.com/china-rare-earth-export-ban-us-chip-bill-28869/",
-    "title": "China weighs rare earth export ban in response to US chip legislation"
-   },
-   {
-    "url": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs",
-    "title": "Bitcoin Rebounds Above $45K as Asian Stocks Slide on US Chip Bill"
-   },
-   {
-    "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slips-below-48500-as-china-chip-curbs-weigh-on-risk-appetite-5104254",
-    "title": "news/cryptocurrency-news"
-   },
-   {
-    "url": "https://finance.yahoo.com/news/record-19bn-crypto-crash-exposes-194741410.html",
-    "title": "Record $19bn crypto crash exposes dark side of leverage boom"
-   }
-  ]
  },
  {
   "id": "chiplaw-0102-1",
