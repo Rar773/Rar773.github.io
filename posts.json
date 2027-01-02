@@ -1,5 +1,17 @@
 [
  {
+  "id": "war-0102-51",
+  "until": "2027-01-02T11:03:18Z",
+  "text": "🚨 HIGH ALERT: Iran's supreme leader Mojtaba Khamenei has been killed, Israeli security sources say $USO\n\nAhmad Vahidi, the head of the Revolutionary Guards, is dead too, they say. Iran's foreign minister said earlier today that Khamenei is alive.",
+  "reply": "What it means, in your language: {story}",
+  "check": false,
+  "news": {
+   "title": "Iran's supreme leader Mojtaba Khamenei has been killed, Israeli security sources say",
+   "content": "Ahmad Vahidi, the head of the Revolutionary Guards, is dead too, they say. Iran's foreign minister said earlier today that Khamenei is alive.",
+   "high": true
+  }
+ },
+ {
   "id": "article-82-right-2",
   "until": "2027-01-02T11:18:59Z",
   "article": 82,
