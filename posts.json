@@ -1,5 +1,20 @@
 [
  {
+  "id": "war-0102-70",
+  "until": "2027-01-02T13:10:00Z",
+  "text": "⚡ Strikes on Iran's port city of Chabahar killed 14 people and wounded 24, the head of its medical school says\n\nIranian state media say a clinic next to a telecom site was hit. The number of wounded may rise, rubble is still being cleared.",
+  "tg": true,
+  "x": true,
+  "news": {
+   "title": "Strikes on Iran's port city of Chabahar killed 14 people and wounded 24, the head of its medical school says",
+   "content": "Iranian state media say a clinic next to a telecom site was hit. The number of wounded may rise, rubble is still being cleared.",
+   "high": false
+  },
+  "unless": [
+   "chabahar | 14"
+  ]
+ },
+ {
   "id": "war-0102-60",
   "until": "2027-01-02T13:20:00Z",
   "text": "⏰ Two things to watch in the next hour\n\n8:30 AM ET: Iran's ban on oil tankers begins. Its Revolutionary Guard threatens to strike every Gulf terminal that still serves them, and now refineries in the Middle East too.\n\n9:00 AM ET: President Trump speaks at Mar-a-Lago, together with his defense secretary, his top general and the head of the CIA.\n\nUS oil is at $90.9 now, 13% more than at the US close on Thursday. $USO",
@@ -950,29 +965,6 @@
    }
   ],
   "photo": "oil tanker loading at terminal | oil tanker at sea | oil terminal"
- },
- {
-  "id": "war-0102-61",
-  "until": "2027-01-02T12:40:00Z",
-  "text": "🚨 HIGH ALERT: Ships have almost stopped crossing the Strait of Hormuz, and oil loading appears to be halted at Fujairah and Sohar too $USO\n\nThe US military has suspended its security support for ships and advises against passage. Several shipowners have canceled today's trips. From September to mid-December about 10 million barrels of crude a day went through the strait.\n\nIran's ban on tankers at Gulf terminals begins at 8:30 AM ET.",
-  "tg": true,
-  "x": false,
-  "news": {
-   "title": "Ships have almost stopped crossing the Strait of Hormuz, oil loading appears halted at Fujairah and Sohar too $USO",
-   "content": "The US military has suspended its security support for ships and advises against passage. Several shipowners have canceled today's trips. From September to mid-December about 10 million barrels of crude a day went through the strait. Iran's ban on tankers at Gulf terminals begins at 8:30 AM ET.",
-   "high": true
-  },
-  "unless": [
-   "Hormuz",
-   "halt|stopp|standstill"
-  ]
- },
- {
-  "id": "war-0102-62",
-  "until": "2027-01-02T12:40:00Z",
-  "text": "🚨 HIGH ALERT: Ships have almost stopped crossing the Strait of Hormuz $USO\n\nOil loading appears to be halted at Fujairah and Sohar too. The US military has suspended its security support for ships and advises against passage.\n\nIran's ban on tankers begins at 8:30 AM ET.",
-  "tg": false,
-  "x": true
  },
  {
   "id": "web-hide-6304",
