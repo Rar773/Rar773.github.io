@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 14:13:49 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 14:35:04 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Trump says Iran was hit harder yesterday than in first strikes, military response less than half</title>
+      <link>https://n.instantnews24.net/n/6444</link>
+      <guid isPermaLink="false">instantnews-6444</guid>
+      <pubDate>Sat, 02 Jan 2027 14:35:04 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Trump says Iran was hit harder yesterday than in first strikes, military response less than half</description>
+    </item>
+    <item>
+      <title>🚨 Trump: Economic sanctions on Iran will last a long time</title>
+      <link>https://n.instantnews24.net/n/6443</link>
+      <guid isPermaLink="false">instantnews-6443</guid>
+      <pubDate>Sat, 02 Jan 2027 14:34:27 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Trump: Economic sanctions on Iran will last a long time</description>
+    </item>
+    <item>
+      <title>🚨 UK maritime agency reports tanker struck by unknown projectile near Jizan, Saudi Arabia, causing a fire</title>
+      <link>https://n.instantnews24.net/n/6441</link>
+      <guid isPermaLink="false">instantnews-6441</guid>
+      <pubDate>Sat, 02 Jan 2027 14:33:41 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>The fire has been extinguished, the crew are safe and no environmental impact has been reported.</description>
+    </item>
     <item>
       <title>🚨 Airstrikes on 28 Iranian provinces have killed 161 and wounded 765, Iran&#x27;s ISNA reports</title>
       <link>https://n.instantnews24.net/n/6424</link>
@@ -224,31 +248,6 @@
       <pubDate>Sat, 02 Jan 2027 11:44:08 +0000</pubDate>
       <category>geopolitics</category>
       <description>Saudi Arabia says no injuries were reported after the attack on the US embassy in Riyadh</description>
-    </item>
-    <item>
-      <title>🚨 Germany&#x27;s security cabinet holds emergency meeting on Iran situation</title>
-      <link>https://n.instantnews24.net/n/6335</link>
-      <guid isPermaLink="false">instantnews-6335</guid>
-      <pubDate>Sat, 02 Jan 2027 11:35:10 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>German Chancellor Friedrich Merz and members of the country&#x27;s security cabinet met for 45 minutes on Saturday to discuss the escalating situation in Iran and its regional implications. A German government spokesperson confirmed the meeting focused on assessing developments and coordinating Germany&#x27;s response to the ongoing crisis.
-The security cabinet agreed on operational and diplomatic measures and discussed the protection of German citizens in the Middle East, as well as the security of German military personnel deployed in the region and embassy staff. The government did not disclose further details of the planned measures.</description>
-    </item>
-    <item>
-      <title>🚨 Israel reportedly also bombed Iran&#x27;s Pickaxe Mountain site; it has confirmed only its strike near Natanz</title>
-      <link>https://n.instantnews24.net/n/6329</link>
-      <guid isPermaLink="false">instantnews-6329</guid>
-      <pubDate>Sat, 02 Jan 2027 11:24:31 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Israel reportedly also bombed Iran&#x27;s Pickaxe Mountain site; it has confirmed only its strike near Natanz</description>
-    </item>
-    <item>
-      <title>🚨 Iran told the IAEA its Isfahan nuclear complex was also hit by aerial and missile attacks early today</title>
-      <link>https://n.instantnews24.net/n/6321</link>
-      <guid isPermaLink="false">instantnews-6321</guid>
-      <pubDate>Sat, 02 Jan 2027 11:09:56 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Iran told the IAEA its Isfahan nuclear complex was also hit by aerial and missile attacks early today</description>
     </item>
   </channel>
 </rss>
