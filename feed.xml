@@ -6,9 +6,41 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 05:46:10 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 05:54:27 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Democrats, who take over Congress on Sunday, want to end the war with Iran by law next week</title>
+      <link>https://n.instantnews24.net/n/6194</link>
+      <guid isPermaLink="false">instantnews-6194</guid>
+      <pubDate>Sat, 02 Jan 2027 05:54:27 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Hakeem Jeffries, who is to lead the House, announces &quot;binding legislation&quot; for early next week. Such a law needs Trump&#x27;s signature or two thirds of both chambers.</description>
+    </item>
+    <item>
+      <title>US moves weapons into place for a possible second strike on Cuba, officials say</title>
+      <link>https://n.instantnews24.net/n/6193</link>
+      <guid isPermaLink="false">instantnews-6193</guid>
+      <pubDate>Sat, 02 Jan 2027 05:54:07 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Trump has not decided yet and is still open to talks, they say. The first strike hit a shipyard in Havana on Monday. The preparations became known shortly before the new strikes on Iran.</description>
+    </item>
+    <item>
+      <title>Saudi Arabia says it intercepted two Iranian ballistic missiles bound for Al Kharj</title>
+      <link>https://n.instantnews24.net/n/6192</link>
+      <guid isPermaLink="false">instantnews-6192</guid>
+      <pubDate>Sat, 02 Jan 2027 05:49:19 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Saudi Arabia says it intercepted two Iranian ballistic missiles bound for Al Kharj</description>
+    </item>
+    <item>
+      <title>Oil rises above $88 in weekend trading, 9% more than at Thursday&#x27;s close</title>
+      <link>https://n.instantnews24.net/n/6191</link>
+      <guid isPermaLink="false">instantnews-6191</guid>
+      <pubDate>Sat, 02 Jan 2027 05:48:50 +0000</pubDate>
+      <category>energy</category>
+      <description>The most likely reason is Iran&#x27;s threat to strike every Gulf terminal that still loads tankers after 8:30 AM ET today. Before the threat US oil stood at $86.5, before the strikes at $84. Brent is at $97.</description>
+    </item>
     <item>
       <title>New explosions over Erbil in northern Iraq, its airport is reportedly hit by Iranian projectiles</title>
       <link>https://n.instantnews24.net/n/6190</link>
@@ -376,38 +408,6 @@
       <pubDate>Sat, 02 Jan 2027 03:04:49 +0000</pubDate>
       <category>geopolitics</category>
       <description>It claims to have destroyed fuel tanks and radars at Al Udeid and fuel tanks at Al Minhad.</description>
-    </item>
-    <item>
-      <title>Qatar informs public that security threat is over</title>
-      <link>https://n.instantnews24.net/n/6143</link>
-      <guid isPermaLink="false">instantnews-6143</guid>
-      <pubDate>Sat, 02 Jan 2027 02:58:39 +0000</pubDate>
-      <category>other</category>
-      <description>Qatar informs public that security threat is over</description>
-    </item>
-    <item>
-      <title>The US State Department advised Americans worldwide to exercise increased caution</title>
-      <link>https://n.instantnews24.net/n/6142</link>
-      <guid isPermaLink="false">instantnews-6142</guid>
-      <pubDate>Sat, 02 Jan 2027 02:58:03 +0000</pubDate>
-      <category>other</category>
-      <description>The US State Department advised Americans worldwide to exercise increased caution</description>
-    </item>
-    <item>
-      <title>Israel told the US it has &quot;strong indications&quot; that Iran&#x27;s supreme leader was in the compound it hit</title>
-      <link>https://n.instantnews24.net/n/6141</link>
-      <guid isPermaLink="false">instantnews-6141</guid>
-      <pubDate>Sat, 02 Jan 2027 02:56:04 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>It is still checking whether Mojtaba Khamenei was killed. The strike was on the city of Mashhad.</description>
-    </item>
-    <item>
-      <title>US Embassy in Bahrain orders all personnel to shelter in place amid Iran conflict</title>
-      <link>https://n.instantnews24.net/n/6140</link>
-      <guid isPermaLink="false">instantnews-6140</guid>
-      <pubDate>Sat, 02 Jan 2027 02:54:30 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>US Embassy in Bahrain orders all personnel to shelter in place amid Iran conflict</description>
     </item>
   </channel>
 </rss>
