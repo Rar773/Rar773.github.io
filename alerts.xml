@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 11:09:56 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 11:24:31 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Israel also bombed Iran&#x27;s Pickaxe Mountain site, along with Fordow, Isfahan and Natanz</title>
+      <link>https://n.instantnews24.net/n/6329</link>
+      <guid isPermaLink="false">instantnews-6329</guid>
+      <pubDate>Sat, 02 Jan 2027 11:24:31 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Israel also bombed Iran&#x27;s Pickaxe Mountain site, along with Fordow, Isfahan and Natanz</description>
+    </item>
     <item>
       <title>🚨 Iran told the IAEA its Isfahan nuclear complex was also hit by aerial and missile attacks early today</title>
       <link>https://n.instantnews24.net/n/6321</link>
@@ -240,14 +248,6 @@
       <pubDate>Sat, 02 Jan 2027 02:56:04 +0000</pubDate>
       <category>geopolitics</category>
       <description>It is still checking whether Mojtaba Khamenei was killed. The strike was on the city of Mashhad.</description>
-    </item>
-    <item>
-      <title>🚨 Qatar&#x27;s Defence Ministry says it is intercepting air attacks right now</title>
-      <link>https://n.instantnews24.net/n/6139</link>
-      <guid isPermaLink="false">instantnews-6139</guid>
-      <pubDate>Sat, 02 Jan 2027 02:51:55 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Qatar is one of the world&#x27;s largest exporters of liquefied gas and hosts the biggest US air base in the region.</description>
     </item>
   </channel>
 </rss>
