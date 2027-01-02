@@ -1,5 +1,20 @@
 [
  {
+  "id": "war-0102-32",
+  "until": "2027-01-02T07:20:00Z",
+  "text": "⚡ Saudi Arabia says the danger in Abqaiq has passed $USO\n\nThe warning for the home of the world's largest oil processing plant lasted only a few minutes.",
+  "reply": "The whole story, in your language: {story}",
+  "news": {
+   "title": "Saudi Arabia says the danger in Abqaiq has passed $USO",
+   "content": "The warning for the home of the world's largest oil processing plant lasted only a few minutes.",
+   "high": false
+  },
+  "unless": [
+   "abqaiq",
+   "passed|over|ended|lifted|clear"
+  ]
+ },
+ {
   "id": "article-79-right-1",
   "until": "2027-01-02T09:19:41Z",
   "article": 79,
@@ -70,22 +85,6 @@
   "unless": [
    "abqaiq",
    "hit|attack|struck|fire|explo"
-  ]
- },
- {
-  "id": "war-0102-27",
-  "until": "2027-01-02T06:50:00Z",
-  "text": "⚡ Democrats, who take over Congress on Sunday, want to end the war with Iran by law next week\n\nHakeem Jeffries, who is to lead the House, announces \"binding legislation\" for early next week. Such a law needs Trump's signature or two thirds of both chambers.",
-  "x": false,
-  "reply": "The whole story, in your language: {story}",
-  "news": {
-   "title": "Democrats, who take over Congress on Sunday, want to end the war with Iran by law next week",
-   "content": "Hakeem Jeffries, who is to lead the House, announces \"binding legislation\" for early next week. Such a law needs Trump's signature or two thirds of both chambers.",
-   "high": false
-  },
-  "unless": [
-   "democrats | iran",
-   "jeffries"
   ]
  },
  {
