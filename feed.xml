@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 08:56:19 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 09:05:31 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Iranian media publish a new message from Revolutionary Guards chief Ahmad Vahidi, a target of last night&#x27;s strike</title>
+      <link>https://n.instantnews24.net/n/6279</link>
+      <guid isPermaLink="false">instantnews-6279</guid>
+      <pubDate>Sat, 02 Jan 2027 09:05:31 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>&quot;Only the Iranian nation will determine when the war ends,&quot; it says. Trump had put the chance that he and Iran&#x27;s supreme leader were killed at 50-50.</description>
+    </item>
+    <item>
+      <title>Israel told the US that Iran&#x27;s Supreme Leader Khamenei was in the building the Israeli strike &quot;flattened&quot;</title>
+      <link>https://n.instantnews24.net/n/6278</link>
+      <guid isPermaLink="false">instantnews-6278</guid>
+      <pubDate>Sat, 02 Jan 2027 08:58:35 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Israel told the US that Iran&#x27;s Supreme Leader Khamenei was in the building the Israeli strike &quot;flattened&quot;</description>
+    </item>
     <item>
       <title>Qatar&#x27;s Interior Ministry says the security threat is over</title>
       <link>https://n.instantnews24.net/n/6277</link>
@@ -393,22 +409,6 @@ Concerns have also grown after Iran&#x27;s Islamic Revolutionary Guard Corps war
       <pubDate>Sat, 02 Jan 2027 07:07:24 +0000</pubDate>
       <category>other</category>
       <description>Several US embassies in Middle East countries have been targeted, American security source says</description>
-    </item>
-    <item>
-      <title>🚨 Israel still assessing whether Mojtaba Khamenei and other Iranian leaders were killed in strikes</title>
-      <link>https://n.instantnews24.net/n/6228</link>
-      <guid isPermaLink="false">instantnews-6228</guid>
-      <pubDate>Sat, 02 Jan 2027 07:05:44 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Israel still assessing whether Mojtaba Khamenei and other Iranian leaders were killed in strikes</description>
-    </item>
-    <item>
-      <title>US-Israeli attacks on Iran&#x27;s Mashhad killed 6 and injured 68, city&#x27;s medical university says</title>
-      <link>https://n.instantnews24.net/n/6227</link>
-      <guid isPermaLink="false">instantnews-6227</guid>
-      <pubDate>Sat, 02 Jan 2027 07:03:43 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>US-Israeli attacks on Iran&#x27;s Mashhad killed 6 and injured 68, city&#x27;s medical university says</description>
     </item>
   </channel>
 </rss>
