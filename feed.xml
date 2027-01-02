@@ -6,9 +6,41 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 03:10:22 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 03:21:14 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Saudi Foreign Ministry condemns Iranian attacks on Al-Kharj in the kingdom</title>
+      <link>https://n.instantnews24.net/n/6153</link>
+      <guid isPermaLink="false">instantnews-6153</guid>
+      <pubDate>Sat, 02 Jan 2027 03:21:14 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Saudi Foreign Ministry condemns Iranian attacks on Al-Kharj in the kingdom</description>
+    </item>
+    <item>
+      <title>Middle East mediators urgently seek to restart Iran talks, pushing nuclear concessions, Wall Street Journal reports</title>
+      <link>https://n.instantnews24.net/n/6152</link>
+      <guid isPermaLink="false">instantnews-6152</guid>
+      <pubDate>Sat, 02 Jan 2027 03:15:52 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Iran was also warned of a harsh response if it retaliates against Persian Gulf states, the newspaper&#x27;s sources said.</description>
+    </item>
+    <item>
+      <title>🚨 Kuwait&#x27;s Defence Ministry says its air defences are intercepting hostile missile attacks from Iran</title>
+      <link>https://n.instantnews24.net/n/6151</link>
+      <guid isPermaLink="false">instantnews-6151</guid>
+      <pubDate>Sat, 02 Jan 2027 03:12:15 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Kuwait&#x27;s Defence Ministry says its air defences are intercepting hostile missile attacks from Iran</description>
+    </item>
+    <item>
+      <title>🚨 Several explosions reported in Erbil, Iraqi Kurdistan</title>
+      <link>https://n.instantnews24.net/n/6150</link>
+      <guid isPermaLink="false">instantnews-6150</guid>
+      <pubDate>Sat, 02 Jan 2027 03:11:50 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Several explosions reported in Erbil, Iraqi Kurdistan</description>
+    </item>
     <item>
       <title>Iran&#x27;s Revolutionary Guards claim destroying US positions at Saudi King Khalid base, radar at Kuwait&#x27;s Ali Al Salem</title>
       <link>https://n.instantnews24.net/n/6149</link>
@@ -383,38 +415,6 @@ ETH −1.50% in the same 10 min → crypto-wide move</description>
       <pubDate>Fri, 01 Jan 2027 18:35:42 +0000</pubDate>
       <category>geopolitics</category>
       <description>Trump is weighing new large-scale strikes on Iran, potentially within days.</description>
-    </item>
-    <item>
-      <title>UK foreign office: UK personnel in Iran temporarily pulled amid security concerns</title>
-      <link>https://n.instantnews24.net/n/6103</link>
-      <guid isPermaLink="false">instantnews-6103</guid>
-      <pubDate>Fri, 01 Jan 2027 18:07:18 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>UK foreign office: UK personnel in Iran temporarily pulled amid security concerns</description>
-    </item>
-    <item>
-      <title>Trump spoke with Israeli Prime Minister Gadi Eisenkot Thursday: Discussed Iran</title>
-      <link>https://n.instantnews24.net/n/6102</link>
-      <guid isPermaLink="false">instantnews-6102</guid>
-      <pubDate>Fri, 01 Jan 2027 17:31:44 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Trump spoke with Israeli Prime Minister Gadi Eisenkot Thursday: Discussed Iran</description>
-    </item>
-    <item>
-      <title>Declassified US intelligence assessment on drones: Cuba and Nicaragua developing uncrewed systems, rely heavily on China and possibly Russia for components and training</title>
-      <link>https://n.instantnews24.net/n/6101</link>
-      <guid isPermaLink="false">instantnews-6101</guid>
-      <pubDate>Fri, 01 Jan 2027 15:30:32 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Declassified US intelligence assessment on drones: Cuba and Nicaragua developing uncrewed systems, rely heavily on China and possibly Russia for components and training</description>
-    </item>
-    <item>
-      <title>US intelligence assessment: North Korea has commissioned the upgrade of its drones, likely reacting to the precision and lethality of drones in Ukraine and Middle East</title>
-      <link>https://n.instantnews24.net/n/6100</link>
-      <guid isPermaLink="false">instantnews-6100</guid>
-      <pubDate>Fri, 01 Jan 2027 15:30:31 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>US intelligence assessment: North Korea has commissioned the upgrade of its drones, likely reacting to the precision and lethality of drones in Ukraine and Middle East</description>
     </item>
   </channel>
 </rss>

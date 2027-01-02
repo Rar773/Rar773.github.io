@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 03:04:49 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 03:12:15 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>🚨 Kuwait&#x27;s Defence Ministry says its air defences are intercepting hostile missile attacks from Iran</title>
+      <link>https://n.instantnews24.net/n/6151</link>
+      <guid isPermaLink="false">instantnews-6151</guid>
+      <pubDate>Sat, 02 Jan 2027 03:12:15 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Kuwait&#x27;s Defence Ministry says its air defences are intercepting hostile missile attacks from Iran</description>
+    </item>
+    <item>
+      <title>🚨 Several explosions reported in Erbil, Iraqi Kurdistan</title>
+      <link>https://n.instantnews24.net/n/6150</link>
+      <guid isPermaLink="false">instantnews-6150</guid>
+      <pubDate>Sat, 02 Jan 2027 03:11:50 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Several explosions reported in Erbil, Iraqi Kurdistan</description>
+    </item>
     <item>
       <title>🚨 Iran&#x27;s Revolutionary Guard says it has hit US air bases in Qatar and the UAE</title>
       <link>https://n.instantnews24.net/n/6144</link>
@@ -232,22 +248,6 @@
       <pubDate>Tue, 29 Dec 2026 10:30:48 +0000</pubDate>
       <category>geopolitics</category>
       <description>China to direct central state-owned enterprises to step up their stock buybacks</description>
-    </item>
-    <item>
-      <title>🚨 Raúl Castro has reportedly given orders that he be killed if the US invades</title>
-      <link>https://n.instantnews24.net/n/5758</link>
-      <guid isPermaLink="false">instantnews-5758</guid>
-      <pubDate>Tue, 29 Dec 2026 06:53:03 +0000</pubDate>
-      <category>other</category>
-      <description>Raúl Castro has reportedly given orders that he be killed if the US invades</description>
-    </item>
-    <item>
-      <title>🚨 Trump Media shares fall 10% after US military actions in Cuba</title>
-      <link>https://n.instantnews24.net/n/5748</link>
-      <guid isPermaLink="false">instantnews-5748</guid>
-      <pubDate>Tue, 29 Dec 2026 05:15:33 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>The TRUMP token rose 5%.</description>
     </item>
   </channel>
 </rss>
