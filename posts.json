@@ -1,5 +1,18 @@
 [
  {
+  "id": "war-0102-99",
+  "until": "2027-01-02T15:45:00Z",
+  "text": "🚨 HIGH ALERT: The US has struck more than 1,000 targets in Iran, top US general Dan Caine says\n\nThe plan was for more than 350 missions and sorties with nearly 1,000 munitions. A second wave sent long-range missiles at targets all across Iran.",
+  "tg": true,
+  "x": true,
+  "check": false,
+  "news": {
+   "title": "The US has struck more than 1,000 targets in Iran, top US general Dan Caine says",
+   "content": "The plan was for more than 350 missions and sorties with nearly 1,000 munitions. A second wave sent long-range missiles at targets all across Iran.",
+   "high": true
+  }
+ },
+ {
   "id": "war-0102-98",
   "until": "2027-01-02T15:45:00Z",
   "text": "⚡ US drones are still over Iran right now, top US general Dan Caine says\n\nHe describes how the operation began: first attacks from space and in cyberspace, then B-1 bombers hit many of Iran's underground sites and air defenses around its nuclear facilities.",
