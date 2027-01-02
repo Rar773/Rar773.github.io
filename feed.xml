@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 06:50:52 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 07:02:25 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Israeli military says Iran has launched missiles toward Israel</title>
+      <link>https://n.instantnews24.net/n/6225</link>
+      <guid isPermaLink="false">instantnews-6225</guid>
+      <pubDate>Sat, 02 Jan 2027 07:02:25 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Air defences are working to intercept the threat, the military says.</description>
+    </item>
+    <item>
+      <title>🚨 Iran&#x27;s Revolutionary Guards claim naval attacks on bases in Qatar, the UAE and Kuwait</title>
+      <link>https://n.instantnews24.net/n/6224</link>
+      <guid isPermaLink="false">instantnews-6224</guid>
+      <pubDate>Sat, 02 Jan 2027 06:59:46 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Iran&#x27;s Revolutionary Guards claim naval attacks on bases in Qatar, the UAE and Kuwait</description>
+    </item>
+    <item>
+      <title>Saudi Arabia says the danger in Abqaiq has passed</title>
+      <link>https://n.instantnews24.net/n/6223</link>
+      <guid isPermaLink="false">instantnews-6223</guid>
+      <pubDate>Sat, 02 Jan 2027 06:53:13 +0000</pubDate>
+      <category>markets</category>
+      <description>The warning for the home of the world&#x27;s largest oil processing plant lasted only a few minutes.</description>
+    </item>
     <item>
       <title>Indian PM Modi deeply concerned as renewed West Asia attacks put region&#x27;s peace and stability at risk</title>
       <link>https://n.instantnews24.net/n/6222</link>
@@ -389,30 +413,6 @@ Markets in these hours: US oil +2.3%, Nasdaq 100 −0.2%, Bitcoin +0.1%, Gold �
       <pubDate>Sat, 02 Jan 2027 04:35:39 +0000</pubDate>
       <category>other</category>
       <description>Kuwait says it reserves the right to take all necessary measures to defend its territory</description>
-    </item>
-    <item>
-      <title>The US now tells its citizens not to travel to seven countries in the Middle East</title>
-      <link>https://n.instantnews24.net/n/6174</link>
-      <guid isPermaLink="false">instantnews-6174</guid>
-      <pubDate>Sat, 02 Jan 2027 04:30:36 +0000</pubDate>
-      <category>other</category>
-      <description>Bahrain, Jordan, Kuwait, Oman, Qatar, Saudi Arabia and the UAE are at the highest warning level. The State Department gives the armed conflict as a reason.</description>
-    </item>
-    <item>
-      <title>Saudi Civil Defense issues early warning alert in Dammam and Khobar</title>
-      <link>https://n.instantnews24.net/n/6173</link>
-      <guid isPermaLink="false">instantnews-6173</guid>
-      <pubDate>Sat, 02 Jan 2027 04:21:33 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Saudi Civil Defense issues early warning alert in Dammam and Khobar</description>
-    </item>
-    <item>
-      <title>Israel&#x27;s transport minister says airspace is closed and airports have been cleared of planes</title>
-      <link>https://n.instantnews24.net/n/6172</link>
-      <guid isPermaLink="false">instantnews-6172</guid>
-      <pubDate>Sat, 02 Jan 2027 04:20:19 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Israel&#x27;s transport minister says airspace is closed and airports have been cleared of planes</description>
     </item>
   </channel>
 </rss>
