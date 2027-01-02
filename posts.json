@@ -1,5 +1,24 @@
 [
  {
+  "id": "war-0102-58",
+  "until": "2027-01-02T12:00:00Z",
+  "text": "🛢️ US oil is above $92 a barrel, 15% more than at the US close on Thursday\n\nIt can hardly rise further this weekend. The oil futures are closed until Sunday, and Hyperliquid, where oil still trades, allows a rise of about 15.8% since the last close. Brent has been held at a limit of $99.5 since 6:26 AM ET.\n\nSo the first price on Sunday at 6 PM ET can be higher than the one you see now. $USO",
+  "tg": true,
+  "x": false,
+  "news": {
+   "title": "US oil is above $92 a barrel, close to the most that weekend trading allows $USO",
+   "content": "Oil is up 15% since the US close on Thursday. The oil futures are closed until Sunday, and Hyperliquid, where oil still trades, allows a rise of about 15.8% since the last close. Brent has been held at a limit of $99.5 since 6:26 AM ET. So the first price on Sunday at 6 PM ET can be higher than the one you see now.",
+   "high": false
+  }
+ },
+ {
+  "id": "war-0102-59",
+  "until": "2027-01-02T12:00:00Z",
+  "text": "🛢️ US oil is above $92, up 15% since Thursday. It can hardly rise further this weekend.\n\nFutures are closed, and Hyperliquid, where oil still trades, allows about 15.8%. Brent has been held at a limit of $99.5 since 6:26 AM ET.\n\nThe first price on Sunday can be higher. $USO",
+  "tg": false,
+  "x": true
+ },
+ {
   "id": "war-0102-57",
   "until": "2027-01-02T12:20:00Z",
   "text": "Clarification: the report that Israel bombed Iran's Pickaxe Mountain comes from unnamed sources. Israel has not confirmed it. Trump said last night that the US had not hit the site yet.",
