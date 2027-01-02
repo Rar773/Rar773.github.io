@@ -1,5 +1,20 @@
 [
  {
+  "id": "war-0102-10",
+  "until": "2027-01-02T03:50:00Z",
+  "text": "⚡ Saudi Arabia says it has the right to take every step needed to protect itself after Iran's attacks",
+  "x": false,
+  "news": {
+   "title": "Saudi Arabia says it has the right to take every step needed to protect itself after Iran's attacks",
+   "content": "The Foreign Ministry says this covers the kingdom's security, its interests and its territory.",
+   "high": false
+  },
+  "unless": [
+   "saudi",
+   "right to|necessary measures"
+  ]
+ },
+ {
   "id": "war-0102-9",
   "until": "2027-01-02T03:45:00Z",
   "text": "🚨 HIGH ALERT: Iran's atomic energy organization says the US and Israel have hit the Fordow nuclear site\n\nIt adds that there is no risk of radioactive contamination for people nearby.",
@@ -33,21 +48,6 @@
   },
   "unless": [
    "strong indications|in the building|in the compound"
-  ],
-  "reply": "All our headlines on this story, in your language: {story}"
- },
- {
-  "id": "war-0102-6",
-  "until": "2027-01-02T03:20:00Z",
-  "text": "🚨 HIGH ALERT: Qatar's Defence Ministry says it is intercepting air attacks right now\n\nQatar is one of the world's largest exporters of liquefied gas and hosts the biggest US air base in the region.",
-  "news": {
-   "title": "Qatar's Defence Ministry says it is intercepting air attacks right now",
-   "content": "Qatar is one of the world's largest exporters of liquefied gas and hosts the biggest US air base in the region.",
-   "high": true
-  },
-  "unless": [
-   "Qatar",
-   "intercept|attack"
   ],
   "reply": "All our headlines on this story, in your language: {story}"
  },
