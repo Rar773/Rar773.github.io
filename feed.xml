@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 01:29:46 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 01:44:43 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Saudi Defence Ministry says it intercepted and destroyed five ballistic missiles fired from Iran toward Al Kharj</title>
+      <link>https://n.instantnews24.net/n/6122</link>
+      <guid isPermaLink="false">instantnews-6122</guid>
+      <pubDate>Sat, 02 Jan 2027 01:44:43 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Saudi Defence Ministry says it intercepted and destroyed five ballistic missiles fired from Iran toward Al Kharj</description>
+    </item>
     <item>
       <title>Trump, Defense Secretary Hegseth, CIA Director to address Iran strikes Saturday, January 2, 9 AM ET</title>
       <link>https://n.instantnews24.net/n/6121</link>
@@ -408,14 +416,6 @@ Yamal LNG will start redirecting its shipments from the EU to other destinations
       <pubDate>Thu, 31 Dec 2026 21:23:52 +0000</pubDate>
       <category>other</category>
       <description>Trump does not specify effective date for higher Canada tariffs</description>
-    </item>
-    <item>
-      <title>White house on Canada: determine that it is necessary and appropriate to increase to 35% ad valorem tariffs imposed on passenger vehicles that are products of Canada</title>
-      <link>https://n.instantnews24.net/n/6070</link>
-      <guid isPermaLink="false">instantnews-6070</guid>
-      <pubDate>Thu, 31 Dec 2026 21:19:23 +0000</pubDate>
-      <category>other</category>
-      <description>White house on Canada: determine that it is necessary and appropriate to increase to 35% ad valorem tariffs imposed on passenger vehicles that are products of Canada</description>
     </item>
   </channel>
 </rss>
