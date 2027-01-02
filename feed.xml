@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 03:21:14 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 03:25:16 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>US Embassy in Oman orders all personnel to shelter in place as Iran conflict hostilities escalate</title>
+      <link>https://n.instantnews24.net/n/6155</link>
+      <guid isPermaLink="false">instantnews-6155</guid>
+      <pubDate>Sat, 02 Jan 2027 03:25:16 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>US Embassy in Oman orders all personnel to shelter in place as Iran conflict hostilities escalate</description>
+    </item>
+    <item>
+      <title>Saudi Foreign Ministry says attacks on the kingdom came despite its recent efforts to avoid renewed escalation</title>
+      <link>https://n.instantnews24.net/n/6154</link>
+      <guid isPermaLink="false">instantnews-6154</guid>
+      <pubDate>Sat, 02 Jan 2027 03:22:05 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Saudi Foreign Ministry says attacks on the kingdom came despite its recent efforts to avoid renewed escalation</description>
+    </item>
     <item>
       <title>Saudi Foreign Ministry condemns Iranian attacks on Al-Kharj in the kingdom</title>
       <link>https://n.instantnews24.net/n/6153</link>
@@ -399,22 +415,6 @@ ETH −1.50% in the same 10 min → crypto-wide move</description>
       <pubDate>Fri, 01 Jan 2027 18:38:52 +0000</pubDate>
       <category>geopolitics</category>
       <description>UK maritime agency: unidentified projectile reaches sea near tanker 10 nautical miles north of Sohar, Oman received</description>
-    </item>
-    <item>
-      <title>Trump is due to meet his national security team on Iran again today, as the UK pulls its staff out</title>
-      <link>https://n.instantnews24.net/n/6105</link>
-      <guid isPermaLink="false">instantnews-6105</guid>
-      <pubDate>Fri, 01 Jan 2027 18:36:11 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>President Trump is weighing new major strikes on Iran and is due to meet his national security team about it again today. On Thursday he said there was no decision yet and &quot;nothing imminent&quot;. Israel&#x27;s military is on high alert. The UK Foreign Office has pulled its staff out of Iran because of the security situation. Last year London did the same in January and again on February 27, one day before the US strikes began. Oil jumped more than 5% on Thursday. Futures are closed until Sunday, 6 PM ET, so Bitcoin is one of the few big markets that can react now.</description>
-    </item>
-    <item>
-      <title>UK pulls its embassy staff out of Iran</title>
-      <link>https://n.instantnews24.net/n/6104</link>
-      <guid isPermaLink="false">instantnews-6104</guid>
-      <pubDate>Fri, 01 Jan 2027 18:35:42 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Trump is weighing new large-scale strikes on Iran, potentially within days.</description>
     </item>
   </channel>
 </rss>
