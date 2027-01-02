@@ -6,9 +6,17 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 04:12:37 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 04:14:37 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Iran says it has launched a fourth wave of attacks, on US bases in four Gulf states and on Haifa</title>
+      <link>https://n.instantnews24.net/n/6170</link>
+      <guid isPermaLink="false">instantnews-6170</guid>
+      <pubDate>Sat, 02 Jan 2027 04:14:37 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>The Revolutionary Guard names the bases Al Kharj in Saudi Arabia, Liwa in the UAE, Al Udeid in Qatar and Ali Al Salem in Kuwait. These are the Guard&#x27;s own claims.</description>
+    </item>
     <item>
       <title>Trump says Iran planned to spray fentanyl over large cities, and names it as a reason for the new strikes</title>
       <link>https://n.instantnews24.net/n/6169</link>
@@ -400,14 +408,6 @@
       <pubDate>Sat, 02 Jan 2027 01:29:46 +0000</pubDate>
       <category>geopolitics</category>
       <description>Trump, Defense Secretary Hegseth, CIA Director to address Iran strikes Saturday, January 2, 9 AM ET</description>
-    </item>
-    <item>
-      <title>Bitcoin falls under $47,000 amid US-Israel-Iran war; $350,000,000 liquidated from crypto in past 3 hours</title>
-      <link>https://n.instantnews24.net/n/6120</link>
-      <guid isPermaLink="false">instantnews-6120</guid>
-      <pubDate>Sat, 02 Jan 2027 00:17:52 +0000</pubDate>
-      <category>crypto</category>
-      <description>Bitcoin falls under $47,000 amid US-Israel-Iran war; $350,000,000 liquidated from crypto in past 3 hours</description>
     </item>
   </channel>
 </rss>
