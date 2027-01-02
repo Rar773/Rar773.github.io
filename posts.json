@@ -1,5 +1,20 @@
 [
  {
+  "id": "war-0102-12",
+  "until": "2027-01-02T03:58:00Z",
+  "text": "🚨 HIGH ALERT: Israel told the US it thinks Iran's supreme leader was killed\n\nThis is not confirmed. \"If he was in that building, he's dead,\" a US official says about Mojtaba Khamenei.",
+  "reply": "The whole story, in your language: {story}",
+  "news": {
+   "title": "Israel told the US it thinks Iran's supreme leader was killed, a US official says",
+   "content": "This is not confirmed yet. The building in the city of Mashhad was flattened, the official says: \"If he was in that building, he's dead.\"",
+   "high": true
+  },
+  "unless": [
+   "supreme leader|khamenei",
+   "thinks|believes he|confirms"
+  ]
+ },
+ {
   "id": "war-0102-11",
   "until": "2027-01-02T03:55:00Z",
   "text": "🚨 The UAE has partly closed its airspace\n\nFlights at Dubai's two airports are delayed or canceled as Iran fires missiles at US bases across the Gulf.",
