@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 09:05:31 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 09:12:38 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>China&#x27;s Foreign Ministry calls for an immediate halt to military operations in the conflict involving Iran</title>
+      <link>https://n.instantnews24.net/n/6282</link>
+      <guid isPermaLink="false">instantnews-6282</guid>
+      <pubDate>Sat, 02 Jan 2027 09:12:38 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>China&#x27;s Foreign Ministry calls for an immediate halt to military operations in the conflict involving Iran</description>
+    </item>
+    <item>
+      <title>An Iranian news agency publishes a list of 43 oil and gas terminals in seven countries &quot;within Iran&#x27;s reach&quot;</title>
+      <link>https://n.instantnews24.net/n/6281</link>
+      <guid isPermaLink="false">instantnews-6281</guid>
+      <pubDate>Sat, 02 Jan 2027 09:11:38 +0000</pubDate>
+      <category>energy</category>
+      <description>UAE 16, Saudi Arabia 6, Qatar 5, Oman 5, Iraq 4, Kuwait 4, Bahrain 3. At 8:30 AM ET today the Guards&#x27; ban on tankers at Gulf terminals begins.</description>
+    </item>
+    <item>
+      <title>UAE air defenses pick up missile threats aimed at the country</title>
+      <link>https://n.instantnews24.net/n/6280</link>
+      <guid isPermaLink="false">instantnews-6280</guid>
+      <pubDate>Sat, 02 Jan 2027 09:08:26 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>UAE air defenses pick up missile threats aimed at the country</description>
+    </item>
     <item>
       <title>Iranian media publish a new message from Revolutionary Guards chief Ahmad Vahidi, a target of last night&#x27;s strike</title>
       <link>https://n.instantnews24.net/n/6279</link>
@@ -385,30 +409,6 @@ Concerns have also grown after Iran&#x27;s Islamic Revolutionary Guard Corps war
       <pubDate>Sat, 02 Jan 2027 07:20:45 +0000</pubDate>
       <category>other</category>
       <description>Lebanon&#x27;s President Aoun urges all Lebanese not to drag their country into the current confrontation</description>
-    </item>
-    <item>
-      <title>White House reportedly told Iran privately after strikes began that fighting could end quickly without escalation</title>
-      <link>https://n.instantnews24.net/n/6231</link>
-      <guid isPermaLink="false">instantnews-6231</guid>
-      <pubDate>Sat, 02 Jan 2027 07:14:51 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>White House reportedly told Iran privately after strikes began that fighting could end quickly without escalation</description>
-    </item>
-    <item>
-      <title>Trump warns US will obliterate Iran&#x27;s infrastructure if Tehran targets regional energy assets in retaliation</title>
-      <link>https://n.instantnews24.net/n/6230</link>
-      <guid isPermaLink="false">instantnews-6230</guid>
-      <pubDate>Sat, 02 Jan 2027 07:12:09 +0000</pubDate>
-      <category>energy</category>
-      <description>Trump warns US will obliterate Iran&#x27;s infrastructure if Tehran targets regional energy assets in retaliation</description>
-    </item>
-    <item>
-      <title>Several US embassies in Middle East countries have been targeted, American security source says</title>
-      <link>https://n.instantnews24.net/n/6229</link>
-      <guid isPermaLink="false">instantnews-6229</guid>
-      <pubDate>Sat, 02 Jan 2027 07:07:24 +0000</pubDate>
-      <category>other</category>
-      <description>Several US embassies in Middle East countries have been targeted, American security source says</description>
     </item>
   </channel>
 </rss>
