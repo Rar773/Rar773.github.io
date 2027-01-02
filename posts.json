@@ -1,5 +1,20 @@
 [
  {
+  "id": "war-0102-19",
+  "until": "2027-01-02T05:40:00Z",
+  "text": "🚨 HIGH ALERT: One person was killed in Dubai when debris from an air defence interception fell on a building\n\nTwo people were injured, the Dubai Media Office says. It happened in the Nad Al Sheba area.",
+  "reply": "The whole story, in your language: {story}",
+  "news": {
+   "title": "One person was killed in Dubai when debris from an air defence interception fell on a building",
+   "content": "Two people were injured, the Dubai Media Office says. It happened in the Nad Al Sheba area.",
+   "high": true
+  },
+  "unless": [
+   "nad al sheba",
+   "killed in dubai"
+  ]
+ },
+ {
   "id": "war-0102-18",
   "until": "2027-01-02T05:20:00Z",
   "text": "⚡ The US now tells its citizens not to travel to seven countries in the Middle East\n\nBahrain, Jordan, Kuwait, Oman, Qatar, Saudi Arabia and the UAE are at the highest warning level. The State Department gives the armed conflict as a reason.",
@@ -198,10 +213,5 @@
    }
   ],
   "photo": "oil tanker at sea | Strait of Hormuz | oil terminal"
- },
- {
-  "id": "war-0102-15",
-  "until": "2027-01-02T04:40:00Z",
-  "hide": 6119
  }
 ]
