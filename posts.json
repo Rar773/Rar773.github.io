@@ -1,5 +1,20 @@
 [
  {
+  "id": "hide-double-6195",
+  "until": "2027-01-02T08:05:02Z",
+  "hide": 6195
+ },
+ {
+  "id": "hide-double-6220",
+  "until": "2027-01-02T08:05:02Z",
+  "hide": 6220
+ },
+ {
+  "id": "hide-double-6226",
+  "until": "2027-01-02T08:05:02Z",
+  "hide": 6226
+ },
+ {
   "id": "war-0102-32",
   "until": "2027-01-02T07:20:00Z",
   "text": "⚡ Saudi Arabia says the danger in Abqaiq has passed $USO\n\nThe warning for the home of the world's largest oil processing plant lasted only a few minutes.",
