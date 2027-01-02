@@ -6,9 +6,33 @@
     <atom:link href="https://instantnews24.net/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Market-moving headlines, US economic data and HIGH ALERTs within seconds.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 05:03:06 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 05:14:41 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — Breaking Financial News</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>Cyprus says an air threat set off the alarm near Britain&#x27;s Akrotiri base; it has ended</title>
+      <link>https://n.instantnews24.net/n/6186</link>
+      <guid isPermaLink="false">instantnews-6186</guid>
+      <pubDate>Sat, 02 Jan 2027 05:14:41 +0000</pubDate>
+      <category>other</category>
+      <description>People in Limassol were told at 6:27 AM local time to stay indoors, and 17 minutes later that it was over. The Interior Ministry has not said where the threat came from.</description>
+    </item>
+    <item>
+      <title>Iranian state TV says US-Israeli attacks on southern port city Bandar Abbas killed 4</title>
+      <link>https://n.instantnews24.net/n/6185</link>
+      <guid isPermaLink="false">instantnews-6185</guid>
+      <pubDate>Sat, 02 Jan 2027 05:14:09 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Iranian state TV says US-Israeli attacks on southern port city Bandar Abbas killed 4</description>
+    </item>
+    <item>
+      <title>Iraq&#x27;s pmf says 10 killed in attacks on its sites</title>
+      <link>https://n.instantnews24.net/n/6184</link>
+      <guid isPermaLink="false">instantnews-6184</guid>
+      <pubDate>Sat, 02 Jan 2027 05:10:01 +0000</pubDate>
+      <category>geopolitics</category>
+      <description>Iraq&#x27;s pmf says 10 killed in attacks on its sites</description>
+    </item>
     <item>
       <title>Iran&#x27;s Guards threaten infrastructure next if attacks on civilian sites and figures continue, state media say</title>
       <link>https://n.instantnews24.net/n/6183</link>
@@ -384,30 +408,6 @@
       <pubDate>Sat, 02 Jan 2027 02:27:14 +0000</pubDate>
       <category>geopolitics</category>
       <description>Four people were killed in US-Israeli attacks on Bandar Abbas in southern Iran</description>
-    </item>
-    <item>
-      <title>US Embassy in Baghdad says Americans in Iraq should consider sheltering in place amid Iran conflict</title>
-      <link>https://n.instantnews24.net/n/6135</link>
-      <guid isPermaLink="false">instantnews-6135</guid>
-      <pubDate>Sat, 02 Jan 2027 02:22:11 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>US Embassy in Baghdad says Americans in Iraq should consider sheltering in place amid Iran conflict</description>
-    </item>
-    <item>
-      <title>Israeli military warns Iranians near military industrial plants and nuclear facilities across Iran to evacuate</title>
-      <link>https://n.instantnews24.net/n/6134</link>
-      <guid isPermaLink="false">instantnews-6134</guid>
-      <pubDate>Sat, 02 Jan 2027 02:16:58 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Israeli military warns Iranians near military industrial plants and nuclear facilities across Iran to evacuate</description>
-    </item>
-    <item>
-      <title>US Embassy in Jerusalem orders all US government employees and families to shelter amid Iran conflict</title>
-      <link>https://n.instantnews24.net/n/6133</link>
-      <guid isPermaLink="false">instantnews-6133</guid>
-      <pubDate>Sat, 02 Jan 2027 02:15:17 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>US Embassy in Jerusalem orders all US government employees and families to shelter amid Iran conflict</description>
     </item>
   </channel>
 </rss>
