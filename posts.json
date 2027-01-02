@@ -1,5 +1,20 @@
 [
  {
+  "id": "war-0102-46",
+  "until": "2027-01-02T10:07:42Z",
+  "text": "⚡ UAE's Dana Gas has stopped its gas output in Iraqi Kurdistan since the war on Iran resumed, the region's electricity ministry says",
+  "x": false,
+  "news": {
+   "title": "UAE's Dana Gas has stopped its gas output in Iraqi Kurdistan since the war on Iran resumed, the region's electricity ministry says",
+   "high": false
+  },
+  "check": false,
+  "unless": [
+   "dana gas|kurdistan",
+   "gas|output"
+  ]
+ },
+ {
   "id": "tank27-page-2",
   "until": "2027-01-02T11:43:02Z",
   "page": "tank27",
@@ -152,37 +167,6 @@
    }
   ],
   "photo": "oil tanker loading at terminal | oil tanker at sea | oil terminal"
- },
- {
-  "id": "war-0102-44",
-  "until": "2027-01-02T09:35:00Z",
-  "text": "⚡ An Iranian news agency publishes a list of 43 oil and gas terminals \"within Iran's reach\": UAE 16, Saudi Arabia 6, Qatar 5, Oman 5, Iraq 4, Kuwait 4, Bahrain 3\n\nAt 8:30 AM ET today the Guards' ban on tankers at Gulf terminals begins $USO",
-  "check": false,
-  "reply": "What it means, in your language: {story}",
-  "news": {
-   "title": "An Iranian news agency publishes a list of 43 oil and gas terminals in seven countries \"within Iran's reach\" $USO",
-   "content": "UAE 16, Saudi Arabia 6, Qatar 5, Oman 5, Iraq 4, Kuwait 4, Bahrain 3. At 8:30 AM ET today the Guards' ban on tankers at Gulf terminals begins.",
-   "high": false
-  },
-  "unless": [
-   "43",
-   "terminals"
-  ]
- },
- {
-  "id": "war-0102-43",
-  "until": "2027-01-02T09:30:00Z",
-  "text": "⚡ Iranian media publish a new message from Revolutionary Guards chief Ahmad Vahidi: \"only the Iranian nation will determine when the war ends\"\n\nHe was a target of last night's strike on Mashhad. Trump had put the chance that he and Iran's supreme leader were killed at 50-50.",
-  "check": false,
-  "reply": "More on this, in your language: {story}",
-  "news": {
-   "title": "Iranian media publish a new message from Revolutionary Guards chief Ahmad Vahidi, a target of last night's strike",
-   "content": "\"Only the Iranian nation will determine when the war ends,\" it says. Trump had put the chance that he and Iran's supreme leader were killed at 50-50.",
-   "high": false
-  },
-  "unless": [
-   "vahidi"
-  ]
  },
  {
   "id": "qatargas-page-2",
@@ -401,52 +385,9 @@
   "photo": "LNG carrier ship at sea | LNG tanker | liquefied natural gas terminal"
  },
  {
-  "id": "war-0102-42",
-  "until": "2027-01-02T09:30:00Z",
-  "text": "⚡ Why QatarEnergy's order matters: before the war, about a fifth of the world's LNG was shipped from Ras Laffan\n\nWhen Qatar stopped on March 2, 2026, Europe's gas price rose by up to 54% within a day. US gas futures open on Sunday at 6 PM ET, European gas on Monday $UNG",
-  "check": false,
-  "reply": "How the story goes on, in your language: https://n.instantnews24.net/n/6275",
-  "unless": [
-   "ras laffan",
-   "fifth|19|share of the world"
-  ]
- },
- {
   "id": "hide-0102c-6269",
   "until": "2027-01-02T10:30:00Z",
   "hide": 6269
- },
- {
-  "id": "war-0102-41",
-  "until": "2027-01-02T09:30:00Z",
-  "x": false,
-  "text": "⚡ Trump shares a map of the night's strikes: explosions in 159 places across 27 of Iran's 31 provinces\n\nIt is not an official map. Most places on it are marked as single reports that were not checked.",
-  "reply": "More on this, in your language: {story}",
-  "news": {
-   "title": "Trump shares a map of the night's strikes: explosions in 159 places across 27 of Iran's 31 provinces",
-   "content": "It is not an official map. Most places on it are marked as single reports that were not checked.",
-   "high": false
-  },
-  "unless": [
-   "trump",
-   "map"
-  ]
- },
- {
-  "id": "war-0102-37",
-  "until": "2027-01-02T09:15:00Z",
-  "text": "⚡ The new strikes on Iran are expected to last at least two or three days. They could still be going on when oil and stock futures open on Sunday at 6 PM ET\n\nIsrael says its forces are ready for a long campaign.",
-  "reply": "What has happened so far and how oil, stocks and Bitcoin react, in your language: {story}",
-  "news": {
-   "title": "The new strikes on Iran are expected to last at least two or three days, and could still be going on when futures open on Sunday",
-   "content": "Oil and stock futures open on Sunday at 6 PM ET. Israel says its forces are ready for a long campaign.",
-   "high": false
-  },
-  "unless": [
-   "strikes|campaign|operation|attack",
-   "days|weeks",
-   "last|continue"
-  ]
  },
  {
   "id": "iran27-page-3",
@@ -678,18 +619,6 @@
   "photo": "oil tanker at sea | Strait of Hormuz | oil terminal"
  },
  {
-  "id": "war-0102-36",
-  "until": "2027-01-02T09:20:00Z",
-  "text": "⚡ The US dropped its largest non-nuclear bomb on Iran's Farsi Island, in the middle of the Persian Gulf, two sources say\n\nIran's Guards threatened ships from the island, the US military says. Earlier we wrote Hormuz Island, that was wrong.",
-  "check": false,
-  "reply": "Why the war moves the oil price, in your language: https://instantnews24.net/articles/us-suspends-hormuz-transit-support-for-ships-after-new-strikes-on-iran-80.html",
-  "unless": [
-   "farsi",
-   "bomb"
-  ],
-  "tg": false
- },
- {
   "id": "article-80-right-1",
   "until": "2027-01-02T10:52:03Z",
   "article": 80,
@@ -736,50 +665,5 @@
   ],
   "tickers": "$USO, $XLE",
   "photo": "File:The Eisenhower Carrier Strike Group Transits the Strait of Hormuz (8170044).jpg"
- },
- {
-  "id": "article-79-right-1",
-  "until": "2027-01-02T09:19:41Z",
-  "article": 79,
-  "title": "Cyprus alarm near UK's Akrotiri base: three Iranian missiles seen, all clear 17 minutes later",
-  "dek": "The warning in Limassol was lifted quickly. A defence source says two missiles fell into the sea and a US aircraft shot down the third.",
-  "body": [
-   "People in Limassol, next to the British air base at Akrotiri, got an emergency alert on their phones at 6:27 AM local time on Saturday. It told them to stay indoors and keep away from windows[[1]]. The all-clear came 17 minutes later[[2]].",
-   "Cyprus's Interior Ministry says the alarm was about an air threat to the island. It did not say what the threat was or where it came from[[2]].",
-   "A source in the Defence Ministry told the newspaper Politis that radar had seen three long-range Iranian missiles over Syria on their way to the Mediterranean. Two fell into the sea, and a US military aircraft shot down the third. The source said it is not clear that Cyprus was the target[[1]].",
-   "There were reports of sirens and loud explosions at the base. British and Cypriot authorities had not confirmed an attack when these reports came in[[1]]. There is no official confirmation of the source's account of the missiles either[[2]].",
-   "The base matters because Britain uses it for its operations in the region. A drone hit it in March 2026 and caused limited damage[[1]]. On December 24 an unknown object set off the alarm there, and that one was lifted as well[[3]].",
-   "The alarm came a few hours after the United States and Israel began new strikes on Iran, and Iran answered with missiles[[2]].",
-   "Correction, January 2: The first version of this article had a blast at the base in its headline. Nobody has confirmed that, and we have rewritten the article."
-  ],
-  "sources": [
-   {
-    "url": "https://greekcitytimes.com/2027/01/02/cyprus-cy-alert-limassol-air-threat-akrotiri-iran/",
-    "title": "Air Threat Triggers Emergency Alert in Limassol amid Iran Strikes - Greek City Times"
-   },
-   {
-    "url": "https://www.kiprinform.com/en/news/limassol-cy-alert-warns-of-security-threat-all-clear-follows-17-minutes-later/",
-    "title": "Limassol CY-Alert was over air threat to Cyprus, Interior Ministry says - Cyprus Inform"
-   },
-   {
-    "url": "https://knews.kathimerini.com.cy/en/news/air-raid-alert-at-akrotiri-lifted-after-unidentified-object-detected-video",
-    "title": "Air raid alert at Akrotiri lifted after unidentified object detected - Kathimerini Cyprus"
-   }
-  ]
- },
- {
-  "id": "war-0102-31",
-  "until": "2027-01-02T09:19:41Z",
-  "text": "⚡ Three Iranian missiles set off this morning's alarm in Cyprus, a source in its defence ministry says\n\nTwo fell into the sea, a US aircraft shot down the third. It is not clear that Cyprus was the target.",
-  "reply": "The whole story, in your language: {story}",
-  "news": {
-   "title": "Three Iranian missiles set off this morning's alarm in Cyprus, a source in its defence ministry says",
-   "content": "Two fell into the sea, a US aircraft shot down the third. It is not clear that Cyprus was the target. The island's interior ministry had spoken of an air threat.",
-   "high": false
-  },
-  "unless": [
-   "cyprus|cypriot",
-   "shot down|into the sea"
-  ]
  }
 ]
