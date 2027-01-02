@@ -6,9 +6,25 @@
     <atom:link href="https://instantnews24.net/alerts.xml" rel="self" type="application/rss+xml"/>
     <description>Only the headlines that move markets.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 13:49:34 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 13:53:45 +0000</lastBuildDate>
     <ttl>5</ttl>
     <image><url>https://instantnews24.net/icon-512.png</url><title>InstantNews — HIGH ALERTs</title><link>https://instantnews24.net/</link></image>
+    <item>
+      <title>The US embassy in Jerusalem tells all of its staff to shelter in place because of the escalating hostilities</title>
+      <link>https://n.instantnews24.net/n/6412</link>
+      <guid isPermaLink="false">instantnews-6412</guid>
+      <pubDate>Sat, 02 Jan 2027 13:53:45 +0000</pubDate>
+      <category>other</category>
+      <description>The US embassy in the UAE has told its staff to stay at home, and the one in Cyprus to shelter in place.</description>
+    </item>
+    <item>
+      <title>🚨 Oil reportedly jumps 10% in weekend trading as US and Israel attack Iran</title>
+      <link>https://n.instantnews24.net/n/6410</link>
+      <guid isPermaLink="false">instantnews-6410</guid>
+      <pubDate>Sat, 02 Jan 2027 13:50:49 +0000</pubDate>
+      <category>energy</category>
+      <description>Bitcoin and equity perpetual futures are sliding as traders brace for a risk-off Monday.</description>
+    </item>
     <item>
       <title>The US embassy in the United Arab Emirates directs all of its staff to stay in their homes until further notice</title>
       <link>https://n.instantnews24.net/n/6408</link>
@@ -233,22 +249,6 @@ The security cabinet agreed on operational and diplomatic measures and discussed
       <pubDate>Sat, 02 Jan 2027 10:57:10 +0000</pubDate>
       <category>energy</category>
       <description>Khuzestan deputy governor says US and Israeli attacks targeted Iran&#x27;s Abadan oil refinery</description>
-    </item>
-    <item>
-      <title>🚨 Iran&#x27;s supreme leader Mojtaba Khamenei has been killed, Israeli security sources say</title>
-      <link>https://n.instantnews24.net/n/6311</link>
-      <guid isPermaLink="false">instantnews-6311</guid>
-      <pubDate>Sat, 02 Jan 2027 10:48:25 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>Ahmad Vahidi, the head of the Revolutionary Guards, is dead too, they say. Iran&#x27;s foreign minister said earlier today that Khamenei is alive.</description>
-    </item>
-    <item>
-      <title>Iran&#x27;s supreme leader Mojtaba Khamenei is alive, Iran&#x27;s foreign minister has told leaders in the region</title>
-      <link>https://n.instantnews24.net/n/6297</link>
-      <guid isPermaLink="false">instantnews-6297</guid>
-      <pubDate>Sat, 02 Jan 2027 10:12:46 +0000</pubDate>
-      <category>geopolitics</category>
-      <description>There is no independent confirmation. Israel says he was the target of its strike on Mashhad, and Trump put the chance that he was killed at 50-50.</description>
     </item>
   </channel>
 </rss>
